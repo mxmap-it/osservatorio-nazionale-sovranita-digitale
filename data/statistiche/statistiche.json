@@ -1,10 +1,10 @@
 {
- "aggiornato": "2026-11-28T05:10",
+ "aggiornato": "2026-11-29T05:10",
  "dal": "2026-11-19",
- "al": "2026-11-27",
+ "al": "2026-11-28",
  "finestra": {
-  "dal": "2026-10-29",
-  "al": "2026-11-27",
+  "dal": "2026-10-30",
+  "al": "2026-11-28",
   "giorni": 30
  },
  "soglia": 5,
@@ -54,27 +54,37 @@
     [
      "2026-11-27",
      34
+    ],
+    [
+     "2026-11-28",
+     6
     ]
    ],
-   "ultimi_7": 50,
-   "precedenti_7": 17,
-   "ultimi_30": 67,
-   "totale": 67,
+   "ultimi_7": 55,
+   "precedenti_7": 18,
+   "ultimi_30": 73,
+   "totale": 73,
    "pagine": [
     {
      "path": "/eu-security",
-     "n": 30,
+     "n": 32,
      "titolo": "EU Security Mail Map",
      "url": "https://mxmap.it/eu-security"
     },
     {
      "path": "/",
-     "n": 22,
+     "n": 23,
      "titolo": "Osservatorio Nazionale Sovranità Digitale — Posta elettronica della PA italiana",
      "url": "https://mxmap.it/"
+    },
+    {
+     "path": "/statistiche.html",
+     "n": 5,
+     "titolo": "Statistiche — Osservatorio Nazionale Sovranità Digitale · Sovranità digitale della posta della PA italiana",
+     "url": "https://mxmap.it/statistiche.html"
     }
    ],
-   "pagine_altro": 15
+   "pagine_altro": 13
   },
   {
    "host": "osservatorio.mxmap.it",
@@ -121,21 +131,25 @@
     [
      "2026-11-27",
      1
+    ],
+    [
+     "2026-11-28",
+     4
     ]
    ],
-   "ultimi_7": 7,
-   "precedenti_7": 25,
-   "ultimi_30": 32,
-   "totale": 32,
+   "ultimi_7": 10,
+   "precedenti_7": 26,
+   "ultimi_30": 36,
+   "totale": 37,
    "pagine": [
     {
      "path": "/",
-     "n": 10,
+     "n": 12,
      "titolo": "Osservatorio Nazionale Sovranità Digitale",
      "url": "https://osservatorio.mxmap.it/"
     }
    ],
-   "pagine_altro": 22
+   "pagine_altro": 24
   },
   {
    "host": "analisi-spesa-ict.mxmap.it",
@@ -182,26 +196,30 @@
     [
      "2026-11-27",
      0
+    ],
+    [
+     "2026-11-28",
+     0
     ]
    ],
-   "ultimi_7": 4,
-   "precedenti_7": 6,
+   "ultimi_7": 0,
+   "precedenti_7": 10,
    "ultimi_30": 10,
    "totale": 10,
    "pagine": [],
    "pagine_altro": 10
   }
  ],
- "altri_host_30": 1,
+ "altri_host_30": 2,
  "fonti": {
   "voci": [
    {
     "nome": "diretto",
-    "n": 55
+    "n": 60
    },
    {
     "nome": "osservatorio.mxmap.it",
-    "n": 21
+    "n": 24
    },
    {
     "nome": "linkedin.com",
@@ -209,17 +227,17 @@
    },
    {
     "nome": "mxmap.it",
-    "n": 8
+    "n": 11
    }
   ],
   "altro": 8,
-  "totale": 110
+  "totale": 121
  },
  "paesi": {
   "voci": [
    {
     "nome": "Italia",
-    "n": 72,
+    "n": 82,
     "nome_en": "Italy"
    },
    {
@@ -229,12 +247,12 @@
    },
    {
     "nome": "Stati Uniti",
-    "n": 6,
+    "n": 7,
     "nome_en": "United States"
    }
   ],
-  "altro": 24,
-  "totale": 110
+  "altro": 25,
+  "totale": 122
  },
  "regioni_visitatori": {
   "voci": [],
@@ -245,27 +263,27 @@
   "voci": [
    {
     "nome": "telefono",
-    "n": 58,
+    "n": 60,
     "nome_en": "phone"
    },
    {
     "nome": "computer",
-    "n": 48,
+    "n": 58,
     "nome_en": "computer"
    }
   ],
   "altro": 2,
-  "totale": 108
+  "totale": 120
  },
  "browser": {
   "voci": [
    {
     "nome": "Chrome",
-    "n": 65
+    "n": 75
    },
    {
     "nome": "Safari",
-    "n": 38
+    "n": 40
    },
    {
     "nome": "Firefox",
@@ -273,25 +291,25 @@
    }
   ],
   "altro": 2,
-  "totale": 110
+  "totale": 122
  },
  "sistemi": {
   "voci": [
    {
     "nome": "iOS",
-    "n": 36
+    "n": 37
    },
    {
     "nome": "Windows",
-    "n": 36
+    "n": 37
    },
    {
     "nome": "Android",
-    "n": 22
+    "n": 24
    },
    {
     "nome": "macOS",
-    "n": 10
+    "n": 18
    },
    {
     "nome": "Linux",
@@ -299,17 +317,17 @@
    }
   ],
   "altro": 0,
-  "totale": 110
+  "totale": 122
  },
  "mxmap": {
   "tipi_pagina": {
-   "mappa": 24,
-   "altre": 41,
+   "mappa": 25,
+   "altre": 46,
    "aree": 2
   },
   "visite_pagine_ente": 0,
   "enti_distinti": 0,
-  "enti_totali": 22931,
+  "enti_totali": 22934,
   "per_regione": [],
   "per_provincia": {
    "voci": [],
