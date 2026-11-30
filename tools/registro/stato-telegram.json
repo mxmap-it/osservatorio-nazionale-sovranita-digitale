@@ -993,7 +993,10 @@
   "2026-11-24-pvl-at-2",
   "mxmap-it/analisi-spesa-ict@3cc3c9936a",
   "mxmap-it/analisi-spesa-ict@7fb57d929a",
-  "mxmap-it/analisi-spesa-ict@719b9d1b43"
+  "mxmap-it/analisi-spesa-ict@719b9d1b43",
+  "mxmap-it/analisi-spesa-ict@079ec922c4",
+  "mxmap-it/analisi-spesa-ict@3dad166df9",
+  "mxmap-it/analisi-spesa-ict@6ea44dedd0"
  ],
  "voci_postate": [
   "2026-05-02-mxmap-1",
@@ -1331,7 +1334,8 @@
   "2026-11-21-spesa-ict-5",
   "2026-11-24-pvl-at-2",
   "2026-11-25-spesa-ict-1",
-  "2026-11-26-spesa-ict-1"
+  "2026-11-26-spesa-ict-1",
+  "2026-11-30-spesa-ict-1"
  ],
  "giornaliero": "2026-11-29",
  "settimanale": "2026-W48"
