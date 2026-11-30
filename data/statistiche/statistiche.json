@@ -1,10 +1,10 @@
 {
- "aggiornato": "2026-11-29T05:10",
+ "aggiornato": "2026-11-30T05:10",
  "dal": "2026-11-19",
- "al": "2026-11-28",
+ "al": "2026-11-29",
  "finestra": {
-  "dal": "2026-10-30",
-  "al": "2026-11-28",
+  "dal": "2026-10-31",
+  "al": "2026-11-29",
   "giorni": 30
  },
  "soglia": 5,
@@ -58,22 +58,26 @@
     [
      "2026-11-28",
      6
+    ],
+    [
+     "2026-11-29",
+     5
     ]
    ],
-   "ultimi_7": 55,
-   "precedenti_7": 18,
-   "ultimi_30": 73,
-   "totale": 73,
+   "ultimi_7": 59,
+   "precedenti_7": 19,
+   "ultimi_30": 78,
+   "totale": 78,
    "pagine": [
     {
      "path": "/eu-security",
-     "n": 32,
+     "n": 35,
      "titolo": "EU Security Mail Map",
      "url": "https://mxmap.it/eu-security"
     },
     {
      "path": "/",
-     "n": 23,
+     "n": 25,
      "titolo": "Osservatorio Nazionale Sovranità Digitale — Posta elettronica della PA italiana",
      "url": "https://mxmap.it/"
     },
@@ -135,21 +139,25 @@
     [
      "2026-11-28",
      4
+    ],
+    [
+     "2026-11-29",
+     2
     ]
    ],
-   "ultimi_7": 10,
+   "ultimi_7": 12,
    "precedenti_7": 26,
-   "ultimi_30": 36,
-   "totale": 37,
+   "ultimi_30": 38,
+   "totale": 38,
    "pagine": [
     {
      "path": "/",
-     "n": 12,
+     "n": 13,
      "titolo": "Osservatorio Nazionale Sovranità Digitale",
      "url": "https://osservatorio.mxmap.it/"
     }
    ],
-   "pagine_altro": 24
+   "pagine_altro": 25
   },
   {
    "host": "analisi-spesa-ict.mxmap.it",
@@ -200,6 +208,10 @@
     [
      "2026-11-28",
      0
+    ],
+    [
+     "2026-11-29",
+     0
     ]
    ],
    "ultimi_7": 0,
@@ -210,12 +222,12 @@
    "pagine_altro": 10
   }
  ],
- "altri_host_30": 2,
+ "altri_host_30": 5,
  "fonti": {
   "voci": [
    {
     "nome": "diretto",
-    "n": 60
+    "n": 68
    },
    {
     "nome": "osservatorio.mxmap.it",
@@ -230,29 +242,34 @@
     "n": 11
    }
   ],
-  "altro": 8,
-  "totale": 121
+  "altro": 10,
+  "totale": 131
  },
  "paesi": {
   "voci": [
    {
     "nome": "Italia",
-    "n": 82,
+    "n": 83,
     "nome_en": "Italy"
    },
    {
     "nome": "Finlandia",
-    "n": 8,
+    "n": 9,
     "nome_en": "Finland"
    },
    {
     "nome": "Stati Uniti",
-    "n": 7,
+    "n": 8,
     "nome_en": "United States"
+   },
+   {
+    "nome": "Australia",
+    "n": 5,
+    "nome_en": "Australia"
    }
   ],
-  "altro": 25,
-  "totale": 122
+  "altro": 26,
+  "totale": 131
  },
  "regioni_visitatori": {
   "voci": [],
@@ -262,46 +279,46 @@
  "dispositivi": {
   "voci": [
    {
-    "nome": "telefono",
-    "n": 60,
-    "nome_en": "phone"
+    "nome": "computer",
+    "n": 63,
+    "nome_en": "computer"
    },
    {
-    "nome": "computer",
-    "n": 58,
-    "nome_en": "computer"
+    "nome": "telefono",
+    "n": 63,
+    "nome_en": "phone"
    }
   ],
-  "altro": 2,
-  "totale": 120
+  "altro": 3,
+  "totale": 129
  },
  "browser": {
   "voci": [
    {
     "nome": "Chrome",
-    "n": 75
+    "n": 80
    },
    {
     "nome": "Safari",
-    "n": 40
+    "n": 43
    },
    {
     "nome": "Firefox",
-    "n": 5
+    "n": 6
    }
   ],
   "altro": 2,
-  "totale": 122
+  "totale": 131
  },
  "sistemi": {
   "voci": [
    {
     "nome": "iOS",
-    "n": 37
+    "n": 40
    },
    {
     "nome": "Windows",
-    "n": 37
+    "n": 40
    },
    {
     "nome": "Android",
@@ -309,20 +326,20 @@
    },
    {
     "nome": "macOS",
-    "n": 18
+    "n": 19
    },
    {
     "nome": "Linux",
-    "n": 6
+    "n": 8
    }
   ],
   "altro": 0,
-  "totale": 122
+  "totale": 131
  },
  "mxmap": {
   "tipi_pagina": {
-   "mappa": 25,
-   "altre": 46,
+   "mappa": 27,
+   "altre": 49,
    "aree": 2
   },
   "visite_pagine_ente": 0,
