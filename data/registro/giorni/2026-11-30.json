@@ -2,7 +2,7 @@
  "data": "2026-11-30",
  "settimana": "2026-W49",
  "fonte": {
-  "spesa-ict": "312a014b28858418"
+  "spesa-ict": "faea56d529607d6e"
  },
  "voci": [
   {
@@ -11,12 +11,12 @@
    "tipo": "dati",
    "rilevante": false,
    "titolo": {
-    "it": "Cruscotto ANAC: nuova misura periodica del 30 novembre 2026",
-    "en": "ANAC dashboard: new periodic measurement of 30 November 2026"
+    "it": "Cruscotto ANAC: misura del 30 novembre 2026",
+    "en": "ANAC dashboard: 30 November 2026 measurement"
    },
    "sintesi": {
-    "it": "Il cruscotto sui contratti pubblici ANAC è stato aggiornato con la misura del 30 novembre 2026, la ventitreesima della serie. L'aggiornamento serve a seguire nel tempo come si evolvono i dati sulla spesa ICT della PA.",
-    "en": "The dashboard on ANAC public contracts was updated with the measurement of 30 November 2026, the twenty-third in the series. The update makes it possible to track over time how the data on public-sector ICT spending evolve."
+    "it": "Il cruscotto che segue i dati ANAC è stato aggiornato con la misura del 30 novembre 2026. Si tratta della rilevazione periodica che tiene traccia dello stato della fonte nel tempo.",
+    "en": "The dashboard tracking ANAC data has been updated with the 30 November 2026 measurement. This is the periodic reading that records the state of the source over time."
    },
    "commit": [
     "mxmap-it/analisi-spesa-ict@739b694a04"
@@ -24,6 +24,30 @@
    "n_commit": 1,
    "issue": [
     "mxmap-it/analisi-spesa-ict#23"
+   ],
+   "link": [
+    "https://analisi-spesa-ict.mxmap.it/"
+   ]
+  },
+  {
+   "id": "2026-11-30-spesa-ict-2",
+   "contesto": "spesa-ict",
+   "tipo": "metodo",
+   "rilevante": false,
+   "titolo": {
+    "it": "Siti non raggiungibili: nuove verifiche da due origini di rete diverse",
+    "en": "Unreachable sites: new checks from two different network origins"
+   },
+   "sintesi": {
+    "it": "È stato aggiunto uno strumento che riprova l'accesso alle pagine di Amministrazione Trasparente e alle home page degli enti che risultano non raggiungibili in modo persistente, interrogandole da due origini di rete diverse. Questo serve a distinguere un'indisponibilità reale da un blocco legato al punto di accesso. Le verifiche hanno confermato la decisione metodologica D5.",
+    "en": "A tool has been added that retries access to the Amministrazione Trasparente (transparency) pages and the home pages of public bodies that remain persistently unreachable, querying them from two different network origins. This helps tell genuine unavailability apart from blocking tied to the point of access. The checks confirmed methodological decision D5."
+   },
+   "commit": [
+    "mxmap-it/analisi-spesa-ict@079ec922c4"
+   ],
+   "n_commit": 1,
+   "issue": [
+    "mxmap-it/analisi-spesa-ict#85"
    ],
    "link": [
     "https://analisi-spesa-ict.mxmap.it/"
