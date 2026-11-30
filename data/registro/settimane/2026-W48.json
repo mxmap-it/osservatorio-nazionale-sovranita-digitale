@@ -1,0 +1,40 @@
+{
+ "settimana": "2026-W48",
+ "dal": "2026-11-23",
+ "al": "2026-11-29",
+ "fonte": "0911c80c8a7a85fb",
+ "titolo": {
+  "it": "Siti PA che bloccano i datacenter e prima misura dell'indisponibilità persistente",
+  "en": "PA websites blocking datacenters and a first measure of persistent unavailability"
+ },
+ "sintesi": {
+  "it": "La settimana si è concentrata sui siti della PA che respingono le richieste dalle reti di datacenter ma restano accessibili da una connessione ordinaria. Una rilevazione da IP residenziale ha portato da 210 a 986 gli enti del censimento art. 9 che bloccano soltanto i datacenter. Questi enti, senza la verifica, sarebbero risultati irraggiungibili. La controprova di raggiungibilità è stata resa più affidabile e ha rimesso in verifica 8.309 esiti. È stata inoltre avviata l'analisi dell'indisponibilità persistente, con una prima stima preliminare di 1.073 enti.",
+  "en": "The week focused on PA websites that reject requests from datacenter networks but remain accessible from an ordinary connection. A survey run from a residential IP raised from 210 to 986 the number of bodies in the art. 9 census that block only datacenters. Without this check, these bodies would have appeared unreachable. The reachability cross-check was made more reliable and put 8,309 results back under verification. The analysis of persistent unavailability was also launched, with a first, preliminary estimate of 1,073 bodies."
+ },
+ "punti": [
+  {
+   "contesto": "spesa-ict",
+   "testo": {
+    "it": "Nel censimento art. 9 sono stati importati i risultati della rilevazione da connessione residenziale: gli enti che bloccano solo i datacenter passano da 210 a 986. È stata avviata l'analisi dell'indisponibilità persistente, con inquadramento giuridico, metodo e schema di diagnosi delle cause (D0-D7). Le prime misure individuano 1.073 enti in condizione persistente, ma la diagnosi copre per ora solo le categorie D1-D5 ed è preliminare. Il cruscotto ANAC è stato aggiornato ogni giorno dal 23 al 29 novembre.",
+    "en": "The results of the survey run from a residential connection were imported into the art. 9 census: bodies blocking only datacenters rose from 210 to 986. The analysis of persistent unavailability was launched, with a legal framework, a method and a scheme for diagnosing causes (D0-D7). The first measurements identify 1,073 bodies in a persistent condition, but the diagnosis so far covers only categories D1-D5 and is preliminary. The ANAC dashboard was updated every day from 23 to 29 November."
+   },
+   "voci": [
+    "2026-11-25-spesa-ict-1",
+    "2026-11-26-spesa-ict-1",
+    "2026-11-29-spesa-ict-1"
+   ]
+  },
+  {
+   "contesto": "pvl-at",
+   "testo": {
+    "it": "La controprova sui siti che risultavano irraggiungibili ora verifica il canale con una richiesta reale. Un malfunzionamento poteva registrare falsi esiti negativi, perciò 8.309 esiti sospetti sono stati rimessi in coda. Nella mappa Amministrazione trasparente entrano ora anche le sezioni dei siti che bloccano le reti datacenter, con un'indicazione esplicita del blocco. Al 24 novembre l'elaborazione era in corso.",
+    "en": "The cross-check on websites that appeared unreachable now verifies the channel with a real request. A malfunction could record false negative results, so 8,309 suspect results were put back in the queue. The Amministrazione trasparente map now also includes the sections of websites that block datacenter networks, with an explicit indication of the block. As of 24 November the processing was in progress."
+   },
+   "voci": [
+    "2026-11-24-pvl-at-1",
+    "2026-11-24-pvl-at-2"
+   ]
+  }
+ ],
+ "n_voci": 11
+}
