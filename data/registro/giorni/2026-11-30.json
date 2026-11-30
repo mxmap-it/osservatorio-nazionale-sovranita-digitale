@@ -2,7 +2,7 @@
  "data": "2026-11-30",
  "settimana": "2026-W49",
  "fonte": {
-  "spesa-ict": "faea56d529607d6e"
+  "spesa-ict": "f4e009a89cc3409b"
  },
  "voci": [
   {
@@ -12,11 +12,11 @@
    "rilevante": false,
    "titolo": {
     "it": "Cruscotto ANAC: misura del 30 novembre 2026",
-    "en": "ANAC dashboard: 30 November 2026 measurement"
+    "en": "ANAC dashboard: measurement of 30 November 2026"
    },
    "sintesi": {
-    "it": "Il cruscotto che segue i dati ANAC è stato aggiornato con la misura del 30 novembre 2026. Si tratta della rilevazione periodica che tiene traccia dello stato della fonte nel tempo.",
-    "en": "The dashboard tracking ANAC data has been updated with the 30 November 2026 measurement. This is the periodic reading that records the state of the source over time."
+    "it": "È stata registrata la rilevazione periodica del cruscotto sui dati ANAC per il 30 novembre 2026, che aggiorna la serie storica usata nell'analisi della spesa ICT.",
+    "en": "The periodic ANAC data dashboard measurement for 30 November 2026 was recorded, updating the time series used in the ICT spending analysis."
    },
    "commit": [
     "mxmap-it/analisi-spesa-ict@739b694a04"
@@ -32,20 +32,21 @@
   {
    "id": "2026-11-30-spesa-ict-2",
    "contesto": "spesa-ict",
-   "tipo": "metodo",
+   "tipo": "analisi",
    "rilevante": false,
    "titolo": {
-    "it": "Siti non raggiungibili: nuove verifiche da due origini di rete diverse",
-    "en": "Unreachable sites: new checks from two different network origins"
+    "it": "Indisponibilità persistente 0.4: nuova verifica da due origini, D5 confermato a 162",
+    "en": "Persistent unavailability 0.4: new check from two origins, D5 confirmed at 162"
    },
    "sintesi": {
-    "it": "È stato aggiunto uno strumento che riprova l'accesso alle pagine di Amministrazione Trasparente e alle home page degli enti che risultano non raggiungibili in modo persistente, interrogandole da due origini di rete diverse. Questo serve a distinguere un'indisponibilità reale da un blocco legato al punto di accesso. Le verifiche hanno confermato la decisione metodologica D5.",
-    "en": "A tool has been added that retries access to the Amministrazione Trasparente (transparency) pages and the home pages of public bodies that remain persistently unreachable, querying them from two different network origins. This helps tell genuine unavailability apart from blocking tied to the point of access. The checks confirmed methodological decision D5."
+    "it": "È stato aggiunto uno strumento che ripete il controllo delle pagine di Amministrazione Trasparente e delle home page da due diverse origini di rete, per distinguere le indisponibilità reali da problemi legati al punto di osservazione. Con la versione 0.4 dell'analisi la nuova verifica conferma il valore D5 a 162.",
+    "en": "A tool was added that repeats the check of Transparent Administration (Amministrazione Trasparente) pages and home pages from two different network origins, to distinguish real unavailability from issues tied to the observation point. With version 0.4 of the analysis, the new check confirms the D5 value at 162."
    },
    "commit": [
-    "mxmap-it/analisi-spesa-ict@079ec922c4"
+    "mxmap-it/analisi-spesa-ict@079ec922c4",
+    "mxmap-it/analisi-spesa-ict@3dad166df9"
    ],
-   "n_commit": 1,
+   "n_commit": 2,
    "issue": [
     "mxmap-it/analisi-spesa-ict#85"
    ],
