@@ -3,9 +3,32 @@
  "settimana": "2026-W49",
  "fonte": {
   "spesa-ict": "43ddcdad8f33b026",
-  "pvl-at": "bdf53ab99da9e231"
+  "pvl-at": "bdf53ab99da9e231",
+  "mxmap": "00157201a0b7b4c4"
  },
  "voci": [
+  {
+   "id": "2026-12-01-mxmap-1",
+   "contesto": "mxmap",
+   "tipo": "infrastruttura",
+   "rilevante": false,
+   "titolo": {
+    "it": "Messi sotto controllo di versione i file locali del server di scansione",
+    "en": "Local files on the scanning server brought under version control"
+   },
+   "sintesi": {
+    "it": "Lo storico delle scansioni (changelog, snapshot, esecuzioni e serie temporali di marzo-maggio 2026), i dati grezzi dell'Indice PA, tre report e alcune versioni di file presenti solo sul server sono stati aggiunti al repository. In questo modo i dati storici restano tracciati e verificabili e si evitano differenze non documentate tra il server e il codice pubblicato.",
+    "en": "The scan history (changelog, snapshots, runs and time series for March-May 2026), the raw Indice PA data, three reports and some file versions that existed only on the server have been added to the repository. This keeps historical data tracked and verifiable and avoids undocumented differences between the server and the published code."
+   },
+   "commit": [
+    "mxmap-it/mxmap.it@8208825bf2"
+   ],
+   "n_commit": 1,
+   "issue": [],
+   "link": [
+    "https://mxmap.it/"
+   ]
+  },
   {
    "id": "2026-12-01-spesa-ict-1",
    "contesto": "spesa-ict",
