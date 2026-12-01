@@ -3,7 +3,7 @@
  "settimana": "2026-W49",
  "fonte": {
   "spesa-ict": "ebf061f56451af5a",
-  "pvl-at": "8c1783911aff4362"
+  "pvl-at": "010aa7ff9f907a5f"
  },
  "voci": [
   {
@@ -36,12 +36,12 @@
    "tipo": "pubblicazione",
    "rilevante": true,
    "titolo": {
-    "it": "Pubblicata la pagina sulle esenzioni PVL con nota di metodo, fonti giuridiche e dati scaricabili",
-    "en": "PVL exemptions page published with methodology note, legal sources and downloadable data"
+    "it": "Pubblicata la pagina sulle esenzioni PVL con nota di metodo, fonti giuridiche e dati",
+    "en": "PVL exemptions page published with methodology note, legal sources and data"
    },
    "sintesi": {
-    "it": "La pagina sulle esenzioni dagli obblighi di pubblicazione sulla Piattaforma per la pubblicità legale (PVL) è ora pubblica. Spiega che cosa misura e perché, con riferimenti al d.lgs. 36/2023 e alle delibere ANAC 263/2023 e 529/2025. Descrive anche il metodo, la tabella dei 15 stati di esenzione con la loro base giuridica, i limiti e che cosa i dati non significano. Gli stati di esenzione sono indicati come proposti, in attesa di validazione giuridica. Si possono scaricare dati aggregati per famiglia, stato e mese, senza nomi di enti, con impronta di verifica.",
-    "en": "The page on exemptions from publication obligations on the Legal Publicity Platform (PVL) is now public. It explains what is measured and why, with references to Legislative Decree 36/2023 and ANAC resolutions 263/2023 and 529/2025. It also describes the method, the table of 15 exemption states with their legal basis, the limits and what the data do not mean. The exemption states are marked as proposed, pending legal validation. Aggregated data by family, state and month, with no entity names, can be downloaded with a verification fingerprint."
+    "it": "La pagina sulle esenzioni dalla pubblicazione sulla Piattaforma per la pubblicità legale (PVL) è ora pubblica. Spiega che cosa misura e perché, con riferimenti al d.lgs. 36/2023 e alle delibere ANAC 263/2023 e 529/2025, e include la tabella degli stati E1-E15 con la base giuridica, i limiti e che cosa i dati NON significano. Gli stati sono indicati come «proposti, in attesa di validazione giuridica»; i dati aggregati (famiglia × stato × mese, senza enti) sono scaricabili in CSV e JSON con impronta sha256.",
+    "en": "The page on exemptions from publication on the Legal Publicity Platform (PVL) is now public. It explains what is measured and why, with references to Legislative Decree 36/2023 and ANAC resolutions 263/2023 and 529/2025, and includes the table of states E1-E15 with their legal basis, the limits and what the data do NOT mean. The states are marked as «proposed, pending legal validation»; the aggregated data (family × state × month, without entities) can be downloaded as CSV and JSON with a sha256 fingerprint."
    },
    "commit": [],
    "n_commit": 4,
@@ -51,36 +51,36 @@
   {
    "id": "2026-12-01-pvl-at-2",
    "contesto": "pvl-at",
-   "tipo": "metodo",
+   "tipo": "pubblicazione",
    "rilevante": true,
    "titolo": {
-    "it": "Revisione R1.4: totali PVL coerenti, KO confermati solo dopo controprova, albo pretorio fuori dal verdetto",
-    "en": "Review R1.4: consistent PVL totals, outages confirmed only after cross-check, notice board excluded from verdict"
+    "it": "Nuova pagina pubblica «Enti che dovrebbero stare in IndicePA», con dati riproducibili",
+    "en": "New public page «Entities that should be in IndicePA», with reproducible data"
    },
    "sintesi": {
-    "it": "Un link irraggiungibile viene ora dato per confermato solo se anche la controprova da una seconda rete lo trova irraggiungibile. Gli esiti di un solo giorno e quelli discordi restano fuori dal conteggio: tutti i riquadri danno lo stesso totale, 817.139 CIG. Viene indicato anche il perimetro, con 98.482 CIG fuori da IndicePA. Per l'Amministrazione trasparente, su decisione del fondatore, l'albo pretorio può essere escluso dall'indicizzazione dei motori di ricerca senza che questo pesi sul verdetto dell'ente. Le pagine di errore e gli URL di ricerca non sono più considerati sezioni. Ogni nuova misura delle sezioni registra i cambiamenti di stato per ente.",
-    "en": "An unreachable link is now treated as confirmed only if a cross-check from a second network also finds it unreachable. Single-day results and conflicting results are left out of the count: all panels now show the same total, 817,139 CIGs. The scope is also stated, with 98,482 CIGs outside IndicePA. For the Transparent Administration sections, by the founder's decision, the public notice board may be excluded from search engine indexing without counting against the entity's verdict. Error pages and search URLs are no longer treated as sections. Each new measurement of the sections records changes in status by entity."
+    "it": "La pagina pubblica elenca gli enti fuori da IndicePA con il motivo dell'inclusione (controllo pubblico, categoria di PA, ente pubblico economico) o dell'esclusione, il livello di prova e le basi normative («da verificare» dove non documentate); l'elenco si può cercare, filtrare e ordinare. I dati pubblicati sono stati riuniti in un unico repository pubblico, con fonti (URL, data, sha256) e provenienza di ogni colonna. Una prova da una copia pulita del codice ha prodotto file identici byte per byte.",
+    "en": "The public page lists entities outside IndicePA with the reason for inclusion (public control, public administration category, public economic entity) or exclusion, the level of evidence and the legal bases («to be verified» where not documented); the list can be searched, filtered and sorted. The published data have been brought together in a single public repository, with sources (URL, date, sha256) and the provenance of each column. A test run from a clean copy of the code produced byte-for-byte identical files."
    },
    "commit": [],
-   "n_commit": 8,
+   "n_commit": 10,
    "issue": [],
    "link": []
   },
   {
    "id": "2026-12-01-pvl-at-3",
    "contesto": "pvl-at",
-   "tipo": "pubblicazione",
+   "tipo": "metodo",
    "rilevante": true,
    "titolo": {
-    "it": "Nuova pagina pubblica «Enti che dovrebbero stare in IndicePA» con export riproducibile",
-    "en": "New public page \"Entities that should be in IndicePA\" with reproducible export"
+    "it": "Uffici con codice fiscale proprio aggregati all'ente IndicePA di appartenenza",
+    "en": "Offices with their own tax code aggregated to their parent IndicePA entity"
    },
    "sintesi": {
-    "it": "La nuova pagina elenca gli enti che non sono in IndicePA e indica per ognuno il motivo dell'inclusione o dell'esclusione. Tra i motivi di inclusione: controllo pubblico MEF, categoria di PA, ente pubblico economico. Tra quelli di esclusione: società quotate, partecipazioni di minoranza, controllo non dimostrato, enti cessati. Le basi normative sono riportate e, dove non sono ancora documentate, segnate come «da verificare». L'elenco si può cercare e filtrare; CSV e JSON sono scaricabili con impronta di verifica. I dati pubblicati sono ora raccolti in un unico repository pubblico.",
-    "en": "The new page lists the entities that are not in IndicePA and gives, for each one, the reason for inclusion or exclusion. Reasons for inclusion include: public control by the Ministry of Economy and Finance (MEF), public administration category, public economic entity. Reasons for exclusion include: listed companies, minority stakes, control not proven, ceased entities. The legal bases are given and, where not yet documented, marked as \"to be verified\". The list can be searched and filtered; CSV and JSON files can be downloaded with a verification fingerprint. The published data are now gathered in a single public repository."
+    "it": "Per decisione di Fabio, i codici fiscali di reparti, comandi, questure, prefetture, uffici giudiziari e simili vengono ricondotti all'ente di IndicePA da cui dipendono, usando i dati di IndicePA e 130 eccezioni riviste a mano, ognuna con il proprio motivo. Le loro gare (CIG) e le sezioni Amministrazione trasparente vengono attribuite all'ente. Di conseguenza, i CIG fuori dal perimetro IndicePA scendono da 98.482 a 40.658 e gli enti proposti per l'inclusione in IndicePA da 4.376 a 2.677.",
+    "en": "Following a decision by Fabio, the tax codes of units, commands, police headquarters, prefectures, judicial offices and similar bodies are mapped to the IndicePA entity they belong to, using IndicePA data and 130 manually reviewed exceptions, each with its reason. Their tenders (CIG) and Transparent Administration sections are attributed to the parent entity. As a result, CIGs outside the IndicePA perimeter fall from 98,482 to 40,658 and the entities proposed for inclusion in IndicePA from 4,376 to 2,677."
    },
    "commit": [],
-   "n_commit": 10,
+   "n_commit": 6,
    "issue": [],
    "link": []
   },
@@ -90,30 +90,30 @@
    "tipo": "metodo",
    "rilevante": true,
    "titolo": {
-    "it": "Uffici periferici attribuiti all'ente di appartenenza; Forze armate, corpi e istituti MiC come enti autonomi",
-    "en": "Local offices attributed to their parent entity; Armed Forces, corps and Culture Ministry institutes as autonomous entities"
+    "it": "Enti autonomi: Forze armate, corpi e istituti MiC entrano nel perimetro con una pagina propria",
+    "en": "Autonomous entities: Armed Forces, corps and Ministry of Culture institutes enter the perimeter with their own page"
    },
    "sintesi": {
-    "it": "Su decisione del fondatore, i codici fiscali di reparti, comandi, questure, prefetture e uffici giudiziari vengono attribuiti all'ente IndicePA di appartenenza. L'attribuzione usa il dataset delle strutture di IndicePA più 111 casi rivisti a mano. Così la quota di CIG fuori perimetro scende da 98.482 a 40.658. Gli uffici autonomi per legge o con sito e sezione trasparenza propri restano enti a sé. Sono 125 gli enti autonomi non presenti in IndicePA che ora hanno una pagina propria: Esercito, Marina, Aeronautica, Guardia costiera, Vigili del fuoco e istituti del Ministero della Cultura (MiC). Per questi istituti si usa l'elenco del DPCM 57/2024. È stata aggiunta anche la misura delle sezioni trasparenza della Difesa.",
-    "en": "By the founder's decision, the tax codes of units, commands, police headquarters, prefectures and judicial offices are attributed to the IndicePA entity they belong to. The attribution uses the IndicePA structures dataset plus 111 manually reviewed cases. As a result, the share of CIGs outside the scope drops from 98,482 to 40,658. Offices that are autonomous by law, or that have their own website and transparency section, remain entities in their own right. 125 autonomous entities not listed in IndicePA now have their own page: Army, Navy, Air Force, Coast Guard, Fire Brigade and Culture Ministry (MiC) institutes. For these institutes, the list in Prime Ministerial Decree (DPCM) 57/2024 is used. A measurement of the Defence transparency sections has also been added."
+    "it": "Per decisione di Fabio, l'autonomia prevale sull'aggregazione: un ufficio con sito e sezione Amministrazione trasparente propri, o autonomo per legge, è trattato come ente a sé. I 125 enti autonomi non presenti in IndicePA (Forze armate, corpi, istituti MiC, uffici con sito proprio) hanno ora una pagina con CIG, violazioni e Amministrazione trasparente; l'elenco MiC è verificato sul DPCM 57/2024 art. 24. L'elenco «Enti che dovrebbero stare in IndicePA» è stato rigenerato: 2.768 inclusi e 4.164 non inclusi.",
+    "en": "Following a decision by Fabio, autonomy takes precedence over aggregation: an office with its own website and Transparent Administration section, or autonomous by law, is treated as an entity in its own right. The 125 autonomous entities not present in IndicePA (Armed Forces, corps, Ministry of Culture institutes, offices with their own website) now have a page with CIGs, violations and Transparent Administration; the Ministry of Culture list is checked against Prime Ministerial Decree 57/2024, art. 24. The «Entities that should be in IndicePA» list has been regenerated: 2,768 included and 4,164 not included."
    },
    "commit": [],
-   "n_commit": 14,
+   "n_commit": 10,
    "issue": [],
    "link": []
   },
   {
    "id": "2026-12-01-pvl-at-5",
    "contesto": "pvl-at",
-   "tipo": "dati",
+   "tipo": "metodo",
    "rilevante": true,
    "titolo": {
-    "it": "Estensione di IndicePA ricalcolata: 2.768 enti inclusi, 4.164 non inclusi",
-    "en": "IndicePA extension recalculated: 2,768 entities included, 4,164 not included"
+    "it": "Revisione del Monitor: KO confermati solo dopo controprova, totali PVL coerenti, albo pretorio escluso",
+    "en": "Monitor review: failures confirmed only after cross-check, consistent PVL totals, notice board excluded"
    },
    "sintesi": {
-    "it": "Con le nuove regole su uffici ed enti autonomi, l'elenco degli enti che dovrebbero stare in IndicePA è stato rigenerato più volte nel corso della giornata. Gli inclusi passano da 4.376 a 2.768 e i non inclusi salgono a 4.164. Tra i non inclusi, 1.704 sono articolazioni di enti già in IndicePA e 423 articolazioni di enti autonomi. Ogni versione ha un manifest con le impronte dei file e dei dati di ingresso.",
-    "en": "With the new rules on offices and autonomous entities, the list of entities that should be in IndicePA was regenerated several times during the day. Included entities go from 4,376 to 2,768, and non-included entities rise to 4,164. Among those not included, 1,704 are branches of entities already in IndicePA and 423 are branches of autonomous entities. Each version has a manifest with fingerprints of the files and input data."
+    "it": "Un link PVL irraggiungibile viene dato come «confermato» solo se la controprova da una seconda rete lo vede irraggiungibile; finché la controprova non c'è resta «candidato». I KO di un solo giorno e gli esiti discordi non vengono contati, così riquadri, grafici e tabelle concordano su 817.139 CIG. Inoltre, per decisione di Fabio, l'albo pretorio può essere chiuso ai motori di ricerca e non conta per il giudizio sull'Amministrazione trasparente; anche le pagine di errore e gli URL di ricerca sono esclusi.",
+    "en": "An unreachable PVL link is reported as «confirmed» only if a cross-check from a second network also finds it unreachable; until that cross-check is available it remains a «candidate». Single-day failures and conflicting results are not counted, so tiles, charts and tables agree on 817,139 CIGs. In addition, following a decision by Fabio, the online notice board may be closed to search engines and does not count towards the Transparent Administration assessment; error pages and search URLs are also excluded."
    },
    "commit": [],
    "n_commit": 8,
@@ -126,15 +126,33 @@
    "tipo": "metodo",
    "rilevante": true,
    "titolo": {
-    "it": "Link PVL a domini .gov.it scaduti, host interni o con refusi contati come violazioni distinte",
-    "en": "PVL links to expired .gov.it domains, internal hosts or misspelled hosts counted as distinct violations"
+    "it": "Link PVL a domini .gov.it scaduti, host interni o con refusi contati come violazioni tipizzate",
+    "en": "PVL links to expired .gov.it domains, internal hosts or with typos counted as typed violations"
    },
    "sintesi": {
-    "it": "Su decisione del fondatore, alcuni link pubblicati sulla PVL hanno ora un tipo di violazione proprio, che compare nei totali. Sono i link a domini .gov.it non più attivi, a host interni o di collaudo, oppure con un refuso nel nome. I refusi si riconoscono con una regola ristretta oppure da un elenco di 25 varianti riviste a mano. Per gli enti il cui sito .gov.it non risponde più, si cerca il sito sostitutivo nelle fonti ufficiali (anagrafe del Ministero dell'Istruzione e del Merito, avvisi ANAC) e lo si verifica sulla pagina stessa. Questi casi non vengono trattati come violazioni.",
-    "en": "By the founder's decision, some links published on the PVL now have their own violation type, which appears in the totals. These are links to .gov.it domains that are no longer active, to internal or test hosts, or with a typo in the host name. Typos are identified by a narrow rule or from a list of 25 manually reviewed variants. For entities whose .gov.it website no longer responds, the replacement website is looked up in official sources (Ministry of Education and Merit registry, ANAC notices) and checked on the page itself. These cases are not treated as violations."
+    "it": "I link pubblicati sulla PVL che puntano a domini .gov.it scaduti, a host interni o di collaudo, o che contengono refusi nel nome del sito ora sono violazioni con un tipo proprio. Come refusi valgono solo la differenza di «www.» rispetto a un sito attivo dello stesso ente oppure 25 varianti riviste a mano. Per gli enti con un vecchio sito .gov.it non più attivo si cerca il sito sostitutivo in fonti ufficiali (anagrafe MIM, avvisi ANAC); se non viene trovato, risulta «sito non trovato», senza violazione. Le comunicazioni agli enti sono sospese.",
+    "en": "Links published on the PVL that point to expired .gov.it domains or to internal or test hosts, or that contain typos in the site name, are now violations with their own type. Only a «www.» difference from an active site of the same entity, or 25 manually reviewed variants, count as typos. For entities whose old .gov.it site is no longer active, a replacement site is looked up in official sources (Ministry of Education registry, ANAC notices); if none is found, the entity is shown as «site not found», with no violation. Communications to the entities are suspended."
    },
    "commit": [],
-   "n_commit": 8,
+   "n_commit": 4,
+   "issue": [],
+   "link": []
+  },
+  {
+   "id": "2026-12-01-pvl-at-7",
+   "contesto": "pvl-at",
+   "tipo": "metodo",
+   "rilevante": true,
+   "titolo": {
+    "it": "Certificato TLS con catena incompleta ma completabile: avviso tecnico, non violazione",
+    "en": "TLS certificate with incomplete but completable chain: technical warning, not a violation"
+   },
+   "sintesi": {
+    "it": "Per decisione di Fabio, i siti con catena di certificati TLS incompleta, che si può completare con le informazioni contenute nel certificato stesso e il cui contenuto è leggibile, sono considerati raggiungibili con un avviso tecnico invece che irraggiungibili. Il cambio riguarda 19.252 CIG; la diagnosi è stata eseguita su 766 host, distinguendo i diversi tipi di errore TLS (scaduto, nome non corrispondente, autofirmato, ecc.).",
+    "en": "Following a decision by Fabio, sites with an incomplete TLS certificate chain that can be completed using the information in the certificate itself, and whose content is readable, are considered reachable with a technical warning rather than unreachable. The change affects 19,252 CIGs; the diagnosis was run on 766 hosts, distinguishing between different types of TLS error (expired, name mismatch, self-signed, etc.)."
+   },
+   "commit": [],
+   "n_commit": 2,
    "issue": [],
    "link": []
   }
