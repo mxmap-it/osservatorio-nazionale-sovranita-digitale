@@ -1,0 +1,45 @@
+{
+ "data": "2026-12-02",
+ "settimana": "2026-W49",
+ "fonte": {
+  "pvl-at": "57093a8f36bbcd85"
+ },
+ "voci": [
+  {
+   "id": "2026-12-02-pvl-at-1",
+   "contesto": "pvl-at",
+   "tipo": "metodo",
+   "rilevante": true,
+   "titolo": {
+    "it": "Accesso civico: regole più prudenti, meno enti «candidati» e più «non decidibili» nel pilota",
+    "en": "Civic access: more cautious rules, fewer «candidate» and more «undecidable» bodies in the pilot"
+   },
+   "sintesi": {
+    "it": "La procedura che verifica come gli enti pubblicano le informazioni sull'accesso civico è stata corretta dopo una verifica: se una pagina utile non si può leggere per un errore tecnico, l'ente ora risulta «non decidibile» invece di essere classificato, e i recapiti nominativi vengono contati ma non conservati. Ricalcolato sui 200 enti del pilota, l'esito cambia così: candidati da 79 a 30, non trovati da 37 a 33, non decidibili da 65 a 118, conformi 19. Si tratta di un risultato provvisorio: il pilota rifatto con le nuove regole è ancora in attesa.",
+    "en": "The procedure that checks how public bodies publish civic access information has been corrected after a review: if a relevant page cannot be read because of a technical error, the body is now «undecidable» instead of being classified, and named contact addresses are counted but not stored. Recomputed on the 200 bodies of the pilot, the outcome changes as follows: candidates from 79 to 30, not found from 37 to 33, undecidable from 65 to 118, compliant 19. This is a provisional result: the pilot re-run with the new rules is still pending."
+   },
+   "commit": [],
+   "n_commit": 6,
+   "issue": [],
+   "link": []
+  },
+  {
+   "id": "2026-12-02-pvl-at-2",
+   "contesto": "pvl-at",
+   "tipo": "metodo",
+   "rilevante": false,
+   "titolo": {
+    "it": "Esenzioni dagli avvisi sugli appalti: l'art. 111 c.3 vale solo per circa 111.310 CIG su 468.980",
+    "en": "Exemptions from procurement notices: Art. 111(3) applies only to about 111,310 CIGs out of 468,980"
+   },
+   "sintesi": {
+    "it": "Rivedendo le schede di decisione sulle esenzioni, è stato chiarito che l'esenzione dall'avviso per singolo codice di gara (CIG) prevista dall'art. 111 c.3 riguarda solo gli appalti basati su accordi quadro del nuovo codice: circa 111.310 CIG verificati su 468.980 del gruppo esaminato, mentre per convenzioni, accordi quadro sotto soglia o del codice precedente la riconduzione resta solo indicativa e l'avviso trimestrale resta dovuto. È stato corretto anche il richiamo all'art. 225 c.2 del d.lgs. 36/2023, già archiviato e letto. Nessuna misura né classificazione cambia; il lavoro prepara una pagina pubblica sulle esenzioni.",
+    "en": "Reviewing the decision cards on exemptions, it was clarified that the exemption from the notice for each tender code (CIG) under Art. 111(3) only covers contracts based on framework agreements under the new code: about 111,310 verified CIGs out of 468,980 in the group examined, while for agreements, below-threshold framework agreements or those under the previous code the attribution remains only indicative and the quarterly notice is still due. The reference to Art. 225(2) of Legislative Decree 36/2023, already archived and read, was also corrected. No measurement or classification changes; the work prepares a public page on exemptions."
+   },
+   "commit": [],
+   "n_commit": 6,
+   "issue": [],
+   "link": []
+  }
+ ]
+}
