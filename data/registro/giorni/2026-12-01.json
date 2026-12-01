@@ -3,7 +3,7 @@
  "settimana": "2026-W49",
  "fonte": {
   "spesa-ict": "ebf061f56451af5a",
-  "pvl-at": "cb9686ef874badd3"
+  "pvl-at": "edbb1603364c0787"
  },
  "voci": [
   {
@@ -36,30 +36,30 @@
    "tipo": "pubblicazione",
    "rilevante": true,
    "titolo": {
-    "it": "Pubblicata la pagina sulle esenzioni PVL con nota di metodo, fonti giuridiche e dati scaricabili",
-    "en": "PVL exemptions page published with methodology note, legal sources and downloadable data"
+    "it": "Esenzioni PVL: pubblicata la pagina con nota di metodo, fonti giuridiche e dati scaricabili",
+    "en": "PVL exemptions: page published with methodological note, legal sources and downloadable data"
    },
    "sintesi": {
-    "it": "La nuova pagina pubblica spiega che cosa misurano le esenzioni dalla pubblicazione sulla PVL e perché. Indica le basi giuridiche (d.lgs. 36/2023 e delibere ANAC 263/2023 e 529/2025), il metodo con le famiglie di casi e la tabella degli stati E1-E15, i limiti e che cosa i dati NON significano; precisa inoltre che la verifica a campione va fatta sulla PVL. Gli stati sono presentati come proposti, in attesa di validazione giuridica. I dati aggregati per famiglia, stato e mese, senza i singoli enti, si possono scaricare in CSV e JSON con impronta di controllo.",
-    "en": "The new public page explains what the exemptions from publication on the PVL measure and why. It sets out the legal bases (Legislative Decree 36/2023 and ANAC resolutions 263/2023 and 529/2025), the method with its case families and the table of states E1-E15, the limitations and what the data does NOT mean; it also specifies that spot checks are to be carried out on the PVL. The states are presented as proposed, pending legal validation. The data aggregated by family, state and month, without individual entities, can be downloaded as CSV and JSON with a checksum."
+    "it": "La pagina sulle esenzioni dalla pubblicazione sulla Piattaforma pubblicità legale (PVL) ora spiega che cosa misura e perché, con riferimenti al d.lgs. 36/2023 e alle delibere ANAC 263/2023 e 529/2025, la tabella degli stati di esenzione E1-E15 con la relativa base giuridica, i limiti e che cosa i dati NON significano. Gli stati sono dichiarati come proposti e in attesa di validazione giuridica; i dati aggregati (famiglia × stato × mese, senza singoli enti) sono scaricabili in CSV e JSON con impronta sha256.",
+    "en": "The page on exemptions from publication on the Legal Publicity Platform (PVL) now explains what it measures and why, with references to Legislative Decree 36/2023 and ANAC resolutions 263/2023 and 529/2025, the table of exemption states E1-E15 with their legal basis, the limitations and what the data does NOT mean. The states are declared as proposed and pending legal validation; aggregated data (family × state × month, without individual entities) can be downloaded as CSV and JSON with a sha256 fingerprint."
    },
    "commit": [],
-   "n_commit": 2,
+   "n_commit": 4,
    "issue": [],
    "link": []
   },
   {
    "id": "2026-12-01-pvl-at-2",
    "contesto": "pvl-at",
-   "tipo": "metodo",
+   "tipo": "pubblicazione",
    "rilevante": true,
    "titolo": {
-    "it": "Amministrazione trasparente: albo pretorio escluso dal verdetto, storico delle rimisurazioni",
-    "en": "Transparent Administration: online notice board excluded from the verdict, history of remeasurements"
+    "it": "Pubblicata la pagina «Enti che dovrebbero stare in IndicePA» con export riproducibile",
+    "en": "Published the page \"Entities that should be in IndicePA\" with a reproducible export"
    },
    "sintesi": {
-    "it": "Per decisione di Fabio, l'albo pretorio può essere chiuso ai motori di ricerca: resta visibile con un'etichetta ma non conta più per il verdetto sulla sezione Amministrazione trasparente dell'ente. Le pagine di errore e gli URL di ricerca non vengono più considerati sezioni AT. Le sezioni si possono ora rimisurare conservando la misura precedente e un registro dei cambi di stato per ente, con la data dell'ultima modifica del robots.txt e la causa.",
-    "en": "By Fabio's decision, the online notice board (albo pretorio) may be closed to search engines: it remains visible with a label but no longer counts towards the verdict on an entity's Transparent Administration section. Error pages and search URLs are no longer counted as Transparent Administration sections. Sections can now be remeasured while keeping the previous measurement and a log of status changes per entity, with the last-modified date of the robots.txt file and the cause."
+    "it": "Una nuova pagina pubblica elenca gli enti oggi fuori dall'anagrafe IndicePA, indicando per ciascuno il motivo di inclusione (controllo pubblico secondo il MEF, categoria di PA, ente pubblico economico) o di esclusione (società quotata, partecipazione di minoranza, nessuna prova di controllo, natura non determinabile, ente cessato, già presente in IPA), insieme alle basi normative, segnate «da verificare» dove non ancora documentate. L'elenco è ricercabile e filtrabile; i dati sono scaricabili in CSV e JSON con impronte sha256 e il procedimento è deterministico e riproducibile.",
+    "en": "A new public page lists the entities currently outside the IndicePA registry, giving for each one the reason for inclusion (public control according to the Ministry of Economy and Finance (MEF), public administration category, public economic entity) or for exclusion (listed company, minority stake, no evidence of control, nature not determinable, entity ceased, already in IPA), together with the legal bases, marked \"to be verified\" where not yet documented. The list is searchable and filterable; the data can be downloaded as CSV and JSON with sha256 fingerprints, and the procedure is deterministic and reproducible."
    },
    "commit": [],
    "n_commit": 2,
@@ -69,36 +69,54 @@
   {
    "id": "2026-12-01-pvl-at-3",
    "contesto": "pvl-at",
-   "tipo": "bugfix",
+   "tipo": "metodo",
    "rilevante": true,
    "titolo": {
-    "it": "Transparency Monitor: correzioni della revisione R1.4 su PVL, Amministrazione trasparente e interfaccia",
-    "en": "Transparency Monitor: R1.4 review fixes for PVL, Transparent Administration and interface"
+    "it": "Amministrazione trasparente: albo pretorio escluso dal verdetto, rimisure con registro dei cambi",
+    "en": "Transparent Administration: online notice board excluded from the verdict, re-measurements with a change log"
    },
    "sintesi": {
-    "it": "Un link PVL non raggiungibile ora risulta «confermato» solo se la controprova da una seconda connessione dà lo stesso esito; altrimenti resta candidato, con la controprova in corso. Gli errori di un solo giorno e gli esiti discordi sono esclusi dal conteggio, così riquadro, grafico e tabella coincidono (817.139 CIG). Una nota indica i 98.482 CIG fuori dal perimetro IndicePA; dalla verifica visiva risulta che trasparenza-pa.net ha corretto il robots.txt il 29/11. Sono state inoltre migliorate la leggibilità su schermi piccoli e le indicazioni su come si misura ciascuna classe.",
-    "en": "An unreachable PVL link is now marked as «confirmed» only if a countercheck from a second connection gives the same result; otherwise it remains a candidate, with the countercheck in progress. One-day errors and inconsistent results are excluded from the count, so the summary box, chart and table now match (817,139 CIGs). A note indicates the 98,482 CIGs outside the IndicePA scope; the visual check showed that trasparenza-pa.net corrected its robots.txt on 29/11. Readability on small screens and the explanation of how each class is measured have also been improved."
+    "it": "Per decisione di Fabio, l'albo pretorio, che un ente può legittimamente chiudere ai motori di ricerca, resta visibile con un'etichetta ma non conta più nel verdetto sulla sezione Amministrazione trasparente; pagine di errore e URL di ricerca non vengono più considerati sezioni AT. È stata introdotta anche la rimisura periodica delle sezioni, che conserva la misura precedente e registra ogni cambio di stato per ente: i cambi compaiono in una pagina dedicata e nello storico di ciascun ente.",
+    "en": "By decision of Fabio, the online notice board (albo pretorio), which an entity may legitimately close to search engines, remains visible with a label but no longer counts in the verdict on the Transparent Administration section; error pages and search URLs are no longer treated as Transparent Administration sections. Periodic re-measurement of the sections was also introduced: it keeps the previous measurement and records every change of state for each entity. The changes appear on a dedicated page and in each entity's history."
    },
    "commit": [],
-   "n_commit": 2,
+   "n_commit": 4,
    "issue": [],
    "link": []
   },
   {
    "id": "2026-12-01-pvl-at-4",
    "contesto": "pvl-at",
+   "tipo": "metodo",
+   "rilevante": true,
+   "titolo": {
+    "it": "Monitoraggio PVL: criteri più rigorosi per i link irraggiungibili e totali allineati (817.139 CIG)",
+    "en": "PVL monitoring: stricter criteria for unreachable links and aligned totals (817,139 CIG)"
+   },
+   "sintesi": {
+    "it": "Dopo una revisione del cruscotto, un link irraggiungibile viene dato per «confermato» solo se una controprova indipendente lo vede irraggiungibile anche da un'altra rete; in caso contrario resta un candidato, con la controprova indicata come in corso. Gli errori di un solo giorno e gli esiti discordanti sono esclusi dal conteggio, così i diversi riepiloghi coincidono (817.139 CIG); una nota segnala che 98.482 CIG riguardano enti fuori dal perimetro IndicePA e precisa che il livello di confidenza riguarda il dato, non lo stato giuridico.",
+    "en": "Following a review of the dashboard, an unreachable link is marked as \"confirmed\" only if an independent countercheck also finds it unreachable from another network; otherwise it remains a candidate, with the countercheck shown as in progress. Errors lasting a single day and inconsistent results are excluded from the count, so that the different summaries match (817,139 CIG); a note points out that 98,482 CIG relate to entities outside the IndicePA perimeter and clarifies that the confidence level refers to the data, not to legal status."
+   },
+   "commit": [],
+   "n_commit": 4,
+   "issue": [],
+   "link": []
+  },
+  {
+   "id": "2026-12-01-pvl-at-5",
+   "contesto": "pvl-at",
    "tipo": "infrastruttura",
    "rilevante": false,
    "titolo": {
-    "it": "Interrotti i controlli ripetuti su domini non più esistenti",
-    "en": "Repeated checks on no-longer-existing domains stopped"
+    "it": "Un unico repository pubblico transparency-monitor per codice e dati pubblicati",
+    "en": "A single public transparency-monitor repository for code and published data"
    },
    "sintesi": {
-    "it": "Una controprova ha mostrato che gli errori notturni dipendevano da siti irraggiungibili da qualsiasi rete, non da un guasto del sistema di misura. Il ciclo di ricontrolli su tre domini inesistenti è stato corretto.",
-    "en": "A countercheck showed that the overnight errors were caused by sites unreachable from any network, not by a fault in the measurement system. The loop of repeated checks on three non-existent domains has been fixed."
+    "it": "I dati pubblicati, compresi il pilota e l'estensione di IndicePA, sono confluiti in un unico repository pubblico insieme al codice. I file dei dati vengono conservati byte per byte, in modo che le impronte sha256 restino identiche a quelle dichiarate nei manifest.",
+    "en": "The published data, including the pilot and the IndicePA extension, have been merged into a single public repository together with the code. The data files are kept byte for byte, so that their sha256 fingerprints stay identical to those declared in the manifests."
    },
    "commit": [],
-   "n_commit": 2,
+   "n_commit": 4,
    "issue": [],
    "link": []
   }
