@@ -2,7 +2,7 @@
  "data": "2026-12-01",
  "settimana": "2026-W49",
  "fonte": {
-  "spesa-ict": "ebf061f56451af5a",
+  "spesa-ict": "43ddcdad8f33b026",
   "pvl-at": "010aa7ff9f907a5f"
  },
  "voci": [
@@ -16,8 +16,8 @@
     "en": "ANAC dashboard: new periodic measurement of 1 December 2026"
    },
    "sintesi": {
-    "it": "Il cruscotto sui contratti pubblici ANAC ha registrato la misura del 2026-12-01 (rilevazione n. 23). È un aggiornamento periodico che mantiene allineata nel tempo la serie dei dati sulla spesa ICT della PA.",
-    "en": "The ANAC public contracts dashboard recorded the 2026-12-01 measurement (survey no. 23). This is a periodic update that keeps the time series of public-sector ICT spending data current."
+    "it": "Il cruscotto sui contratti ANAC è stato aggiornato con la misura del 1° dicembre 2026. È l'aggiornamento periodico che tiene allineato l'andamento della spesa monitorata.",
+    "en": "The dashboard on ANAC contracts was updated with the measurement of 1 December 2026. This is the periodic update that keeps the monitored spending trend current."
    },
    "commit": [
     "mxmap-it/analisi-spesa-ict@c966cb2d79"
@@ -25,6 +25,31 @@
    "n_commit": 1,
    "issue": [
     "mxmap-it/analisi-spesa-ict#23"
+   ],
+   "link": [
+    "https://analisi-spesa-ict.mxmap.it/"
+   ]
+  },
+  {
+   "id": "2026-12-01-spesa-ict-2",
+   "contesto": "spesa-ict",
+   "tipo": "sviluppo",
+   "rilevante": false,
+   "titolo": {
+    "it": "Open data «accesso civico»: prima bozza della specifica (versione 0.1)",
+    "en": "\"Civic access\" open data: first draft of the specification (version 0.1)"
+   },
+   "sintesi": {
+    "it": "È stata definita la versione 0.1 della specifica per pubblicare come open data le informazioni relative all'accesso civico. Lo strumento Accesso Civico Online può ora usare questo componente, che resta facoltativo e non è necessario per farlo funzionare. La specifica è una prima versione e potrà cambiare.",
+    "en": "Version 0.1 of the specification for publishing information on civic access requests as open data has been defined. The Accesso Civico Online tool can now use this component, which remains optional and is not needed for the tool to work. The specification is a first version and may change."
+   },
+   "commit": [
+    "mxmap-it/analisi-spesa-ict@d608c701ff"
+   ],
+   "n_commit": 1,
+   "issue": [
+    "mxmap-it/analisi-spesa-ict#86",
+    "mxmap-it/analisi-spesa-ict#87"
    ],
    "link": [
     "https://analisi-spesa-ict.mxmap.it/"
