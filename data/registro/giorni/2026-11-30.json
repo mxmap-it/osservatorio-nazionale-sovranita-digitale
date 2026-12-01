@@ -2,7 +2,8 @@
  "data": "2026-11-30",
  "settimana": "2026-W49",
  "fonte": {
-  "spesa-ict": "20fbe529c1b5c70f"
+  "spesa-ict": "20fbe529c1b5c70f",
+  "pvl-at": "3834d7fc8d292fe2"
  },
  "voci": [
   {
@@ -77,6 +78,24 @@
    "link": [
     "https://analisi-spesa-ict.mxmap.it/"
    ]
+  },
+  {
+   "id": "2026-11-30-pvl-at-1",
+   "contesto": "pvl-at",
+   "tipo": "metodo",
+   "rilevante": false,
+   "titolo": {
+    "it": "Monitoraggio PVL: errori di misurazione separati dagli esiti negativi, 8.673 verifiche ripetute",
+    "en": "PVL monitoring: measurement errors separated from negative results, 8,673 checks repeated"
+   },
+   "sintesi": {
+    "it": "Gli errori dovuti a guasti dell'infrastruttura di misurazione non vengono più conteggiati come siti non raggiungibili: 8.673 esiti negativi sospetti del 25-26 novembre sono stati rimessi in coda per una nuova verifica. È stato introdotto anche un esito distinto per gli indirizzi non validi e, per decisione di Fabio, le verifiche si svolgono in una finestra notturna (00-07). I risultati di quei giorni vanno quindi considerati provvisori fino al completamento delle nuove verifiche.",
+    "en": "Errors caused by faults in the measurement infrastructure are no longer counted as unreachable sites: 8,673 suspect negative results from 25-26 November have been queued again for a new check. A separate verdict for invalid addresses has also been introduced and, by Fabio's decision, checks now run in a night-time window (00-07). Results from those days should therefore be considered provisional until the new checks are complete."
+   },
+   "commit": [],
+   "n_commit": 2,
+   "issue": [],
+   "link": []
   }
  ],
  "kpi": {
