@@ -1,10 +1,10 @@
 {
- "aggiornato": "2026-12-01T05:10",
+ "aggiornato": "2026-12-02T05:10",
  "dal": "2026-11-19",
- "al": "2026-11-30",
+ "al": "2026-12-01",
  "finestra": {
-  "dal": "2026-11-01",
-  "al": "2026-11-30",
+  "dal": "2026-11-02",
+  "al": "2026-12-01",
   "giorni": 30
  },
  "soglia": 5,
@@ -66,28 +66,32 @@
     [
      "2026-11-30",
      9
+    ],
+    [
+     "2026-12-01",
+     10
     ]
    ],
-   "ultimi_7": 64,
-   "precedenti_7": 23,
-   "ultimi_30": 87,
-   "totale": 87,
+   "ultimi_7": 69,
+   "precedenti_7": 28,
+   "ultimi_30": 97,
+   "totale": 98,
    "pagine": [
     {
      "path": "/eu-security",
-     "n": 36,
+     "n": 37,
      "titolo": "EU Security Mail Map",
      "url": "https://mxmap.it/eu-security"
     },
     {
      "path": "/",
-     "n": 29,
+     "n": 31,
      "titolo": "Osservatorio Nazionale Sovranità Digitale — Posta elettronica della PA italiana",
      "url": "https://mxmap.it/"
     },
     {
      "path": "/templates/it_table_template.html",
-     "n": 5,
+     "n": 6,
      "titolo": "Osservatorio Nazionale Sovranità Digitale — PA Centrale (Sovranità email)",
      "url": "https://mxmap.it/templates/it_table_template.html"
     },
@@ -98,7 +102,7 @@
      "url": "https://mxmap.it/statistiche.html"
     }
    ],
-   "pagine_altro": 12
+   "pagine_altro": 18
   },
   {
    "host": "osservatorio.mxmap.it",
@@ -157,16 +161,20 @@
     [
      "2026-11-30",
      27
+    ],
+    [
+     "2026-12-01",
+     4
     ]
    ],
-   "ultimi_7": 37,
-   "precedenti_7": 28,
-   "ultimi_30": 65,
-   "totale": 65,
+   "ultimi_7": 39,
+   "precedenti_7": 30,
+   "ultimi_30": 69,
+   "totale": 69,
    "pagine": [
     {
      "path": "/",
-     "n": 28,
+     "n": 31,
      "titolo": "Osservatorio Nazionale Sovranità Digitale",
      "url": "https://osservatorio.mxmap.it/"
     },
@@ -183,7 +191,7 @@
      "url": "https://osservatorio.mxmap.it/registro"
     }
    ],
-   "pagine_altro": 19
+   "pagine_altro": 20
   },
   {
    "host": "analisi-spesa-ict.mxmap.it",
@@ -242,6 +250,10 @@
     [
      "2026-11-30",
      16
+    ],
+    [
+     "2026-12-01",
+     0
     ]
    ],
    "ultimi_7": 16,
@@ -270,38 +282,38 @@
   "voci": [
    {
     "nome": "diretto",
-    "n": 108
+    "n": 114
    },
    {
     "nome": "osservatorio.mxmap.it",
-    "n": 26
+    "n": 28
    },
    {
     "nome": "linkedin.com",
-    "n": 18
+    "n": 20
    },
    {
     "nome": "mxmap.it",
-    "n": 13
+    "n": 15
    },
    {
     "nome": "analisi-spesa-ict.mxmap.it",
     "n": 8
    }
   ],
-  "altro": 10,
-  "totale": 183
+  "altro": 12,
+  "totale": 197
  },
  "paesi": {
   "voci": [
    {
     "nome": "Italia",
-    "n": 106,
+    "n": 113,
     "nome_en": "Italy"
    },
    {
     "nome": "Stati Uniti",
-    "n": 36,
+    "n": 38,
     "nome_en": "United States"
    },
    {
@@ -320,8 +332,8 @@
     "nome_en": "Hungary"
    }
   ],
-  "altro": 22,
-  "totale": 183
+  "altro": 27,
+  "totale": 197
  },
  "regioni_visitatori": {
   "voci": [],
@@ -332,32 +344,32 @@
   "voci": [
    {
     "nome": "computer",
-    "n": 85,
+    "n": 90,
     "nome_en": "computer"
    },
    {
     "nome": "telefono",
-    "n": 77,
+    "n": 82,
     "nome_en": "phone"
    },
    {
     "nome": "tablet",
-    "n": 19,
+    "n": 23,
     "nome_en": "tablet"
    }
   ],
   "altro": 0,
-  "totale": 181
+  "totale": 195
  },
  "browser": {
   "voci": [
    {
     "nome": "Chrome",
-    "n": 112
+    "n": 125
    },
    {
     "nome": "Safari",
-    "n": 48
+    "n": 49
    },
    {
     "nome": "Firefox",
@@ -365,25 +377,25 @@
    }
   ],
   "altro": 6,
-  "totale": 183
+  "totale": 197
  },
  "sistemi": {
   "voci": [
    {
     "nome": "Windows",
-    "n": 61
+    "n": 69
    },
    {
     "nome": "iOS",
-    "n": 45
+    "n": 46
    },
    {
     "nome": "Android",
-    "n": 36
+    "n": 40
    },
    {
     "nome": "macOS",
-    "n": 26
+    "n": 27
    },
    {
     "nome": "Linux",
@@ -391,30 +403,76 @@
    }
   ],
   "altro": 0,
-  "totale": 183
+  "totale": 197
  },
  "mxmap": {
   "tipi_pagina": {
-   "mappa": 31,
-   "altre": 53,
-   "aree": 3
+   "mappa": 33,
+   "altre": 56,
+   "aree": 3,
+   "ente": 5
   },
-  "visite_pagine_ente": 0,
-  "enti_distinti": 0,
-  "enti_totali": 22935,
-  "per_regione": [],
+  "visite_pagine_ente": 5,
+  "enti_distinti": 5,
+  "enti_totali": 22934,
+  "per_regione": [
+   {
+    "nome": "Sardegna",
+    "n": 1,
+    "enti": 1
+   },
+   {
+    "nome": "Campania",
+    "n": 1,
+    "enti": 1
+   },
+   {
+    "nome": "Puglia",
+    "n": 1,
+    "enti": 1
+   },
+   {
+    "nome": "Sicilia",
+    "n": 1,
+    "enti": 1
+   },
+   {
+    "nome": "Piemonte",
+    "n": 1,
+    "enti": 1
+   }
+  ],
   "per_provincia": {
    "voci": [],
-   "altro": 0,
-   "totale": 0
+   "altro": 5,
+   "totale": 5
   },
-  "per_categoria": [],
+  "per_categoria": [
+   {
+    "chiave": "education",
+    "nome": "Istruzione (Scuole, Università, AFAM)",
+    "nome_en": "Education (schools, universities)",
+    "n": 3
+   },
+   {
+    "chiave": "territorial",
+    "nome": "Enti territoriali (Comuni, Province, Città metrop., Regioni)",
+    "nome_en": "Local authorities (municipalities, provinces, regions)",
+    "n": 1
+   },
+   {
+    "chiave": "orders",
+    "nome": "Ordini professionali, Camere di commercio, ACI",
+    "nome_en": "Professional orders, chambers of commerce, ACI",
+    "n": 1
+   }
+  ],
   "per_sovranita": [
    {
     "chiave": "it",
     "nome": "Italiano",
     "nome_en": "Italian",
-    "n": 0
+    "n": 3
    },
    {
     "chiave": "eu_non_it",
@@ -426,7 +484,7 @@
     "chiave": "extra_eu",
     "nome": "Extra-UE",
     "nome_en": "Non-EU",
-    "n": 0
+    "n": 2
    },
    {
     "chiave": "unknown",
