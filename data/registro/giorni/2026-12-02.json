@@ -3,7 +3,7 @@
  "settimana": "2026-W49",
  "fonte": {
   "pvl-at": "5eaeb9891ac13fd5",
-  "spesa-ict": "dc7b84ce9db1a493"
+  "spesa-ict": "96ba8b20065f7f89"
  },
  "voci": [
   {
@@ -12,12 +12,12 @@
    "tipo": "pubblicazione",
    "rilevante": true,
    "titolo": {
-    "it": "Pubblicato il programma delle campagne di accesso civico sulla spesa ICT",
-    "en": "Programme of civic access campaigns on ICT spending published"
+    "it": "Pubblicato il piano delle campagne di accesso civico sulla spesa ICT",
+    "en": "Plan of the civic access campaigns on ICT spending published"
    },
    "sintesi": {
-    "it": "Per decisione di Fabio, le richieste di accesso civico riguarderanno solo la spesa ICT: cinque campagne (A-E, l'ultima sui CIG PNRR residui), fino a 10 CIG per richiesta e soglia di 5.000 €, inviate tramite Accesso Civico Online e finora provate solo a secco su 20 enti. Il calendario simulato conta 12.891 richieste a 8.058 enti (28.364 CIG), senza limite di invio per dominio PEC, con fine prevista tra il 10/3/2028 e l'11/10/2030 a seconda dello scenario; i numeri sono provvisori e sono cambiati più volte nel corso della giornata.",
-    "en": "Following Fabio's decision, civic access requests will cover ICT spending only: five campaigns (A-E, the last on residual NRRP CIGs), up to 10 CIGs per request and a €5,000 threshold, sent through Accesso Civico Online and so far tested only as a dry run on 20 bodies. The simulated schedule counts 12,891 requests to 8,058 bodies (28,364 CIGs), with no sending limit per PEC domain, and an expected end between 10/3/2028 and 11/10/2030 depending on the scenario; the figures are provisional and changed several times during the day."
+    "it": "Per decisione di Fabio le richieste di accesso civico generalizzato riguarderanno solo la spesa ICT. Sono previste cinque campagne (A-E, compresa una sul residuo PNRR), con fino a 10 CIG per richiesta, una soglia di 5.000 € e nessun limite di invio per dominio PEC. Il calcolo più recente conta 12.912 richieste a 8.066 enti. Il calendario stimato si chiude tra il 10/3/2028 e l'11/10/2030 a seconda dello scenario. I numeri sono cambiati più volte durante la giornata e restano provvisori; per ora l'invio è stato provato solo a secco, su 20 enti.",
+    "en": "Following Fabio's decision, the generalised civic access requests will cover ICT spending only. Five campaigns are planned (A-E, including one on remaining NRRP spending), with up to 10 CIG codes per request, a €5,000 threshold and no sending limit per PEC domain. The latest calculation counts 12,912 requests to 8,066 bodies. The estimated schedule ends between 10/3/2028 and 11/10/2030, depending on the scenario. The figures changed several times during the day and remain provisional; so far sending has only been tested as a dry run, on 20 bodies."
    },
    "commit": [
     "mxmap-it/analisi-spesa-ict@685231fc0c",
@@ -25,9 +25,9 @@
     "mxmap-it/analisi-spesa-ict@763f46d8b1",
     "mxmap-it/analisi-spesa-ict@5a4be6d83d",
     "mxmap-it/analisi-spesa-ict@0552d305c4",
-    "mxmap-it/analisi-spesa-ict@c56affa678",
-    "mxmap-it/analisi-spesa-ict@a9b6688635",
-    "mxmap-it/analisi-spesa-ict@287a20cd5b"
+    "mxmap-it/analisi-spesa-ict@fcecc1fb1c",
+    "mxmap-it/analisi-spesa-ict@63df4de3bd",
+    "mxmap-it/analisi-spesa-ict@c56affa678"
    ],
    "n_commit": 8,
    "issue": [
@@ -41,24 +41,30 @@
   {
    "id": "2026-12-02-spesa-ict-2",
    "contesto": "spesa-ict",
-   "tipo": "metodo",
+   "tipo": "analisi",
    "rilevante": true,
    "titolo": {
-    "it": "Ambito soggettivo: quali enti e società sono tenuti a rispondere all'accesso civico",
-    "en": "Subjective scope: which bodies and companies must answer civic access requests"
+    "it": "Analisi giuridica: quali società pubbliche sono soggette all'accesso civico",
+    "en": "Legal analysis: which public companies are subject to civic access"
    },
    "sintesi": {
-    "it": "Una nuova analisi (art. 2-bis d.lgs. 33/2013, TUSP, linee guida ANAC, giurisprudenza) stabilisce ente per ente chi rientra nell'obbligo, su fonti primarie archiviate con impronta sha256 e senza inclusioni a mano. Per decisione di Fabio, le società con obbligazioni «quotate» sono escluse solo se hanno titoli ante-2016 ancora in circolazione: entrano così il Gruppo FS (con le controllate provate dal bilancio consolidato), RAI, Invitalia, Infratel, Autostrade dello Stato, 10 società locali e i consorzi di bonifica; restano fuori CDP, SACE, Alto Garda Servizi, Alperia, Dolomiti Energia e ANCI. Alcuni punti restano aperti e sono stati posti come domande agli avvocati.",
-    "en": "A new analysis (art. 2-bis of Legislative Decree 33/2013, the consolidated law on publicly owned companies, ANAC guidelines, case law) determines body by body who falls under the obligation, based on primary sources archived with a sha256 fingerprint and without manual inclusions. Following Fabio's decision, companies with \"listed\" bonds are excluded only if they have pre-2016 securities still outstanding: this brings in the FS Group (with subsidiaries proven from the consolidated financial statements), RAI, Invitalia, Infratel, Autostrade dello Stato, 10 local companies and the land reclamation consortia; CDP, SACE, Alto Garda Servizi, Alperia, Dolomiti Energia and ANCI remain out. Some points remain open and have been put as questions to the lawyers."
+    "it": "Il rendiconto 1.0 applica l'art. 2-bis del d.lgs. 33/2013, il TUSP, le linee guida ANAC e la giurisprudenza a ogni ente, uno per uno, e documenta ogni passaggio con fonti archiviate e verificabili (sha256). Le emittenti di obbligazioni sono considerate «quotate» solo se hanno titoli emessi prima del 2016 ancora in circolazione (decisione di Fabio). Con questo criterio entrano, fra gli altri, il Gruppo FS con le controllate, RAI e Invitalia, ma con un rischio giuridico dichiarato alto; restano fuori CDP e SACE. Entrano anche i consorzi di bonifica. Ogni ente è incluso o escluso solo in base a un criterio verificato su fonte primaria, senza inclusioni manuali. Alcuni casi (ANCI, Abruzzo, Basilicata) sono sottoposti agli avvocati o ancora da verificare.",
+    "en": "Report 1.0 applies Art. 2-bis of Legislative Decree 33/2013, the Consolidated Act on publicly owned companies (TUSP), ANAC guidelines and case law to each body individually, documenting every step with archived, verifiable sources (sha256). Bond issuers are treated as «listed» only if they have securities issued before 2016 that are still outstanding (Fabio's decision). Under this criterion the FS Group and its subsidiaries, RAI and Invitalia, among others, are included, but with a declared high legal risk; CDP and SACE remain excluded. Land reclamation consortia are also included. Each body is included or excluded only on the basis of a criterion verified against a primary source, with no manual inclusions. Some cases (ANCI, Abruzzo, Basilicata) have been referred to the lawyers or are still to be verified."
    },
    "commit": [
     "mxmap-it/analisi-spesa-ict@ee519cc411",
-    "mxmap-it/analisi-spesa-ict@63df4de3bd",
-    "mxmap-it/analisi-spesa-ict@7c1c321723"
+    "mxmap-it/analisi-spesa-ict@7c1c321723",
+    "mxmap-it/analisi-spesa-ict@a9b6688635",
+    "mxmap-it/analisi-spesa-ict@287a20cd5b",
+    "mxmap-it/analisi-spesa-ict@081e44a6bd",
+    "mxmap-it/analisi-spesa-ict@d061966f6d",
+    "mxmap-it/analisi-spesa-ict@4ea7270a39",
+    "mxmap-it/analisi-spesa-ict@00d6a7c152"
    ],
-   "n_commit": 3,
+   "n_commit": 8,
    "issue": [
-    "mxmap-it/analisi-spesa-ict#86"
+    "mxmap-it/analisi-spesa-ict#86",
+    "mxmap-it/analisi-spesa-ict#88"
    ],
    "link": [
     "https://analisi-spesa-ict.mxmap.it/"
@@ -71,11 +77,11 @@
    "rilevante": true,
    "titolo": {
     "it": "Nuova pagina sulle società con obbligazioni quotate e dati aperti dell'ambito soggettivo",
-    "en": "New page on companies with listed bonds and open data on subjective scope"
+    "en": "New page on companies with listed bonds and open data on the scope of application"
    },
    "sintesi": {
-    "it": "La pagina /progetto/societa-quotate-obbligazioni/ espone il quadro normativo, il criterio della circolazione dei titoli e 22 schede per società, con catena di controllo, tabella dei titoli (38 in tutto) con fonti verificabili ed esito. Gli stessi dati sono pubblicati in formato aperto (JSON con schema, CSV) e raccolti in nuove pagine indice /dati/; servono anche a compilare automaticamente le richieste di accesso civico.",
-    "en": "The page /progetto/societa-quotate-obbligazioni/ sets out the legal framework, the securities-circulation criterion and 22 company profiles, with control chain, a table of securities (38 in total) with verifiable sources, and outcome. The same data are published in open formats (JSON with schema, CSV) and gathered in new /dati/ index pages; they are also used to fill in civic access requests automatically."
+    "it": "Una nuova pagina pubblica riporta il quadro normativo e 22 schede per società: catena di controllo, titoli con ISIN, scadenze, fonti ed esito. Ogni scheda ha un indirizzo stabile, da citare nelle richieste di accesso. Sono pubblicati anche i dati aperti dell'ambito soggettivo (38 enti, 38 titoli) in JSON con schema e in CSV, insieme a nuove pagine indice dei dati.",
+    "en": "A new public page sets out the legal framework and 22 company profiles: control chain, securities with ISIN, maturities, sources and outcome. Each profile has a stable address that can be cited in access requests. Open data on the scope of application (38 bodies, 38 securities) is also published in JSON with a schema and in CSV, together with new data index pages."
    },
    "commit": [
     "mxmap-it/analisi-spesa-ict@35e974b48a",
@@ -95,18 +101,17 @@
    "tipo": "dati",
    "rilevante": true,
    "titolo": {
-    "it": "Ricostruiti i recapiti PEC degli enti assenti da IndicePA",
-    "en": "PEC addresses reconstructed for bodies missing from IndicePA"
+    "it": "Recapiti PEC per gli enti senza PEC in IndicePA: senza recapito da 117 a 34",
+    "en": "PEC addresses for bodies without a PEC in IndicePA: those without an address drop from 117 to 34"
    },
    "sintesi": {
-    "it": "Una ricerca riproducibile (siti degli enti, unità IndicePA, enti successori o di appartenenza, controllo dei server di posta) ha trovato 197 recapiti su 231 (154 verificati, 43 di livello [R]), riducendo da 117 a 34 gli enti in calendario senza PEC. La lacuna è segnalata ad AgID con una nuova raccomandazione (R95).",
-    "en": "A reproducible search (bodies' websites, IndicePA units, successor or parent bodies, mail server checks) found 197 addresses out of 231 (154 verified, 43 at level [R]), reducing the scheduled bodies without a PEC address from 117 to 34. The gap is reported to AgID in a new recommendation (R95)."
+    "it": "Una ricerca riproducibile ha individuato 197 recapiti su 231 (154 verificati, 43 ragionevoli), usando ricerca web, unità IndicePA, enti successori ed enti di appartenenza, con controllo tecnico dei domini. Così gli enti in calendario senza PEC scendono da 117 a 34. Una nuova raccomandazione (R95) è rivolta ad AgID.",
+    "en": "A reproducible search identified 197 addresses out of 231 (154 verified, 43 reasonable), using web searches, IndicePA units, successor bodies and parent bodies, with technical checks on the domains. As a result, the scheduled bodies without a PEC drop from 117 to 34. A new recommendation (R95) is addressed to AgID."
    },
    "commit": [
-    "mxmap-it/analisi-spesa-ict@fcecc1fb1c",
     "mxmap-it/analisi-spesa-ict@8f6d581e72"
    ],
-   "n_commit": 2,
+   "n_commit": 1,
    "issue": [
     "mxmap-it/analisi-spesa-ict#86"
    ],
@@ -120,12 +125,12 @@
    "tipo": "metodo",
    "rilevante": false,
    "titolo": {
-    "it": "Nomi già pubblici all'origine pubblicati per intero; IndicePA arricchito mensile",
-    "en": "Names already public at source published in full; monthly enriched IndicePA"
+    "it": "Nomi già pubblici all'origine pubblicati per intero; IndicePA aggiornato ogni mese",
+    "en": "Names already public at source published in full; IndicePA updated monthly"
    },
    "sintesi": {
-    "it": "I nomi di persone già pubblici nella fonte d'origine vengono riportati per intero. Si introducono un aggiornamento mensile di IndicePA arricchito e un monitoraggio canonico di Amministrazione Trasparente.",
-    "en": "Names of people already public in the original source are reported in full. A monthly update of the enriched IndicePA and a canonical monitoring of the Transparent Administration sections are introduced."
+    "it": "I nomi di persone già pubblici nelle fonti d'origine vengono ora riportati per intero. È stato inoltre previsto un aggiornamento mensile di IndicePA arricchito e un monitoraggio canonico dell'Amministrazione trasparente.",
+    "en": "Names of people that are already public in the original sources are now reported in full. A monthly update of the enriched IndicePA and a canonical monitoring of the «Amministrazione trasparente» (transparency) sections were also set up."
    },
    "commit": [
     "mxmap-it/analisi-spesa-ict@773b032d01"
@@ -141,11 +146,11 @@
    "rilevante": false,
    "titolo": {
     "it": "Cruscotto ANAC: misura del 2 dicembre 2026",
-    "en": "ANAC dashboard: measurement of 2 December 2026"
+    "en": "ANAC dashboard: 2 December 2026 measurement"
    },
    "sintesi": {
-    "it": "Registrata la misura periodica del cruscotto ANAC del 2 dicembre 2026.",
-    "en": "The periodic ANAC dashboard measurement of 2 December 2026 was recorded."
+    "it": "È stata registrata la misura periodica del cruscotto ANAC.",
+    "en": "The periodic ANAC dashboard measurement was recorded."
    },
    "commit": [
     "mxmap-it/analisi-spesa-ict@c8cc326150"
