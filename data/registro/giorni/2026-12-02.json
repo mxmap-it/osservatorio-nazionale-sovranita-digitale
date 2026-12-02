@@ -3,7 +3,7 @@
  "settimana": "2026-W49",
  "fonte": {
   "pvl-at": "6a5195473e7b1267",
-  "spesa-ict": "347f8526213e61c7"
+  "spesa-ict": "c5814994d6ec3981"
  },
  "voci": [
   {
@@ -12,12 +12,12 @@
    "tipo": "sviluppo",
    "rilevante": true,
    "titolo": {
-    "it": "Campagna di accesso civico su Accesso Civico Online: flusso pronto fino alla prova a secco",
-    "en": "Civic access campaign on Accesso Civico Online: workflow ready up to the dry run"
+    "it": "Accesso civico: preparata la campagna di richieste su Accesso Civico Online, prova a secco su 20 enti",
+    "en": "Civic access: request campaign on Accesso Civico Online prepared, dry run on 20 bodies"
    },
    "sintesi": {
-    "it": "È stato predisposto il flusso che prepara le richieste di accesso civico tramite il portale Accesso Civico Online, a partire dall'elenco degli enti «persistenti»; è stato provato su 20 enti solo in modalità prova a secco, quindi nessuna richiesta risulta ancora inviata. La versione 0.2 introduce la validazione delle date, un avviso se manca il file degli enti, il conteggio degli scarti per motivo e test automatici; la pagina che descrive il flusso include un fac-simile in PDF della richiesta.",
-    "en": "A workflow has been set up to prepare civic access requests through the Accesso Civico Online portal, starting from the list of \"persistent\" bodies; it was tested on 20 bodies in dry-run mode only, so no requests appear to have been sent yet. Version 0.2 adds date validation, a warning when the list of bodies is missing, a count of discarded records by reason, and automated tests; the page describing the workflow includes a sample PDF of the request."
+    "it": "È stato costruito il flusso che genera le richieste di accesso civico su Accesso Civico Online a partire dall'elenco dei casi da approfondire, ed è stato provato a secco su 20 enti: le richieste non sono ancora state inviate. La versione 0.2 aggiunge la validazione delle date, il conteggio degli scarti per motivo e i test. È stata pubblicata la pagina che descrive il flusso, con un PDF fac-simile della richiesta, insieme alla versione 0.12 della mappa dell'imbuto di classificazione.",
+    "en": "The workflow that generates civic access requests on Accesso Civico Online from the list of cases to be investigated has been built and dry-run on 20 public bodies; no requests have been sent yet. Version 0.2 adds date validation, a count of discarded cases by reason, and tests. A page describing the workflow has been published, with a facsimile PDF of the request, together with version 0.12 of the classification funnel map."
    },
    "commit": [
     "mxmap-it/analisi-spesa-ict@685231fc0c",
@@ -34,19 +34,23 @@
   {
    "id": "2026-12-02-spesa-ict-2",
    "contesto": "spesa-ict",
-   "tipo": "pubblicazione",
+   "tipo": "dati",
    "rilevante": false,
    "titolo": {
-    "it": "Mappa dell'imbuto di classificazione aggiornata alla versione 0.12 e sito ricostruito",
-    "en": "Classification funnel map updated to version 0.12 and site rebuilt"
+    "it": "Cruscotto ANAC: nuova misura periodica del 2 dicembre 2026",
+    "en": "ANAC dashboard: new periodic measurement of 2 December 2026"
    },
    "sintesi": {
-    "it": "La mappa dell'imbuto di classificazione della spesa passa alla versione 0.12 (M1) e il sito dell'analisi è stato ricostruito con le nuove pagine.",
-    "en": "The map of the spending classification funnel moves to version 0.12 (M1), and the analysis website has been rebuilt with the new pages."
+    "it": "È stata registrata la misura del 2 dicembre 2026 nel cruscotto che segue nel tempo i dati sui contratti pubblicati da ANAC.",
+    "en": "The 2 December 2026 measurement has been recorded in the dashboard that tracks over time the contract data published by ANAC."
    },
-   "commit": [],
-   "n_commit": 0,
-   "issue": [],
+   "commit": [
+    "mxmap-it/analisi-spesa-ict@c8cc326150"
+   ],
+   "n_commit": 1,
+   "issue": [
+    "mxmap-it/analisi-spesa-ict#23"
+   ],
    "link": [
     "https://analisi-spesa-ict.mxmap.it/"
    ]
