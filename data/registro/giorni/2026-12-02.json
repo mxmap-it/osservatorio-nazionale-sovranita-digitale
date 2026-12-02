@@ -2,7 +2,7 @@
  "data": "2026-12-02",
  "settimana": "2026-W49",
  "fonte": {
-  "pvl-at": "92f41ef2ca0e4686",
+  "pvl-at": "4b3cec2119f08609",
   "spesa-ict": "c5814994d6ec3981"
  },
  "voci": [
@@ -61,15 +61,15 @@
    "tipo": "dati",
    "rilevante": true,
    "titolo": {
-    "it": "Anagrafe IndicePA estesa: nuovo rilascio 0.5 con sfoltimento a regole riproducibili",
-    "en": "Extended IndicePA registry: new 0.5 release with reproducible pruning rules"
+    "it": "Estensione di IndicePA: sfoltimento con regole riproducibili, enti inclusi da 2.768 a 967",
+    "en": "IndicePA extension: pruning with reproducible rules, included bodies from 2,768 to 967"
    },
    "sintesi": {
-    "it": "Su richiesta di Fabio, gli enti aggiunti all'anagrafe sono stati sfoltiti con regole per famiglia (uffici di Interno, Difesa e Giustizia, scuole, enti cessati o accorpati, soggetti non PA come quotate, fondazioni e ordini professionali), ciascuna con le fonti congelate. Nel nuovo rilascio gli enti inclusi passano da 2.768 a 982, le articolazioni da 2.127 a 2.485 e gli altri non inclusi da 2.037 a 3.465; il rilascio precedente resta immutato ed è pubblicato l'elenco dei cambiamenti per ente. La pagina pubblica è stata riscritta con ricerca, filtri, grafici, scheda dell'ente e regole con le fonti, e il rilascio è stato riprodotto da zero con file identici.",
-    "en": "At Fabio's request, the entities added to the registry were pruned using rules by family (Interior, Defence and Justice offices, schools, ceased or merged entities, non-PA bodies such as listed companies, foundations and professional orders), each backed by frozen sources. In the new release included entities go from 2,768 to 982, sub-units from 2,127 to 2,485 and other non-included entities from 2,037 to 3,465; the previous release remains unchanged and the list of changes per entity is published. The public page was rewritten with search, filters, charts, an entity card and rules with their sources, and the release was reproduced from scratch with identical files."
+    "it": "Su richiesta di Fabio, l'elenco degli enti mancanti da IndicePA è stato sfoltito con regole documentate per famiglia: articolazioni di Interno, Difesa e Giustizia, scuole e uffici scolastici, enti cessati o accorpati, soggetti non PA. Ogni regola ha la sua fonte. Il run 0.5 ha portato gli enti inclusi da 2.768 a 982. Le correzioni emerse dalle verifiche indipendenti hanno prodotto il run 0.5.1, che porta gli inclusi a 967 (articolazioni 2.489, altre non incluse 3.476) e affianca i run precedenti senza riscriverli. La pagina pubblica è stata riscritta con ricerca, filtri, grafici e scheda per ente. Entrambi i run sono riproducibili byte per byte da una copia pulita del codice.",
+    "en": "At Fabio's request, the list of bodies missing from IndicePA was pruned using documented rules for each family: branches of the Interior, Defence and Justice ministries, schools and school offices, dissolved or merged bodies, and non-PA entities. Each rule cites its source. Run 0.5 reduced the included bodies from 2,768 to 982. Corrections that came out of independent reviews led to run 0.5.1, which brings the included bodies to 967 (branches 2,489, other non-included 3,476) and sits alongside the earlier runs without rewriting them. The public page was rewritten with search, filters, charts and a page for each body. Both runs can be reproduced byte for byte from a clean copy of the code."
    },
    "commit": [],
-   "n_commit": 6,
+   "n_commit": 10,
    "issue": [],
    "link": []
   },
@@ -79,69 +79,69 @@
    "tipo": "metodo",
    "rilevante": true,
    "titolo": {
-    "it": "Visibilità dei link nei bandi (PVL livello 1): i link scritti male classificati a parte",
-    "en": "Link visibility in tenders (PVL level 1): malformed links classified separately"
+    "it": "Ripristinate le denominazioni originali degli enti: revocata la regola sui nomi del 1/12",
+    "en": "Original names of public bodies restored: the 1/12 naming rule is revoked"
    },
    "sintesi": {
-    "it": "Con la versione 0.4 i link scritti male (schema o host non validi, indirizzi concatenati, indirizzi di reti interne) sono classificati come URL non validi senza effettuare richieste, e i link vengono aperti come farebbe un browser. Riclassificando novembre, gli URL non validi passano da 3 a 3.761 e gli errori dello strumento da 2.367 a 516 prima della rimisura, su 23.508 CIG distinti; una seconda misura riguarda 29.263 URL. Poiché la seconda misura dal server non conferma gli esiti HTTP, 21.569 URL con errore 4xx passano alla controprova: i numeri sono quindi provvisori.",
-    "en": "With version 0.4, malformed links (invalid scheme or host, concatenated addresses, internal network addresses) are classified as invalid URLs without making requests, and links are opened as a browser would. Reclassifying November, invalid URLs go from 3 to 3,761 and tool errors from 2,367 to 516 before re-measurement, over 23,508 distinct CIGs; a second measurement covers 29,263 URLs. Since the second measurement from the server does not confirm the HTTP outcomes, 21,569 URLs with 4xx errors go to the countercheck: the figures are therefore provisional."
+    "it": "Fabio ha revocato la regola, introdotta la sera del 1/12, che nascondeva alcune denominazioni degli enti. Il motivo: i dati sono pubblici e devono restare originali, senza alterazioni, per l'integrità del progetto. I file di novembre tornano identici al loro manifest originale. Il run di dicembre è stato rigenerato: cambiano 10 denominazioni e tornano 3 siti candidati. Restano escluse soltanto le righe con il codice fiscale di una persona fisica.",
+    "en": "Fabio revoked the rule, introduced on the evening of 1/12, that hid some names of public bodies. The reason: the data are public and must remain original and unaltered, for the integrity of the project. The November files are again identical to their original manifest. The December run was regenerated: 10 names change and 3 candidate sites return. Only rows containing the tax code of a natural person remain excluded."
    },
    "commit": [],
-   "n_commit": 6,
+   "n_commit": 4,
    "issue": [],
    "link": []
   },
   {
    "id": "2026-12-02-pvl-at-3",
    "contesto": "pvl-at",
-   "tipo": "dati",
+   "tipo": "metodo",
    "rilevante": true,
    "titolo": {
-    "it": "Refusi nei domini dei link PVL: 384 URL e 4.768 CIG in più con prova DNS",
-    "en": "Typos in PVL link domains: 384 more URLs and 4,768 CIGs with DNS evidence"
+    "it": "PVL livello 1: link scritti male separati dai siti irraggiungibili, novembre riclassificato",
+    "en": "PVL level 1: malformed links separated from unreachable sites, November reclassified"
    },
    "sintesi": {
-    "it": "La ricerca dei refusi «senza www» è estesa a tutti i domini, non solo .gov.it, e un dominio conta come «non risolve» solo con una risposta DNS definitiva confermata da un resolver pubblico, con la prova registrata per ogni riga. L'elenco del 2 dicembre aggiunge 384 URL e 4.768 CIG con refuso; nel perimetro del Monitor i refusi passerebbero da 356 a 4.404 CIG con un passaggio successivo, non ancora applicato.",
-    "en": "The search for “missing www” typos is extended to all domains, not only .gov.it, and a domain counts as “does not resolve” only with a definitive DNS answer confirmed by a public resolver, with evidence recorded for each row. The 2 December list adds 384 URLs and 4,768 CIGs with a typo; within the Monitor's scope typos would go from 356 to 4,404 CIGs with a later step, not yet applied."
+    "it": "Nella versione 0.4 i link alla Piattaforma pubblicità legale scritti in modo errato vengono classificati come «URL non valido» e non vengono più interrogati. Lo stesso vale per i link che puntano a indirizzi di reti interne. Gli URL vengono poi richiesti nella stessa forma in cui li apre un browser. Con la riclassificazione di novembre gli URL non validi passano da 3 a 3.761 e gli errori dello strumento da 2.367 a 516, prima di una nuova misura. È in corso una seconda misura su 29.263 URL.",
+    "en": "In version 0.4, links to the Legal Publicity Platform that are written incorrectly are classified as \"invalid URL\" and are no longer requested. The same applies to links pointing to internal network addresses. URLs are then requested in the same form a browser opens them. With the November reclassification, invalid URLs go from 3 to 3,761 and tool errors from 2,367 to 516, before a new measurement. A second measurement on 29,263 URLs is under way."
    },
    "commit": [],
-   "n_commit": 2,
+   "n_commit": 8,
    "issue": [],
    "link": []
   },
   {
    "id": "2026-12-02-pvl-at-4",
    "contesto": "pvl-at",
-   "tipo": "analisi",
+   "tipo": "dati",
    "rilevante": true,
    "titolo": {
-    "it": "Esenzioni negli appalti: art. 111 c.3 vale per circa 111.310 CIG e stima con intervalli",
-    "en": "Procurement exemptions: Art. 111(3) applies to about 111,310 CIGs, estimate with intervals"
+    "it": "Refusi «senza www» nei link PVL: 273 URL e 3.760 CIG nell'elenco del 2/12",
+    "en": "\"Missing www\" typos in PVL links: 273 URLs and 3,760 CIGs in the 2/12 list"
    },
    "sintesi": {
-    "it": "Le schede di decisione sono state corrette: l'esenzione dell'art. 111 c.3 riguarda solo gli appalti basati su accordi quadro, cioè circa 111.310 CIG su 468.980 del gruppo esaminato, non tutto il gruppo. Il tasso grezzo del 64,9% pubblicato il 1/12 è ritirato perché non stima l'universo; la stima stratificata sulle 114.304 candidate è compresa fra 54,6% (46,2-61,0%) e 82,2% (71,3-88,6%). Le decisioni restano aperte e le classificazioni non cambiano.",
-    "en": "The decision cards were corrected: the Art. 111(3) exemption applies only to contracts based on framework agreements, i.e. about 111,310 CIGs out of 468,980 in the group examined, not the whole group. The raw 64.9% rate published on 1/12 is withdrawn because it does not estimate the universe; the stratified estimate over the 114,304 candidates lies between 54.6% (46.2-61.0%) and 82.2% (71.3-88.6%). Decisions remain open and classifications do not change."
+    "it": "I refusi nei link (per esempio la mancanza del «www») ora si cercano su tutti i domini, non solo su .gov.it. Un host conta come «non risolve» solo se un resolver DNS pubblico conferma la risposta. Il refuso conta solo se l'host corretto risulta attivo e appartiene all'ente. L'elenco del 2/12 riporta 273 URL normalizzati e 3.760 CIG con un refuso nuovo, oltre il limite di 190 previsto dal piano: la soglia è da rivedere con Fabio. È stato anche corretto in METODO un conteggio errato del campione del livello 1 (302 URL, non 130).",
+    "en": "Typos in links (for example a missing \"www\") are now searched for across all domains, not only .gov.it. A host counts as \"does not resolve\" only when a public DNS resolver confirms the answer. A typo counts only if the correct host is active and belongs to the body. The 2/12 list contains 273 normalised URLs and 3,760 CIGs with a new typo, above the plan's limit of 190: the threshold is to be reviewed with Fabio. An incorrect count of the level 1 sample was also corrected in METODO (302 URLs, not 130)."
    },
    "commit": [],
-   "n_commit": 10,
+   "n_commit": 6,
    "issue": [],
    "link": []
   },
   {
    "id": "2026-12-02-pvl-at-5",
    "contesto": "pvl-at",
-   "tipo": "metodo",
+   "tipo": "analisi",
    "rilevante": true,
    "titolo": {
-    "it": "Accesso civico: regole 0.2 più prudenti, molti enti passano a «non decidibile»",
-    "en": "Civic access: more cautious 0.2 rules, many entities move to “undecidable”"
+    "it": "Esenzioni dalla pubblicità legale: l'art. 111 c.3 copre circa 111.310 CIG su 468.980",
+    "en": "Exemptions from legal publicity: Art. 111(3) covers about 111,310 CIGs out of 468,980"
    },
    "sintesi": {
-    "it": "Se una sotto-pagina utile non si può leggere per un errore tecnico, l'ente ora risulta «non decidibile» invece di «candidato» o «non trovato»; sono state affinate anche le regole su uffici, recapiti e responsabile della trasparenza, e le PEC nominative non vengono conservate. Sul pilota ricalcolato i candidati passano da 79 a 30, i non trovati da 37 a 33 e i non decidibili da 65 a 118, con 19 conformi; il pilota rifatto è ancora in attesa.",
-    "en": "If a relevant sub-page cannot be read because of a technical error, the entity is now “undecidable” instead of “candidate” or “not found”; rules on offices, contacts and the transparency officer were also refined, and personal certified email addresses are not stored. On the recomputed pilot, candidates go from 79 to 30, not found from 37 to 33 and undecidable from 65 to 118, with 19 compliant; the redone pilot is still pending."
+    "it": "Dopo una verifica, le schede di decisione chiariscono che l'esenzione dell'art. 111 c.3 del Codice dei contratti vale solo per gli appalti basati su accordi quadro: circa 111.310 CIG del gruppo B1 su 468.980, non per tutto il gruppo. L'analisi a campione (97 CIG) è stata rifatta con limiti inferiori e superiori. La quota delle 114.304 candidate senza spiegazione nei dati è stimata tra il 54,6% (46,2-61,0%) e l'82,2% (71,3-88,6%). Il 64,9% indicato il 1/12 non va letto come stima sull'universo. Sono numeri provvisori e le decisioni restano a Fabio.",
+    "en": "After a review, the decision cards clarify that the exemption in Art. 111(3) of the Public Contracts Code applies only to contracts based on framework agreements: about 111,310 CIGs of group B1 out of 468,980, not to the whole group. The sample analysis (97 CIGs) was redone with lower and upper bounds. The share of the 114,304 candidates with no explanation in the data is estimated between 54.6% (46.2-61.0%) and 82.2% (71.3-88.6%). The 64.9% reported on 1/12 should not be read as an estimate for the whole universe. These figures are provisional and the decisions remain with Fabio."
    },
    "commit": [],
-   "n_commit": 6,
+   "n_commit": 10,
    "issue": [],
    "link": []
   },
@@ -149,17 +149,17 @@
    "id": "2026-12-02-pvl-at-6",
    "contesto": "pvl-at",
    "tipo": "metodo",
-   "rilevante": true,
+   "rilevante": false,
    "titolo": {
-    "it": "Mappa di Amministrazione trasparente 0.4: correzioni e ricontrollo su tre giorni",
-    "en": "Transparency section map 0.4: corrections and three-day recheck"
+    "it": "Accesso civico: regole più prudenti, più enti «non decidibili» nel pilota",
+    "en": "Civic access: more cautious rules, more \"undecidable\" bodies in the pilot"
    },
    "sintesi": {
-    "it": "Le firme dei sistemi di protezione dei siti sono ora lette solo sulle risposte respinte: 16 sezioni classificate «solo browser» erano in realtà pagine servite. Nasce un ricontrollo confermabile su 13.407 sezioni (12.791 URL), con conferma su tre giorni e verdetto della sola sezione accanto a quello del sito istituzionale. Nelle prime 17 misure, 9 sezioni risultano chiuse ai motori di ricerca dal robots.txt del sito istituzionale: un effetto da sottoporre a Fabio prima di usarlo nei numeri.",
-    "en": "Signatures of site protection systems are now read only on rejected responses: 16 sections classified as “browser only” were actually served pages. A confirmable recheck is introduced on 13,407 sections (12,791 URLs), with confirmation over three days and a section-only verdict alongside that of the institutional site. In the first 17 measurements, 9 sections are closed to search engines by the institutional site's robots.txt: an effect to be brought to Fabio before using it in the figures."
+    "it": "Con le nuove versioni dell'analisi dell'accesso civico, un errore tecnico su una pagina utile o su una pagina d'errore della piattaforma rende l'ente «non decidibile», invece di classificarlo come «candidato» o «non trovato». Nella rielaborazione del pilota senza nuove richieste i conformi restano 19, i candidati scendono da 79 a 30, i non trovati da 37 a 31 e i non decidibili salgono da 65 a 120. La ripetizione del pilota è ancora in attesa.",
+    "en": "With the new versions of the civic access analysis, a technical error on a relevant page, or a platform error page, makes a body \"undecidable\" instead of classifying it as \"candidate\" or \"not found\". In the reprocessing of the pilot without new requests, compliant bodies stay at 19, candidates fall from 79 to 30, not found from 37 to 31, and undecidable bodies rise from 65 to 120. The re-run of the pilot is still pending."
    },
    "commit": [],
-   "n_commit": 10,
+   "n_commit": 8,
    "issue": [],
    "link": []
   },
@@ -169,33 +169,51 @@
    "tipo": "metodo",
    "rilevante": false,
    "titolo": {
-    "it": "Controprova dell'accessibilità: versione 0.2 e link malformati riclassificati",
-    "en": "Accessibility countercheck: version 0.2 and malformed links reclassified"
+    "it": "Mappa di Amministrazione trasparente: ricontrollo confermabile in tre giorni",
+    "en": "Transparent Administration map: confirmable re-check over three days"
    },
    "sintesi": {
-    "it": "La controprova da rete indipendente passa alla versione 0.2, con prove archiviate per ogni verifica e criteri più precisi per ripetere i casi dubbi. 173 righe su 157 host, prima registrate come bloccate ovunque, sono state riclassificate come link scritti male senza nuove richieste; la controprova è ancora in corso.",
-    "en": "The countercheck from an independent network moves to version 0.2, with evidence archived for each check and more precise criteria for repeating doubtful cases. 173 rows on 157 hosts, previously recorded as blocked everywhere, were reclassified as malformed links without new requests; the countercheck is still in progress."
+    "it": "Nella versione 0.4 della mappa, le firme dei sistemi di protezione si leggono solo sulle risposte respinte: 16 sezioni classificate «solo browser» erano in realtà pagine servite. È stato avviato un ricontrollo su 13.407 sezioni e 12.791 URL, che conferma gli esiti su tre giorni con lo stesso client. Nelle prime 17 misure, 9 sezioni risultano chiuse ai motori di ricerca dal robots.txt del sito istituzionale: è un dato preliminare da discutere con Fabio.",
+    "en": "In version 0.4 of the map, the signatures of protection systems are read only on rejected responses: 16 sections classified as \"browser only\" were in fact served pages. A re-check has started on 13,407 sections and 12,791 URLs, confirming outcomes over three days with the same client. In the first 17 measurements, 9 sections are closed to search engines by the robots.txt of the institutional site: this is a preliminary finding to be discussed with Fabio."
    },
    "commit": [],
-   "n_commit": 6,
+   "n_commit": 14,
    "issue": [],
    "link": []
   },
   {
    "id": "2026-12-02-pvl-at-8",
    "contesto": "pvl-at",
+   "tipo": "metodo",
+   "rilevante": false,
+   "titolo": {
+    "it": "Controprova da rete diversa: un errore dello strumento non vale mai come blocco",
+    "en": "Cross-check from a different network: a tool error never counts as a block"
+   },
+   "sintesi": {
+    "it": "Le versioni 0.2 e 0.3 della controprova stabiliscono che un errore di connessione dello strumento di misura non vale mai come verdetto di «bloccato ovunque». Le 1.867 righe registrate così nella notte tra l'1 e il 2/12 sono state rimesse in coda; nella maggior parte dei casi si trattava di host senza DNS. Altre 173 righe che riguardavano link scritti male sono state riclassificate come URL non validi.",
+    "en": "Versions 0.2 and 0.3 of the cross-check establish that a connection error of the measurement tool never counts as a \"blocked everywhere\" verdict. The 1,867 rows recorded this way on the night of 1-2/12 were put back in the queue; most of them were hosts without DNS. Another 173 rows concerning malformed links were reclassified as invalid URLs."
+   },
+   "commit": [],
+   "n_commit": 8,
+   "issue": [],
+   "link": []
+  },
+  {
+   "id": "2026-12-02-pvl-at-9",
+   "contesto": "pvl-at",
    "tipo": "infrastruttura",
    "rilevante": false,
    "titolo": {
     "it": "Controlli di coerenza, registro delle versioni e test automatici rafforzati",
-    "en": "Coherence checks, version registry and automated tests strengthened"
+    "en": "Consistency checks, version register and automated tests strengthened"
    },
    "sintesi": {
-    "it": "I controlli che confrontano i numeri delle pagine con i dati e il registro delle versioni del metodo sono stati resi più rigorosi. I test automatici, che fallivano per un componente mancante, sono tornati a passare e ora riportano in chiaro i test falliti o saltati.",
-    "en": "The checks comparing page figures with the data and the method version registry were made stricter. The automated tests, which were failing because of a missing component, pass again and now clearly report failed or skipped tests."
+    "it": "I controlli di coerenza tra pagine e dati ora segnalano anche le affermazioni attese che mancano. Ogni run registra la versione del metodo che ha usato. I test automatici, che non passavano da alcuni giorni per una dipendenza mancante, sono di nuovo tutti superati e riportano in chiaro i test falliti o saltati.",
+    "en": "The consistency checks between pages and data now also flag expected statements that are missing. Each run records the method version it used. The automated tests, which had been failing for some days because of a missing dependency, all pass again and clearly report failed or skipped tests."
    },
    "commit": [],
-   "n_commit": 10,
+   "n_commit": 8,
    "issue": [],
    "link": []
   }
