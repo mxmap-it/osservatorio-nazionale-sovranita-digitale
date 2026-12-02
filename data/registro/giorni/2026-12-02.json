@@ -3,21 +3,46 @@
  "settimana": "2026-W49",
  "fonte": {
   "pvl-at": "f3979d0d7346d73e",
-  "spesa-ict": "c5814994d6ec3981"
+  "spesa-ict": "65737e3edda338fd"
  },
  "voci": [
   {
    "id": "2026-12-02-spesa-ict-1",
    "contesto": "spesa-ict",
-   "tipo": "sviluppo",
+   "tipo": "metodo",
    "rilevante": true,
    "titolo": {
-    "it": "Accesso civico: preparata la campagna di richieste su Accesso Civico Online, prova a secco su 20 enti",
-    "en": "Civic access: request campaign on Accesso Civico Online prepared, dry run on 20 bodies"
+    "it": "Accesso civico: quattro campagne sulla spesa ICT, con richieste, enti e calendario",
+    "en": "Civic access: four campaigns on ICT spending, with requests, bodies and schedule"
    },
    "sintesi": {
-    "it": "È stato costruito il flusso che genera le richieste di accesso civico su Accesso Civico Online a partire dall'elenco dei casi da approfondire, ed è stato provato a secco su 20 enti: le richieste non sono ancora state inviate. La versione 0.2 aggiunge la validazione delle date, il conteggio degli scarti per motivo e i test. È stata pubblicata la pagina che descrive il flusso, con un PDF fac-simile della richiesta, insieme alla versione 0.12 della mappa dell'imbuto di classificazione.",
-    "en": "The workflow that generates civic access requests on Accesso Civico Online from the list of cases to be investigated has been built and dry-run on 20 public bodies; no requests have been sent yet. Version 0.2 adds date validation, a count of discarded cases by reason, and tests. A page describing the workflow has been published, with a facsimile PDF of the request, together with version 0.12 of the classification funnel map."
+    "it": "Per decisione di Fabio, le campagne di accesso civico riguarderanno solo la spesa ICT. Sono state definite quattro campagne (A-D) che prevedono 8.321 richieste a 4.334 enti, di cui 4.102 già inserite in un calendario simulato che tiene conto dei limiti di Accesso Civico Online. Il programma è descritto in una nuova pagina pubblica.",
+    "en": "Following a decision by Fabio, the civic access campaigns will cover ICT spending only. Four campaigns (A-D) have been defined, covering 8,321 requests to 4,334 public bodies; 4,102 of them are already in a simulated schedule that takes into account the limits of Accesso Civico Online. The programme is described on a new public page."
+   },
+   "commit": [
+    "mxmap-it/analisi-spesa-ict@763f46d8b1"
+   ],
+   "n_commit": 1,
+   "issue": [
+    "mxmap-it/analisi-spesa-ict#58",
+    "mxmap-it/analisi-spesa-ict#86"
+   ],
+   "link": [
+    "https://analisi-spesa-ict.mxmap.it/"
+   ]
+  },
+  {
+   "id": "2026-12-02-spesa-ict-2",
+   "contesto": "spesa-ict",
+   "tipo": "sviluppo",
+   "rilevante": false,
+   "titolo": {
+    "it": "Strumento per preparare le campagne su Accesso Civico Online, provato a secco su 20 enti",
+    "en": "Tool to prepare campaigns on Accesso Civico Online, dry-run tested on 20 bodies"
+   },
+   "sintesi": {
+    "it": "È stato realizzato lo strumento che prepara le richieste di accesso civico da inviare tramite Accesso Civico Online, fermandosi alla prova a secco, senza inviare nulla. Una prova su 20 enti ha portato a una seconda versione, che valida le date e registra i motivi degli scarti. Sono state pubblicate la pagina che descrive il flusso, con un PDF fac-simile della richiesta, e una mappa aggiornata dell'imbuto di classificazione.",
+    "en": "The tool that prepares civic access requests to be sent via Accesso Civico Online has been built; it stops at the dry run and sends nothing. A test on 20 public bodies led to a second version, which validates dates and records the reasons why requests are discarded. The page describing the workflow, with a sample request PDF, and an updated map of the classification funnel have been published."
    },
    "commit": [
     "mxmap-it/analisi-spesa-ict@685231fc0c",
@@ -32,17 +57,17 @@
    ]
   },
   {
-   "id": "2026-12-02-spesa-ict-2",
+   "id": "2026-12-02-spesa-ict-3",
    "contesto": "spesa-ict",
    "tipo": "dati",
    "rilevante": false,
    "titolo": {
-    "it": "Cruscotto ANAC: nuova misura periodica del 2 dicembre 2026",
-    "en": "ANAC dashboard: new periodic measurement of 2 December 2026"
+    "it": "Cruscotto ANAC: misura del 2 dicembre 2026",
+    "en": "ANAC dashboard: measurement of 2 December 2026"
    },
    "sintesi": {
-    "it": "È stata registrata la misura del 2 dicembre 2026 nel cruscotto che segue nel tempo i dati sui contratti pubblicati da ANAC.",
-    "en": "The 2 December 2026 measurement has been recorded in the dashboard that tracks over time the contract data published by ANAC."
+    "it": "È stata registrata la misura periodica del cruscotto ANAC per il 2 dicembre 2026.",
+    "en": "The periodic ANAC dashboard measurement for 2 December 2026 has been recorded."
    },
    "commit": [
     "mxmap-it/analisi-spesa-ict@c8cc326150"
@@ -51,9 +76,7 @@
    "issue": [
     "mxmap-it/analisi-spesa-ict#23"
    ],
-   "link": [
-    "https://analisi-spesa-ict.mxmap.it/"
-   ]
+   "link": []
   },
   {
    "id": "2026-12-02-pvl-at-1",
