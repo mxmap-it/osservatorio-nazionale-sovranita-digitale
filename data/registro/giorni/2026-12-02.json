@@ -3,7 +3,7 @@
  "settimana": "2026-W49",
  "fonte": {
   "pvl-at": "5eaeb9891ac13fd5",
-  "spesa-ict": "3588b79db0344999"
+  "spesa-ict": "c764c9d4a2122b25"
  },
  "voci": [
   {
@@ -12,19 +12,19 @@
    "tipo": "pubblicazione",
    "rilevante": true,
    "titolo": {
-    "it": "Pubblicato il programma delle campagne di accesso civico sulla spesa ICT",
-    "en": "Programme of freedom-of-information campaigns on ICT spending published"
+    "it": "Campagne di accesso civico sulla spesa ICT: 12.891 richieste a 8.058 enti",
+    "en": "Civic access campaigns on ICT spending: 12,891 requests to 8,058 bodies"
    },
    "sintesi": {
-    "it": "Per decisione di Fabio le richieste di accesso civico riguarderanno solo la spesa ICT: cinque campagne (A-E, compresa una sul residuo PNRR) con fino a 10 CIG per richiesta e una soglia di 5.000 €. Nella versione 0.3 il programma prevede 12.754 richieste a 8.037 enti, con conclusione stimata al 9/9/2027 o al 28/7/2028 a seconda dello scenario; è avviata la ricerca dei CIG PNRR non ancora cercati.",
-    "en": "Following Fabio's decision, freedom-of-information requests will cover ICT spending only: five campaigns (A-E, including one on the remaining PNRR contracts) with up to 10 CIGs per request and a €5,000 threshold. In version 0.3 the programme plans 12,754 requests to 8,037 bodies, with an estimated end date of 9/9/2027 or 28/7/2028 depending on the scenario; the search for PNRR CIGs not yet searched has started."
+    "it": "È pubblicata la pagina delle campagne di accesso civico (A-E), limitate alla spesa ICT per decisione di Fabio, con fino a 10 CIG per richiesta, soglia di 5.000 € e una campagna dedicata al residuo PNRR. Il programma, ancora in revisione, conta 12.891 richieste a 8.058 enti (28.364 CIG), con conclusione stimata fra il 13/10/2028 e il 26/8/2030 se si applica un limite di 3 invii al giorno per dominio PEC (proposta non ancora decisa), e fra il 10/3/2028 e l'11/10/2030 senza limite. Per gli enti senza PEC nota è stata avviata una ricerca riproducibile: trovate 105 PEC su 205, di cui 88 verificate.",
+    "en": "The page on the civic access campaigns (A-E) is published; by Fabio's decision they are limited to ICT spending, with up to 10 CIGs per request, a €5,000 threshold and a dedicated campaign on residual PNRR spending. The programme, still under revision, counts 12,891 requests to 8,058 bodies (28,364 CIGs), with estimated completion between 13/10/2028 and 26/8/2030 if a limit of 3 sends per day per PEC domain is applied (a proposal not yet decided), and between 10/3/2028 and 11/10/2030 without the limit. For bodies with no known certified email (PEC) a reproducible search was started: 105 PECs found out of 205, 88 of them verified."
    },
    "commit": [
     "mxmap-it/analisi-spesa-ict@763f46d8b1",
     "mxmap-it/analisi-spesa-ict@5a4be6d83d",
-    "mxmap-it/analisi-spesa-ict@0552d305c4",
+    "mxmap-it/analisi-spesa-ict@fcecc1fb1c",
     "mxmap-it/analisi-spesa-ict@63df4de3bd",
-    "mxmap-it/analisi-spesa-ict@c56affa678"
+    "mxmap-it/analisi-spesa-ict@a9b6688635"
    ],
    "n_commit": 5,
    "issue": [
@@ -38,19 +38,19 @@
   {
    "id": "2026-12-02-spesa-ict-2",
    "contesto": "spesa-ict",
-   "tipo": "analisi",
+   "tipo": "metodo",
    "rilevante": true,
    "titolo": {
-    "it": "Ambito soggettivo dell'accesso civico: quali enti sono tenuti a rispondere",
-    "en": "Scope of freedom of information: which bodies are required to respond"
+    "it": "Ambito soggettivo: quali società pubbliche sono soggette all'accesso civico",
+    "en": "Subjective scope: which public companies are subject to civic access"
    },
    "sintesi": {
-    "it": "Un'analisi basata su art. 2-bis del d.lgs. 33/2013, TUSP, linee guida ANAC e giurisprudenza stabilisce quali enti rientrano nell'obbligo: il Gruppo FS, RAI e CDP risultano esclusi per legge, mentre entrano 34 enti, soprattutto consorzi di bonifica, e con fonte documentata ANCI, Infratel e Autostrade dello Stato. Una ricerca riproducibile delle PEC mancanti ne ha trovate 105 su 205, di cui 88 verificate.",
-    "en": "An analysis based on Art. 2-bis of Legislative Decree 33/2013, the consolidated law on public companies (TUSP), ANAC guidelines and case law determines which bodies fall under the obligation: the FS Group, RAI and CDP are excluded by law, while 34 bodies are included, mostly land reclamation consortia, along with ANCI, Infratel and Autostrade dello Stato on documented grounds. A reproducible search for missing certified email (PEC) addresses found 105 out of 205, 88 of them verified."
+    "it": "È stata definita, con prove documentali, la regola per stabilire quali enti e società rientrano nell'art. 2-bis del d.lgs. 33/2013: ogni ente entra o esce solo per un criterio verificato su fonte primaria, senza inclusioni manuali. Per decisione di Fabio, le società emittenti di obbligazioni sono considerate «quotate» solo se hanno titoli emessi prima del 2016 ancora in circolazione: dopo la verifica di 18 emittenti entrano il gruppo FS, RAI, Invitalia e 10 società locali, restano fuori fra le altre CDP e SACE; Infratel Italia e Autostrade dello Stato sono incluse, ANCI esclusa. I casi dubbi sono raccolti in domande per gli avvocati.",
+    "en": "A rule, backed by documentary evidence, was defined to establish which bodies and companies fall under Art. 2-bis of Legislative Decree 33/2013: each body is included or excluded only by a criterion verified on a primary source, with no manual inclusions. By Fabio's decision, bond-issuing companies are considered «listed» only if they have securities issued before 2016 still outstanding: after checking 18 issuers, the FS group, RAI, Invitalia and 10 local companies are included, while CDP and SACE, among others, remain excluded; Infratel Italia and Autostrade dello Stato are included, ANCI excluded. Doubtful cases are collected as questions for the lawyers."
    },
    "commit": [
     "mxmap-it/analisi-spesa-ict@ee519cc411",
-    "mxmap-it/analisi-spesa-ict@fcecc1fb1c"
+    "mxmap-it/analisi-spesa-ict@7c1c321723"
    ],
    "n_commit": 2,
    "issue": [
@@ -63,38 +63,65 @@
   {
    "id": "2026-12-02-spesa-ict-3",
    "contesto": "spesa-ict",
+   "tipo": "pubblicazione",
+   "rilevante": true,
+   "titolo": {
+    "it": "Nuova pagina sulle società con obbligazioni quotate e dati aperti dell'ambito soggettivo",
+    "en": "New page on companies with listed bonds and open data on the subjective scope"
+   },
+   "sintesi": {
+    "it": "Una nuova pagina pubblica illustra il quadro normativo e il criterio adottato, con 22 schede per società: catena di controllo, titoli emessi con fonti verificabili ed esito. I dati sono disponibili anche in formato aperto (JSON con schema e CSV, 38 enti e 38 titoli) e alimentano il blocco «Ambito di applicazione» delle richieste di accesso civico.",
+    "en": "A new public page explains the legal framework and the criterion adopted, with 22 company profiles: chain of control, issued securities with verifiable sources, and outcome. The data are also available in open format (JSON with schema and CSV, 38 bodies and 38 securities) and feed the «Scope of application» section of the civic access requests."
+   },
+   "commit": [
+    "mxmap-it/analisi-spesa-ict@35e974b48a",
+    "mxmap-it/analisi-spesa-ict@734d10f97f"
+   ],
+   "n_commit": 2,
+   "issue": [
+    "mxmap-it/analisi-spesa-ict#86"
+   ],
+   "link": [
+    "https://analisi-spesa-ict.mxmap.it/"
+   ]
+  },
+  {
+   "id": "2026-12-02-spesa-ict-4",
+   "contesto": "spesa-ict",
    "tipo": "sviluppo",
    "rilevante": false,
    "titolo": {
-    "it": "Strumento per preparare le campagne su Accesso Civico Online, provato su 20 enti",
-    "en": "Tool to prepare campaigns on Accesso Civico Online, tested on 20 bodies"
+    "it": "Flusso di invio delle campagne su Accesso Civico Online fino alla prova a secco",
+    "en": "Campaign sending workflow on Accesso Civico Online up to the dry run"
    },
    "sintesi": {
-    "it": "Lo strumento prepara le campagne di richieste su Accesso Civico Online fino alla prova a secco, cioè senza invio reale, e la prima prova ha riguardato 20 enti. La versione 0.2 valida le date e registra i motivi degli scarti; è stata pubblicata anche una pagina che descrive il flusso, con un PDF fac-simile della richiesta.",
-    "en": "The tool prepares request campaigns on Accesso Civico Online up to a dry run, i.e. without actually sending anything, and the first test covered 20 bodies. Version 0.2 validates dates and records the reasons for discarded requests; a page describing the workflow was also published, with a sample PDF of the request."
+    "it": "Lo strumento che prepara le campagne su Accesso Civico Online arriva fino alla prova a secco, provata su 20 enti, con date validate, scarti motivati e test. Le campagne usano il nuovo modello di richiesta con fino a 10 CIG e sono allineate alla politica di invio della piattaforma.",
+    "en": "The tool that prepares the campaigns on Accesso Civico Online now reaches the dry-run stage, tested on 20 bodies, with validated dates, reasoned exclusions and tests. The campaigns use the new request template with up to 10 CIGs and are aligned with the platform's sending policy."
    },
    "commit": [
     "mxmap-it/analisi-spesa-ict@685231fc0c",
-    "mxmap-it/analisi-spesa-ict@2f552590c6"
+    "mxmap-it/analisi-spesa-ict@2f552590c6",
+    "mxmap-it/analisi-spesa-ict@0552d305c4",
+    "mxmap-it/analisi-spesa-ict@c56affa678"
    ],
-   "n_commit": 2,
+   "n_commit": 4,
    "issue": [
     "mxmap-it/analisi-spesa-ict#86"
    ],
    "link": []
   },
   {
-   "id": "2026-12-02-spesa-ict-4",
+   "id": "2026-12-02-spesa-ict-5",
    "contesto": "spesa-ict",
    "tipo": "dati",
    "rilevante": false,
    "titolo": {
     "it": "Cruscotto ANAC: misura del 2 dicembre 2026",
-    "en": "ANAC dashboard: 2 December 2026 measurement"
+    "en": "ANAC dashboard: measurement of 2 December 2026"
    },
    "sintesi": {
-    "it": "È stata registrata la misura periodica del cruscotto sui dati ANAC.",
-    "en": "The periodic measurement of the ANAC data dashboard was recorded."
+    "it": "Aggiornata la misura periodica del cruscotto sui dati ANAC.",
+    "en": "The periodic measurement of the ANAC data dashboard was updated."
    },
    "commit": [
     "mxmap-it/analisi-spesa-ict@c8cc326150"
