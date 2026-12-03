@@ -2,7 +2,8 @@
  "data": "2026-12-03",
  "settimana": "2026-W49",
  "fonte": {
-  "spesa-ict": "2bd6a0ef7080a9d9"
+  "spesa-ict": "49c0047e5e14803e",
+  "pvl-at": "f1279ab99771d723"
  },
  "voci": [
   {
@@ -11,12 +12,12 @@
    "tipo": "metodo",
    "rilevante": false,
    "titolo": {
-    "it": "Campagne di accesso civico ICT: più caselle PEC economiche al posto di un servizio massivo",
-    "en": "ICT civic access campaigns: several low-cost PEC mailboxes instead of a bulk service"
+    "it": "Richieste di accesso civico ICT: più caselle PEC economiche al posto di Legalmail Massiva",
+    "en": "ICT civic access requests: several low-cost PEC mailboxes instead of Legalmail Massiva"
    },
    "sintesi": {
-    "it": "Con una decisione del 2/12/2026, Fabio ha scartato un servizio PEC per invii massivi perché troppo costoso: le richieste di accesso civico sulla spesa ICT partiranno da 3 caselle PEC economiche di invio più 1 casella separata per le risposte. Ogni casella partirà da 50 invii al giorno durante la fase di taratura, per arrivare a un tetto di 200 al giorno a regime, con invii distribuiti nelle 24 ore. La programmazione mensile ora mette a confronto scenari con 2, 3 e 5 caselle, e la pagina delle campagne e gli esiti del 2 dicembre sono stati ricalcolati di conseguenza.",
-    "en": "Following a decision taken on 2/12/2026, Fabio ruled out a bulk-sending PEC service as too expensive: civic access requests on ICT spending will be sent from 3 low-cost PEC sending mailboxes plus 1 separate mailbox for replies. Each mailbox will start at 50 sends per day during the calibration phase and rise to a cap of 200 per day at full capacity, with sends spread over 24 hours. The monthly schedule now compares scenarios with 2, 3 and 5 mailboxes, and the campaigns page and the 2 December results have been recalculated accordingly."
+    "it": "Fabio ha deciso il 2/12/2026 di non usare Legalmail Massiva perché troppo costosa: le campagne di accesso civico sulla spesa ICT useranno 1 casella PEC di ricezione e 3 di invio. Ogni casella partirà da 50 invii al giorno nella fase di taratura, fino a un tetto di 200 al giorno a regime, con invii distribuiti nelle 24 ore. La programmazione mensile ora prevede scenari con 2, 3 e 5 caselle; la pagina delle campagne e gli esiti del 2026-12-02 sono stati ricalcolati di conseguenza.",
+    "en": "On 2 December 2026 Fabio decided not to use Legalmail Massiva because it is too expensive: the civic access campaigns on ICT spending will use 1 receiving PEC mailbox and 3 sending mailboxes. Each mailbox will start at 50 sends per day during the calibration phase, up to a cap of 200 per day at full capacity, with sends spread over 24 hours. Monthly scheduling now covers scenarios with 2, 3 and 5 mailboxes; the campaigns page and the 2026-12-02 results have been recalculated accordingly."
    },
    "commit": [
     "mxmap-it/analisi-spesa-ict@a53eb94894"
@@ -28,6 +29,48 @@
    "link": [
     "https://analisi-spesa-ict.mxmap.it/"
    ]
+  },
+  {
+   "id": "2026-12-03-spesa-ict-2",
+   "contesto": "spesa-ict",
+   "tipo": "dati",
+   "rilevante": false,
+   "titolo": {
+    "it": "Cruscotto ANAC: misura periodica del 3 dicembre 2026",
+    "en": "ANAC dashboard: periodic measurement of 3 December 2026"
+   },
+   "sintesi": {
+    "it": "Il cruscotto che segue i dati ANAC ha registrato la misura periodica del 3 dicembre 2026.",
+    "en": "The dashboard that tracks ANAC data recorded its periodic measurement of 3 December 2026."
+   },
+   "commit": [
+    "mxmap-it/analisi-spesa-ict@3e73447d4b"
+   ],
+   "n_commit": 1,
+   "issue": [
+    "mxmap-it/analisi-spesa-ict#23"
+   ],
+   "link": [
+    "https://analisi-spesa-ict.mxmap.it/"
+   ]
+  },
+  {
+   "id": "2026-12-03-pvl-at-1",
+   "contesto": "pvl-at",
+   "tipo": "infrastruttura",
+   "rilevante": false,
+   "titolo": {
+    "it": "Recupero delle rilevazioni di monitoraggio perse durante una notte di interruzione",
+    "en": "Recovery of monitoring checks missed during an overnight interruption"
+   },
+   "sintesi": {
+    "it": "Dopo un'interruzione tecnica notturna, la finestra delle rilevazioni è stata estesa per recuperare i controlli non eseguiti, su decisione di Fabio. In questo modo la serie del monitoraggio resta completa.",
+    "en": "After an overnight technical interruption, the monitoring window was extended to recover the checks that had not run, at Fabio's decision. This keeps the monitoring series complete."
+   },
+   "commit": [],
+   "n_commit": 2,
+   "issue": [],
+   "link": []
   }
  ],
  "kpi": {
