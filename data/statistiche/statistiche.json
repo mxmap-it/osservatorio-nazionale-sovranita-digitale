@@ -1,10 +1,10 @@
 {
- "aggiornato": "2026-12-02T05:10",
+ "aggiornato": "2026-12-03T05:10",
  "dal": "2026-11-19",
- "al": "2026-12-01",
+ "al": "2026-12-02",
  "finestra": {
-  "dal": "2026-11-02",
-  "al": "2026-12-01",
+  "dal": "2026-11-03",
+  "al": "2026-12-02",
   "giorni": 30
  },
  "soglia": 5,
@@ -70,39 +70,49 @@
     [
      "2026-12-01",
      10
+    ],
+    [
+     "2026-12-02",
+     15
     ]
    ],
-   "ultimi_7": 69,
-   "precedenti_7": 28,
-   "ultimi_30": 97,
-   "totale": 98,
+   "ultimi_7": 81,
+   "precedenti_7": 31,
+   "ultimi_30": 112,
+   "totale": 112,
    "pagine": [
     {
      "path": "/eu-security",
-     "n": 37,
+     "n": 38,
      "titolo": "EU Security Mail Map",
      "url": "https://mxmap.it/eu-security"
     },
     {
      "path": "/",
-     "n": 31,
+     "n": 35,
      "titolo": "Osservatorio Nazionale Sovranità Digitale — Posta elettronica della PA italiana",
      "url": "https://mxmap.it/"
     },
     {
      "path": "/templates/it_table_template.html",
-     "n": 6,
+     "n": 7,
      "titolo": "Osservatorio Nazionale Sovranità Digitale — PA Centrale (Sovranità email)",
      "url": "https://mxmap.it/templates/it_table_template.html"
     },
     {
      "path": "/statistiche.html",
-     "n": 5,
+     "n": 7,
      "titolo": "Statistiche — Osservatorio Nazionale Sovranità Digitale · Sovranità digitale della posta della PA italiana",
      "url": "https://mxmap.it/statistiche.html"
+    },
+    {
+     "path": "/templates/it_search_template.html",
+     "n": 5,
+     "titolo": "Osservatorio Nazionale Sovranità Digitale — Ricerca Ente",
+     "url": "https://mxmap.it/templates/it_search_template.html"
     }
    ],
-   "pagine_altro": 18
+   "pagine_altro": 20
   },
   {
    "host": "osservatorio.mxmap.it",
@@ -165,16 +175,20 @@
     [
      "2026-12-01",
      4
+    ],
+    [
+     "2026-12-02",
+     16
     ]
    ],
-   "ultimi_7": 39,
-   "precedenti_7": 30,
-   "ultimi_30": 69,
-   "totale": 69,
+   "ultimi_7": 54,
+   "precedenti_7": 31,
+   "ultimi_30": 85,
+   "totale": 85,
    "pagine": [
     {
      "path": "/",
-     "n": 31,
+     "n": 38,
      "titolo": "Osservatorio Nazionale Sovranità Digitale",
      "url": "https://osservatorio.mxmap.it/"
     },
@@ -186,12 +200,12 @@
     },
     {
      "path": "/registro",
-     "n": 8,
+     "n": 9,
      "titolo": "Registro attività | Osservatorio Nazionale Sovranità Digitale",
      "url": "https://osservatorio.mxmap.it/registro"
     }
    ],
-   "pagine_altro": 20
+   "pagine_altro": 28
   },
   {
    "host": "analisi-spesa-ict.mxmap.it",
@@ -254,16 +268,20 @@
     [
      "2026-12-01",
      0
+    ],
+    [
+     "2026-12-02",
+     6
     ]
    ],
-   "ultimi_7": 16,
+   "ultimi_7": 22,
    "precedenti_7": 10,
-   "ultimi_30": 26,
-   "totale": 26,
+   "ultimi_30": 32,
+   "totale": 33,
    "pagine": [
     {
      "path": "/",
-     "n": 11,
+     "n": 12,
      "titolo": "Analisi della spesa ICT della PA",
      "url": "https://analisi-spesa-ict.mxmap.it/"
     },
@@ -274,7 +292,7 @@
      "url": "https://analisi-spesa-ict.mxmap.it/rendiconti/societa-ict-pubbliche"
     }
    ],
-   "pagine_altro": 10
+   "pagine_altro": 15
   }
  ],
  "altri_host_30": 5,
@@ -282,38 +300,38 @@
   "voci": [
    {
     "nome": "diretto",
-    "n": 114
+    "n": 127
    },
    {
     "nome": "osservatorio.mxmap.it",
-    "n": 28
-   },
-   {
-    "nome": "linkedin.com",
-    "n": 20
+    "n": 37
    },
    {
     "nome": "mxmap.it",
-    "n": 15
+    "n": 24
+   },
+   {
+    "nome": "linkedin.com",
+    "n": 22
    },
    {
     "nome": "analisi-spesa-ict.mxmap.it",
-    "n": 8
+    "n": 9
    }
   ],
-  "altro": 12,
-  "totale": 197
+  "altro": 15,
+  "totale": 234
  },
  "paesi": {
   "voci": [
    {
     "nome": "Italia",
-    "n": 113,
+    "n": 147,
     "nome_en": "Italy"
    },
    {
     "nome": "Stati Uniti",
-    "n": 38,
+    "n": 39,
     "nome_en": "United States"
    },
    {
@@ -332,8 +350,8 @@
     "nome_en": "Hungary"
    }
   ],
-  "altro": 27,
-  "totale": 197
+  "altro": 29,
+  "totale": 234
  },
  "regioni_visitatori": {
   "voci": [],
@@ -344,82 +362,82 @@
   "voci": [
    {
     "nome": "computer",
-    "n": 90,
+    "n": 120,
     "nome_en": "computer"
    },
    {
     "nome": "telefono",
-    "n": 82,
+    "n": 88,
     "nome_en": "phone"
    },
    {
     "nome": "tablet",
-    "n": 23,
+    "n": 24,
     "nome_en": "tablet"
    }
   ],
   "altro": 0,
-  "totale": 195
+  "totale": 232
  },
  "browser": {
   "voci": [
    {
     "nome": "Chrome",
-    "n": 125
+    "n": 146
    },
    {
     "nome": "Safari",
-    "n": 49
+    "n": 57
    },
    {
     "nome": "Firefox",
-    "n": 17
+    "n": 25
    }
   ],
   "altro": 6,
-  "totale": 197
+  "totale": 234
  },
  "sistemi": {
   "voci": [
    {
     "nome": "Windows",
-    "n": 69
+    "n": 78
    },
    {
     "nome": "iOS",
-    "n": 46
-   },
-   {
-    "nome": "Android",
-    "n": 40
+    "n": 50
    },
    {
     "nome": "macOS",
-    "n": 27
+    "n": 47
+   },
+   {
+    "nome": "Android",
+    "n": 42
    },
    {
     "nome": "Linux",
-    "n": 15
+    "n": 17
    }
   ],
   "altro": 0,
-  "totale": 197
+  "totale": 234
  },
  "mxmap": {
   "tipi_pagina": {
-   "mappa": 33,
-   "altre": 56,
-   "aree": 3,
-   "ente": 5
+   "mappa": 38,
+   "altre": 64,
+   "aree": 4,
+   "ente": 6
   },
-  "visite_pagine_ente": 5,
-  "enti_distinti": 5,
+  "visite_pagine_ente": 6,
+  "enti_distinti": 6,
   "enti_totali": 22934,
   "per_regione": [
    {
     "nome": "Sardegna",
-    "n": 1,
-    "enti": 1
+    "n": 2,
+    "enti": 2
    },
    {
     "nome": "Campania",
@@ -444,15 +462,15 @@
   ],
   "per_provincia": {
    "voci": [],
-   "altro": 5,
-   "totale": 5
+   "altro": 6,
+   "totale": 6
   },
   "per_categoria": [
    {
     "chiave": "education",
     "nome": "Istruzione (Scuole, Università, AFAM)",
     "nome_en": "Education (schools, universities)",
-    "n": 3
+    "n": 4
    },
    {
     "chiave": "territorial",
@@ -472,7 +490,7 @@
     "chiave": "it",
     "nome": "Italiano",
     "nome_en": "Italian",
-    "n": 3
+    "n": 4
    },
    {
     "chiave": "eu_non_it",
