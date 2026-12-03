@@ -2,29 +2,31 @@
  "data": "2026-12-03",
  "settimana": "2026-W49",
  "fonte": {
-  "spesa-ict": "49c0047e5e14803e",
-  "pvl-at": "f1279ab99771d723"
+  "spesa-ict": "67ecb16cf36a571c",
+  "pvl-at": "f563179852e2f804"
  },
  "voci": [
   {
    "id": "2026-12-03-spesa-ict-1",
    "contesto": "spesa-ict",
    "tipo": "metodo",
-   "rilevante": false,
+   "rilevante": true,
    "titolo": {
-    "it": "Richieste di accesso civico ICT: più caselle PEC economiche al posto di Legalmail Massiva",
-    "en": "ICT civic access requests: several low-cost PEC mailboxes instead of Legalmail Massiva"
+    "it": "Campagne di accesso civico ICT: più caselle PEC, invio 7 giorni su 7 e vincolo dei 4 mesi",
+    "en": "ICT civic access campaigns: multiple PEC mailboxes, 7-day sending and a 4-month limit"
    },
    "sintesi": {
-    "it": "Fabio ha deciso il 2/12/2026 di non usare Legalmail Massiva perché troppo costosa: le campagne di accesso civico sulla spesa ICT useranno 1 casella PEC di ricezione e 3 di invio. Ogni casella partirà da 50 invii al giorno nella fase di taratura, fino a un tetto di 200 al giorno a regime, con invii distribuiti nelle 24 ore. La programmazione mensile ora prevede scenari con 2, 3 e 5 caselle; la pagina delle campagne e gli esiti del 2026-12-02 sono stati ricalcolati di conseguenza.",
-    "en": "On 2 December 2026 Fabio decided not to use Legalmail Massiva because it is too expensive: the civic access campaigns on ICT spending will use 1 receiving PEC mailbox and 3 sending mailboxes. Each mailbox will start at 50 sends per day during the calibration phase, up to a cap of 200 per day at full capacity, with sends spread over 24 hours. Monthly scheduling now covers scenarios with 2, 3 and 5 mailboxes; the campaigns page and the 2026-12-02 results have been recalculated accordingly."
+    "it": "Su decisione di Fabio, la prima campagna userà 1 casella PEC di sola ricezione e 3 caselle economiche di invio di gestori diversi, al posto di un servizio di invio massivo ritenuto troppo costoso, con invii 7 giorni su 7 nelle 24 ore e l'obiettivo di inviare tutto entro 4 mesi. Una nuova verifica mostra che con la regola attuale 476 enti, 1.517 richieste e 27.748 documenti andrebbero oltre il mese 4 (con fine al mese 54): sono stati confrontati otto scenari, con la proposta S7 e l'alternativa S5, e le criticità per gruppo di enti. È stato inoltre avviato un prototipo di rendiconti automatici per singolo soggetto (Trenitalia, RAI, CDP); la pagina delle campagne è aggiornata, nessun invio è ancora partito.",
+    "en": "Following Fabio's decision, the first campaign will use 1 receive-only PEC mailbox and 3 low-cost sending mailboxes from different providers, instead of a bulk-sending service considered too expensive, sending 7 days a week around the clock with the goal of sending everything within 4 months. A new check shows that under the current rule 476 entities, 1,517 requests and 27,748 documents would fall beyond month 4 (ending at month 54): eight scenarios were compared, with S7 proposed and S5 as the alternative, along with issues by group of entities. A prototype of automatic per-entity reports (Trenitalia, RAI, CDP) was also started; the campaigns page has been updated, and no requests have been sent yet."
    },
    "commit": [
-    "mxmap-it/analisi-spesa-ict@a53eb94894"
+    "mxmap-it/analisi-spesa-ict@a53eb94894",
+    "mxmap-it/analisi-spesa-ict@76a39d8387"
    ],
-   "n_commit": 1,
+   "n_commit": 2,
    "issue": [
-    "mxmap-it/analisi-spesa-ict#86"
+    "mxmap-it/analisi-spesa-ict#86",
+    "mxmap-it/analisi-spesa-ict#90"
    ],
    "link": [
     "https://analisi-spesa-ict.mxmap.it/"
@@ -33,15 +35,39 @@
   {
    "id": "2026-12-03-spesa-ict-2",
    "contesto": "spesa-ict",
+   "tipo": "pubblicazione",
+   "rilevante": true,
+   "titolo": {
+    "it": "Progetto della pipeline giornaliera e della campagna permanente di accesso civico (0.1)",
+    "en": "Design of the daily pipeline and the permanent civic access campaign (0.1)"
+   },
+   "sintesi": {
+    "it": "Pubblicata la pagina di progetto, con diagramma, del flusso giornaliero: aggiornamento incrementale dei dati, imbuto di classificazione, acquisizione dei documenti, richieste di accesso civico per ciò che resta non classificato e pubblicazione dei documenti ricevuti. Descrive orari, risorse, cosa esiste e cosa manca, rischi e decisioni da sottoporre a Fabio; è una proposta: nessuna automazione attivata e nessun invio.",
+    "en": "A project page, with a diagram, describing the daily flow has been published: incremental data updates, the classification funnel, document acquisition, civic access requests for what remains unclassified, and publication of the documents received. It covers schedules, resources, what exists and what is missing, risks and decisions to be put to Fabio; it is a proposal: no automation has been activated and nothing has been sent."
+   },
+   "commit": [
+    "mxmap-it/analisi-spesa-ict@8e2891a67f"
+   ],
+   "n_commit": 1,
+   "issue": [
+    "mxmap-it/analisi-spesa-ict#89"
+   ],
+   "link": [
+    "https://analisi-spesa-ict.mxmap.it/"
+   ]
+  },
+  {
+   "id": "2026-12-03-spesa-ict-3",
+   "contesto": "spesa-ict",
    "tipo": "dati",
    "rilevante": false,
    "titolo": {
-    "it": "Cruscotto ANAC: misura periodica del 3 dicembre 2026",
-    "en": "ANAC dashboard: periodic measurement of 3 December 2026"
+    "it": "Cruscotto ANAC: misura del 3 dicembre 2026",
+    "en": "ANAC dashboard: measurement of 3 December 2026"
    },
    "sintesi": {
-    "it": "Il cruscotto che segue i dati ANAC ha registrato la misura periodica del 3 dicembre 2026.",
-    "en": "The dashboard that tracks ANAC data recorded its periodic measurement of 3 December 2026."
+    "it": "Registrata la misura periodica del cruscotto sui dati ANAC del 3 dicembre 2026.",
+    "en": "The periodic measurement of the ANAC data dashboard for 3 December 2026 has been recorded."
    },
    "commit": [
     "mxmap-it/analisi-spesa-ict@3e73447d4b"
@@ -50,9 +76,7 @@
    "issue": [
     "mxmap-it/analisi-spesa-ict#23"
    ],
-   "link": [
-    "https://analisi-spesa-ict.mxmap.it/"
-   ]
+   "link": []
   },
   {
    "id": "2026-12-03-pvl-at-1",
@@ -60,12 +84,30 @@
    "tipo": "infrastruttura",
    "rilevante": false,
    "titolo": {
-    "it": "Recupero delle rilevazioni di monitoraggio perse durante una notte di interruzione",
-    "en": "Recovery of monitoring checks missed during an overnight interruption"
+    "it": "Recupero della rilevazione notturna interrotta tra il 2 e il 3 dicembre",
+    "en": "Recovery of the overnight survey interrupted between 2 and 3 December"
    },
    "sintesi": {
-    "it": "Dopo un'interruzione tecnica notturna, la finestra delle rilevazioni è stata estesa per recuperare i controlli non eseguiti, su decisione di Fabio. In questo modo la serie del monitoraggio resta completa.",
-    "en": "After an overnight technical interruption, the monitoring window was extended to recover the checks that had not run, at Fabio's decision. This keeps the monitoring series complete."
+    "it": "Su decisione di Fabio, la controprova che non si è potuta svolgere nella notte tra il 2 e il 3 dicembre viene recuperata in orario diurno e proseguirà fino al suo completamento, al più tardi entro il 10 dicembre. Anche durante il recupero restano attivi i controlli sui blocchi di accesso, così che i risultati siano confrontabili con quelli delle rilevazioni notturne.",
+    "en": "Following Fabio's decision, the cross-check that could not run during the night between 2 and 3 December is being recovered during daytime hours and will continue until it is complete, by 10 December at the latest. Checks for access blocks remain active during the recovery as well, so that results stay comparable with those of the overnight surveys."
+   },
+   "commit": [],
+   "n_commit": 6,
+   "issue": [],
+   "link": []
+  },
+  {
+   "id": "2026-12-03-pvl-at-2",
+   "contesto": "pvl-at",
+   "tipo": "metodo",
+   "rilevante": false,
+   "titolo": {
+    "it": "Deciso di integrare il Whistleblowing Monitor nella piattaforma dell'Osservatorio",
+    "en": "Decision to integrate the Whistleblowing Monitor into the Observatory platform"
+   },
+   "sintesi": {
+    "it": "Fabio ha deciso che il Whistleblowing Monitor sarà gestito all'interno della piattaforma dell'Osservatorio, importandone le definizioni, e ha stabilito che la cancellazione dei dati avvenga al termine della pipeline di elaborazione.",
+    "en": "Fabio decided that the Whistleblowing Monitor will be run within the Observatory platform, importing its definitions, and established that data deletion takes place at the end of the processing pipeline."
    },
    "commit": [],
    "n_commit": 2,
