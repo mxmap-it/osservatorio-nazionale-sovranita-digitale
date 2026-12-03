@@ -2,8 +2,8 @@
  "data": "2026-12-03",
  "settimana": "2026-W49",
  "fonte": {
-  "spesa-ict": "67ecb16cf36a571c",
-  "pvl-at": "f563179852e2f804"
+  "spesa-ict": "d001f97fac4d55fa",
+  "pvl-at": "d619d6f670e117df"
  },
  "voci": [
   {
@@ -12,12 +12,12 @@
    "tipo": "metodo",
    "rilevante": true,
    "titolo": {
-    "it": "Campagne di accesso civico ICT: più caselle PEC, invio 7 giorni su 7 e vincolo dei 4 mesi",
-    "en": "ICT civic access campaigns: multiple PEC mailboxes, 7-day sending and a 4-month limit"
+    "it": "Campagne di accesso civico ICT: caselle PEC, invio 7 giorni su 7 e vincolo dei 4 mesi",
+    "en": "ICT civic access campaigns: PEC mailboxes, 7-day sending and 4-month constraint"
    },
    "sintesi": {
-    "it": "Su decisione di Fabio, la prima campagna userà 1 casella PEC di sola ricezione e 3 caselle economiche di invio di gestori diversi, al posto di un servizio di invio massivo ritenuto troppo costoso, con invii 7 giorni su 7 nelle 24 ore e l'obiettivo di inviare tutto entro 4 mesi. Una nuova verifica mostra che con la regola attuale 476 enti, 1.517 richieste e 27.748 documenti andrebbero oltre il mese 4 (con fine al mese 54): sono stati confrontati otto scenari, con la proposta S7 e l'alternativa S5, e le criticità per gruppo di enti. È stato inoltre avviato un prototipo di rendiconti automatici per singolo soggetto (Trenitalia, RAI, CDP); la pagina delle campagne è aggiornata, nessun invio è ancora partito.",
-    "en": "Following Fabio's decision, the first campaign will use 1 receive-only PEC mailbox and 3 low-cost sending mailboxes from different providers, instead of a bulk-sending service considered too expensive, sending 7 days a week around the clock with the goal of sending everything within 4 months. A new check shows that under the current rule 476 entities, 1,517 requests and 27,748 documents would fall beyond month 4 (ending at month 54): eight scenarios were compared, with S7 proposed and S5 as the alternative, along with issues by group of entities. A prototype of automatic per-entity reports (Trenitalia, RAI, CDP) was also started; the campaigns page has been updated, and no requests have been sent yet."
+    "it": "Per decisione di Fabio, al posto di un servizio PEC massivo, ritenuto troppo costoso, la prima campagna userà più caselle economiche: 1 di sola ricezione e 3 di invio di gestori diversi. Partiranno da 50 invii al giorno durante la fase di taratura, per arrivare a regime a 200 al giorno per casella, con invii 7 giorni su 7 nelle 24 ore. La programmazione è stata calcolata in scenari con 2, 3 e 5 caselle. Con la regola attuale 476 enti, 1.517 richieste e 27.748 documenti andrebbero oltre il vincolo dei 4 mesi (fine al mese 54). Sono stati quindi valutati otto scenari alternativi, con una proposta e un'alternativa, ed è stato preparato un prototipo di rendiconti automatici per soggetto (Trenitalia, RAI, CDP).",
+    "en": "Following Fabio's decision, the first campaign will use several low-cost mailboxes instead of a bulk PEC service, which was considered too expensive: 1 receive-only mailbox and 3 sending mailboxes from different providers. They will start at 50 sends per day during the calibration phase and reach 200 per day per mailbox at full capacity, sending 7 days a week around the clock. Scheduling was calculated for scenarios with 2, 3 and 5 mailboxes. Under the current rule, 476 entities, 1,517 requests and 27,748 documents would fall beyond the 4-month constraint (ending in month 54). Eight alternative scenarios were therefore assessed, with one proposal and one alternative, and a prototype of automatic per-entity reports was prepared (Trenitalia, RAI, CDP)."
    },
    "commit": [
     "mxmap-it/analisi-spesa-ict@a53eb94894",
@@ -35,6 +35,30 @@
   {
    "id": "2026-12-03-spesa-ict-2",
    "contesto": "spesa-ict",
+   "tipo": "bugfix",
+   "rilevante": true,
+   "titolo": {
+    "it": "Perimetro delle campagne: ogni contratto (CIG) ora conta una sola volta negli importi",
+    "en": "Campaign scope: each contract (CIG) is now counted only once in amounts"
+   },
+   "sintesi": {
+    "it": "La tabella delle esclusioni contava lo stesso importo più volte: per le società quotate risultavano 939,8 M€, con un'iniziativa Consip di Hera contata 8 volte. Ora ogni CIG conta una volta e ogni iniziativa Consip una volta. Le società quotate scendono a 233,9 M€ e il rendiconto di CDP passa da 29,9 a 28,1 M€.",
+    "en": "The exclusions table counted the same amount more than once: listed companies totalled €939.8M, with one Consip initiative of Hera counted 8 times. Now each CIG is counted once, and each Consip initiative once. Listed companies drop to €233.9M, and the CDP report goes from €29.9M to €28.1M."
+   },
+   "commit": [
+    "mxmap-it/analisi-spesa-ict@fad453116d"
+   ],
+   "n_commit": 1,
+   "issue": [
+    "mxmap-it/analisi-spesa-ict#86"
+   ],
+   "link": [
+    "https://analisi-spesa-ict.mxmap.it/"
+   ]
+  },
+  {
+   "id": "2026-12-03-spesa-ict-3",
+   "contesto": "spesa-ict",
    "tipo": "pubblicazione",
    "rilevante": true,
    "titolo": {
@@ -42,8 +66,8 @@
     "en": "Design of the daily pipeline and the permanent civic access campaign (0.1)"
    },
    "sintesi": {
-    "it": "Pubblicata la pagina di progetto, con diagramma, del flusso giornaliero: aggiornamento incrementale dei dati, imbuto di classificazione, acquisizione dei documenti, richieste di accesso civico per ciò che resta non classificato e pubblicazione dei documenti ricevuti. Descrive orari, risorse, cosa esiste e cosa manca, rischi e decisioni da sottoporre a Fabio; è una proposta: nessuna automazione attivata e nessun invio.",
-    "en": "A project page, with a diagram, describing the daily flow has been published: incremental data updates, the classification funnel, document acquisition, civic access requests for what remains unclassified, and publication of the documents received. It covers schedules, resources, what exists and what is missing, risks and decisions to be put to Fabio; it is a proposal: no automation has been activated and nothing has been sent."
+    "it": "Una nuova pagina, con diagramma, descrive il flusso giornaliero previsto. I dati sui contratti vengono aggiornati e classificati, e i documenti mancanti vengono richiesti con una campagna permanente di accesso civico. Le risposte vengono poi acquisite e pubblicate. La pagina indica anche orari, risorse, rischi, cosa esiste già e cosa manca. È una proposta da sottoporre a Fabio: per ora non è attiva alcuna automazione e non viene inviata alcuna richiesta.",
+    "en": "A new page, with a diagram, describes the planned daily workflow. Contract data are updated and classified, and missing documents are requested through a permanent civic access campaign. The replies are then acquired and published. The page also sets out schedules, resources, risks, what already exists and what is missing. It is a proposal to be submitted to Fabio: no automation is active yet and no requests are being sent."
    },
    "commit": [
     "mxmap-it/analisi-spesa-ict@8e2891a67f"
@@ -57,7 +81,7 @@
    ]
   },
   {
-   "id": "2026-12-03-spesa-ict-3",
+   "id": "2026-12-03-spesa-ict-4",
    "contesto": "spesa-ict",
    "tipo": "dati",
    "rilevante": false,
@@ -66,8 +90,8 @@
     "en": "ANAC dashboard: measurement of 3 December 2026"
    },
    "sintesi": {
-    "it": "Registrata la misura periodica del cruscotto sui dati ANAC del 3 dicembre 2026.",
-    "en": "The periodic measurement of the ANAC data dashboard for 3 December 2026 has been recorded."
+    "it": "Registrata la misura giornaliera del cruscotto sui dati ANAC.",
+    "en": "The daily measurement of the ANAC data dashboard has been recorded."
    },
    "commit": [
     "mxmap-it/analisi-spesa-ict@3e73447d4b"
@@ -81,18 +105,18 @@
   {
    "id": "2026-12-03-pvl-at-1",
    "contesto": "pvl-at",
-   "tipo": "infrastruttura",
-   "rilevante": false,
+   "tipo": "pubblicazione",
+   "rilevante": true,
    "titolo": {
-    "it": "Recupero della rilevazione notturna interrotta tra il 2 e il 3 dicembre",
-    "en": "Recovery of the overnight survey interrupted between 2 and 3 December"
+    "it": "Nuova pagina pubblica «Percorsi probatori» per Amministrazione trasparente e PVL",
+    "en": "New public “Evidence paths” page for Transparent Administration and PVL"
    },
    "sintesi": {
-    "it": "Su decisione di Fabio, la controprova che non si è potuta svolgere nella notte tra il 2 e il 3 dicembre viene recuperata in orario diurno e proseguirà fino al suo completamento, al più tardi entro il 10 dicembre. Anche durante il recupero restano attivi i controlli sui blocchi di accesso, così che i risultati siano confrontabili con quelli delle rilevazioni notturne.",
-    "en": "Following Fabio's decision, the cross-check that could not run during the night between 2 and 3 December is being recovered during daytime hours and will continue until it is complete, by 10 December at the latest. Checks for access blocks remain active during the recovery as well, so that results stay comparable with those of the overnight surveys."
+    "it": "È online una nuova pagina pubblica che mostra, con i dati reali delle rilevazioni, gli imbuti di verifica, la matrice degli stati, gli indicatori principali e l'andamento nel tempo dei controlli su Amministrazione trasparente e visibilità dei siti (PVL). La pagina si aggiorna ogni ora ed è collegata dall'indice pubblico e dalla pagina Metodo; nessuna misura o classificazione è cambiata. In parallelo è stata redatta un'analisi metodologica che individua le lacune da colmare per rendere ogni rilevazione documentabile in modo solido e propone un piano a fasi.",
+    "en": "A new public page is online showing, with real survey data, the verification funnels, the status matrix, the main indicators and the trend over time of the checks on Transparent Administration and website visibility (PVL). The page is updated every hour and is linked from the public index and the Method page; no measurement or classification has changed. In parallel, a methodological analysis was drafted that identifies the gaps to close so that every finding can be solidly documented, and proposes a phased plan."
    },
    "commit": [],
-   "n_commit": 6,
+   "n_commit": 2,
    "issue": [],
    "link": []
   },
@@ -102,15 +126,33 @@
    "tipo": "metodo",
    "rilevante": false,
    "titolo": {
-    "it": "Deciso di integrare il Whistleblowing Monitor nella piattaforma dell'Osservatorio",
-    "en": "Decision to integrate the Whistleblowing Monitor into the Observatory platform"
+    "it": "Whistleblowing Monitor integrato nella piattaforma: importate le definizioni",
+    "en": "Whistleblowing Monitor integrated into the platform: definitions imported"
    },
    "sintesi": {
-    "it": "Fabio ha deciso che il Whistleblowing Monitor sarà gestito all'interno della piattaforma dell'Osservatorio, importandone le definizioni, e ha stabilito che la cancellazione dei dati avvenga al termine della pipeline di elaborazione.",
-    "en": "Fabio decided that the Whistleblowing Monitor will be run within the Observatory platform, importing its definitions, and established that data deletion takes place at the end of the processing pipeline."
+    "it": "Fabio ha deciso di portare il Whistleblowing Monitor all'interno della piattaforma dell'Osservatorio. Le definizioni del monitor sono state importate e documentate, insieme alla base storica di giugno, indicando cosa mantenere e cosa no.",
+    "en": "Fabio decided to bring the Whistleblowing Monitor inside the Observatory's platform. The monitor's definitions have been imported and documented, together with the June historical baseline, indicating what to keep and what not."
    },
    "commit": [],
    "n_commit": 2,
+   "issue": [],
+   "link": []
+  },
+  {
+   "id": "2026-12-03-pvl-at-3",
+   "contesto": "pvl-at",
+   "tipo": "infrastruttura",
+   "rilevante": false,
+   "titolo": {
+    "it": "Recupero di una notte di rilevazioni persa con una controprova diurna",
+    "en": "Recovery of a lost night of surveys through a daytime cross-check"
+   },
+   "sintesi": {
+    "it": "Una notte di rilevazioni non è andata a buon fine; su richiesta di Fabio la controprova viene recuperata di giorno e prosegue fino al completamento, applicando gli stessi controlli sui blocchi usati di notte.",
+    "en": "One night of surveys did not complete; at Fabio's request the cross-check is being recovered during the day and continues until completion, applying the same block checks used at night."
+   },
+   "commit": [],
+   "n_commit": 6,
    "issue": [],
    "link": []
   }
