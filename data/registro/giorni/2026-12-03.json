@@ -3,7 +3,7 @@
  "settimana": "2026-W49",
  "fonte": {
   "spesa-ict": "d001f97fac4d55fa",
-  "pvl-at": "d619d6f670e117df"
+  "pvl-at": "bdfcc944641b7fef"
  },
  "voci": [
   {
@@ -108,12 +108,12 @@
    "tipo": "pubblicazione",
    "rilevante": true,
    "titolo": {
-    "it": "Nuova pagina pubblica «Percorsi probatori» per Amministrazione trasparente e PVL",
-    "en": "New public “Evidence paths” page for Transparent Administration and PVL"
+    "it": "Nuova pagina pubblica sui «percorsi probatori» del monitoraggio",
+    "en": "New public page on the monitoring's \"evidentiary paths\""
    },
    "sintesi": {
-    "it": "È online una nuova pagina pubblica che mostra, con i dati reali delle rilevazioni, gli imbuti di verifica, la matrice degli stati, gli indicatori principali e l'andamento nel tempo dei controlli su Amministrazione trasparente e visibilità dei siti (PVL). La pagina si aggiorna ogni ora ed è collegata dall'indice pubblico e dalla pagina Metodo; nessuna misura o classificazione è cambiata. In parallelo è stata redatta un'analisi metodologica che individua le lacune da colmare per rendere ogni rilevazione documentabile in modo solido e propone un piano a fasi.",
-    "en": "A new public page is online showing, with real survey data, the verification funnels, the status matrix, the main indicators and the trend over time of the checks on Transparent Administration and website visibility (PVL). The page is updated every hour and is linked from the public index and the Method page; no measurement or classification has changed. In parallel, a methodological analysis was drafted that identifies the gaps to close so that every finding can be solidly documented, and proposes a phased plan."
+    "it": "È online una pagina che mostra con i numeri reali come i siti della PA passano dalle verifiche su Amministrazione trasparente e visibilità (PVL) fino alle conferme: imbuti, matrice degli stati, indicatori, andamento nel tempo e confronto dei blocchi. La pagina viene aggiornata ogni ora ed è collegata dall'indice pubblico e dalla pagina Metodo. Accompagna un'analisi delle lacune e una proposta di sviluppo in fasi, tra cui un pacchetto di prove con marca temporale; nessuna misura o classificazione è cambiata.",
+    "en": "A page is now online showing, with real figures, how PA websites move from the checks on Transparent Administration and visibility (PVL) through to confirmation: funnels, a status matrix, indicators, trends over time and a comparison of blocks. The page is updated every hour and is linked from the public index and the Method page. It comes with an analysis of the gaps and a phased development proposal, including a timestamped evidence package; no measurement or classification has changed."
    },
    "commit": [],
    "n_commit": 2,
@@ -123,15 +123,15 @@
   {
    "id": "2026-12-03-pvl-at-2",
    "contesto": "pvl-at",
-   "tipo": "metodo",
-   "rilevante": false,
+   "tipo": "pubblicazione",
+   "rilevante": true,
    "titolo": {
-    "it": "Whistleblowing Monitor integrato nella piattaforma: importate le definizioni",
-    "en": "Whistleblowing Monitor integrated into the platform: definitions imported"
+    "it": "Presentazione in 16 slide per Transparency International Italia",
+    "en": "16-slide presentation for Transparency International Italia"
    },
    "sintesi": {
-    "it": "Fabio ha deciso di portare il Whistleblowing Monitor all'interno della piattaforma dell'Osservatorio. Le definizioni del monitor sono state importate e documentate, insieme alla base storica di giugno, indicando cosa mantenere e cosa no.",
-    "en": "Fabio decided to bring the Whistleblowing Monitor inside the Observatory's platform. The monitor's definitions have been imported and documented, together with the June historical baseline, indicating what to keep and what not."
+    "it": "Pubblicata, in HTML e PDF, una presentazione del monitoraggio preparata per Transparency International Italia e collegata dall'indice pubblico. Copre problema, perimetro, rigore delle conferme, risultati, prove, accesso civico, whistleblowing, roadmap, dati aperti e domande aperte; ogni numero è letto dalle fonti al momento della generazione e riporta la propria data.",
+    "en": "A presentation of the monitoring prepared for Transparency International Italia has been published in HTML and PDF and linked from the public index. It covers the problem, scope, rigour of confirmations, results, evidence, civic access requests, whistleblowing, roadmap, open data and open questions; each figure is read from the sources at generation time and carries its own date."
    },
    "commit": [],
    "n_commit": 2,
@@ -141,18 +141,36 @@
   {
    "id": "2026-12-03-pvl-at-3",
    "contesto": "pvl-at",
+   "tipo": "metodo",
+   "rilevante": false,
+   "titolo": {
+    "it": "Whistleblowing Monitor integrato nella piattaforma, con le sue definizioni",
+    "en": "Whistleblowing Monitor integrated into the platform, with its definitions"
+   },
+   "sintesi": {
+    "it": "Il fondatore ha deciso di portare il Whistleblowing Monitor dentro la piattaforma di monitoraggio. Le definizioni del Whistleblowing Monitor Italia sono state importate e documentate, insieme alla base storica di giugno e a cosa conservare e cosa no.",
+    "en": "The founder decided to bring the Whistleblowing Monitor into the monitoring platform. The definitions of Whistleblowing Monitor Italia have been imported and documented, together with the June historical baseline and what to keep and what not to keep."
+   },
+   "commit": [],
+   "n_commit": 2,
+   "issue": [],
+   "link": []
+  },
+  {
+   "id": "2026-12-03-pvl-at-4",
+   "contesto": "pvl-at",
    "tipo": "infrastruttura",
    "rilevante": false,
    "titolo": {
-    "it": "Recupero di una notte di rilevazioni persa con una controprova diurna",
-    "en": "Recovery of a lost night of surveys through a daytime cross-check"
+    "it": "Recupero di una sessione notturna di controprova interrotta",
+    "en": "Recovery of an interrupted overnight re-check session"
    },
    "sintesi": {
-    "it": "Una notte di rilevazioni non è andata a buon fine; su richiesta di Fabio la controprova viene recuperata di giorno e prosegue fino al completamento, applicando gli stessi controlli sui blocchi usati di notte.",
-    "en": "One night of surveys did not complete; at Fabio's request the cross-check is being recovered during the day and continues until completion, applying the same block checks used at night."
+    "it": "Dopo l'interruzione della notte tra il 2 e il 3 dicembre, la controprova delle verifiche è stata estesa fino al completamento, mantenendo gli stessi controlli sui blocchi. Migliorato anche il controllo di stato, perché i rinvii dovuti a errori tecnici non vengano scambiati per un blocco del lavoro.",
+    "en": "After the interruption on the night of 2-3 December, the re-check of the verifications was extended until completion, keeping the same checks on blocks. The health check was also improved so that retries caused by technical errors are not mistaken for stalled work."
    },
    "commit": [],
-   "n_commit": 6,
+   "n_commit": 8,
    "issue": [],
    "link": []
   }
