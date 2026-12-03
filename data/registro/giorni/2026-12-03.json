@@ -3,7 +3,7 @@
  "settimana": "2026-W49",
  "fonte": {
   "spesa-ict": "d001f97fac4d55fa",
-  "pvl-at": "4fb4fe8d4a714171"
+  "pvl-at": "69f8c58b000e08c3"
  },
  "voci": [
   {
@@ -108,12 +108,30 @@
    "tipo": "pubblicazione",
    "rilevante": true,
    "titolo": {
-    "it": "Nuova pagina pubblica sui percorsi probatori di Amministrazione trasparente e PVL",
-    "en": "New public page on the evidence paths for Transparent Administration and PVL"
+    "it": "Nuova pagina pubblica sui «percorsi probatori» di Amministrazione trasparente e PVL",
+    "en": "New public page on the “evidentiary paths” of Transparency Administration and PVL"
    },
    "sintesi": {
-    "it": "È online una pagina che mostra, con i numeri reali del database, gli imbuti di verifica, la matrice degli stati, gli indicatori principali e l'andamento nel tempo dei controlli su Amministrazione trasparente e visibilità dei siti (PVL); si aggiorna ogni ora ed è collegata dall'indice pubblico e dalla pagina Metodo. Accompagna un'analisi dei percorsi probatori con una proposta di sviluppo in fasi; nessuna misura o classificazione è cambiata.",
-    "en": "A page is now online showing, with real figures from the database, the verification funnels, the status matrix, the main indicators and the trend over time of the checks on Transparent Administration and website visibility (PVL); it updates hourly and is linked from the public index and the Method page. It comes with an analysis of the evidence paths and a phased development proposal; no measurement or classification has changed."
+    "it": "È stata pubblicata un'analisi dei percorsi con cui si raccolgono e confermano le prove su Amministrazione trasparente e visibilità dei siti (PVL). La nuova pagina «percorsi» mostra imbuti con i numeri reali, la matrice degli stati, gli indicatori e l'andamento nel tempo, ed è aggiornata ogni ora. Fabio ha deciso di integrare il Whistleblowing Monitor nella piattaforma, importandone le definizioni; nessuna misura o classificazione è cambiata.",
+    "en": "An analysis was published of the paths used to collect and confirm evidence on Transparency Administration and website visibility (PVL). The new “paths” page shows funnels with real figures, the state matrix, indicators and trends over time, and is updated every hour. Fabio decided to bring the Whistleblowing Monitor into the platform, importing its definitions; no measurement or classification has changed."
+   },
+   "commit": [],
+   "n_commit": 2,
+   "issue": [],
+   "link": []
+  },
+  {
+   "id": "2026-12-03-pvl-at-2",
+   "contesto": "pvl-at",
+   "tipo": "pubblicazione",
+   "rilevante": true,
+   "titolo": {
+    "it": "Presentazione per Transparency International Italia sulla vigilanza automatizzata",
+    "en": "Presentation for Transparency International Italia on automated oversight"
+   },
+   "sintesi": {
+    "it": "È stata preparata una presentazione in HTML e PDF per Transparency International Italia, collegata dall'indice pubblico, con numeri letti dalle fonti e ciascuno datato. Su indicazione di Fabio la prima versione da 16 slide è stata ridotta a 9 slide concise (quattro pilastri, scala, livelli con IA, dashboard, notifiche, strumento per ANAC, ruolo di TI, roadmap), lasciando i dettagli di metodo alle pagine pubbliche.",
+    "en": "An HTML and PDF presentation was prepared for Transparency International Italia, linked from the public index, with figures read from the sources and each one dated. At Fabio's request the first 16-slide version was reduced to 9 concise slides (four pillars, scale, AI-assisted levels, dashboard, notifications, a tool for ANAC, TI's role, roadmap), leaving methodological details to the public pages."
    },
    "commit": [],
    "n_commit": 2,
@@ -123,54 +141,36 @@
   {
    "id": "2026-12-03-pvl-at-3",
    "contesto": "pvl-at",
-   "tipo": "pubblicazione",
-   "rilevante": true,
-   "titolo": {
-    "it": "Presentazione per Transparency International Italia sulla vigilanza automatizzata",
-    "en": "Presentation for Transparency International Italia on automated oversight"
-   },
-   "sintesi": {
-    "it": "È stata preparata una presentazione in HTML e PDF per Transparency International Italia, collegata dall'indice pubblico, con numeri letti dalle fonti e datati. Dopo una prima versione di 16 slide, su indicazione di Fabio è stata ridotta a 9 slide concise (quattro pilastri, scala, livelli con IA, dashboard, notifiche, strumento per ANAC, ruolo di TI, roadmap), lasciando i dettagli di metodo alle pagine pubbliche.",
-    "en": "An HTML and PDF presentation was prepared for Transparency International Italia and linked from the public index, with figures read from the sources and dated. After a first 16-slide version, at Fabio's request it was cut to 9 concise slides (four pillars, scale, AI-assisted levels, dashboard, notifications, a tool for ANAC, TI's role, roadmap), leaving methodological details to the public pages."
-   },
-   "commit": [],
-   "n_commit": 4,
-   "issue": [],
-   "link": []
-  },
-  {
-   "id": "2026-12-03-pvl-at-2",
-   "contesto": "pvl-at",
-   "tipo": "metodo",
+   "tipo": "dati",
    "rilevante": false,
    "titolo": {
-    "it": "Whistleblowing Monitor integrato nella piattaforma, con le sue definizioni",
-    "en": "Whistleblowing Monitor brought into the platform, together with its definitions"
+    "it": "Controprova completata dopo il recupero di una notte di rilevazioni interrotte",
+    "en": "Cross-check completed after recovering a night of interrupted measurements"
    },
    "sintesi": {
-    "it": "Fabio ha deciso di portare il Whistleblowing Monitor dentro la piattaforma dell'Osservatorio, importandone le definizioni e la base storica di giugno. Sono state documentate quali definizioni mantenere e quali no.",
-    "en": "Fabio decided to bring the Whistleblowing Monitor into the Observatory platform, importing its definitions and the June historical baseline. Which definitions to keep and which to drop has been documented."
+    "it": "Una notte di rilevazioni interrotta è stata recuperata durante il giorno, mantenendo gli stessi controlli sui blocchi previsti di notte. La controprova si è conclusa e i dati sono stati esportati e le pagine rigenerate.",
+    "en": "A night of interrupted measurements was recovered during the day, keeping the same block checks used at night. The cross-check was completed, the data exported and the pages rebuilt."
    },
    "commit": [],
-   "n_commit": 2,
+   "n_commit": 5,
    "issue": [],
    "link": []
   },
   {
    "id": "2026-12-03-pvl-at-4",
    "contesto": "pvl-at",
-   "tipo": "infrastruttura",
+   "tipo": "bugfix",
    "rilevante": false,
    "titolo": {
-    "it": "Controprova completata dopo un'interruzione notturna; più robusto l'imbuto AT",
-    "en": "Cross-check completed after an overnight interruption; AT funnel made more robust"
+    "it": "Diagnostica dei blocchi nell'imbuto di Amministrazione trasparente",
+    "en": "Diagnostics for stalls in the Transparency Administration funnel"
    },
    "sintesi": {
-    "it": "La controprova interrotta nella notte è stata recuperata durante il giorno e portata a termine; i dati sono stati esportati e le pagine rigenerate. Sono stati inoltre migliorati il monitoraggio dello stato dei controlli e la diagnosi dei blocchi dell'imbuto di Amministrazione trasparente.",
-    "en": "The cross-check interrupted overnight was recovered during the day and completed; the data were exported and the pages rebuilt. Monitoring of the checks' status and diagnosis of stalls in the Transparent Administration funnel were also improved."
+    "it": "Dopo alcuni blocchi della rilevazione su Amministrazione trasparente sono stati aggiunti strumenti diagnostici e una soglia di rilevamento del blocco a 45 minuti, per individuarne la causa.",
+    "en": "After several stalls in the Transparency Administration measurement, diagnostic tools and a 45-minute stall detection threshold were added to identify the cause."
    },
    "commit": [],
-   "n_commit": 12,
+   "n_commit": 2,
    "issue": [],
    "link": []
   }
