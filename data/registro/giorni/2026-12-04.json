@@ -2,7 +2,7 @@
  "data": "2026-12-04",
  "settimana": "2026-W49",
  "fonte": {
-  "pvl-at": "985468d0e706c314",
+  "pvl-at": "3b7881ff8367eda3",
   "spesa-ict": "f88f01c9360290d5"
  },
  "voci": [
@@ -33,15 +33,15 @@
   {
    "id": "2026-12-04-pvl-at-1",
    "contesto": "pvl-at",
-   "tipo": "bugfix",
+   "tipo": "infrastruttura",
    "rilevante": false,
    "titolo": {
-    "it": "Amministrazione trasparente: limite di tempo per ogni verifica automatica dei siti",
-    "en": "Transparency sections: time limit for each automated site check"
+    "it": "Più robusta la raccolta automatica sulle sezioni Amministrazione trasparente",
+    "en": "More robust automated collection on Transparent Administration sections"
    },
    "sintesi": {
-    "it": "La procedura che analizza in più passaggi le sezioni Amministrazione trasparente dei siti della PA ora interrompe ogni tentativo di navigazione automatica dopo 30 minuti. In questo modo un singolo sito che non risponde non blocca più l'intera rilevazione. Con questa correzione il ciclo di analisi in corso è stato portato a termine.",
-    "en": "The multi-stage procedure that analyses the Transparency sections (Amministrazione trasparente) of public administration websites now stops each automated browsing attempt after 30 minutes. This way a single unresponsive site no longer blocks the whole survey. With this fix, the analysis cycle in progress was completed."
+    "it": "Ogni tentativo di lettura con browser automatico ha ora un tempo massimo di 30 minuti, per evitare che un singolo sito blocchi l'intera rilevazione. È stato anche corretto un errore nella gestione delle connessioni che rallentava le verifiche successive e i nuovi passaggi sui siti non ancora letti.",
+    "en": "Each automated browser reading attempt now has a maximum time of 30 minutes, so that a single site cannot stall the whole survey. An error in connection handling that slowed down follow-up checks and new passes on sites not yet read has also been fixed."
    },
    "commit": [],
    "n_commit": 4,
