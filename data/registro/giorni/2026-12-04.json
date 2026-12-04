@@ -1,0 +1,27 @@
+{
+ "data": "2026-12-04",
+ "settimana": "2026-W49",
+ "fonte": {
+  "pvl-at": "48cad7f127e16514"
+ },
+ "voci": [
+  {
+   "id": "2026-12-04-pvl-at-1",
+   "contesto": "pvl-at",
+   "tipo": "bugfix",
+   "rilevante": false,
+   "titolo": {
+    "it": "Analisi Amministrazione trasparente: limite di durata per ogni tentativo con browser",
+    "en": "Transparency section analysis: time limit for each browser-based attempt"
+   },
+   "sintesi": {
+    "it": "La procedura che esamina le sezioni Amministrazione trasparente dei siti della PA ora interrompe automaticamente ogni tentativo con browser che supera i 30 minuti. La modifica evita che un singolo sito che non risponde blocchi l'intera rilevazione, come era già successo più volte.",
+    "en": "The procedure that examines the Transparent Administration sections of public administration websites now automatically stops any browser-based attempt that runs longer than 30 minutes. The change keeps a single unresponsive site from blocking the whole survey, as had already happened several times."
+   },
+   "commit": [],
+   "n_commit": 2,
+   "issue": [],
+   "link": []
+  }
+ ]
+}
