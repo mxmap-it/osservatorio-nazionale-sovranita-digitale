@@ -2,7 +2,7 @@
  "data": "2026-12-04",
  "settimana": "2026-W49",
  "fonte": {
-  "pvl-at": "3b7881ff8367eda3",
+  "pvl-at": "94c5e2e6e43a5f85",
   "spesa-ict": "f88f01c9360290d5"
  },
  "voci": [
@@ -33,18 +33,36 @@
   {
    "id": "2026-12-04-pvl-at-1",
    "contesto": "pvl-at",
-   "tipo": "infrastruttura",
+   "tipo": "bugfix",
    "rilevante": false,
    "titolo": {
-    "it": "Più robusta la raccolta automatica sulle sezioni Amministrazione trasparente",
-    "en": "More robust automated collection on Transparent Administration sections"
+    "it": "Analisi Amministrazione trasparente: tempo massimo per ogni tentativo di lettura dei siti",
+    "en": "Transparency section analysis: time limit for each site-reading attempt"
    },
    "sintesi": {
-    "it": "Ogni tentativo di lettura con browser automatico ha ora un tempo massimo di 30 minuti, per evitare che un singolo sito blocchi l'intera rilevazione. È stato anche corretto un errore nella gestione delle connessioni che rallentava le verifiche successive e i nuovi passaggi sui siti non ancora letti.",
-    "en": "Each automated browser reading attempt now has a maximum time of 30 minutes, so that a single site cannot stall the whole survey. An error in connection handling that slowed down follow-up checks and new passes on sites not yet read has also been fixed."
+    "it": "Ogni tentativo di lettura automatica di una sezione Amministrazione trasparente ora si interrompe dopo 30 minuti al massimo, così un singolo sito che non risponde non blocca più l'intera rilevazione. La fase di selezione dei siti da analizzare si è conclusa nella notte.",
+    "en": "Each automated attempt to read an Amministrazione trasparente (transparency) section now stops after at most 30 minutes, so a single unresponsive site no longer blocks the whole survey. The phase selecting the sites to analyse was completed overnight."
    },
    "commit": [],
    "n_commit": 4,
+   "issue": [],
+   "link": []
+  },
+  {
+   "id": "2026-12-04-pvl-at-2",
+   "contesto": "pvl-at",
+   "tipo": "infrastruttura",
+   "rilevante": false,
+   "titolo": {
+    "it": "Rilevazioni ripartite e in esecuzione continuativa su decisione di Fabio",
+    "en": "Data collection restarted and running continuously on Fabio's decision"
+   },
+   "sintesi": {
+    "it": "Sono stati corretti alcuni controlli interni che rallentavano o fermavano le rilevazioni in corso. Su decisione di Fabio, una fase della rilevazione e un nuovo passaggio di verifica sono ripartiti e proseguono senza limiti di orario.",
+    "en": "Some internal checks that were slowing down or halting the ongoing data collection have been fixed. On Fabio's decision, one phase of the collection and a new verification pass have restarted and continue without time-of-day limits."
+   },
+   "commit": [],
+   "n_commit": 8,
    "issue": [],
    "link": []
   }
