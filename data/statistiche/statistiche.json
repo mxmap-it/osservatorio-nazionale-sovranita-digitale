@@ -1,10 +1,10 @@
 {
- "aggiornato": "2026-12-03T05:10",
+ "aggiornato": "2026-12-04T05:10",
  "dal": "2026-11-19",
- "al": "2026-12-02",
+ "al": "2026-12-03",
  "finestra": {
-  "dal": "2026-11-03",
-  "al": "2026-12-02",
+  "dal": "2026-11-04",
+  "al": "2026-12-03",
   "giorni": 30
  },
  "soglia": 5,
@@ -74,13 +74,23 @@
     [
      "2026-12-02",
      15
+    ],
+    [
+     "2026-12-03",
+     18
     ]
    ],
-   "ultimi_7": 81,
-   "precedenti_7": 31,
-   "ultimi_30": 112,
-   "totale": 112,
+   "ultimi_7": 97,
+   "precedenti_7": 27,
+   "ultimi_30": 130,
+   "totale": 131,
    "pagine": [
+    {
+     "path": "/",
+     "n": 44,
+     "titolo": "Osservatorio Nazionale Sovranità Digitale — Posta elettronica della PA italiana",
+     "url": "https://mxmap.it/"
+    },
     {
      "path": "/eu-security",
      "n": 38,
@@ -88,31 +98,31 @@
      "url": "https://mxmap.it/eu-security"
     },
     {
-     "path": "/",
-     "n": 35,
-     "titolo": "Osservatorio Nazionale Sovranità Digitale — Posta elettronica della PA italiana",
-     "url": "https://mxmap.it/"
-    },
-    {
      "path": "/templates/it_table_template.html",
-     "n": 7,
+     "n": 9,
      "titolo": "Osservatorio Nazionale Sovranità Digitale — PA Centrale (Sovranità email)",
      "url": "https://mxmap.it/templates/it_table_template.html"
     },
     {
      "path": "/statistiche.html",
-     "n": 7,
+     "n": 9,
      "titolo": "Statistiche — Osservatorio Nazionale Sovranità Digitale · Sovranità digitale della posta della PA italiana",
      "url": "https://mxmap.it/statistiche.html"
     },
     {
      "path": "/templates/it_search_template.html",
-     "n": 5,
+     "n": 6,
      "titolo": "Osservatorio Nazionale Sovranità Digitale — Ricerca Ente",
      "url": "https://mxmap.it/templates/it_search_template.html"
+    },
+    {
+     "path": "/report.html",
+     "n": 6,
+     "titolo": "Report — Stato della sovranità digitale della posta elettronica della PA italiana",
+     "url": "https://mxmap.it/report.html"
     }
    ],
-   "pagine_altro": 20
+   "pagine_altro": 18
   },
   {
    "host": "osservatorio.mxmap.it",
@@ -179,10 +189,14 @@
     [
      "2026-12-02",
      16
+    ],
+    [
+     "2026-12-03",
+     0
     ]
    ],
    "ultimi_7": 54,
-   "precedenti_7": 31,
+   "precedenti_7": 11,
    "ultimi_30": 85,
    "totale": 85,
    "pagine": [
@@ -272,16 +286,20 @@
     [
      "2026-12-02",
      6
+    ],
+    [
+     "2026-12-03",
+     7
     ]
    ],
-   "ultimi_7": 22,
-   "precedenti_7": 10,
-   "ultimi_30": 32,
-   "totale": 33,
+   "ultimi_7": 29,
+   "precedenti_7": 8,
+   "ultimi_30": 39,
+   "totale": 39,
    "pagine": [
     {
      "path": "/",
-     "n": 12,
+     "n": 14,
      "titolo": "Analisi della spesa ICT della PA",
      "url": "https://analisi-spesa-ict.mxmap.it/"
     },
@@ -292,15 +310,15 @@
      "url": "https://analisi-spesa-ict.mxmap.it/rendiconti/societa-ict-pubbliche"
     }
    ],
-   "pagine_altro": 15
+   "pagine_altro": 20
   }
  ],
- "altri_host_30": 5,
+ "altri_host_30": 7,
  "fonti": {
   "voci": [
    {
     "nome": "diretto",
-    "n": 127
+    "n": 144
    },
    {
     "nome": "osservatorio.mxmap.it",
@@ -308,7 +326,7 @@
    },
    {
     "nome": "mxmap.it",
-    "n": 24
+    "n": 29
    },
    {
     "nome": "linkedin.com",
@@ -316,22 +334,22 @@
    },
    {
     "nome": "analisi-spesa-ict.mxmap.it",
-    "n": 9
+    "n": 13
    }
   ],
-  "altro": 15,
-  "totale": 234
+  "altro": 16,
+  "totale": 261
  },
  "paesi": {
   "voci": [
    {
     "nome": "Italia",
-    "n": 147,
+    "n": 165,
     "nome_en": "Italy"
    },
    {
     "nome": "Stati Uniti",
-    "n": 39,
+    "n": 47,
     "nome_en": "United States"
    },
    {
@@ -350,8 +368,8 @@
     "nome_en": "Hungary"
    }
   ],
-  "altro": 29,
-  "totale": 234
+  "altro": 30,
+  "totale": 261
  },
  "regioni_visitatori": {
   "voci": [],
@@ -362,12 +380,12 @@
   "voci": [
    {
     "nome": "computer",
-    "n": 120,
+    "n": 136,
     "nome_en": "computer"
    },
    {
     "nome": "telefono",
-    "n": 88,
+    "n": 99,
     "nome_en": "phone"
    },
    {
@@ -377,62 +395,62 @@
    }
   ],
   "altro": 0,
-  "totale": 232
+  "totale": 259
  },
  "browser": {
   "voci": [
    {
     "nome": "Chrome",
-    "n": 146
+    "n": 164
    },
    {
     "nome": "Safari",
-    "n": 57
+    "n": 65
    },
    {
     "nome": "Firefox",
-    "n": 25
+    "n": 26
    }
   ],
   "altro": 6,
-  "totale": 234
+  "totale": 261
  },
  "sistemi": {
   "voci": [
    {
     "nome": "Windows",
-    "n": 78
+    "n": 87
    },
    {
     "nome": "iOS",
-    "n": 50
+    "n": 58
    },
    {
     "nome": "macOS",
-    "n": 47
+    "n": 51
    },
    {
     "nome": "Android",
-    "n": 42
+    "n": 45
    },
    {
     "nome": "Linux",
-    "n": 17
+    "n": 20
    }
   ],
   "altro": 0,
-  "totale": 234
+  "totale": 261
  },
  "mxmap": {
   "tipi_pagina": {
-   "mappa": 38,
-   "altre": 64,
+   "mappa": 48,
+   "altre": 72,
    "aree": 4,
    "ente": 6
   },
   "visite_pagine_ente": 6,
   "enti_distinti": 6,
-  "enti_totali": 22934,
+  "enti_totali": 22935,
   "per_regione": [
    {
     "nome": "Sardegna",
