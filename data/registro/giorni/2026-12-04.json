@@ -2,7 +2,7 @@
  "data": "2026-12-04",
  "settimana": "2026-W49",
  "fonte": {
-  "pvl-at": "48cad7f127e16514",
+  "pvl-at": "985468d0e706c314",
   "spesa-ict": "f88f01c9360290d5"
  },
  "voci": [
@@ -36,15 +36,15 @@
    "tipo": "bugfix",
    "rilevante": false,
    "titolo": {
-    "it": "Analisi Amministrazione trasparente: limite di durata per ogni tentativo con browser",
-    "en": "Transparency section analysis: time limit for each browser-based attempt"
+    "it": "Amministrazione trasparente: limite di tempo per ogni verifica automatica dei siti",
+    "en": "Transparency sections: time limit for each automated site check"
    },
    "sintesi": {
-    "it": "La procedura che esamina le sezioni Amministrazione trasparente dei siti della PA ora interrompe automaticamente ogni tentativo con browser che supera i 30 minuti. La modifica evita che un singolo sito che non risponde blocchi l'intera rilevazione, come era già successo più volte.",
-    "en": "The procedure that examines the Transparent Administration sections of public administration websites now automatically stops any browser-based attempt that runs longer than 30 minutes. The change keeps a single unresponsive site from blocking the whole survey, as had already happened several times."
+    "it": "La procedura che analizza in più passaggi le sezioni Amministrazione trasparente dei siti della PA ora interrompe ogni tentativo di navigazione automatica dopo 30 minuti. In questo modo un singolo sito che non risponde non blocca più l'intera rilevazione. Con questa correzione il ciclo di analisi in corso è stato portato a termine.",
+    "en": "The multi-stage procedure that analyses the Transparency sections (Amministrazione trasparente) of public administration websites now stops each automated browsing attempt after 30 minutes. This way a single unresponsive site no longer blocks the whole survey. With this fix, the analysis cycle in progress was completed."
    },
    "commit": [],
-   "n_commit": 2,
+   "n_commit": 4,
    "issue": [],
    "link": []
   }
