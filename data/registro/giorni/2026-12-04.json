@@ -2,7 +2,7 @@
  "data": "2026-12-04",
  "settimana": "2026-W49",
  "fonte": {
-  "pvl-at": "94c5e2e6e43a5f85",
+  "pvl-at": "064250f03a932aad",
   "spesa-ict": "f88f01c9360290d5"
  },
  "voci": [
@@ -33,36 +33,18 @@
   {
    "id": "2026-12-04-pvl-at-1",
    "contesto": "pvl-at",
-   "tipo": "bugfix",
-   "rilevante": false,
-   "titolo": {
-    "it": "Analisi Amministrazione trasparente: tempo massimo per ogni tentativo di lettura dei siti",
-    "en": "Transparency section analysis: time limit for each site-reading attempt"
-   },
-   "sintesi": {
-    "it": "Ogni tentativo di lettura automatica di una sezione Amministrazione trasparente ora si interrompe dopo 30 minuti al massimo, così un singolo sito che non risponde non blocca più l'intera rilevazione. La fase di selezione dei siti da analizzare si è conclusa nella notte.",
-    "en": "Each automated attempt to read an Amministrazione trasparente (transparency) section now stops after at most 30 minutes, so a single unresponsive site no longer blocks the whole survey. The phase selecting the sites to analyse was completed overnight."
-   },
-   "commit": [],
-   "n_commit": 4,
-   "issue": [],
-   "link": []
-  },
-  {
-   "id": "2026-12-04-pvl-at-2",
-   "contesto": "pvl-at",
    "tipo": "infrastruttura",
    "rilevante": false,
    "titolo": {
-    "it": "Rilevazioni ripartite e in esecuzione continuativa su decisione di Fabio",
-    "en": "Data collection restarted and running continuously on Fabio's decision"
+    "it": "Rilevazioni più robuste su Amministrazione trasparente e IndicePA",
+    "en": "More robust surveys of Transparent Administration and IndicePA"
    },
    "sintesi": {
-    "it": "Sono stati corretti alcuni controlli interni che rallentavano o fermavano le rilevazioni in corso. Su decisione di Fabio, una fase della rilevazione e un nuovo passaggio di verifica sono ripartiti e proseguono senza limiti di orario.",
-    "en": "Some internal checks that were slowing down or halting the ongoing data collection have been fixed. On Fabio's decision, one phase of the collection and a new verification pass have restarted and continue without time-of-day limits."
+    "it": "Le rilevazioni automatiche delle sezioni Amministrazione trasparente hanno ora un tempo massimo per ogni tentativo, così un sito che non risponde non blocca più l'intera raccolta. Sono stati migliorati anche i controlli sulla connettività e la gestione delle risorse condivise, e i ripassi sugli enti IndicePA sono ripartiti. Su decisione di Fabio, alcune verifiche girano anche fuori dall'orario notturno.",
+    "en": "Automated surveys of Transparent Administration sections now have a maximum time per attempt, so a site that does not respond no longer blocks the entire collection. Connectivity checks and the handling of shared resources were also improved, and the re-checks on IndicePA entities have restarted. By Fabio's decision, some checks also run outside night-time hours."
    },
    "commit": [],
-   "n_commit": 8,
+   "n_commit": 10,
    "issue": [],
    "link": []
   }
