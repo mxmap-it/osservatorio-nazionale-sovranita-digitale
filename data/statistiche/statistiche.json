@@ -1,10 +1,10 @@
 {
- "aggiornato": "2026-12-04T05:10",
+ "aggiornato": "2026-12-05T05:10",
  "dal": "2026-11-19",
- "al": "2026-12-03",
+ "al": "2026-12-04",
  "finestra": {
-  "dal": "2026-11-04",
-  "al": "2026-12-03",
+  "dal": "2026-11-05",
+  "al": "2026-12-04",
   "giorni": 30
  },
  "soglia": 5,
@@ -78,16 +78,20 @@
     [
      "2026-12-03",
      18
+    ],
+    [
+     "2026-12-04",
+     12
     ]
    ],
-   "ultimi_7": 97,
-   "precedenti_7": 27,
-   "ultimi_30": 130,
-   "totale": 131,
+   "ultimi_7": 75,
+   "precedenti_7": 50,
+   "ultimi_30": 142,
+   "totale": 143,
    "pagine": [
     {
      "path": "/",
-     "n": 44,
+     "n": 54,
      "titolo": "Osservatorio Nazionale Sovranità Digitale — Posta elettronica della PA italiana",
      "url": "https://mxmap.it/"
     },
@@ -122,7 +126,7 @@
      "url": "https://mxmap.it/report.html"
     }
    ],
-   "pagine_altro": 18
+   "pagine_altro": 20
   },
   {
    "host": "osservatorio.mxmap.it",
@@ -193,10 +197,14 @@
     [
      "2026-12-03",
      0
+    ],
+    [
+     "2026-12-04",
+     0
     ]
    ],
-   "ultimi_7": 54,
-   "precedenti_7": 11,
+   "ultimi_7": 53,
+   "precedenti_7": 7,
    "ultimi_30": 85,
    "totale": 85,
    "pagine": [
@@ -290,10 +298,14 @@
     [
      "2026-12-03",
      7
+    ],
+    [
+     "2026-12-04",
+     0
     ]
    ],
    "ultimi_7": 29,
-   "precedenti_7": 8,
+   "precedenti_7": 4,
    "ultimi_30": 39,
    "totale": 39,
    "pagine": [
@@ -313,12 +325,12 @@
    "pagine_altro": 20
   }
  ],
- "altri_host_30": 7,
+ "altri_host_30": 12,
  "fonti": {
   "voci": [
    {
     "nome": "diretto",
-    "n": 144
+    "n": 161
    },
    {
     "nome": "osservatorio.mxmap.it",
@@ -338,24 +350,29 @@
    }
   ],
   "altro": 16,
-  "totale": 261
+  "totale": 278
  },
  "paesi": {
   "voci": [
    {
     "nome": "Italia",
-    "n": 165,
+    "n": 171,
     "nome_en": "Italy"
    },
    {
     "nome": "Stati Uniti",
-    "n": 47,
+    "n": 51,
     "nome_en": "United States"
    },
    {
     "nome": "Finlandia",
     "n": 9,
     "nome_en": "Finland"
+   },
+   {
+    "nome": "Cina",
+    "n": 7,
+    "nome_en": "China"
    },
    {
     "nome": "Australia",
@@ -369,7 +386,7 @@
    }
   ],
   "altro": 30,
-  "totale": 261
+  "totale": 278
  },
  "regioni_visitatori": {
   "voci": [],
@@ -380,32 +397,32 @@
   "voci": [
    {
     "nome": "computer",
-    "n": 136,
+    "n": 142,
     "nome_en": "computer"
    },
    {
     "nome": "telefono",
-    "n": 99,
+    "n": 105,
     "nome_en": "phone"
    },
    {
     "nome": "tablet",
-    "n": 24,
+    "n": 29,
     "nome_en": "tablet"
    }
   ],
   "altro": 0,
-  "totale": 259
+  "totale": 276
  },
  "browser": {
   "voci": [
    {
     "nome": "Chrome",
-    "n": 164
+    "n": 178
    },
    {
     "nome": "Safari",
-    "n": 65
+    "n": 68
    },
    {
     "nome": "Firefox",
@@ -413,44 +430,44 @@
    }
   ],
   "altro": 6,
-  "totale": 261
+  "totale": 278
  },
  "sistemi": {
   "voci": [
    {
     "nome": "Windows",
-    "n": 87
+    "n": 92
    },
    {
     "nome": "iOS",
-    "n": 58
+    "n": 61
    },
    {
     "nome": "macOS",
-    "n": 51
+    "n": 52
    },
    {
     "nome": "Android",
-    "n": 45
+    "n": 50
    },
    {
     "nome": "Linux",
-    "n": 20
+    "n": 23
    }
   ],
   "altro": 0,
-  "totale": 261
+  "totale": 278
  },
  "mxmap": {
   "tipi_pagina": {
-   "mappa": 48,
+   "mappa": 58,
    "altre": 72,
    "aree": 4,
-   "ente": 6
+   "ente": 8
   },
-  "visite_pagine_ente": 6,
-  "enti_distinti": 6,
-  "enti_totali": 22935,
+  "visite_pagine_ente": 8,
+  "enti_distinti": 8,
+  "enti_totali": 22939,
   "per_regione": [
    {
     "nome": "Sardegna",
@@ -476,12 +493,22 @@
     "nome": "Piemonte",
     "n": 1,
     "enti": 1
+   },
+   {
+    "nome": "Lazio",
+    "n": 1,
+    "enti": 1
+   },
+   {
+    "nome": "Veneto",
+    "n": 1,
+    "enti": 1
    }
   ],
   "per_provincia": {
    "voci": [],
-   "altro": 6,
-   "totale": 6
+   "altro": 8,
+   "totale": 8
   },
   "per_categoria": [
    {
@@ -491,15 +518,15 @@
     "n": 4
    },
    {
-    "chiave": "territorial",
-    "nome": "Enti territoriali (Comuni, Province, Città metrop., Regioni)",
-    "nome_en": "Local authorities (municipalities, provinces, regions)",
-    "n": 1
-   },
-   {
     "chiave": "orders",
     "nome": "Ordini professionali, Camere di commercio, ACI",
     "nome_en": "Professional orders, chambers of commerce, ACI",
+    "n": 3
+   },
+   {
+    "chiave": "territorial",
+    "nome": "Enti territoriali (Comuni, Province, Città metrop., Regioni)",
+    "nome_en": "Local authorities (municipalities, provinces, regions)",
     "n": 1
    }
   ],
@@ -508,7 +535,7 @@
     "chiave": "it",
     "nome": "Italiano",
     "nome_en": "Italian",
-    "n": 4
+    "n": 5
    },
    {
     "chiave": "eu_non_it",
@@ -520,7 +547,7 @@
     "chiave": "extra_eu",
     "nome": "Extra-UE",
     "nome_en": "Non-EU",
-    "n": 2
+    "n": 3
    },
    {
     "chiave": "unknown",
