@@ -2,7 +2,7 @@
  "data": "2026-12-05",
  "settimana": "2026-W49",
  "fonte": {
-  "pvl-at": "57586e8fc6d7433d",
+  "pvl-at": "1b6698b65a521277",
   "spesa-ict": "46566542067f4a12"
  },
  "voci": [
@@ -33,36 +33,54 @@
   {
    "id": "2026-12-05-pvl-at-1",
    "contesto": "pvl-at",
-   "tipo": "bugfix",
-   "rilevante": false,
+   "tipo": "metodo",
+   "rilevante": true,
    "titolo": {
-    "it": "Accesso civico: chiuso il giro di dicembre dopo la correzione su pagine HTML malformate",
-    "en": "Civic access: December round completed after fixing malformed HTML pages"
+    "it": "Verifica partecipata con gli enti: i contenuti «non trovati» trattati prima come nostri possibili errori",
+    "en": "Participatory verification with public bodies: “not found” items treated first as our possible errors"
    },
    "sintesi": {
-    "it": "L'analisi delle pagine sull'accesso civico si bloccava su alcuni siti con HTML malformato, annidato oltre mille livelli: 11 enti del giro di dicembre 2026 restavano senza esito e il giro non si chiudeva. La lettura delle pagine è stata riscritta per gestire questi casi, verificata fino a 5.000 livelli di annidamento, e il giro di dicembre è stato completato.",
-    "en": "The analysis of civic access pages stalled on some sites with malformed HTML nested more than a thousand levels deep: 11 bodies in the December 2026 round had no result and the round could not be completed. Page parsing has been rewritten to handle these cases, tested up to 5,000 nesting levels, and the December round has been completed."
+    "it": "Fabio ha deciso che, nell'analisi dell'Amministrazione trasparente, i contenuti risultati «non trovati» vanno considerati prima di tutto come possibili errori dello strumento, da verificare con una ricerca dei difetti e un campione controllato a mano. Ogni ente avrà una propria pagina e la verifica avverrà insieme all'ente, una campagna alla volta, con comunicazioni informative al responsabile della trasparenza (RPCT) al posto delle notifiche; i risultati saranno considerati validati solo dopo lo scambio. Per ora non è stato inviato alcun messaggio.",
+    "en": "Fabio decided that, in the analysis of the “Amministrazione trasparente” (transparent administration) sections, items found to be “not found” should first be treated as possible errors of the tool, to be checked through a defect hunt and a manually reviewed sample. Each public body will have its own page and verification will take place together with the body, one campaign at a time, with informative communications to the transparency officer (RPCT) instead of notifications; results will be considered validated only after this exchange. No messages have been sent so far."
    },
    "commit": [],
-   "n_commit": 3,
+   "n_commit": 4,
    "issue": [],
    "link": []
   },
   {
    "id": "2026-12-05-pvl-at-2",
    "contesto": "pvl-at",
+   "tipo": "bugfix",
+   "rilevante": false,
+   "titolo": {
+    "it": "Accesso civico: corretta l'analisi di pagine con HTML malformato, completato il giro di dicembre",
+    "en": "Civic access: fixed parsing of pages with malformed HTML, December round completed"
+   },
+   "sintesi": {
+    "it": "Alcune pagine con HTML malformato, annidato oltre mille livelli, bloccavano l'analisi: 11 enti del giro di dicembre 2026 sull'accesso civico restavano senza esito e il giro non si chiudeva. L'analisi è stata riscritta per gestire questi casi, verificata su strutture fino a 5.000 livelli, e il giro è stato completato.",
+    "en": "Some pages with malformed HTML, nested more than a thousand levels deep, were blocking the analysis: 11 public bodies in the December 2026 civic access round remained without a result and the round could not be completed. The analysis was rewritten to handle these cases, tested on structures up to 5,000 levels deep, and the round has been completed."
+   },
+   "commit": [],
+   "n_commit": 4,
+   "issue": [],
+   "link": []
+  },
+  {
+   "id": "2026-12-05-pvl-at-3",
+   "contesto": "pvl-at",
    "tipo": "infrastruttura",
    "rilevante": false,
    "titolo": {
-    "it": "Rilevazioni di visibilità dei siti PA: maggiore continuità della raccolta",
-    "en": "PA website visibility checks: more reliable data collection"
+    "it": "Continuità della rilevazione di uno dei livelli di monitoraggio",
+    "en": "Continuity of data collection for one of the monitoring levels"
    },
    "sintesi": {
-    "it": "Interventi tecnici per evitare interruzioni nella raccolta dei dati sulla visibilità dei siti della PA, che ora torna a funzionare senza pause nell'arco della giornata.",
-    "en": "Technical work to prevent interruptions in collecting data on the visibility of PA websites, which is now running again around the clock."
+    "it": "Interventi tecnici per rendere più stabile la raccolta dati di uno dei livelli di monitoraggio, che si era interrotta nella notte e ora è di nuovo attiva in modo continuativo.",
+    "en": "Technical work to make data collection more stable for one of the monitoring levels, which had stopped overnight and is now running continuously again."
    },
    "commit": [],
-   "n_commit": 3,
+   "n_commit": 2,
    "issue": [],
    "link": []
   }
