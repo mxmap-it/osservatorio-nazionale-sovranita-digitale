@@ -1,0 +1,27 @@
+{
+ "data": "2026-12-05",
+ "settimana": "2026-W49",
+ "fonte": {
+  "pvl-at": "61915d79d0389c49"
+ },
+ "voci": [
+  {
+   "id": "2026-12-05-pvl-at-1",
+   "contesto": "pvl-at",
+   "tipo": "infrastruttura",
+   "rilevante": false,
+   "titolo": {
+    "it": "Manutenzione dell'infrastruttura di rilevazione dei siti della PA",
+    "en": "Maintenance of the infrastructure for checking public administration websites"
+   },
+   "sintesi": {
+    "it": "Abbiamo fatto interventi tecnici per rendere più affidabili le verifiche automatiche sui siti della PA, dopo un'interruzione della raccolta. Non ci sono nuovi dati o risultati da segnalare.",
+    "en": "We made technical changes to make the automated checks on public administration websites more reliable, after an interruption in data collection. There are no new data or results to report."
+   },
+   "commit": [],
+   "n_commit": 2,
+   "issue": [],
+   "link": []
+  }
+ ]
+}
