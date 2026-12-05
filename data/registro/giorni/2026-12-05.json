@@ -2,7 +2,7 @@
  "data": "2026-12-05",
  "settimana": "2026-W49",
  "fonte": {
-  "pvl-at": "eb94302361cf91c3",
+  "pvl-at": "595bbe9540eae4d3",
   "spesa-ict": "46566542067f4a12"
  },
  "voci": [
@@ -36,51 +36,69 @@
    "tipo": "metodo",
    "rilevante": true,
    "titolo": {
-    "it": "Siti senza esito: prima si cercano i nostri errori, poi si verifica insieme all'ente",
-    "en": "Missing results: we look for our own errors first, then verify jointly with the body"
+    "it": "Sezioni «non trovate»: prima si cercano i nostri errori, poi la verifica con l'ente",
+    "en": "\"Not found\" sections: first we look for our own errors, then verification with the entity"
    },
    "sintesi": {
-    "it": "Con una decisione del 5 dicembre, Fabio ha stabilito che le sezioni «non trovate» si trattano anzitutto come possibili errori della rilevazione: prima si cercano i difetti, anche con un campione verificato a mano, poi si pubblica una pagina dedicata all'ente e si avvia una verifica partecipata con l'ente stesso, una campagna alla volta. Al momento non è previsto alcun invio. La presentazione del progetto è stata aggiornata di conseguenza: messaggio informativo al responsabile per la trasparenza (RPCT), comunicazioni informative al posto delle notifiche e validazione solo dopo lo scambio con l'ente.",
-    "en": "Under a decision taken on 5 December, Fabio established that sections marked \"not found\" are treated first and foremost as possible errors in the survey: defects are looked for first, including through a manually checked sample; then a page dedicated to the body is published and a participatory verification is started with the body itself, one campaign at a time. No messages are being sent at this stage. The project presentation was updated accordingly: an informative message to the transparency officer (RPCT), informative communications instead of notifications, and validation only after the exchange with the body."
+    "it": "Fabio ha deciso che i casi in cui una sezione non viene trovata saranno trattati anzitutto come possibili errori della rilevazione, da cercare con controlli mirati e un campione verificato a mano. Seguiranno una pagina pubblica per ciascun ente, un messaggio informativo al responsabile per la prevenzione della corruzione e la trasparenza (RPCT) e una verifica partecipata con l'ente, una campagna per volta; il risultato sarà convalidato solo dopo questo scambio. Per ora non è partito alcun invio.",
+    "en": "Fabio decided that cases where a section is not found will first be treated as possible errors in the survey, to be looked for through targeted checks and a manually verified sample. These will be followed by a public page for each entity, an informational message to the officer responsible for corruption prevention and transparency (RPCT), and a participatory verification with the entity, one campaign at a time; the result will be validated only after this exchange. No messages have been sent yet."
    },
    "commit": [],
-   "n_commit": 2,
+   "n_commit": 4,
    "issue": [],
    "link": []
   },
   {
    "id": "2026-12-05-pvl-at-2",
    "contesto": "pvl-at",
-   "tipo": "analisi",
+   "tipo": "dati",
    "rilevante": true,
    "titolo": {
-    "it": "Pilota di contro-verifica con modelli linguistici sui casi negativi",
-    "en": "Pilot cross-check with language models on negative cases"
+    "it": "Nuova mappa di 13.928 sezioni Amministrazione trasparente nel Monitor, ricontrollo avviato",
+    "en": "New map of 13,928 Transparent Administration sections in the Monitor, recheck started"
    },
    "sintesi": {
-    "it": "È stato avviato un pilota che usa quattro modelli linguistici per ricontrollare in modo indipendente 40 casi in cui la rilevazione non aveva trovato la sezione Amministrazione trasparente o l'accesso civico. Le prime due diagnosi indicano possibili errori della rilevazione: un link alla sezione non raggiungibile classificato come «non trovato», e una pagina di servizio accettata come indice della sezione insieme a una piattaforma che blocca gli accessi da datacenter e non era stata provata da una connessione domestica. I risultati sono preliminari.",
-    "en": "A pilot was started that uses four language models to independently re-check 40 cases in which the survey had not found the Transparent Administration section or the civic access page. The first two diagnoses point to possible survey errors: an unreachable link to the section classified as \"not found\", and a service page accepted as the section index, together with a platform that blocks datacenter access and had not been tested from a home connection. The results are preliminary."
+    "it": "Una nuova mappa delle sezioni Amministrazione trasparente è stata integrata nel Monitor e le 13.928 sezioni nuove sono state messe in ricontrollo con le stesse regole della rilevazione di dicembre; i risultati sono ancora in corso. Il ricontrollo ora rallenta solo il singolo sito quando un hosting condiviso ne limita la banda: prima 963 indirizzi di scuole ospitati sullo stesso server avanzavano di una sola misura all'ora.",
+    "en": "A new map of Transparent Administration sections has been integrated into the Monitor, and the 13,928 new sections have been queued for a recheck under the same rules as the December survey; results are still in progress. The recheck now slows down only the individual site when a shared hosting provider limits its bandwidth: previously, 963 school addresses hosted on the same server advanced by only one measurement per hour."
    },
    "commit": [],
-   "n_commit": 1,
+   "n_commit": 6,
    "issue": [],
    "link": []
   },
   {
    "id": "2026-12-05-pvl-at-3",
    "contesto": "pvl-at",
-   "tipo": "bugfix",
+   "tipo": "analisi",
    "rilevante": false,
    "titolo": {
-    "it": "Raccolta più robusta: HTML molto annidato e limiti di banda dei siti in hosting condiviso",
-    "en": "More robust collection: deeply nested HTML and bandwidth limits on shared-hosting sites"
+    "it": "Pilota di contro-verifica dei risultati negativi con quattro modelli linguistici",
+    "en": "Pilot counter-check of negative results with four language models"
    },
    "sintesi": {
-    "it": "L'analisi delle pagine di accesso civico non si blocca più su HTML malformato annidato oltre mille livelli (verificato fino a 5.000): 11 enti della campagna di dicembre erano rimasti senza esito e il giro ora si è chiuso. Nel ricontrollo di Amministrazione trasparente, un limite di banda del singolo sito mette ora in pausa solo quel sito e non tutti quelli ospitati sullo stesso server: prima 963 indirizzi di scuole sullo stesso hosting avanzavano di una sola misura all'ora.",
-    "en": "The analysis of civic access pages no longer fails on malformed HTML nested beyond a thousand levels (tested up to 5,000): 11 bodies in the December campaign had been left without a result, and the round has now been completed. In the Transparent Administration re-check, a bandwidth limit on a single site now pauses only that site rather than all those hosted on the same server: previously 963 school addresses on the same hosting advanced by only one measurement per hour."
+    "it": "È stato avviato un pilota su 40 casi in cui non sono state trovate la sezione Amministrazione trasparente o le informazioni sull'accesso civico, fatti ricercare in modo indipendente da 4 modelli linguistici. Le prime due diagnosi indicano errori nostri: un link alla sezione irraggiungibile classificato come «non trovato», e una pagina di servizio scambiata per l'indice della sezione, insieme a una piattaforma che blocca le richieste dai datacenter e non era stata provata da una connessione domestica.",
+    "en": "A pilot was started on 40 cases where the Transparent Administration section or civic access information was not found, which were searched independently by 4 language models. The first two diagnoses point to our own errors: an unreachable link to the section classified as \"not found\", and a service page mistaken for the section index, together with a platform that blocks requests from data centres and had not been tested from a home connection."
    },
    "commit": [],
    "n_commit": 2,
+   "issue": [],
+   "link": []
+  },
+  {
+   "id": "2026-12-05-pvl-at-4",
+   "contesto": "pvl-at",
+   "tipo": "bugfix",
+   "rilevante": false,
+   "titolo": {
+    "it": "Accesso civico: corretto l'errore su pagine con HTML malformato, rilevazione di dicembre chiusa",
+    "en": "Civic access: fixed the error on pages with malformed HTML, December survey closed"
+   },
+   "sintesi": {
+    "it": "Pagine con HTML malformato annidato oltre mille livelli bloccavano l'analisi, lasciando 11 enti della rilevazione di dicembre sull'accesso civico senza esito. Dopo la correzione, verificata su pagine fino a 5.000 livelli, la rilevazione è stata completata.",
+    "en": "Pages with malformed HTML nested beyond a thousand levels were blocking the analysis, leaving 11 entities in the December civic access survey without a result. After the fix, tested on pages up to 5,000 levels deep, the survey was completed."
+   },
+   "commit": [],
+   "n_commit": 4,
    "issue": [],
    "link": []
   }
