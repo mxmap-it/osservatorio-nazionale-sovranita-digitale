@@ -2,7 +2,7 @@
  "data": "2026-12-05",
  "settimana": "2026-W49",
  "fonte": {
-  "pvl-at": "61915d79d0389c49",
+  "pvl-at": "57586e8fc6d7433d",
   "spesa-ict": "46566542067f4a12"
  },
  "voci": [
@@ -33,18 +33,36 @@
   {
    "id": "2026-12-05-pvl-at-1",
    "contesto": "pvl-at",
+   "tipo": "bugfix",
+   "rilevante": false,
+   "titolo": {
+    "it": "Accesso civico: chiuso il giro di dicembre dopo la correzione su pagine HTML malformate",
+    "en": "Civic access: December round completed after fixing malformed HTML pages"
+   },
+   "sintesi": {
+    "it": "L'analisi delle pagine sull'accesso civico si bloccava su alcuni siti con HTML malformato, annidato oltre mille livelli: 11 enti del giro di dicembre 2026 restavano senza esito e il giro non si chiudeva. La lettura delle pagine è stata riscritta per gestire questi casi, verificata fino a 5.000 livelli di annidamento, e il giro di dicembre è stato completato.",
+    "en": "The analysis of civic access pages stalled on some sites with malformed HTML nested more than a thousand levels deep: 11 bodies in the December 2026 round had no result and the round could not be completed. Page parsing has been rewritten to handle these cases, tested up to 5,000 nesting levels, and the December round has been completed."
+   },
+   "commit": [],
+   "n_commit": 3,
+   "issue": [],
+   "link": []
+  },
+  {
+   "id": "2026-12-05-pvl-at-2",
+   "contesto": "pvl-at",
    "tipo": "infrastruttura",
    "rilevante": false,
    "titolo": {
-    "it": "Manutenzione dell'infrastruttura di rilevazione dei siti della PA",
-    "en": "Maintenance of the infrastructure for checking public administration websites"
+    "it": "Rilevazioni di visibilità dei siti PA: maggiore continuità della raccolta",
+    "en": "PA website visibility checks: more reliable data collection"
    },
    "sintesi": {
-    "it": "Abbiamo fatto interventi tecnici per rendere più affidabili le verifiche automatiche sui siti della PA, dopo un'interruzione della raccolta. Non ci sono nuovi dati o risultati da segnalare.",
-    "en": "We made technical changes to make the automated checks on public administration websites more reliable, after an interruption in data collection. There are no new data or results to report."
+    "it": "Interventi tecnici per evitare interruzioni nella raccolta dei dati sulla visibilità dei siti della PA, che ora torna a funzionare senza pause nell'arco della giornata.",
+    "en": "Technical work to prevent interruptions in collecting data on the visibility of PA websites, which is now running again around the clock."
    },
    "commit": [],
-   "n_commit": 2,
+   "n_commit": 3,
    "issue": [],
    "link": []
   }
