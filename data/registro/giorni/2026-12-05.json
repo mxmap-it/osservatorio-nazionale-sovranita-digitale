@@ -2,7 +2,7 @@
  "data": "2026-12-05",
  "settimana": "2026-W49",
  "fonte": {
-  "pvl-at": "119916f4be2a99fd",
+  "pvl-at": "faa94f1989eb5285",
   "spesa-ict": "46566542067f4a12"
  },
  "voci": [
@@ -36,30 +36,12 @@
    "tipo": "metodo",
    "rilevante": true,
    "titolo": {
-    "it": "Enti «non trovati»: prima si cercano i nostri errori, poi una verifica partecipata con l'ente",
-    "en": "Entities marked “not found”: first we look for our own errors, then a participatory check with the entity"
+    "it": "Le sezioni «non trovate» si trattano prima come possibili errori nostri",
+    "en": "Sections “not found” are first treated as possible errors on our side"
    },
    "sintesi": {
-    "it": "Il fondatore ha deciso che i casi in cui una sezione non viene trovata vanno trattati anzitutto come possibili errori dell'Osservatorio, da cercare con un campione verificato a mano. Seguiranno una pagina pubblica per ciascun ente e una verifica partecipata con l'ente stesso, una campagna alla volta, con messaggi informativi al Responsabile per la prevenzione della corruzione e la trasparenza (RPCT) al posto delle notifiche. Il risultato si considera validato solo dopo lo scambio con l'ente. Specifica, roadmap e presentazione sono state aggiornate; per ora non è stato inviato nessun messaggio.",
-    "en": "The founder decided that cases where a section is not found should first be treated as possible errors by the Observatory, to be searched for with a manually checked sample. Next will come a public page for each entity and a participatory check with the entity itself, one campaign at a time, with informational messages to the Corruption Prevention and Transparency Officer (RPCT) instead of notifications. A result is considered validated only after the exchange with the entity. The specification, roadmap and presentation have been updated; no messages have been sent yet."
-   },
-   "commit": [],
-   "n_commit": 4,
-   "issue": [],
-   "link": []
-  },
-  {
-   "id": "2026-12-05-pvl-at-3",
-   "contesto": "pvl-at",
-   "tipo": "dati",
-   "rilevante": true,
-   "titolo": {
-    "it": "Avviato il ricontrollo di 13.928 nuove sezioni Amministrazione trasparente",
-    "en": "Recheck started on 13,928 new Transparent Administration sections"
-   },
-   "sintesi": {
-    "it": "La nuova mappa delle sezioni Amministrazione trasparente di dicembre è stata integrata nel Monitor ed è partito un ricontrollo confermabile delle 13.928 sezioni nuove, con le stesse regole della rilevazione di dicembre. I risultati sono in corso di raccolta.",
-    "en": "The new December map of Transparent Administration sections has been integrated into the Monitor, and a confirmable recheck of the 13,928 new sections has started, using the same rules as the December survey. Results are still being collected."
+    "it": "Fabio ha deciso che le sezioni non trovate vanno considerate prima di tutto come possibili errori della rilevazione, da cercare attivamente e da verificare su un campione manuale. Seguiranno una pagina dedicata a ciascun ente e una verifica partecipata con l'ente, una campagna alla volta, con un messaggio informativo al Responsabile per la prevenzione della corruzione e della trasparenza (RPCT) al posto delle notifiche; un esito si considera convalidato solo dopo lo scambio con l'ente. Per ora non è stato inviato nessun messaggio; la presentazione e la roadmap del progetto sono state aggiornate di conseguenza.",
+    "en": "Fabio decided that sections not found are to be treated first of all as possible errors in the survey, to be actively searched for and checked on a manual sample. A dedicated page for each body and a participatory verification with the body will follow, one campaign at a time, with an informative message to the Officer for corruption prevention and transparency (RPCT) instead of notifications; a result is considered validated only after the exchange with the body. No message has been sent so far; the project presentation and roadmap have been updated accordingly."
    },
    "commit": [],
    "n_commit": 4,
@@ -69,18 +51,36 @@
   {
    "id": "2026-12-05-pvl-at-2",
    "contesto": "pvl-at",
+   "tipo": "dati",
+   "rilevante": true,
+   "titolo": {
+    "it": "Avviato il ricontrollo di 13.928 nuove sezioni Amministrazione trasparente",
+    "en": "Recheck started for 13,928 new Transparent Administration sections"
+   },
+   "sintesi": {
+    "it": "Una nuova mappatura delle sezioni Amministrazione trasparente è stata integrata nel Monitor e le 13.928 sezioni nuove sono in fase di ricontrollo con le stesse regole della rilevazione di dicembre 2026. Il ricontrollo è in corso, quindi i dati sono ancora provvisori.",
+    "en": "A new mapping of Transparent Administration sections has been integrated into the Monitor, and the 13,928 new sections are being rechecked with the same rules as the December 2026 survey. The recheck is in progress, so the data are still provisional."
+   },
+   "commit": [],
+   "n_commit": 3,
+   "issue": [],
+   "link": []
+  },
+  {
+   "id": "2026-12-05-pvl-at-3",
+   "contesto": "pvl-at",
    "tipo": "metodo",
    "rilevante": false,
    "titolo": {
-    "it": "Pilota di contro-ricerca con modelli linguistici sui risultati negativi",
-    "en": "Pilot counter-search with language models on negative results"
+    "it": "Pilota di contro-ricerca con più modelli linguistici sui casi negativi",
+    "en": "Pilot counter-search with several language models on negative cases"
    },
    "sintesi": {
-    "it": "Per controllare i casi in cui non sono state trovate la sezione Amministrazione trasparente o la pagina dell'accesso civico è partito un pilota: 40 casi sottoposti a 4 modelli linguistici. Le prime due diagnosi riguardano errori di classificazione: un link alla sezione irraggiungibile contato come «non trovato», e una pagina di servizio accettata come indice della sezione, oltre a una piattaforma che blocca gli accessi da datacenter e non era stata provata da una rete domestica. Per riservatezza le conversazioni con i modelli vengono cancellate subito dopo la risposta e un servizio è stato escluso. Il pilota è in corso.",
-    "en": "To check the cases where the Transparent Administration section or the civic access page was not found, a pilot has started: 40 cases submitted to 4 language models. The first two diagnoses concern classification errors: an unreachable link to the section counted as “not found”, and a service page accepted as the section index, along with a platform that blocks datacenter access and had not been tried from a home network. For privacy, conversations with the models are deleted right after the answer and one service has been excluded. The pilot is ongoing."
+    "it": "Per scovare errori della rilevazione, i casi in cui non sono state trovate la sezione Amministrazione trasparente o le informazioni sull'accesso civico vengono sottoposti a più modelli linguistici; il pilota riguarda 40 casi per 4 modelli. Le prime diagnosi mostrano link irraggiungibili classificati come «non trovato», pagine di servizio accettate come indice della sezione e piattaforme bloccate per i data center non ancora provate da una connessione domestica. Sono state fissate regole sulla conservazione delle conversazioni: per ChatGPT, Claude e Mistral restano temporanee o vengono cancellate dopo la risposta, Grok e Qwen usano una sola conversazione per tipo di domanda, Gemini è escluso e DeepSeek non è collegato.",
+    "en": "To find survey errors, the cases in which the Transparent Administration section or the civic access information was not found are submitted to several language models; the pilot covers 40 cases across 4 models. The first diagnoses show unreachable links classified as “not found”, service pages accepted as the section index, and platforms blocked for data centres not yet tested from a home connection. Rules on keeping conversations have been set: for ChatGPT, Claude and Mistral they remain temporary or are deleted after the answer, Grok and Qwen use a single conversation per question type, Gemini is excluded and DeepSeek is not connected."
    },
    "commit": [],
-   "n_commit": 4,
+   "n_commit": 10,
    "issue": [],
    "link": []
   },
@@ -90,15 +90,15 @@
    "tipo": "bugfix",
    "rilevante": false,
    "titolo": {
-    "it": "Corretti due blocchi nelle rilevazioni: pagine malformate e limiti degli hosting condivisi",
-    "en": "Two blocking issues fixed in the surveys: malformed pages and shared-hosting limits"
+    "it": "Corretti due blocchi nelle verifiche su accesso civico e Amministrazione trasparente",
+    "en": "Two blockers fixed in the civic access and Transparent Administration checks"
    },
    "sintesi": {
-    "it": "Pagine con HTML malformato annidato oltre mille livelli bloccavano l'analisi dell'accesso civico, lasciando 11 enti senza esito: la correzione ha permesso di chiudere il giro di dicembre. Inoltre, quando un hosting condiviso segnala il superamento della banda di un singolo sito, ora si mette in pausa solo quel sito: prima 963 indirizzi di scuole ospitati sullo stesso server avanzavano di una sola misura all'ora.",
-    "en": "Pages with malformed HTML nested beyond a thousand levels blocked the civic access analysis, leaving 11 entities without a result: the fix made it possible to close the December round. In addition, when a shared hosting reports that a single site has exceeded its bandwidth, only that site is now paused: previously 963 school addresses hosted on the same server advanced by just one measurement per hour."
+    "it": "Le pagine con HTML malformato e annidato oltre mille livelli bloccavano l'analisi dell'accesso civico: 11 enti restavano senza esito e il giro di dicembre non si chiudeva. Ora il giro è completato. Nel ricontrollo di Amministrazione trasparente, il limite di banda di un singolo sito su hosting condiviso mette ora in pausa solo quel sito: prima 963 indirizzi di siti scolastici ospitati sullo stesso server avanzavano di una sola misura all'ora.",
+    "en": "Pages with malformed HTML nested more than a thousand levels deep were blocking the civic access analysis: 11 bodies had no result and the December round could not close. The round is now complete. In the Transparent Administration recheck, the bandwidth limit of a single site on shared hosting now pauses only that site: previously, 963 addresses of school websites hosted on the same server advanced by only one measurement per hour."
    },
    "commit": [],
-   "n_commit": 6,
+   "n_commit": 5,
    "issue": [],
    "link": []
   }
