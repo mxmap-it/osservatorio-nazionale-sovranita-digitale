@@ -2,7 +2,7 @@
  "data": "2026-12-05",
  "settimana": "2026-W49",
  "fonte": {
-  "pvl-at": "1b6698b65a521277",
+  "pvl-at": "eb94302361cf91c3",
   "spesa-ict": "46566542067f4a12"
  },
  "voci": [
@@ -36,48 +36,48 @@
    "tipo": "metodo",
    "rilevante": true,
    "titolo": {
-    "it": "Verifica partecipata con gli enti: i contenuti «non trovati» trattati prima come nostri possibili errori",
-    "en": "Participatory verification with public bodies: “not found” items treated first as our possible errors"
+    "it": "Siti senza esito: prima si cercano i nostri errori, poi si verifica insieme all'ente",
+    "en": "Missing results: we look for our own errors first, then verify jointly with the body"
    },
    "sintesi": {
-    "it": "Fabio ha deciso che, nell'analisi dell'Amministrazione trasparente, i contenuti risultati «non trovati» vanno considerati prima di tutto come possibili errori dello strumento, da verificare con una ricerca dei difetti e un campione controllato a mano. Ogni ente avrà una propria pagina e la verifica avverrà insieme all'ente, una campagna alla volta, con comunicazioni informative al responsabile della trasparenza (RPCT) al posto delle notifiche; i risultati saranno considerati validati solo dopo lo scambio. Per ora non è stato inviato alcun messaggio.",
-    "en": "Fabio decided that, in the analysis of the “Amministrazione trasparente” (transparent administration) sections, items found to be “not found” should first be treated as possible errors of the tool, to be checked through a defect hunt and a manually reviewed sample. Each public body will have its own page and verification will take place together with the body, one campaign at a time, with informative communications to the transparency officer (RPCT) instead of notifications; results will be considered validated only after this exchange. No messages have been sent so far."
+    "it": "Con una decisione del 5 dicembre, Fabio ha stabilito che le sezioni «non trovate» si trattano anzitutto come possibili errori della rilevazione: prima si cercano i difetti, anche con un campione verificato a mano, poi si pubblica una pagina dedicata all'ente e si avvia una verifica partecipata con l'ente stesso, una campagna alla volta. Al momento non è previsto alcun invio. La presentazione del progetto è stata aggiornata di conseguenza: messaggio informativo al responsabile per la trasparenza (RPCT), comunicazioni informative al posto delle notifiche e validazione solo dopo lo scambio con l'ente.",
+    "en": "Under a decision taken on 5 December, Fabio established that sections marked \"not found\" are treated first and foremost as possible errors in the survey: defects are looked for first, including through a manually checked sample; then a page dedicated to the body is published and a participatory verification is started with the body itself, one campaign at a time. No messages are being sent at this stage. The project presentation was updated accordingly: an informative message to the transparency officer (RPCT), informative communications instead of notifications, and validation only after the exchange with the body."
    },
    "commit": [],
-   "n_commit": 4,
+   "n_commit": 2,
    "issue": [],
    "link": []
   },
   {
    "id": "2026-12-05-pvl-at-2",
    "contesto": "pvl-at",
-   "tipo": "bugfix",
-   "rilevante": false,
+   "tipo": "analisi",
+   "rilevante": true,
    "titolo": {
-    "it": "Accesso civico: corretta l'analisi di pagine con HTML malformato, completato il giro di dicembre",
-    "en": "Civic access: fixed parsing of pages with malformed HTML, December round completed"
+    "it": "Pilota di contro-verifica con modelli linguistici sui casi negativi",
+    "en": "Pilot cross-check with language models on negative cases"
    },
    "sintesi": {
-    "it": "Alcune pagine con HTML malformato, annidato oltre mille livelli, bloccavano l'analisi: 11 enti del giro di dicembre 2026 sull'accesso civico restavano senza esito e il giro non si chiudeva. L'analisi è stata riscritta per gestire questi casi, verificata su strutture fino a 5.000 livelli, e il giro è stato completato.",
-    "en": "Some pages with malformed HTML, nested more than a thousand levels deep, were blocking the analysis: 11 public bodies in the December 2026 civic access round remained without a result and the round could not be completed. The analysis was rewritten to handle these cases, tested on structures up to 5,000 levels deep, and the round has been completed."
+    "it": "È stato avviato un pilota che usa quattro modelli linguistici per ricontrollare in modo indipendente 40 casi in cui la rilevazione non aveva trovato la sezione Amministrazione trasparente o l'accesso civico. Le prime due diagnosi indicano possibili errori della rilevazione: un link alla sezione non raggiungibile classificato come «non trovato», e una pagina di servizio accettata come indice della sezione insieme a una piattaforma che blocca gli accessi da datacenter e non era stata provata da una connessione domestica. I risultati sono preliminari.",
+    "en": "A pilot was started that uses four language models to independently re-check 40 cases in which the survey had not found the Transparent Administration section or the civic access page. The first two diagnoses point to possible survey errors: an unreachable link to the section classified as \"not found\", and a service page accepted as the section index, together with a platform that blocks datacenter access and had not been tested from a home connection. The results are preliminary."
    },
    "commit": [],
-   "n_commit": 4,
+   "n_commit": 1,
    "issue": [],
    "link": []
   },
   {
    "id": "2026-12-05-pvl-at-3",
    "contesto": "pvl-at",
-   "tipo": "infrastruttura",
+   "tipo": "bugfix",
    "rilevante": false,
    "titolo": {
-    "it": "Continuità della rilevazione di uno dei livelli di monitoraggio",
-    "en": "Continuity of data collection for one of the monitoring levels"
+    "it": "Raccolta più robusta: HTML molto annidato e limiti di banda dei siti in hosting condiviso",
+    "en": "More robust collection: deeply nested HTML and bandwidth limits on shared-hosting sites"
    },
    "sintesi": {
-    "it": "Interventi tecnici per rendere più stabile la raccolta dati di uno dei livelli di monitoraggio, che si era interrotta nella notte e ora è di nuovo attiva in modo continuativo.",
-    "en": "Technical work to make data collection more stable for one of the monitoring levels, which had stopped overnight and is now running continuously again."
+    "it": "L'analisi delle pagine di accesso civico non si blocca più su HTML malformato annidato oltre mille livelli (verificato fino a 5.000): 11 enti della campagna di dicembre erano rimasti senza esito e il giro ora si è chiuso. Nel ricontrollo di Amministrazione trasparente, un limite di banda del singolo sito mette ora in pausa solo quel sito e non tutti quelli ospitati sullo stesso server: prima 963 indirizzi di scuole sullo stesso hosting avanzavano di una sola misura all'ora.",
+    "en": "The analysis of civic access pages no longer fails on malformed HTML nested beyond a thousand levels (tested up to 5,000): 11 bodies in the December campaign had been left without a result, and the round has now been completed. In the Transparent Administration re-check, a bandwidth limit on a single site now pauses only that site rather than all those hosted on the same server: previously 963 school addresses on the same hosting advanced by only one measurement per hour."
    },
    "commit": [],
    "n_commit": 2,
