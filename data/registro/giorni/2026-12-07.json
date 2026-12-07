@@ -3,7 +3,7 @@
  "settimana": "2026-W50",
  "fonte": {
   "spesa-ict": "3f702783fae9f06c",
-  "pvl-at": "ed08d7a03162dac0"
+  "pvl-at": "ec2548685f3b303f"
  },
  "voci": [
   {
@@ -135,12 +135,12 @@
    "tipo": "analisi",
    "rilevante": true,
    "titolo": {
-    "it": "Pilota Amministrazione trasparente: metà dei casi negativi aveva una sezione vera",
-    "en": "Transparent Administration pilot: half of the negative cases had a real section"
+    "it": "Pilota sull'Amministrazione trasparente: metà dei casi negativi verificati ha la sezione",
+    "en": "Transparency section pilot: half of the checked negative cases do have the section"
    },
    "sintesi": {
-    "it": "Nel pilota, per 10 dei 20 enti in cui la sezione Amministrazione trasparente risultava assente, una ricerca di controllo con modelli linguistici ha trovato una sezione effettivamente esistente. Per l'accesso civico, 35 pagine erano state scartate per motivi diversi dall'uso di JavaScript. Ne nascono due nuovi filoni di lavoro, su ingressi alternativi al sito registrato in IndicePA e su piattaforme esterne; nel frattempo l'estrazione degli indirizzi è stata resa più tollerante e i dati sono stati rielaborati.",
-    "en": "In the pilot, for 10 of the 20 bodies where the Transparent Administration section appeared to be missing, a control search using language models found a section that actually exists. For civic access requests, 35 pages had been discarded for reasons other than the use of JavaScript. This leads to two new lines of work, on alternative entry points to the website registered in IndicePA and on external platforms; meanwhile URL extraction was made more tolerant and the data was reprocessed."
+    "it": "Il pilota di verifica ha mostrato che in 10 dei 20 enti classificati senza sezione «Amministrazione trasparente» una sezione vera esiste ed è stata trovata con una contro-ricerca fatta da modelli linguistici. Per l'accesso civico sono state scartate 35 pagine, ma non a causa di JavaScript. È stata anche resa più tollerante l'estrazione degli indirizzi. I risultati hanno portato ad aprire due nuovi filoni di lavoro: ingressi alternativi al sito registrato in IndicePA e piattaforme esterne.",
+    "en": "The verification pilot showed that in 10 of the 20 entities classified as lacking an «Amministrazione trasparente» (transparency) section, a genuine section exists and was found through a counter-search carried out by language models. For civic access requests, 35 pages were discarded, but not because of JavaScript. Address extraction was also made more tolerant. The results led to two new lines of work: alternative entry points to the website registered in IndicePA, and external platforms."
    },
    "commit": [],
    "n_commit": 4,
@@ -153,15 +153,15 @@
    "tipo": "metodo",
    "rilevante": true,
    "titolo": {
-    "it": "Decisioni di metodo: violazione solo dopo l'imbuto di conferma, dati dichiarati provvisori",
-    "en": "Method decisions: violation only after the confirmation funnel, data declared provisional"
+    "it": "Decisioni di metodo: rilevamenti mancati trattati come errori, violazioni solo dopo conferma",
+    "en": "Method decisions: missed detections treated as bugs, violations only after confirmation"
    },
    "sintesi": {
-    "it": "Fabio ha deciso che una violazione sarà indicata solo dopo un imbuto di conferma, che la contro-ricerca con modelli linguistici avverrà solo a fine processo e che ogni mancato rilevamento sarà trattato come un errore da correggere; a regime si useranno modelli open-weight. Dal ciclo di gennaio il programma di rilevazione si presenterà ai siti come un normale browser Chrome. Ogni pagina pubblica riporterà l'avviso «dati assolutamente provvisori»; la sintesi del 7 novembre, ormai superata, resta pubblica e gli articoli saranno pubblicati subito, compreso uno sulle esenzioni PVL con dati e domande aperte.",
-    "en": "Fabio decided that a violation will be reported only after a confirmation funnel, that the counter-search with language models will take place only at the end of the process, and that every missed detection will be treated as an error to be fixed; at full operation, open-weight models will be used. From the January cycle, the survey program will present itself to websites as a normal Chrome browser. Every public page will carry the notice «data absolutely provisional»; the 7 November summary, now superseded, remains public, and articles will be published immediately, including one on PVL exemptions with data and open questions."
+    "it": "Fabio ha deciso che ogni rilevamento mancato va trattato come un errore del metodo, che la contro-ricerca con modelli linguistici si usa solo alla fine della procedura e che una violazione si segnala solo dopo l'intero imbuto di conferma; a regime si useranno modelli open-weight. Ogni pagina pubblica riporterà l'avviso «dati assolutamente provvisori»; la sintesi del 7 novembre, superata, resta pubblica e gli articoli si pubblicano subito. Dal ciclo di gennaio il programma di rilevazione si presenterà ai siti come un normale browser Chrome. Sono previsti un articolo pubblico sulle esenzioni PVL, con dati e domande aperte, e una pagina che spieghi l'imbuto con un diagramma di flusso pensata per un giurista.",
+    "en": "Fabio decided that every missed detection is to be treated as a method bug, that the language-model counter-search is used only at the end of the procedure, and that a violation is reported only after the full confirmation funnel; in steady state open-weight models will be used. Every public page will carry the notice «data strictly provisional»; the 7 November summary, now superseded, remains public and articles are published straight away. From the January cycle the survey client will present itself to websites as an ordinary Chrome browser. Planned next: a public article on PVL exemptions, with data and open questions, and a page explaining the funnel with a flowchart, written for a legal expert."
    },
    "commit": [],
-   "n_commit": 4,
+   "n_commit": 6,
    "issue": [],
    "link": []
   },
@@ -171,12 +171,12 @@
    "tipo": "pubblicazione",
    "rilevante": true,
    "titolo": {
-    "it": "Nuovo sito del Transparency Monitor con metodi, lavori in corso e roadmap",
-    "en": "New Transparency Monitor website with methods, work in progress and roadmap"
+    "it": "Nuovo sito del Transparency Monitor, con gruppo Telegram della comunità",
+    "en": "New Transparency Monitor website, with a community Telegram group"
    },
    "sintesi": {
-    "it": "Il sito del Transparency Monitor, realizzato con Bootstrap Italia, presenta i quattro pilastri del progetto, la documentazione dei metodi, lo stato dei lavori aggiornato ogni 5 minuti, la roadmap con le attività da avviare e le decisioni attese, una sezione per le segnalazioni con il modulo della verifica partecipata e una pagina per la comunità. In roadmap è prevista una pagina pubblica che spiega l'imbuto di conferma con un diagramma pensato anche per i giuristi.",
-    "en": "The Transparency Monitor website, built with Bootstrap Italia, presents the project's four pillars, the documentation of methods, work status updated every 5 minutes, the roadmap with activities to be started and pending decisions, a reporting section with the participatory verification form, and a community page. The roadmap includes a public page explaining the confirmation funnel with a diagram designed for legal experts as well."
+    "it": "Il sito del Transparency Monitor è stato rifatto con Bootstrap Italia: panoramica sui quattro pilastri, documentazione dei metodi, lavori in corso aggiornati quasi in tempo reale, roadmap con attività e decisioni attese, pagina per le segnalazioni con il modulo della verifica partecipata e sezione comunità. Sono stati aggiunti l'invito al gruppo Telegram della comunità, un avviso di versione beta con rimando alle GitHub Issues e una pagina con logo e kit grafico.",
+    "en": "The Transparency Monitor website was rebuilt with Bootstrap Italia: an overview of the four pillars, method documentation, work in progress updated in near real time, a roadmap with planned activities and pending decisions, a reporting page with the participatory verification form, and a community section. An invitation to the community Telegram group, a beta notice pointing to GitHub Issues, and a logo and brand kit page were added."
    },
    "commit": [],
    "n_commit": 4,
@@ -186,15 +186,51 @@
   {
    "id": "2026-12-07-pvl-at-4",
    "contesto": "pvl-at",
+   "tipo": "metodo",
+   "rilevante": true,
+   "titolo": {
+    "it": "876 enti fuori IndicePA entrano nel Monitor come gruppo a parte",
+    "en": "876 entities outside IndicePA join the Monitor as a separate group"
+   },
+   "sintesi": {
+    "it": "Per decisione di Fabio, gli 876 enti fuori IndicePA individuati dall'espansione dell'anagrafe (967 in totale, di cui 91 già presenti) entrano nel Monitor come gruppo distinto. È stata avviata la verifica della sezione Amministrazione trasparente sui 702 enti non ancora misurati; i risultati sono in corso. Il numero di enti in panoramica è ora calcolato direttamente dalla rilevazione.",
+    "en": "By Fabio's decision, the 876 entities outside IndicePA identified by the registry expansion (967 in total, 91 of which were already included) join the Monitor as a distinct group. The transparency section check has been launched on the 702 entities not yet measured; results are in progress. The number of entities shown in the overview is now computed directly from the survey run."
+   },
+   "commit": [],
+   "n_commit": 4,
+   "issue": [],
+   "link": []
+  },
+  {
+   "id": "2026-12-07-pvl-at-5",
+   "contesto": "pvl-at",
+   "tipo": "sviluppo",
+   "rilevante": false,
+   "titolo": {
+    "it": "Ingressi alternativi per trovare la sezione Amministrazione trasparente",
+    "en": "Alternative entry points to find the transparency section"
+   },
+   "sintesi": {
+    "it": "La ricerca della sezione Amministrazione trasparente ora parte anche da ingressi alternativi al sito registrato: home ricavate dall'email dell'ente in IndicePA, sezioni già note, dati della L. 190 e correzione di nomi di sito errati. Un ente prima non rilevato, Pignataro Patrimonio, ora viene trovato; l'elaborazione sul lotto completo è in corso.",
+    "en": "The search for the transparency section now also starts from entry points other than the registered website: homepages derived from the entity's email in IndicePA, already known sections, Law 190 data, and correction of wrong site names. A previously undetected entity, Pignataro Patrimonio, is now found; processing of the full batch is in progress."
+   },
+   "commit": [],
+   "n_commit": 4,
+   "issue": [],
+   "link": []
+  },
+  {
+   "id": "2026-12-07-pvl-at-6",
+   "contesto": "pvl-at",
    "tipo": "dati",
    "rilevante": false,
    "titolo": {
-    "it": "Dati delle rilevazioni distribuiti in parti sotto i 50 MB con strumento di ricomposizione",
-    "en": "Survey data distributed in parts under 50 MB with a reassembly tool"
+    "it": "Dati delle rilevazioni pubblicati in parti più facili da scaricare",
+    "en": "Survey data published in parts that are easier to download"
    },
    "sintesi": {
-    "it": "I file delle rilevazioni, compresi quelli in formato Parquet, sono ora divisi in parti sotto i 50 MB elencate in un manifest. Uno strumento dedicato permette di verificarle, ricomporle e caricarle in un database SQLite, con istruzioni nella documentazione dei dati.",
-    "en": "Survey files, including those in Parquet format, are now split into parts under 50 MB listed in a manifest. A dedicated tool makes it possible to verify, reassemble and load them into an SQLite database, with instructions in the data documentation."
+    "it": "I file delle rilevazioni vengono ora divisi in parti sotto i 50 MB, elencate in un indice, con uno strumento e istruzioni per verificarle, ricomporle e caricarle in un database. Questo rende più semplice riutilizzare e controllare i dati aperti.",
+    "en": "Survey run files are now split into parts under 50 MB, listed in a manifest, with a tool and instructions to verify them, join them back and load them into a database. This makes the open data easier to reuse and check."
    },
    "commit": [],
    "n_commit": 2,
