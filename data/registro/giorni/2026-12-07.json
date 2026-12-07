@@ -2,27 +2,29 @@
  "data": "2026-12-07",
  "settimana": "2026-W50",
  "fonte": {
-  "spesa-ict": "424972c25000ac26",
-  "pvl-at": "d480c4682f64680e"
+  "spesa-ict": "103ea02fb36da7e2",
+  "pvl-at": "b44e0f535d22d9da"
  },
  "voci": [
   {
    "id": "2026-12-07-spesa-ict-1",
    "contesto": "spesa-ict",
-   "tipo": "metodo",
+   "tipo": "analisi",
    "rilevante": true,
    "titolo": {
-    "it": "Nuova regola di perimetro: 1,63 mld di spesa incerta riclassificati come non ICT",
-    "en": "New perimeter rule: €1.63 bn of uncertain spending reclassified as non-ICT"
+    "it": "Risultato parziale 1.1: incerto a 10,31 mld e campagne sul 90,2% dell'incerto",
+    "en": "Partial result 1.1: uncertain spending at €10.31 bn, campaigns cover 90.2% of it"
    },
    "sintesi": {
-    "it": "Una nuova regola esclude dal perimetro ICT i contratti (CIG) che la «via 6» classifica come non ICT, che non hanno nessun codice CPV nella lista bianca e il cui testo non contiene segnali di cloud. Su un campione di 48 contratti letti, 46 erano non ICT, 2 ICT non cloud e nessuno cloud. Nella tabella unica degli spostamenti (versione 0.3.0) questo nuovo livello sposta 308 CIG dal 2024, pari a 1,63 mld netti, da «incerto» a «non ICT».",
-    "en": "A new rule removes from the ICT perimeter the contracts (CIGs) that «route 6» classifies as non-ICT, that have no CPV code on the whitelist and whose text contains no cloud signals. In a sample of 48 contracts that were read, 46 were non-ICT, 2 were non-cloud ICT and none were cloud. In the single table of reclassifications (version 0.3.0), this new level moves 308 CIGs from 2024 onwards, worth a net €1.63 bn, from «uncertain» to «non-ICT»."
+    "it": "Il rendiconto del risultato parziale 1.0 stimava dal 2024 una spesa certa di 3,37 mld (di cui cloud esterno 1,29 mld, per il 74,8% extra-UE) e un incerto di 11,94 mld. Con una nuova regola di perimetro (via 6 + CPV; su un campione di 48 CIG letti, 46 non ICT, 2 ICT non cloud, 0 cloud) 308 CIG per 1,63 mld netti sono risultati non ICT: nella versione 1.1 l'incerto scende a 10,31 mld e le campagne di accesso civico ne coprono il 90,2% (era 63,7%). I 1.730 CIG da 40.000 euro rimasti fuori da elenchi e campagne sono ora tutti motivati. Il risultato resta parziale.",
+    "en": "The partial result 1.0 report estimated, from 2024, certain spending of €3.37 bn (of which external cloud €1.29 bn, 74.8% non-EU) and uncertain spending of €11.94 bn. With a new perimeter rule (route 6 + CPV; in a sample of 48 CIGs read, 46 non-ICT, 2 ICT non-cloud, 0 cloud) 308 CIGs worth €1.63 bn net turned out to be non-ICT: in version 1.1 uncertain spending drops to €10.31 bn and the civic access campaigns cover 90.2% of it (was 63.7%). The 1,730 CIGs of €40,000 that were outside both lists and campaigns are now all explained. The result remains partial."
    },
    "commit": [
-    "mxmap-it/analisi-spesa-ict@22db6853a8"
+    "mxmap-it/analisi-spesa-ict@d9160921c1",
+    "mxmap-it/analisi-spesa-ict@22db6853a8",
+    "mxmap-it/analisi-spesa-ict@d7d9015731"
    ],
-   "n_commit": 1,
+   "n_commit": 3,
    "issue": [
     "mxmap-it/analisi-spesa-ict#78"
    ],
@@ -33,24 +35,22 @@
   {
    "id": "2026-12-07-spesa-ict-2",
    "contesto": "spesa-ict",
-   "tipo": "pubblicazione",
+   "tipo": "dati",
    "rilevante": true,
    "titolo": {
-    "it": "Risultato parziale 1.1: incerto a 10,31 mld, campagne sul 90,2% e dati aperti",
-    "en": "Partial result 1.1: uncertain at €10.31 bn, campaigns cover 90.2%, open data"
+    "it": "Dati aperti del risultato parziale: 667.303 CIG e prova di ripetibilità da clone pulito",
+    "en": "Open data for the partial result: 667,303 CIGs and reproducibility test from a clean clone"
    },
    "sintesi": {
-    "it": "Pubblicato il rendiconto del risultato parziale: per la spesa dal 2024 la parte certa vale 3,37 mld, di cui 1,29 mld di cloud esterno, che per il 74,8% va a fornitori extra-UE. La spesa incerta scende da 11,94 a 10,31 mld e le campagne di accesso civico ne coprono il 90,2% (era il 63,7%). I 1.730 contratti da 40.000 euro che risultavano fuori sia dall'elenco dei mancanti sia dalle campagne ora hanno tutti un motivo documentato. Sono pubblicati come dati aperti (CC BY-SA 4.0) i dati dei 667.303 contratti, con un dizionario dei dati. Una prova di ricostruzione da una copia pulita del codice ha prodotto 18 file su 18 identici. Aggiunta anche la pagina /progetto/integrazioni/ con dati, schemi e strumenti riusabili.",
-    "en": "The report on the partial result has been published: for spending from 2024 onwards, the certain share is worth €3.37 bn, of which €1.29 bn is external cloud, and 74.8% of that goes to non-EU suppliers. Uncertain spending falls from €11.94 bn to €10.31 bn, and the civic access campaigns now cover 90.2% of it (previously 63.7%). The 1,730 contracts of €40,000 that were outside both the list of missing items and the campaigns now all have a documented reason. Data on the 667,303 contracts is published as open data (CC BY-SA 4.0), with a data dictionary. A rebuild test from a clean copy of the code produced 18 out of 18 identical files. A new page, /progetto/integrazioni/, has also been added, with reusable data, schemas and tools."
+    "it": "È stato fissato un unico stato finale ufficiale della classificazione, usato da rendiconto, campagne e dati aperti. Pubblicati in /dati/risultato-parziale/ i dati per contratto (667.303 CIG) con dizionario, licenza CC BY-SA 4.0 e impronte SHA256. Una prova da clone pulito del repository ha riprodotto identici 18 file su 18, così che chiunque possa verificare i numeri.",
+    "en": "A single official final classification state was fixed, used by the report, the campaigns and the open data. Per-contract data (667,303 CIGs) were published under /dati/risultato-parziale/ with a data dictionary, CC BY-SA 4.0 licence and SHA256 checksums. A test from a clean clone of the repository reproduced 18 out of 18 files identically, so anyone can verify the figures."
    },
    "commit": [
-    "mxmap-it/analisi-spesa-ict@d9160921c1",
     "mxmap-it/analisi-spesa-ict@b51e9a92ca",
-    "mxmap-it/analisi-spesa-ict@d7d9015731",
     "mxmap-it/analisi-spesa-ict@c69c390461",
     "mxmap-it/analisi-spesa-ict@ee8ff334fc"
    ],
-   "n_commit": 5,
+   "n_commit": 3,
    "issue": [
     "mxmap-it/analisi-spesa-ict#78"
    ],
@@ -68,8 +68,8 @@
     "en": "Partial result 1.2: five key figures and seven charts with CSV data"
    },
    "sintesi": {
-    "it": "La nuova versione del risultato parziale ha un testo più breve, cinque numeri chiave e sette grafici. I grafici mostrano composizione, forbice, produttori, classi di importo, tipo di ente, anni e copertura delle campagne, e per ognuno i dati sono scaricabili in CSV. Viene contato anche il numero di enti con cloud certo da fornitori extra-UE: 1.701 su 20.402. I numeri della versione precedente restano invariati.",
-    "en": "The new version of the partial result has a shorter text, five key figures and seven charts. The charts show composition, range, suppliers, value brackets, type of body, years and campaign coverage, and the data behind each one can be downloaded as CSV. The number of bodies with certain cloud spending on non-EU suppliers is also counted: 1,701 out of 20,402. The figures from the previous version are unchanged."
+    "it": "Il rendiconto 1.2 è più corto e presenta cinque numeri chiave e sette grafici (composizione, forbice, produttori, classi di importo, tipo di ente, anni, copertura delle campagne), ciascuno con i dati in CSV. Nuovo il conteggio degli enti con cloud certo per giurisdizione: 1.701 extra-UE su 20.402. I numeri del risultato sono invariati.",
+    "en": "Report 1.2 is shorter and presents five key figures and seven charts (composition, range, vendors, amount bands, type of body, years, campaign coverage), each with its data in CSV. New is the count of bodies with certain cloud spending by jurisdiction: 1,701 non-EU out of 20,402. The result figures are unchanged."
    },
    "commit": [
     "mxmap-it/analisi-spesa-ict@5a7083937e",
@@ -86,15 +86,15 @@
   {
    "id": "2026-12-07-spesa-ict-4",
    "contesto": "spesa-ict",
-   "tipo": "metodo",
+   "tipo": "dati",
    "rilevante": true,
    "titolo": {
     "it": "Campagne di accesso civico ricalcolate: 13.089 richieste a 8.068 enti",
     "en": "Civic access campaigns recalculated: 13,089 requests to 8,068 bodies"
    },
    "sintesi": {
-    "it": "Le campagne di accesso civico sono state ricalcolate sullo stato finale ufficiale dei contratti e ora prevedono 13.089 richieste a 8.068 enti, con una programmazione mensile di 21.157 PEC. La campagna E è definitiva: 4.119 richieste a 4.102 enti, per 5.177 CIG. La campagna D comprende ora anche i contratti rimasti fuori elenco e sale a 7.438 richieste per 20.606 CIG. È stato aggiornato anche lo stato della ricerca sui contratti PNRR, che è in corso: su 8.301 CIG ne sono stati provati 8.049 e trovati 2.134, mentre il residuo è di 8.272 CIG per 129,6 M€.",
-    "en": "The civic access campaigns have been recalculated on the official final status of the contracts and now plan 13,089 requests to 8,068 bodies, with a monthly schedule of 21,157 certified emails (PEC). Campaign E is final: 4,119 requests to 4,102 bodies, covering 5,177 CIGs. Campaign D now also includes the contracts that were left off the list and grows to 7,438 requests covering 20,606 CIGs. The status of the search on PNRR contracts, which is still in progress, has also been updated: of 8,301 CIGs, 8,049 have been checked and 2,134 found, while the remainder is 8,272 CIGs worth €129.6 M."
+    "it": "La campagna E è definitiva (4.119 richieste a 4.102 enti, 5.177 CIG) e la campagna D è stata estesa ai CIG fuori elenco (7.438 richieste, 20.606 CIG). Dopo il riallineamento allo stato finale ufficiale le campagne contano 13.089 richieste a 8.068 enti, con una programmazione mensile di 21.157 PEC.",
+    "en": "Campaign E is final (4,119 requests to 4,102 bodies, 5,177 CIGs) and campaign D was extended to the CIGs outside the list (7,438 requests, 20,606 CIGs). After realignment with the official final state, the campaigns total 13,089 requests to 8,068 bodies, with a monthly schedule of 21,157 certified emails (PEC)."
    },
    "commit": [
     "mxmap-it/analisi-spesa-ict@60e30fdb9e",
@@ -109,17 +109,40 @@
    ]
   },
   {
-   "id": "2026-12-07-spesa-ict-5",
+   "id": "2026-12-07-spesa-ict-6",
    "contesto": "spesa-ict",
-   "tipo": "dati",
-   "rilevante": false,
+   "tipo": "metodo",
+   "rilevante": true,
    "titolo": {
-    "it": "Ambito soggettivo 0.7: legge dell'Abruzzo verificata sul BURA, Basilicata non reperibile",
-    "en": "Subjective scope 0.7: Abruzzo law verified in the BURA, Basilicata not retrievable"
+    "it": "Metodo per analizzare le risposte di accesso civico: schemi, KPI e nuovo livello L7",
+    "en": "Method for analysing civic access replies: schemas, KPIs and new L7 level"
    },
    "sintesi": {
-    "it": "La legge regionale dell'Abruzzo 45/2019 è stata verificata sul Bollettino ufficiale regionale (BURA), con copia delle pagine e impronta di controllo. La legge della Basilicata 1/2017 resta invece non reperibile da fonti istituzionali, e il tentativo è documentato nell'elenco delle fonti.",
-    "en": "Abruzzo regional law 45/2019 has been verified in the official regional bulletin (BURA), with a copy of the pages and a checksum. Basilicata law 1/2017, by contrast, remains unavailable from institutional sources, and the attempt is documented in the list of sources."
+    "it": "Su decisione di Fabio del 7/12/2026, le risposte delle amministrazioni saranno inizialmente interpretate solo tramite un modello linguistico, con domande, campi e dieci KPI dichiarati per ciascuna campagna A-E in configurazioni riutilizzabili. Un nuovo strumento propone, senza applicarli, gli spostamenti nella classificazione con la via «L7 accesso civico», distinguendo proposte e conferme e segnalando conflitti e CIG non presenti.",
+    "en": "Following Fabio's decision of 7/12/2026, replies from public bodies will initially be interpreted only through a language model, with questions, fields and ten KPIs declared for each campaign A-E in reusable configurations. A new tool proposes, without applying them, changes to the classification via the «L7 civic access» route, distinguishing proposals from confirmations and flagging conflicts and missing CIGs."
+   },
+   "commit": [
+    "mxmap-it/analisi-spesa-ict@f31d7fd5f3",
+    "mxmap-it/analisi-spesa-ict@238f30d124"
+   ],
+   "n_commit": 2,
+   "issue": [
+    "mxmap-it/analisi-spesa-ict#91"
+   ],
+   "link": []
+  },
+  {
+   "id": "2026-12-07-spesa-ict-5",
+   "contesto": "spesa-ict",
+   "tipo": "metodo",
+   "rilevante": false,
+   "titolo": {
+    "it": "Ambito soggettivo: legge regionale dell'Abruzzo verificata, Basilicata non ancora reperibile",
+    "en": "Subjective scope: Abruzzo regional law verified, Basilicata not yet retrievable"
+   },
+   "sintesi": {
+    "it": "La l.r. Abruzzo 45/2019 è stata verificata sul Bollettino ufficiale regionale, con impronta e OCR delle pagine. La l.r. Basilicata 1/2017 non è risultata raggiungibile da fonti istituzionali e il tentativo è documentato; l'ambito soggettivo passa alla versione 0.7.",
+    "en": "Abruzzo regional law 45/2019 was verified on the official regional bulletin, with checksum and OCR of the pages. Basilicata regional law 1/2017 could not be retrieved from institutional sources and the attempt is documented; the subjective scope moves to version 0.7."
    },
    "commit": [
     "mxmap-it/analisi-spesa-ict@e86552a891"
@@ -137,12 +160,30 @@
    "tipo": "analisi",
    "rilevante": true,
    "titolo": {
-    "it": "Amministrazione trasparente: 332 sezioni ritrovate su 857 enti risultati negativi",
-    "en": "Transparency section: 332 sections found among 857 entities that had tested negative"
+    "it": "Amministrazione trasparente: ingressi alternativi trovano 332 sezioni prima date per assenti",
+    "en": "Transparency sections: alternative entry points find 332 sections previously reported as missing"
    },
    "sintesi": {
-    "it": "Un pilota su 20 enti in cui la sezione Amministrazione trasparente non era stata trovata ha mostrato che in 10 casi la sezione c'era, individuata con una contro-ricerca tramite modelli linguistici. Per questo sono stati aggiunti alla ricerca altri punti di accesso, oltre al sito registrato in IndicePA: indirizzi ricavati dalle email dell'ente, sezioni già note e nomi di dominio corretti. Nel primo giro sono state trovate 332 sezioni tra gli 857 enti negativi per cui c'erano candidati. I risultati sono provvisori.",
-    "en": "A pilot on 20 entities whose Transparent Administration section had not been found showed that in 10 cases the section did exist; it was located through a cross-check search using language models. Other entry points were therefore added to the search besides the website registered in IndicePA: addresses derived from the entity's email, already known sections and corrected domain names. The first round found 332 sections among the 857 negative entities for which candidates were available. The results are provisional."
+    "it": "Il pilota ha mostrato che in 10 dei 20 enti risultati negativi esisteva in realtà una sezione «Amministrazione trasparente», individuata con la contro-ricerca tramite LLM. Per questo l'imbuto di ricerca ora prova anche ingressi alternativi al sito registrato in IndicePA: siti ricavati dall'email dell'ente, sezioni note e nomi di dominio corretti. Nel primo giro le sezioni trovate sono 332 su 857 enti negativi con candidati. Gli enti con un sito IndicePA errato sono ora segnalati sulla scheda con il sito vero e la fonte: è una nota di registro, non una violazione.",
+    "en": "The pilot showed that 10 of the 20 entities found negative actually had a «Transparent Administration» section, identified through an LLM-based counter-search. For this reason the search funnel now also tries entry points other than the website registered in IndicePA: sites derived from the entity's email, known sections and corrected domain names. In the first round, sections were found for 332 of the 857 negative entities with candidates. Entities whose IndicePA website is wrong are now flagged on their record with the real site and its source: this is a registry note, not a violation."
+   },
+   "commit": [],
+   "n_commit": 10,
+   "issue": [],
+   "link": []
+  },
+  {
+   "id": "2026-12-07-pvl-at-2",
+   "contesto": "pvl-at",
+   "tipo": "dati",
+   "rilevante": true,
+   "titolo": {
+    "it": "876 enti fuori IndicePA entrano nel Monitor come gruppo a parte",
+    "en": "876 entities outside IndicePA join the Monitor as a separate group"
+   },
+   "sintesi": {
+    "it": "Per decisione di Fabio, gli 876 enti non presenti in IndicePA individuati con l'espansione dell'anagrafe entrano nel Monitor come gruppo separato. Su 967 enti trovati, 91 erano già presenti. È stata avviata la ricerca delle sezioni Amministrazione trasparente sui 702 enti non ancora misurati, insieme a una rilevazione sull'accesso civico. I risultati dell'accesso civico ora sommano i due gruppi.",
+    "en": "Following Fabio's decision, the 876 entities missing from IndicePA that were identified by expanding the registry join the Monitor as a separate group. Of the 967 entities found, 91 were already included. A search for Transparent Administration sections has started on the 702 entities not yet measured, along with a survey of civic access. Civic access results now combine the two groups."
    },
    "commit": [],
    "n_commit": 8,
@@ -150,35 +191,17 @@
    "link": []
   },
   {
-   "id": "2026-12-07-pvl-at-2",
-   "contesto": "pvl-at",
-   "tipo": "sviluppo",
-   "rilevante": true,
-   "titolo": {
-    "it": "Nuovo esito «sito IndicePA errato» nelle schede degli enti",
-    "en": "New “wrong IndicePA website” outcome on entity pages"
-   },
-   "sintesi": {
-    "it": "Se il sito vero di un ente è diverso da quello registrato in IndicePA, ora la scheda dell'ente lo segnala con una nota che indica il sito corretto e la fonte. Il totale di questi casi compare nella panoramica. Il caso viene registrato ma non conta come violazione.",
-    "en": "When an entity's real website differs from the one registered in IndicePA, the entity's page now flags it with a note giving the correct website and the source. The total of these cases appears in the overview. The case is recorded but does not count as a violation."
-   },
-   "commit": [],
-   "n_commit": 2,
-   "issue": [],
-   "link": []
-  },
-  {
    "id": "2026-12-07-pvl-at-3",
    "contesto": "pvl-at",
-   "tipo": "metodo",
+   "tipo": "analisi",
    "rilevante": true,
    "titolo": {
-    "it": "Scelte di metodo: violazione solo dopo l'imbuto di conferma, dati dichiarati provvisori",
-    "en": "Method choices: a violation only after the confirmation funnel, data labelled provisional"
+    "it": "Sezioni dietro certificati TLS non validi: 247 sezioni lette e integrate",
+    "en": "Sections behind invalid TLS certificates: 247 sections read and integrated"
    },
    "sintesi": {
-    "it": "Fabio ha deciso che una violazione si attribuisce solo dopo l'intero imbuto di conferma. La contro-ricerca con modelli linguistici si fa solo alla fine della procedura, e ogni mancato rilevamento va trattato come un errore da correggere. Ogni pagina pubblica porterà l'avviso «dati assolutamente provvisori». La sintesi del 7 novembre, ormai superata, resta pubblica. Dal ciclo di gennaio le pagine saranno visitate come le vede un normale browser, e a regime si useranno modelli open-weight. Sono previsti anche una pagina pubblica che spiega l'imbuto a un giurista, con diagramma di flusso, e un articolo con dati e domande sulle esenzioni PVL.",
-    "en": "Fabio decided that a violation is attributed only after the full confirmation funnel. The cross-check search with language models is done only at the end of the procedure, and every missed detection is to be treated as an error to fix. Every public page will carry the notice “data absolutely provisional”. The 7 November summary, now superseded, remains public. From the January cycle pages will be visited as an ordinary browser sees them, and open-weight models will be used once in steady operation. Also planned are a public page explaining the funnel to a legal expert, with a flowchart, and an article with data and questions on PVL exemptions."
+    "it": "Il Monitor ora legge anche le sezioni Amministrazione trasparente servite con un certificato TLS problematico. Un certificato viene segnalato come difettoso solo se anche un normale browser Chrome mostra l'avviso. Sono state integrate 247 sezioni: 210 risultano in regola, 19 non indicizzabili e 18 con certificato non valido. Il nuovo stato è «presente, ma con certificato TLS non valido». Per gli enti senza sito in IndicePA si chiede ora l'indirizzo del sito a modelli LLM, a rotazione. Resta da risolvere la lettura dei siti che Chrome apre ma lo strumento della mappa no.",
+    "en": "The Monitor now also reads Transparent Administration sections served with a problematic TLS certificate. A certificate is flagged as defective only if a regular Chrome browser also shows the warning. 247 sections have been integrated: 210 are compliant, 19 are not indexable and 18 have an invalid certificate. The new status is «present, but with an invalid TLS certificate». For entities with no website in IndicePA, LLM models are now asked for the site address, in rotation. Reading the sites that Chrome opens but the map's tool does not is still an open issue."
    },
    "commit": [],
    "n_commit": 6,
@@ -188,54 +211,36 @@
   {
    "id": "2026-12-07-pvl-at-4",
    "contesto": "pvl-at",
-   "tipo": "dati",
+   "tipo": "pubblicazione",
    "rilevante": true,
    "titolo": {
-    "it": "876 enti fuori IndicePA entrano nel Monitor come gruppo a parte",
-    "en": "876 entities outside IndicePA join the Monitor as a separate group"
+    "it": "Nuovo sito del Transparency Monitor con statistiche avanzate e gruppo della comunità",
+    "en": "New Transparency Monitor website with advanced statistics and a community group"
    },
    "sintesi": {
-    "it": "Dei 967 enti aggiunti con l'espansione dell'anagrafe, 876 non sono in IndicePA (91 c'erano già) ed entrano nel Monitor come gruppo separato, per decisione di Fabio. L'analisi della sezione Amministrazione trasparente è partita sui 702 di questi enti non ancora misurati, ed è stato completato il giro sull'accesso civico. Il numero di enti nella panoramica ora si calcola dai dati della rilevazione.",
-    "en": "Of the 967 entities added through the expansion of the registry, 876 are not in IndicePA (91 were already there) and join the Monitor as a separate group, as decided by Fabio. The analysis of the Transparent Administration section has started on the 702 of these entities not yet measured, and the round on civic access has been completed. The number of entities in the overview is now calculated from the survey data."
+    "it": "Il sito del Monitor adotta Bootstrap Italia. Contiene una panoramica sui quattro pilastri, la documentazione dei metodi, lo stato dei lavori aggiornato quasi in tempo reale, la roadmap con le decisioni attese, le segnalazioni e la verifica partecipata. È stata aggiunta una pagina di statistiche avanzate con esiti, imbuto di scoperta, gestori, regioni, categorie e accesso civico; i grafici sono accessibili anche come tabelle. Sono disponibili anche un gruppo Telegram della comunità, un avviso di versione beta con rimando a GitHub Issues e una pagina con logo e brand kit.",
+    "en": "The Monitor's website now uses Bootstrap Italia. It includes an overview of the four pillars, method documentation, a near real-time work status, the roadmap with pending decisions, reports and participatory verification. An advanced statistics page was added with outcomes, the discovery funnel, providers, regions, categories and civic access; charts are also accessible as tables. A community Telegram group, a beta notice pointing to GitHub Issues and a page with the logo and brand kit are also available."
    },
    "commit": [],
-   "n_commit": 6,
+   "n_commit": 8,
    "issue": [],
    "link": []
   },
   {
    "id": "2026-12-07-pvl-at-5",
    "contesto": "pvl-at",
-   "tipo": "pubblicazione",
+   "tipo": "metodo",
    "rilevante": true,
    "titolo": {
-    "it": "Nuovo sito del Transparency Monitor con pagina di Statistiche avanzate",
-    "en": "New Transparency Monitor website with an Advanced statistics page"
+    "it": "Decisioni di metodo: conferma prima delle violazioni e dati dichiarati provvisori",
+    "en": "Method decisions: confirmation before violations and data declared provisional"
    },
    "sintesi": {
-    "it": "Il sito del Monitor, costruito con Bootstrap Italia, ha ora: panoramica dei quattro pilastri, documentazione dei metodi, lavori in corso aggiornati quasi in tempo reale, roadmap con le decisioni attese, segnalazioni e verifica partecipata, gruppo Telegram della comunità e kit del logo. La nuova pagina Statistiche avanzate mostra gli esiti per Amministrazione trasparente, gestori, regioni e categorie, e l'accesso civico (enti in IndicePA ed enti fuori IndicePA sommati). I grafici sono leggibili anche come tabelle accessibili.",
-    "en": "The Monitor website, built with Bootstrap Italia, now has: an overview of the four pillars, documentation of the methods, work in progress updated almost in real time, a roadmap with pending decisions, reports and participatory verification, the community Telegram group and a logo kit. The new Advanced statistics page shows the outcomes for Transparent Administration, providers, regions and categories, and civic access (entities in IndicePA and entities outside IndicePA added together). The charts can also be read as accessible tables."
+    "it": "Fabio ha deciso che ogni mancato rilevamento sarà trattato come un errore del metodo e che la contro-ricerca con LLM avverrà solo a fine pipeline. Un ente sarà indicato in violazione solo dopo l'imbuto di conferma, e a regime si useranno modelli open-weight. Ogni pagina pubblica mostrerà l'avviso «dati assolutamente provvisori». Dal ciclo di gennaio il client si comporterà come un normale browser Chrome. Sono previsti un articolo sulle esenzioni PVL e una pagina che spieghi l'imbuto a un giurista. Il limite dei menu generati via JavaScript, presente nel metodo 1.2.0, è superato; i file dei dati pubblicati sono ora divisi in parti sotto i 50 MB, con uno strumento per ricomporli.",
+    "en": "Fabio decided that every missed detection will be treated as a method error and that the LLM counter-search will run only at the end of the pipeline. An entity will be reported as in violation only after the confirmation funnel, and open-weight models will be used at full operation. Every public page will show the notice «data absolutely provisional». From the January cycle the client will behave like a regular Chrome browser. An article on PVL exemptions and a page explaining the funnel to a legal expert are planned. The limitation on JavaScript-generated menus in method 1.2.0 has been overcome; published data files are now split into parts under 50 MB, with a tool to reassemble them."
    },
    "commit": [],
    "n_commit": 10,
-   "issue": [],
-   "link": []
-  },
-  {
-   "id": "2026-12-07-pvl-at-6",
-   "contesto": "pvl-at",
-   "tipo": "documentazione",
-   "rilevante": false,
-   "titolo": {
-    "it": "Dati delle rilevazioni pubblicati in parti più piccole, con istruzioni per riunirle",
-    "en": "Survey data published in smaller parts, with instructions to rejoin them"
-   },
-   "sintesi": {
-    "it": "Ora i file di ogni rilevazione sono divisi in parti sotto i 50 MB, elencate in un manifest. Le istruzioni spiegano come verificare le parti, riunirle e caricarle in un database, così i dati si scaricano e si riutilizzano più facilmente.",
-    "en": "The files of each survey are now split into parts under 50 MB, listed in a manifest. The instructions explain how to verify the parts, rejoin them and load them into a database, so the data are easier to download and reuse."
-   },
-   "commit": [],
-   "n_commit": 2,
    "issue": [],
    "link": []
   }
