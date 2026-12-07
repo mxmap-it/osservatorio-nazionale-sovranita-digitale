@@ -3,7 +3,7 @@
  "settimana": "2026-W45",
  "fonte": {
   "spesa-ict": "88f905e6a467ebef",
-  "pvl-at": "11527cf2d7b968f6"
+  "pvl-at": "95bdff0eadd4eaa8"
  },
  "voci": [
   {
@@ -134,38 +134,38 @@
    "link": []
   },
   {
-   "id": "2026-11-04-pvl-at-2",
-   "contesto": "pvl-at",
-   "tipo": "metodo",
-   "rilevante": true,
-   "titolo": {
-    "it": "Metodo 1.2.0: regole più prudenti per classificare siti non raggiungibili o bloccati",
-    "en": "Method 1.2.0: more cautious rules for classifying unreachable or blocked sites"
-   },
-   "sintesi": {
-    "it": "Pubblicata la versione 1.2.0 del metodo, che cambia alcune regole di classificazione: un reindirizzamento finale non conta come contenuto, alcuni errori di connessione sicura non vengono più attribuiti a sistemi di protezione (WAF), i blocchi silenziosi del traffico sono distinti dalla semplice irraggiungibilità e i limiti di traffico imposti dai server prevedono un'attesa e una ripetizione. Inoltre, quando l'indirizzo indicato nei dati della legge 190 non corrisponde al sito dell'ente, da quell'indirizzo non si deducono più esiti negativi come «irraggiungibile» o «sezione non individuata».",
-    "en": "Version 1.2.0 of the method has been published, changing some classification rules: a final redirect does not count as content, some secure-connection errors are no longer attributed to protection systems (WAF), silent traffic blocks are distinguished from simple unreachability, and rate limits imposed by servers now trigger a wait and a retry. In addition, when the address given in the Law 190 data does not match the entity's website, negative outcomes such as «unreachable» or «section not found» are no longer inferred from that address."
-   },
-   "commit": [],
-   "n_commit": 6,
-   "issue": [],
-   "link": []
-  },
-  {
    "id": "2026-11-04-pvl-at-1",
    "contesto": "pvl-at",
    "tipo": "sviluppo",
    "rilevante": false,
    "titolo": {
-    "it": "Amministrazione trasparente: nuova versione 1.2.0 dello strumento di rilevazione",
-    "en": "Transparency sections: new version 1.2.0 of the survey tool"
+    "it": "Nuova versione 1.2.0 dello strumento di monitoraggio di «Amministrazione trasparente»",
+    "en": "New version 1.2.0 of the «Amministrazione trasparente» monitoring tool"
    },
    "sintesi": {
-    "it": "Lo strumento che verifica le sezioni «Amministrazione trasparente» dei siti della PA, finora in versione beta, è stato riorganizzato in un modulo autonomo e portato alla versione 1.2.0. La nuova versione separa le fasi di verifica, misura e ricerca della sezione, conserva registri completi e ripete a distanza di 60 minuti le misure negative prima di confermarle, così da ridurre i falsi esiti.",
-    "en": "The tool that checks the «Amministrazione trasparente» (transparency) sections of public administration websites, until now in beta, has been reorganised into a standalone module and brought to version 1.2.0. The new version separates the verification, measurement and section-finding phases, keeps complete logs and repeats negative measurements after 60 minutes before confirming them, in order to reduce false results."
+    "it": "Il modulo di analisi delle sezioni «Amministrazione trasparente», finora in versione beta, è stato riportato in un nuovo repository con una struttura più ordinata e aggiornato alla versione 1.2.0. Le verifiche sui siti ora conservano registri completi e gli esiti incerti vengono ricontrollati dopo 60 minuti. Sono state aggiornate anche la specifica (0.3) e la descrizione del metodo (1.2.0).",
+    "en": "The module that analyses «Amministrazione trasparente» sections, previously in beta, has been moved into a new repository with a more orderly structure and updated to version 1.2.0. Checks on websites now keep complete logs, and uncertain results are checked again after 60 minutes. The specification (0.3) and the method description (1.2.0) were also updated."
    },
    "commit": [],
-   "n_commit": 6,
+   "n_commit": 10,
+   "issue": [],
+   "link": []
+  },
+  {
+   "id": "2026-11-04-pvl-at-2",
+   "contesto": "pvl-at",
+   "tipo": "metodo",
+   "rilevante": false,
+   "titolo": {
+    "it": "Regole più prudenti per classificare i siti irraggiungibili o senza sezione trasparenza",
+    "en": "More cautious rules for classifying sites as unreachable or lacking a transparency section"
+   },
+   "sintesi": {
+    "it": "Sono state riviste le regole di classificazione per non scambiare problemi tecnici per assenza di contenuti. Un reindirizzamento finale non conta più come pagina con contenuto. Alcuni errori di connessione cifrata non vengono più attribuiti a sistemi di filtraggio, e i blocchi silenziosi del traffico sono distinti dagli altri casi. Se il sito non risponde per eccesso di richieste, lo strumento attende e riprova. Infine, l'host che pubblica il file della L. 190 non viene più trattato come sito dell'ente: da quell'host non si deduce quindi che l'ente sia irraggiungibile o privo della sezione.",
+    "en": "The classification rules were revised so that technical problems are not mistaken for missing content. A final redirect no longer counts as a page with content. Some encrypted-connection errors are no longer attributed to filtering systems, and silent traffic blocks are distinguished from other cases. When a site does not respond because of too many requests, the tool waits and tries again. Finally, the host that publishes the Law 190 file is no longer treated as the entity's own website, so it is no longer used to conclude that an entity is unreachable or lacks the section."
+   },
+   "commit": [],
+   "n_commit": 10,
    "issue": [],
    "link": []
   },
@@ -179,11 +179,11 @@
     "en": "Diagnosis of the beta version on a sample of 223 entities; comparison pilot under way"
    },
    "sintesi": {
-    "it": "Gli esiti della versione beta sono stati riesaminati su un campione di 223 enti per individuare le cause degli errori, tra cui sezioni non individuate perché la ricerca ripiegava sul sito del fornitore anziché su quello dell'ente. Sono stati ricavati 22 casi di controllo da misure reali per verificare che le nuove versioni non cambino gli esiti corretti; è in corso un pilota che confronta la beta con la versione 1.2.0, i cui risultati non sono ancora disponibili.",
-    "en": "The results of the beta version were re-examined on a sample of 223 entities to identify the causes of errors, including sections not found because the search fell back on the supplier's website instead of the entity's. 22 control cases were derived from real measurements to check that new versions do not change correct results; a pilot comparing the beta with version 1.2.0 is under way, and its results are not yet available."
+    "it": "I risultati della versione beta sono stati riesaminati su un campione di 223 enti per capire perché alcuni esiti fossero sbagliati. Tra le cause trovate ci sono le sezioni «non individuate» perché lo strumento ripiegava sul sito del fornitore invece che su quello dell'ente. Per verificare che la nuova versione non introduca regressioni sono stati preparati casi di prova da 22 misure reali. È in corso un pilota che confronta la beta con la versione 1.2.0; i risultati non sono ancora disponibili.",
+    "en": "The results of the beta version were re-examined on a sample of 223 entities to understand why some results were wrong. One of the causes found was that sections were reported as «not found» because the tool fell back to the vendor's website instead of the entity's own. To check that the new version does not introduce regressions, test cases were built from 22 real measurements. A pilot comparing the beta with version 1.2.0 is under way; its results are not yet available."
    },
    "commit": [],
-   "n_commit": 8,
+   "n_commit": 16,
    "issue": [],
    "link": []
   }

@@ -3,7 +3,7 @@
  "settimana": "2026-W45",
  "fonte": {
   "spesa-ict": "1cf10be015139834",
-  "pvl-at": "6eaf5e44721a73f3"
+  "pvl-at": "28b02b3d6f6f93c1"
  },
  "voci": [
   {
@@ -162,56 +162,38 @@
    ]
   },
   {
-   "id": "2026-11-05-pvl-at-1",
+   "id": "2026-11-05-pvl-at-2",
    "contesto": "pvl-at",
    "tipo": "metodo",
    "rilevante": true,
    "titolo": {
-    "it": "Metodo di classificazione 1.2.1 e 1.3.0: certificati non validi e conferma su 3 giorni",
-    "en": "Classification method 1.2.1 and 1.3.0: invalid certificates and 3-day confirmation"
+    "it": "Metodo 1.2.1: home page con certificato non valido classificate come «TLS invalido»",
+    "en": "Method 1.2.1: home pages with an invalid certificate classified as «invalid TLS»"
    },
    "sintesi": {
-    "it": "Con la versione 1.2.1, per decisione di Fabio, una home page con certificato non valido viene classificata come «tls invalido», ma se il contenuto è leggibile la navigazione prosegue; sul pilota 18 siti sono stati riclassificati. La versione 1.3.0 introduce una regola più prudente: un esito di rete negativo è confermato solo se si ripete in almeno 3 giorni diversi. Ogni cambio di metodo è ora registrato e documentato in una pagina «Metodo» dedicata.",
-    "en": "With version 1.2.1, by Fabio's decision, a home page with an invalid certificate is classified as «invalid TLS», but if the content is readable the crawl continues; on the pilot, 18 sites were reclassified. Version 1.3.0 introduces a more cautious rule: a negative network outcome is confirmed only if it recurs on at least 3 different days. Every method change is now recorded and documented on a dedicated «Method» page."
+    "it": "Con la nuova versione della classificazione, una home page con certificato non valido viene registrata come «TLS invalido». Viene poi ricaricata senza verifica del certificato e, se il contenuto è leggibile, la navigazione prosegue. La ricerca avviene solo sulle pagine accettate e il ritmo delle richieste è regolato per singolo indirizzo di rete. Su decisione di Fabio, la correzione ha riclassificato 18 casi nella rilevazione pilota; nei casi di prova gli esiti sono rimasti invariati.",
+    "en": "With the new version of the classification, a home page with an invalid certificate is recorded as «invalid TLS». It is then reloaded without certificate verification and, if the content is readable, navigation continues. Search is limited to accepted pages, and the request rate is set per individual network address. Following a decision by Fabio, the fix reclassified 18 cases in the pilot survey; results in the test cases were unchanged."
    },
    "commit": [],
-   "n_commit": 9,
-   "issue": [],
-   "link": []
-  },
-  {
-   "id": "2026-11-05-pvl-at-2",
-   "contesto": "pvl-at",
-   "tipo": "pubblicazione",
-   "rilevante": true,
-   "titolo": {
-    "it": "Primi dati pubblici del monitoraggio della trasparenza: run pilota in licenza CC BY 4.0",
-    "en": "First public data from the transparency monitor: pilot run under CC BY 4.0 licence"
-   },
-   "sintesi": {
-    "it": "È stato pubblicato il primo contenuto dell'archivio dati aperto del monitoraggio: il run pilota di novembre 2026 (metodo 1.2.0), con manifest verificabile tramite impronte sha256 e licenza CC BY 4.0. In parallelo è stata predisposta un'anteprima del sito statico di consultazione, per ora popolata con dati di prova.",
-    "en": "The first content of the monitor's open data archive has been published: the November 2026 pilot run (method 1.2.0), with a manifest verifiable through sha256 fingerprints and a CC BY 4.0 licence. In parallel, a preview of the static browsing site has been prepared, currently populated with test data."
-   },
-   "commit": [],
-   "n_commit": 4,
+   "n_commit": 6,
    "issue": [],
    "link": []
   },
   {
    "id": "2026-11-05-pvl-at-3",
    "contesto": "pvl-at",
-   "tipo": "analisi",
+   "tipo": "metodo",
    "rilevante": true,
    "titolo": {
-    "it": "Pubblicità legale (PVL), livello 0: base normativa verificata e primo calcolo",
-    "en": "Legal publicity (PVL), level 0: verified legal basis and first calculation"
+    "it": "Metodo 1.3.0: un errore di rete vale come esito negativo solo se si ripete in 3 giorni diversi",
+    "en": "Method 1.3.0: a network failure counts as a negative result only if it recurs on 3 different days"
    },
    "sintesi": {
-    "it": "È stata redatta una scheda normativa verificata sulla pubblicità degli appalti, con prove documentali tracciabili: la delibera ANAC 529/2025 non riguarda il link, e la base primaria è l'art. 85 c.4 insieme all'art. 50 c.8-9. Su questa base è stato definito il metodo pvl-0.1 (regole R1-R8) ed eseguito un primo calcolo, in forma aggregata e senza nomi di enti.",
-    "en": "A verified legal fact sheet on procurement publicity has been drafted, with traceable documentary evidence: ANAC resolution 529/2025 does not concern the link, and the primary basis is Art. 85(4) together with Art. 50(8-9). On this basis the pvl-0.1 method (rules R1-R8) was defined and a first calculation was run, in aggregate form and without naming any body."
+    "it": "Con la nuova regola, un sito irraggiungibile è registrato come esito negativo solo se il controllo fallisce in almeno tre giorni diversi. Questo riduce i falsi negativi dovuti a disservizi temporanei. La regola è già implementata e coperta da test.",
+    "en": "Under the new rule, an unreachable site is recorded as a negative result only if the check fails on at least three different days. This reduces false negatives caused by temporary outages. The rule has already been implemented and is covered by tests."
    },
    "commit": [],
-   "n_commit": 8,
+   "n_commit": 2,
    "issue": [],
    "link": []
   },
@@ -221,15 +203,15 @@
    "tipo": "analisi",
    "rilevante": true,
    "titolo": {
-    "it": "PVL: 790.436 link deduplicati, 63.885 CIG rimandano alla dashboard generica ANAC",
-    "en": "PVL: 790,436 links deduplicated, 63,885 CIGs point to the generic ANAC dashboard"
+    "it": "PVL: base normativa verificata e inventario delle esenzioni (15 casi, 27 fonti)",
+    "en": "PVL: verified legal basis and inventory of exemptions (15 cases, 27 sources)"
    },
    "sintesi": {
-    "it": "La deduplica dei link di pubblicità legale ha individuato 790.436 URL su 38.877 host, base per dimensionare i controlli successivi; gli URL malformati sono contati come esito a sé. È emerso che 63.885 CIG hanno come link la dashboard generica ANAC anziché una pagina specifica; per questi è stata proposta una classificazione dedicata.",
-    "en": "Deduplication of legal publicity links identified 790,436 URLs across 38,877 hosts, the basis for sizing subsequent checks; malformed URLs are counted as an outcome in their own right. It emerged that 63,885 CIGs link to the generic ANAC dashboard instead of a specific page; a dedicated classification has been proposed for these."
+    "it": "È stata redatta una scheda normativa PVL; ogni fonte è conservata con impronta sha256. La verifica ha portato a una correzione: la delibera 529/2025 non riguarda il link, e la base primaria sono l'art. 85 c.4 e l'art. 50 c.8-9. È stato poi compilato un inventario delle possibili esenzioni (E1-E15, basato su 27 fonti), con la scomposizione delle irregolarità C1-bis e C1. Si è deciso che la validazione giuridica delle analisi PVL avverrà al termine dell'analisi.",
+    "en": "A PVL legal fact sheet was drafted; each source is preserved with a sha256 fingerprint. The review led to a correction: resolution 529/2025 does not concern the link, and the primary legal basis is art. 85(4) together with art. 50(8-9). An inventory of possible exemptions was then compiled (E1-E15, based on 27 sources), with a breakdown of the C1-bis and C1 irregularities. It was decided that legal validation of the PVL analyses will take place at the end of the analysis."
    },
    "commit": [],
-   "n_commit": 5,
+   "n_commit": 6,
    "issue": [],
    "link": []
   },
@@ -237,17 +219,35 @@
    "id": "2026-11-05-pvl-at-5",
    "contesto": "pvl-at",
    "tipo": "analisi",
-   "rilevante": false,
+   "rilevante": true,
    "titolo": {
-    "it": "PVL: inventario delle esenzioni normative e validazione giuridica a fine analisi",
-    "en": "PVL: inventory of legal exemptions and legal validation at the end of the analysis"
+    "it": "PVL: primo calcolo del livello 0 e deduplica di 790.436 link su 38.877 host",
+    "en": "PVL: first level-0 calculation and deduplication of 790,436 links across 38,877 hosts"
    },
    "sintesi": {
-    "it": "È stato compilato un inventario delle possibili esenzioni (E1-E15, 27 fonti con impronta sha256) e sono state scomposte le categorie di irregolarità C1-bis e C1, con una dashboard analitica riproducibile. È stato deciso che le analisi PVL saranno sottoposte a validazione giuridica al termine del lavoro.",
-    "en": "An inventory of possible exemptions has been compiled (E1-E15, 27 sources with sha256 fingerprints) and the irregularity categories C1-bis and C1 have been broken down, with a reproducible analytical dashboard. It was decided that the PVL analyses will undergo legal validation at the end of the work."
+    "it": "È stato eseguito il primo calcolo del livello 0 (metodo pvl-0.1, regole R1-R8), che individua perimetro e irregolarità C1-bis e C1. I risultati sono aggregati e non riportano nomi di enti. La deduplica dei link PVL ha contato 790.436 URL distribuiti su 38.877 host. Sono emersi inoltre 63.885 CIG il cui link punta alla dashboard generica ANAC, per i quali si propone una nuova categoria (C5). Per il livello successivo è stata fissata una regola di campionamento: almeno un URL per ogni mese di copertura.",
+    "en": "The first level-0 calculation was run (method pvl-0.1, rules R1-R8); it identifies the scope and the C1-bis and C1 irregularities. The results are aggregated and do not name any entities. Deduplication of the PVL links counted 790,436 URLs across 38,877 hosts. It also found 63,885 CIGs whose link points to the generic ANAC dashboard, for which a new category (C5) is proposed. For the next level, a sampling rule was set: at least one URL for each month of coverage."
    },
    "commit": [],
-   "n_commit": 4,
+   "n_commit": 8,
+   "issue": [],
+   "link": []
+  },
+  {
+   "id": "2026-11-05-pvl-at-1",
+   "contesto": "pvl-at",
+   "tipo": "metodo",
+   "rilevante": false,
+   "titolo": {
+    "it": "Specifica 1.0 e piano di lavoro per gli osservatori PVL e Amministrazione trasparente",
+    "en": "Specification 1.0 and work plan for the PVL and Transparent Administration observatories"
+   },
+   "sintesi": {
+    "it": "Dopo tre round di analisi di architettura, con una revisione critica, sono state fissate la specifica 1.0 e una tabella di marcia in dieci fasi. Gli osservatori PVL e Amministrazione trasparente condivideranno una base tecnica comune, ma quello sull'Amministrazione trasparente avrà una tassonomia e un ciclo di rilevazione propri. È stata inoltre definita una regola di governo del metodo: ogni cambiamento viene versionato e documentato in una pagina «Metodo».",
+    "en": "After three rounds of architecture analysis, including a critical review, specification 1.0 and a ten-phase roadmap were set. The PVL and Transparent Administration observatories will share a common technical base, but the Transparent Administration observatory will have its own taxonomy and measurement cycle. A method governance rule was also defined: every change is versioned and documented on a «Method» page."
+   },
+   "commit": [],
+   "n_commit": 7,
    "issue": [],
    "link": []
   },
@@ -257,30 +257,30 @@
    "tipo": "sviluppo",
    "rilevante": false,
    "titolo": {
-    "it": "PVL, livello 1: verifica dei link (C2-C4) con campionamento e conferma su 3 giorni",
-    "en": "PVL, level 1: link checks (C2-C4) with sampling and 3-day confirmation"
+    "it": "PVL livello 1: verifica dei link (C2-C4) con campionamento e regola dei 3 giorni",
+    "en": "PVL level 1: link checks (C2-C4) with sampling and the 3-day rule"
    },
    "sintesi": {
-    "it": "È stato sviluppato e documentato il metodo pvl-L1-0.1 per verificare l'effettivo funzionamento dei link di pubblicità legale (categorie C2-C4). Il campionamento prevede almeno un URL per ogni mese di copertura di ciascun modello di indirizzo, e si distingue tra semplice avviso e link vero e proprio; gli esiti negativi seguono la regola dei 3 giorni.",
-    "en": "The pvl-L1-0.1 method has been developed and documented to check whether legal publicity links actually work (categories C2-C4). Sampling requires at least one URL for each month of coverage of every address pattern, and a distinction is made between a mere notice and an actual link; negative outcomes follow the 3-day rule."
+    "it": "È stato implementato il livello 1 del metodo PVL (pvl-L1-0.1), che controlla dal vivo i link pubblicati per le categorie C2-C4. Il controllo usa il campionamento e la regola dei 3 giorni, e verifica gli esiti da più origini di rete. Dopo un primo test sono stati corretti alcuni aspetti, tra cui la gestione dei reindirizzamenti e il riconoscimento delle pagine di accesso.",
+    "en": "Level 1 of the PVL method (pvl-L1-0.1) was implemented; it checks the published links live for categories C2-C4. The check uses sampling and the 3-day rule, and verifies results from multiple network origins. After an initial test, some aspects were corrected, including redirect handling and the recognition of login pages."
    },
    "commit": [],
-   "n_commit": 5,
+   "n_commit": 4,
    "issue": [],
    "link": []
   },
   {
    "id": "2026-11-05-pvl-at-7",
    "contesto": "pvl-at",
-   "tipo": "documentazione",
+   "tipo": "sviluppo",
    "rilevante": false,
    "titolo": {
-    "it": "Specifica 1.0 e piano di lavoro per i monitoraggi PVL e Amministrazione trasparente",
-    "en": "Specification 1.0 and work plan for the PVL and Transparent Administration monitors"
+    "it": "Riorganizzazione del codice, contratti dei dati e anteprima del sito con dati fittizi",
+    "en": "Code reorganisation, data contracts and site preview with dummy data"
    },
    "sintesi": {
-    "it": "Dopo un'analisi di architettura con revisione critica, sono state fissate la specifica 1.0 e una roadmap in fasi (R0-R9) con quattro obiettivi; l'osservatorio sull'Amministrazione trasparente avrà un ciclo autonomo. È stato inoltre chiuso il confronto tra il pilota 1.2.0 e la versione beta.",
-    "en": "Following an architecture analysis with critical review, specification 1.0 and a phased roadmap (R0-R9) with four objectives were set; the Transparent Administration observatory will have its own independent cycle. The comparison between the 1.2.0 pilot and the beta version was also completed."
+    "it": "Il codice è stato riorganizzato in moduli con nomi in inglese e sono stati definiti 12 contratti per i formati dei dati, coperti da test. È stato inoltre creato un generatore di sito statico di 8 pagine, provato su dati fittizi costruiti a partire dalle distribuzioni del pilota.",
+    "en": "The code was reorganised into modules with English names, and 12 data-format contracts were defined and covered by tests. A static site generator of 8 pages was also created and tested on dummy data built from the pilot's distributions."
    },
    "commit": [],
    "n_commit": 7,

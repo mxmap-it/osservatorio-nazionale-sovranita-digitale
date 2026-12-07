@@ -3,7 +3,7 @@
  "settimana": "2026-W46",
  "fonte": {
   "spesa-ict": "d54471fa24dfd652",
-  "pvl-at": "832b667616f5715e"
+  "pvl-at": "af00d3e7f317c172"
  },
  "voci": [
   {
@@ -113,11 +113,11 @@
     "en": "Proposal for a unified four-level confidence scale"
    },
    "sintesi": {
-    "it": "È stata messa a punto una proposta di scala di confidenza unificata (versione 0.1), con quattro livelli ricavati dai controlli esistenti, per indicare quanto è affidabile ciascuna rilevazione sulla visibilità dei siti della PA. Si tratta di una proposta, non ancora applicata ai dati pubblicati.",
-    "en": "A proposal for a unified confidence scale (version 0.1) has been drafted, with four levels derived from existing checks, to indicate how reliable each measurement of PA website visibility is. This is a proposal and has not yet been applied to published data."
+    "it": "È stata formulata una prima proposta (versione 0.1) di scala di confidenza unica per le rilevazioni, con quattro livelli derivati dai controlli effettuati. Serve a dichiarare in modo uniforme quanto è affidabile ciascun esito; la proposta è ancora in fase di definizione.",
+    "en": "A first proposal (version 0.1) was drafted for a single confidence scale for the measurements, with four levels derived from the checks performed. It is meant to state consistently how reliable each result is; the proposal is still being defined."
    },
    "commit": [],
-   "n_commit": 1,
+   "n_commit": 2,
    "issue": [],
    "link": []
   },
@@ -127,15 +127,15 @@
    "tipo": "sviluppo",
    "rilevante": false,
    "titolo": {
-    "it": "Livelli di confidenza integrati nei prototipi dei cruscotti con dati di prova",
-    "en": "Confidence levels integrated into dashboard prototypes using test data"
+    "it": "Livelli di confidenza integrati nei prototipi delle dashboard con dati di prova",
+    "en": "Confidence levels integrated into dashboard prototypes with test data"
    },
    "sintesi": {
-    "it": "La scala di confidenza proposta è stata integrata nei prototipi dei cruscotti, con una pagina di approfondimento e grafici che ripartiscono i risultati per livello. I prototipi usano dati fittizi, modificati in modo che compaiano anche i casi da sottoporre a revisione, come i siti che bloccano l'accesso automatizzato; non contengono quindi numeri reali.",
-    "en": "The proposed confidence scale has been integrated into the dashboard prototypes, with a detailed page and charts breaking down results by level. The prototypes use dummy data, adjusted so that cases requiring review also appear, such as sites that block automated access; they therefore contain no real figures."
+    "it": "La nuova scala di confidenza è stata integrata nei prototipi delle dashboard, che usano ancora dati fittizi: una pagina di approfondimento e grafici a ciambella e a barre mostrano la distribuzione degli esiti per livello. I dati di prova simulano anche verifiche incrociate sui siti che bloccano l'accesso automatico, per mostrare come appaiono i casi da rivedere.",
+    "en": "The new confidence scale was integrated into the dashboard prototypes, which still use dummy data: a detail page and donut and bar charts show the distribution of results by level. The test data also simulate cross-checks on sites that block automated access, to show how cases needing review appear."
    },
    "commit": [],
-   "n_commit": 2,
+   "n_commit": 4,
    "issue": [],
    "link": []
   }

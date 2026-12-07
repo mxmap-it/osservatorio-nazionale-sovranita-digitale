@@ -3,7 +3,7 @@
  "settimana": "2026-W45",
  "fonte": {
   "spesa-ict": "8dd17ec898382f07",
-  "pvl-at": "42f11c5081e6d51f"
+  "pvl-at": "b524d4e5edfeba41"
  },
  "voci": [
   {
@@ -434,74 +434,92 @@
    "link": []
   },
   {
-   "id": "2026-11-06-pvl-at-3",
+   "id": "2026-11-06-pvl-at-1",
    "contesto": "pvl-at",
-   "tipo": "analisi",
+   "tipo": "metodo",
    "rilevante": true,
    "titolo": {
-    "it": "Amministrazione trasparente: pilota su 223 enti, 87 conformi e 23 non indicizzabili (provvisori)",
-    "en": "Transparent Administration: pilot on 223 bodies, 87 compliant and 23 not indexable (provisional)"
+    "it": "PVL livello 1: misure di rete con OONI e avvio del giro completo di novembre",
+    "en": "PVL level 1: network measurements with OONI and start of the full November run"
    },
    "sintesi": {
-    "it": "Il nuovo metodo di mappatura delle sezioni «Amministrazione trasparente» (at-map) è stato provato sui 223 enti della beta: concorda sul nucleo e corregge due errori sistematici della beta (10 e 16 enti); nel 29% dei casi (65) il riferimento comunicato ad ANAC ai sensi della L. 190 risulta superato. Per decisione di Fabio, basta una sola sezione attiva non indicizzabile dai motori di ricerca perché l'ente sia classificato non conforme all'art. 9: con questa regola il pilota conta 87 enti conformi e 23 non conformi, dati provvisori da confermare prima di qualsiasi uso esterno. Il giro completo su circa 30.700 enti è stimato in 1-2 giorni.",
-    "en": "The new mapping method for «Transparent Administration» sections (at-map) was tested on the 223 bodies of the beta: it agrees on the core and corrects two systematic errors in the beta (10 and 16 bodies); in 29% of cases (65) the reference submitted to ANAC under Law 190 is outdated. By Fabio's decision, a single active section that search engines cannot index is enough to classify the body as non-compliant with art. 9: under this rule the pilot counts 87 compliant and 23 non-compliant bodies, provisional figures to be confirmed before any external use. The full run on about 30,700 bodies is estimated at 1-2 days."
+    "it": "Il monitoraggio della visibilità dei siti della PA (PVL) adotta OONI, strumento aperto di misura della rete, per classificare con la sua tassonomia di errori ogni esito non dovuto direttamente al server (versione di metodo pvl-L1-0.2). È stata fissata una regola di ritmo per sito e per indirizzo, senza tetto di misure per notte, ed è partito il giro completo di livello 1 del ciclo 2026-11.",
+    "en": "The monitoring of PA website visibility (PVL) adopts OONI, an open network measurement tool, to classify with its error taxonomy every outcome not directly caused by the server (method version pvl-L1-0.2). A pacing rule per site and per address was set, with no nightly cap on measurements, and the full level 1 run of the 2026-11 cycle has started."
    },
    "commit": [],
-   "n_commit": 12,
+   "n_commit": 28,
    "issue": [],
    "link": []
   },
   {
-   "id": "2026-11-06-pvl-at-5",
+   "id": "2026-11-06-pvl-at-4",
    "contesto": "pvl-at",
    "tipo": "analisi",
    "rilevante": true,
    "titolo": {
-    "it": "Siti irraggiungibili: il 55% dei casi esaminati blocca solo le reti da datacenter",
-    "en": "Unreachable sites: 55% of examined cases block only datacenter networks"
+    "it": "Pilota su 223 enti: 87 conformi e 23 con sezioni non indicizzabili (provvisorio)",
+    "en": "Pilot on 223 entities: 87 compliant and 23 with non-indexable sections (provisional)"
    },
    "sintesi": {
-    "it": "I 135 casi che risultavano bloccati o irraggiungibili dal server sono stati verificati da una connessione domestica: 74 (55%) sono blocchi rivolti solo alle reti da datacenter, 41 sono irraggiungibili per tutti e 20 bloccati per tutti. Una seconda misura indipendente concorda su 132 casi su 135; emerge anche un nuovo difetto di pubblicazione, la catena di certificati TLS incompleta.",
-    "en": "The 135 cases that appeared blocked or unreachable from the server were checked from a home connection: 74 (55%) are blocks aimed only at datacenter networks, 41 are unreachable for everyone and 20 blocked for everyone. A second independent measurement agrees on 132 out of 135 cases; a new publication defect also emerged, the incomplete TLS certificate chain."
+    "it": "Il pilota sui 223 enti della beta concorda nel nucleo con la rilevazione precedente e corregge due errori sistematici (10 e 16 enti); in 65 casi (29%) il dato dichiarato ad ANAC risulta non aggiornato. Per decisione di Fabio, basta una sola sezione attiva non indicizzabile dai motori di ricerca per segnalare un possibile mancato rispetto dell'art. 9: con questa regola i risultati provvisori sono 87 enti conformi e 23 no, da confermare prima di ogni uso esterno.",
+    "en": "The pilot on the 223 beta entities agrees at its core with the previous survey and corrects two systematic errors (10 and 16 entities); in 65 cases (29%) the data declared to ANAC is out of date. By Fabio's decision, a single live section not indexable by search engines is enough to flag a possible breach of art. 9: under this rule the provisional results are 87 compliant entities and 23 non-compliant, to be confirmed before any external use."
    },
    "commit": [],
-   "n_commit": 12,
+   "n_commit": 6,
    "issue": [],
    "link": []
   },
   {
    "id": "2026-11-06-pvl-at-6",
    "contesto": "pvl-at",
-   "tipo": "analisi",
+   "tipo": "metodo",
    "rilevante": true,
    "titolo": {
-    "it": "Indicizzazione effettiva: sezioni su trasparenza-pa.net visibili su Google, non su Bing",
-    "en": "Actual indexing: sections on trasparenza-pa.net visible on Google, not on Bing"
+    "it": "Le difficoltà di rilevamento diventano oggetto di misura",
+    "en": "Detection difficulties become an object of measurement"
    },
    "sintesi": {
-    "it": "Su un campione di 300 coppie ente-sito, ricavate dai link PVL (20.635 coppie per 15.091 enti), sono state trovate 222 sezioni attive. Per le sezioni ospitate su trasparenza-pa.net, il robots.txt ammette Googlebot ma esclude gli altri motori; una prima verifica dell'indice conferma che risultano visibili su Google e assenti su Bing e DuckDuckGo. Il caso va confermato sul giro completo.",
-    "en": "In a sample of 300 body-site pairs, drawn from PVL links (20,635 pairs for 15,091 bodies), 222 live sections were found. For sections hosted on trasparenza-pa.net, robots.txt allows Googlebot but excludes other engines; a first index check confirms they are visible on Google and absent from Bing and DuckDuckGo. The case is to be confirmed in the full run."
+    "it": "Per principio indicato da Fabio, ogni ostacolo incontrato nel rilevare una sezione è trattato come possibile difformità di attuazione, non solo aggirato: link accessibile solo come immagine, etichetta diversa dalle denominazioni prescritte, link che richiede JavaScript. Si aggiunge il difetto di catena dei certificati incompleta, che prima faceva apparire irraggiungibili siti invece consultabili con un browser.",
+    "en": "Following a principle set by Fabio, every obstacle met when detecting a section is treated as a possible implementation non-conformity, not just worked around: a link available only as an image, a label differing from the prescribed names, a link requiring JavaScript. An incomplete certificate chain is added as a defect; it previously made sites look unreachable when they could in fact be viewed with a browser."
    },
    "commit": [],
-   "n_commit": 2,
+   "n_commit": 4,
    "issue": [],
    "link": []
   },
   {
-   "id": "2026-11-06-pvl-at-1",
+   "id": "2026-11-06-pvl-at-7",
    "contesto": "pvl-at",
-   "tipo": "metodo",
-   "rilevante": false,
+   "tipo": "analisi",
+   "rilevante": true,
    "titolo": {
-    "it": "PVL livello 1: misure di rete con OONI e avvio del giro mensile di novembre",
-    "en": "PVL level 1: network measurements with OONI and start of the November run"
+    "it": "Verifica da connessione domestica: il 55% dei casi irraggiungibili è un blocco verso i datacenter",
+    "en": "Check from a home connection: 55% of unreachable cases are blocks against datacenters"
    },
    "sintesi": {
-    "it": "Definita in bozza la metodologia di verifica dei siti (probe-0.1) e adottato OONI, strumento aperto di misura della rete, con la sua classificazione standard degli errori, per spiegare ogni esito di accesso non diretto. Le misure sono regolate da un ritmo per sito anziché da un tetto giornaliero. È partito il giro completo di livello 1 di novembre (2026-11-pvl).",
-    "en": "A draft site-verification methodology (probe-0.1) was defined, and OONI, an open network measurement tool, was adopted with its standard error classification to explain every access outcome that is not direct. Measurements are governed by a per-site pace rather than a daily cap. The full November level 1 run (2026-11-pvl) has started."
+    "it": "I casi irraggiungibili dal server sono stati ripetuti da una connessione domestica, con screenshot come prova: 74 su 135 (55%) sono blocchi rivolti ai soli datacenter, 41 irraggiungibili per tutti e 20 bloccati per tutti. Una seconda misura indipendente concorda in 132 casi su 135: 39 siti accettano il bot dichiarato da rete domestica, 32 solo un browser e 3 richiedono la conferma finale con un browser completo.",
+    "en": "Cases unreachable from the server were repeated from a home connection, with screenshots as evidence: 74 out of 135 (55%) are blocks aimed only at datacenters, 41 are unreachable for everyone and 20 blocked for everyone. A second independent measurement agrees in 132 of 135 cases: 39 sites accept the declared bot from a home network, 32 only a browser, and 3 require final confirmation with a full browser."
    },
    "commit": [],
-   "n_commit": 14,
+   "n_commit": 22,
+   "issue": [],
+   "link": []
+  },
+  {
+   "id": "2026-11-06-pvl-at-8",
+   "contesto": "pvl-at",
+   "tipo": "analisi",
+   "rilevante": true,
+   "titolo": {
+    "it": "Prima verifica dell'indicizzazione effettiva nei motori di ricerca",
+    "en": "First check of actual indexing in search engines"
+   },
+   "sintesi": {
+    "it": "Oltre a ciò che dichiara il robots.txt, si verifica ora se le sezioni compaiono davvero negli indici dei motori. Sul caso di una piattaforma che ospita le sezioni di molti enti, emerso nel pilota, le pagine risultano visibili su Google e non su Bing e DuckDuckGo, in modo coerente con le regole del robots.txt; il caso resta da confermare.",
+    "en": "Beyond what robots.txt declares, the method now checks whether sections actually appear in search engine indexes. For a platform hosting the sections of many entities, identified in the pilot, the pages are visible on Google but not on Bing and DuckDuckGo, consistent with its robots.txt rules; the case remains to be confirmed."
+   },
+   "commit": [],
+   "n_commit": 2,
    "issue": [],
    "link": []
   },
@@ -511,51 +529,69 @@
    "tipo": "metodo",
    "rilevante": false,
    "titolo": {
-    "it": "Responsabile unico del procedimento: fonti definite per i soli CIG da notificare",
-    "en": "Single procedure manager (RUP): sources defined for notifiable CIGs only"
+    "it": "Responsabile del procedimento: fonti e perimetro limitati agli appalti da notificare",
+    "en": "Procedure manager: sources and scope limited to the contracts to be notified"
    },
    "sintesi": {
-    "it": "Si è verificato che il nome del RUP non è ricavabile dagli open data della Banca dati nazionale dei contratti pubblici (BDNCP). Il RUP sarà quindi ricercato solo per i CIG da notificare, con due metodi: la consultazione web e l'estrazione dagli atti, per cui è stato realizzato un prototipo che segnala i casi incerti.",
-    "en": "It was verified that the RUP's name cannot be obtained from the open data of the National Public Contracts Database (BDNCP). The RUP will therefore be looked up only for the CIGs to be notified, using two methods: web consultation and extraction from official documents, for which a prototype that flags uncertain cases has been built."
+    "it": "Il responsabile unico del procedimento (RUP) non si ricava dagli open data ANAC: si cercherà solo per i CIG da notificare, tramite consultazione del portale pubblico e lettura degli atti, senza richieste di accesso civico ad ANAC. È stato realizzato un prototipo che estrae il RUP dagli atti, con un modello linguistico usato solo per i casi incerti.",
+    "en": "The sole procedure manager (RUP) cannot be derived from ANAC open data: it will be sought only for the CIGs to be notified, by consulting the public portal and reading the procurement acts, without civic access requests to ANAC. A prototype that extracts the RUP from the acts was built, with a language model used only for uncertain cases."
    },
    "commit": [],
-   "n_commit": 7,
+   "n_commit": 14,
    "issue": [],
    "link": []
   },
   {
-   "id": "2026-11-06-pvl-at-4",
-   "contesto": "pvl-at",
-   "tipo": "analisi",
-   "rilevante": false,
-   "titolo": {
-    "it": "Enti senza sezione trovata: 12 falsi negativi corretti, nuove difformità misurate",
-    "en": "Bodies with no section found: 12 false negatives corrected, new irregularities measured"
-   },
-   "sintesi": {
-    "it": "I casi senza sezione trovata sono stati riesaminati con un browser vero: 12 falsi negativi sono stati corretti e 51 casi classificati per causa (fra cui 14 senza sito in ingresso, 13 domini inesistenti e 10 home attive senza link). Dei 14 enti senza home, 13 risultano cessati in IndicePA e 1 senza sito. Su indicazione di Fabio, i problemi di rilevamento diventano difformità da misurare, come il link alla sezione costituito solo da un'immagine o un'etichetta diversa da quelle prescritte.",
-    "en": "Cases with no section found were re-examined with a real browser: 12 false negatives were corrected and 51 cases classified by cause (including 14 with no input site, 13 non-existent domains and 10 live home pages without a link). Of the 14 bodies without a home page, 13 are listed as ceased in IndicePA and 1 has no website. At Fabio's direction, detection problems become irregularities to be measured, such as a link to the section consisting only of an image or a label differing from the prescribed ones."
-   },
-   "commit": [],
-   "n_commit": 5,
-   "issue": [],
-   "link": []
-  },
-  {
-   "id": "2026-11-06-pvl-at-7",
+   "id": "2026-11-06-pvl-at-3",
    "contesto": "pvl-at",
    "tipo": "metodo",
    "rilevante": false,
    "titolo": {
-    "it": "Prova esplorativa: raggiungibilità delle sezioni dagli assistenti AI",
-    "en": "Exploratory test: reachability of sections by AI assistants"
+    "it": "Amministrazione trasparente: piano di lavoro e metodo di mappatura delle sezioni (bozza)",
+    "en": "Transparent Administration: work plan and section mapping method (draft)"
    },
    "sintesi": {
-    "it": "Su idea di Fabio si sta sperimentando una tecnica che verifica se gli assistenti AI riescono a leggere una sezione su richiesta. La prima prova riguarda solo 3 sezioni e dà esiti diversi fra fornitori. Le regole fissate sono poche verifiche per seduta e due conferme in giorni diversi.",
-    "en": "Following an idea of Fabio's, a technique is being tested to check whether AI assistants can read a section on request. The first test covers only 3 sections and gives different results across providers. The rules set are few checks per session and two confirmations on different days."
+    "it": "È stato definito il piano per analizzare le sezioni «Amministrazione trasparente» riusando gli strumenti del PVL, con un metodo in bozza (at-map-0.1) che individua le sezioni per cinque vie e verifica l'indicizzabilità sui robots.txt sia del sito sia della sezione. Una scala di client, dal bot dichiarato fino al browser, consente di distinguere che cosa blocca l'accesso; le prove iniziali hanno riguardato 8 enti e un campione di 300 coppie ente-sito, con 222 sezioni attive trovate.",
+    "en": "A plan was defined to analyse the «Transparent Administration» sections by reusing the PVL tools, with a draft method (at-map-0.1) that locates sections in five ways and checks indexability against the robots.txt of both the site and the section. A ladder of clients, from the declared bot up to a browser, makes it possible to tell what is blocking access; initial tests covered 8 entities and a sample of 300 entity-site pairs, finding 222 live sections."
    },
    "commit": [],
-   "n_commit": 2,
+   "n_commit": 20,
+   "issue": [],
+   "link": []
+  },
+  {
+   "id": "2026-11-06-pvl-at-5",
+   "contesto": "pvl-at",
+   "tipo": "analisi",
+   "rilevante": false,
+   "titolo": {
+    "it": "Revisione degli enti senza sezione trovata: 12 falsi negativi corretti",
+    "en": "Review of entities with no section found: 12 false negatives corrected"
+   },
+   "sintesi": {
+    "it": "Gli enti per cui non era stata trovata la sezione sono stati riesaminati con un browser vero: 12 falsi negativi corretti e 51 casi classificati per causa per la verifica manuale. Il confronto con l'anagrafe IndicePA dei 14 enti senza sito ha mostrato 13 enti cessati e 1 senza sito; questi casi sono registrati come difetti dei dati di partenza, non come violazioni.",
+    "en": "Entities for which no section had been found were re-examined with a real browser: 12 false negatives were corrected and 51 cases classified by cause for manual review. Checking the 14 entities without a website against the IndicePA registry showed 13 ceased entities and 1 with no website; these cases are recorded as defects in the input data, not as violations."
+   },
+   "commit": [],
+   "n_commit": 8,
+   "issue": [],
+   "link": []
+  },
+  {
+   "id": "2026-11-06-pvl-at-9",
+   "contesto": "pvl-at",
+   "tipo": "metodo",
+   "rilevante": false,
+   "titolo": {
+    "it": "Raggiungibilità da parte dei servizi di intelligenza artificiale: prima prova",
+    "en": "Reachability by artificial intelligence services: first test"
+   },
+   "sintesi": {
+    "it": "Su proposta di Fabio si sperimenta una tecnica che chiede ai servizi di chat AI di leggere una pagina, per osservare se i loro sistemi di accesso raggiungono le sezioni. Una prima matrice su 3 sezioni mostra comportamenti diversi fra servizi; i risultati sono preliminari e richiedono due conferme in giorni diversi, con poche prove per sessione.",
+    "en": "At Fabio's suggestion, a technique is being tested that asks AI chat services to read a page, to observe whether their access systems reach the sections. A first matrix on 3 sections shows different behaviour across services; the results are preliminary and require two confirmations on different days, with few tests per session."
+   },
+   "commit": [],
+   "n_commit": 4,
    "issue": [],
    "link": []
   }

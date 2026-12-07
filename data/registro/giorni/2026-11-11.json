@@ -4,7 +4,7 @@
  "fonte": {
   "spesa-ict": "c491b59af0983b9c",
   "osservatorio": "af70ed824f2dacc5",
-  "pvl-at": "ce52976e99257430"
+  "pvl-at": "33982d80cd1473db"
  },
  "voci": [
   {
@@ -62,15 +62,15 @@
    "tipo": "metodo",
    "rilevante": true,
    "titolo": {
-    "it": "Perimetro di analisi riconciliato con IndicePA: 23.770 enti e decisioni sul perimetro",
-    "en": "Analysis perimeter reconciled with IndicePA: 23,770 entities and perimeter decisions"
+    "it": "Perimetro di Amministrazione trasparente riconciliato con IndicePA: 23.770 enti",
+    "en": "Transparent Administration perimeter reconciled with IndicePA: 23,770 entities"
    },
    "sintesi": {
-    "it": "Prima dell'analisi completa, l'elenco degli enti è stato riconciliato con IndicePA tramite il codice fiscale, registrando per ogni esclusione la causa: il perimetro risultante è di 23.770 enti. Fabio ha fissato le regole di perimetro: ricostruire i dati degli enti che mancano da IndicePA, includere le società partecipate soggette agli stessi obblighi e gli enti in liquidazione, e tenere traccia dei cambi di sito.",
-    "en": "Before the full analysis, the list of entities was reconciled with IndicePA using the fiscal code, recording the reason for each exclusion: the resulting perimeter is 23,770 entities. Fabio set the perimeter rules: rebuild the data for entities missing from IndicePA, include publicly held companies subject to the same obligations as well as entities in liquidation, and track website changes."
+    "it": "Prima della rilevazione completa, l'elenco degli enti da analizzare è stato riconciliato con IndicePA tramite codice fiscale, registrando per ciascuna esclusione la causa. Il perimetro risultante è di 23.770 enti. Fabio ha poi fissato cinque decisioni di perimetro: ricostruire i dati degli enti assenti da IndicePA, includere le società partecipate soggette agli stessi obblighi di trasparenza, includere gli enti in liquidazione e tracciare i cambi di sito.",
+    "en": "Before the full survey, the list of entities to be analysed was reconciled with IndicePA by fiscal code, recording the cause of each exclusion. The resulting perimeter is 23,770 entities. Fabio then set five perimeter decisions: rebuild the data of entities missing from IndicePA, include publicly held companies subject to the same transparency obligations, include entities in liquidation and track website changes."
    },
    "commit": [],
-   "n_commit": 3,
+   "n_commit": 6,
    "issue": [],
    "link": []
   },
@@ -80,15 +80,15 @@
    "tipo": "dati",
    "rilevante": true,
    "titolo": {
-    "it": "Avviata la ricostruzione dei 6.933 enti assenti da IndicePA",
-    "en": "Rebuilding the 6,933 entities missing from IndicePA has started"
+    "it": "Enti fuori IndicePA: avviata la ricostruzione di 6.933 enti e la ricerca dei loro siti",
+    "en": "Entities outside IndicePA: reconstruction of 6,933 entities and search for their websites started"
    },
    "sintesi": {
-    "it": "È stata creata una base dati per i 6.933 enti fuori da IndicePA, con 38.847 informazioni raccolte, storico e registro delle variazioni. I siti web vengono individuati combinando più modelli linguistici e più motori di ricerca, poi confermati da una verifica diretta: su un primo campione di 20 enti i riscontri sono 9, e la verifica è in corso sull'intera coda. L'incrocio con l'anagrafe delle stazioni appaltanti (AUSA) copre 6.448 enti su 6.933 e aggiunge indirizzi e stato; i dati sono provvisori.",
-    "en": "A database has been created for the 6,933 entities outside IndicePA, with 38,847 data points collected, history and a change log. Websites are identified by combining several language models and several search engines, then confirmed by direct checking: on a first sample of 20 entities there were 9 matches, and checking is under way across the whole queue. Cross-referencing with the register of contracting authorities (AUSA) covers 6,448 of 6,933 entities and adds addresses and status; the data are provisional."
+    "it": "È stata creata una base dati per i 6.933 enti non presenti in IndicePA, con 38.847 informazioni raccolte e storico delle variazioni. I siti istituzionali vengono individuati interrogando più modelli linguistici e più motori di ricerca, con una verifica successiva sul sito stesso: in un test su 20 enti ci sono stati 9 riscontri, e la verifica sull'intera coda è in corso. L'incrocio con l'anagrafe delle stazioni appaltanti ANAC (AUSA) ha trovato corrispondenza per 6.448 enti su 6.933, aggiungendo indirizzi e stato.",
+    "en": "A database was created for the 6,933 entities not listed in IndicePA, with 38,847 data points collected and a history of changes. Institutional websites are identified by querying several language models and several search engines, followed by a check on the website itself: in a test on 20 entities there were 9 matches, and the check on the full queue is in progress. Cross-referencing with ANAC's registry of contracting authorities (AUSA) found a match for 6,448 of 6,933 entities, adding addresses and status."
    },
    "commit": [],
-   "n_commit": 3,
+   "n_commit": 8,
    "issue": [],
    "link": []
   },
@@ -99,14 +99,14 @@
    "rilevante": true,
    "titolo": {
     "it": "Società a controllo pubblico: 779 incluse nel perimetro, con doppia validazione",
-    "en": "Publicly controlled companies: 779 added to the perimeter, with double validation"
+    "en": "Publicly controlled companies: 779 included in the perimeter, with double validation"
    },
    "sintesi": {
-    "it": "Sulla base dell'art. 2-bis del d.lgs. 33/2013, del Testo unico sulle società partecipate e della delibera ANAC 1134/2017, le società sono state classificate con il censimento MEF 2023 delle partecipazioni: su 879 corrispondenze, 779 a controllo pubblico, 95 a partecipazione minoritaria e 5 quotate. Fabio ha approvato l'inclusione delle 779 a condizione di una seconda verifica indipendente sui loro siti (sezione «Società trasparente», riferimenti al d.lgs. 33/2013 o al socio pubblico); il controllo è considerato confermato solo se MEF e sito concordano.",
-    "en": "Based on Art. 2-bis of Legislative Decree 33/2013, the Consolidated Act on publicly held companies and ANAC resolution 1134/2017, companies were classified using the 2023 MEF census of public shareholdings: out of 879 matches, 779 are publicly controlled, 95 are minority holdings and 5 are listed. Fabio approved including the 779 on condition of a second, independent check of their websites (a «Società trasparente» section, references to Legislative Decree 33/2013 or to the public shareholder); control is considered confirmed only when MEF and the website agree."
+    "it": "La distinzione tra controllo e semplice partecipazione pubblica si basa sull'art. 2-bis del d.lgs. 33/2013, sul Testo unico sulle società partecipate e sulla delibera ANAC 1134/2017. Dal censimento MEF 2023 delle partecipazioni, su 879 corrispondenze risultano 779 società a controllo pubblico, 95 partecipazioni minoritarie e 5 quotate. Fabio ha approvato l'inclusione delle 779 a condizione di una seconda verifica indipendente sui loro siti (sezione Società trasparente, riferimenti al d.lgs. 33/2013, socio pubblico): la conferma richiede sia il dato MEF sia il riscontro sul sito; la verifica è in corso.",
+    "en": "The distinction between public control and mere public shareholding is based on Article 2-bis of Legislative Decree 33/2013, the Consolidated Act on publicly held companies and ANAC resolution 1134/2017. From the MEF 2023 census of shareholdings, out of 879 matches there are 779 publicly controlled companies, 95 minority shareholdings and 5 listed companies. Fabio approved including the 779 on condition of a second independent check on their websites (Transparent Company section, references to Legislative Decree 33/2013, public shareholder): confirmation requires both the MEF data and the website evidence; the check is in progress."
    },
    "commit": [],
-   "n_commit": 3,
+   "n_commit": 8,
    "issue": [],
    "link": []
   },
@@ -116,15 +116,15 @@
    "tipo": "metodo",
    "rilevante": false,
    "titolo": {
-    "it": "Siti irraggiungibili: nuovo controllo dei 215 errori per riconoscere i blocchi selettivi",
-    "en": "Unreachable sites: re-checking the 215 errors to identify selective blocking"
+    "it": "Nuova verifica dei 215 siti in errore per distinguere i blocchi agli accessi automatici",
+    "en": "New check of the 215 failing websites to identify blocks on automated access"
    },
    "sintesi": {
-    "it": "I 215 siti che hanno restituito errore vengono ricontrollati da una rete diversa: se un sito risponde normalmente ma blocca le richieste provenienti dai datacenter, viene classificato come tale invece che come inaccessibile. Il controllo è in corso.",
-    "en": "The 215 sites that returned an error are being re-checked from a different network: if a site responds normally but blocks requests coming from datacenters, it is classified as such rather than as inaccessible. The check is in progress."
+    "it": "I 215 siti che hanno restituito errore durante la verifica del controllo pubblico vengono controllati di nuovo da una connessione diversa. Se un sito risponde solo in questo secondo controllo, viene classificato come sito che blocca gli accessi dai data center, e non come sito irraggiungibile. La verifica è in corso.",
+    "en": "The 215 websites that returned an error during the public control check are being checked again from a different connection. If a website responds only in this second check, it is classified as a site that blocks access from data centres, not as an unreachable site. The check is in progress."
    },
    "commit": [],
-   "n_commit": 1,
+   "n_commit": 4,
    "issue": [],
    "link": []
   }

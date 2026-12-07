@@ -4,7 +4,7 @@
  "fonte": {
   "mxmap": "1ae32d91ba7e0626",
   "spesa-ict": "e15032293bb21fee",
-  "pvl-at": "74ed73a113b30183"
+  "pvl-at": "c78e721de328f82d"
  },
  "voci": [
   {
@@ -533,33 +533,33 @@
    "tipo": "analisi",
    "rilevante": false,
    "titolo": {
-    "it": "Prima osservazione di come Copilot legge i siti della PA",
-    "en": "First observation of how Copilot reads public administration websites"
+    "it": "Prima osservazione su Copilot: quando gli assistenti IA leggono i siti della PA",
+    "en": "First observation on Copilot: how AI assistants read PA websites"
    },
    "sintesi": {
-    "it": "In una breve sessione di prova su 3 indirizzi, Copilot ha restituito i titoli esatti anche di siti che bloccano gli accessi da datacenter. Come già visto per Gemini, la risposta corretta può però derivare dall'indice del motore di ricerca Bing e non da una lettura diretta della pagina. Il risultato è preliminare: servirà una seconda verifica in un altro giorno, con un indirizzo di controllo che nega l'accesso al crawler di Bing.",
-    "en": "In a short trial session on 3 URLs, Copilot returned the exact titles even of sites that block datacenter access. As already seen with Gemini, however, the correct answer may come from the Bing search index rather than from a live reading of the page. The result is preliminary: a second check on another day is needed, using a control URL that denies access to the Bing crawler."
+    "it": "In una breve sessione su 3 URL, Copilot ha restituito i titoli esatti di due pagine di enti pubblici che bloccano gli accessi da datacenter. Sul terzo URL ha però risposto con il titolo del sito aziendale: come già visto per Gemini, il risultato positivo può derivare dall'indice di Bing anziché da una lettura diretta della pagina. Si tratta di un dato preliminare: è prevista una seconda verifica in un altro giorno, usando come caso distintivo trasparenza-pa.net, che nega l'accesso al crawler di Bing.",
+    "en": "In a short session on 3 URLs, Copilot returned the exact titles of two pages of public bodies that block datacenter access. On the third URL, however, it answered with the title of the company website: as already seen with Gemini, a positive result may come from Bing's index rather than from reading the page directly. This is a preliminary finding: a second check on another day is planned, using trasparenza-pa.net, which denies access to Bing's crawler, as the distinguishing case."
    },
    "commit": [],
-   "n_commit": 1,
+   "n_commit": 2,
    "issue": [],
    "link": []
   },
   {
    "id": "2026-11-09-pvl-at-2",
    "contesto": "pvl-at",
-   "tipo": "metodo",
+   "tipo": "sviluppo",
    "rilevante": false,
    "titolo": {
-    "it": "Tempo di attesa configurabile per le verifiche anti-bot nelle sonde del browser",
-    "en": "Configurable wait time for anti-bot checks in browser probes"
+    "it": "Tempo di attesa configurabile per i controlli JavaScript nei test via browser",
+    "en": "Configurable wait time for JavaScript challenges in browser-based checks"
    },
    "sintesi": {
-    "it": "Ora si può impostare con un solo parametro il tempo di attesa sulle pagine di verifica anti-bot in JavaScript. Se il parametro non viene impostato restano i valori attuali (4 e 6 secondi). La modifica prepara una decisione ancora aperta sull'uso di attese più lunghe (8-10 secondi) per una classe di siti, senza cambiare per ora il metodo.",
-    "en": "The wait time on JavaScript anti-bot check pages can now be set with a single parameter. If the parameter is not set, the current values (4 and 6 seconds) remain. The change prepares a still-open decision on using longer waits (8-10 seconds) for one class of sites, without changing the method for now."
+    "it": "Ora è possibile impostare con un unico parametro il tempo di attesa per i controlli JavaScript anti-bot durante i test via browser. Le impostazioni predefinite restano invariate: 4 secondi per la ricerca delle pagine e 6 per la verifica. La modifica prepara la decisione ancora aperta su una possibile attesa di 8-10 secondi per una specifica classe di siti, senza cambiare per ora il metodo.",
+    "en": "The wait time for anti-bot JavaScript challenges during browser-based checks can now be set with a single parameter. The default settings stay unchanged: 4 seconds for page discovery and 6 for verification. The change prepares the still-open decision on a possible 8-10 second wait for a specific class of sites, without changing the method for now."
    },
    "commit": [],
-   "n_commit": 1,
+   "n_commit": 2,
    "issue": [],
    "link": []
   }

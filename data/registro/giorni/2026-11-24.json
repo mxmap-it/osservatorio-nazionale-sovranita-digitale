@@ -3,7 +3,7 @@
  "settimana": "2026-W48",
  "fonte": {
   "spesa-ict": "7d35e8f451a579c3",
-  "pvl-at": "8ba00578e2e715ba"
+  "pvl-at": "c8784769e2fe1850"
  },
  "voci": [
   {
@@ -31,38 +31,74 @@
    ]
   },
   {
-   "id": "2026-11-24-pvl-at-2",
+   "id": "2026-11-24-pvl-at-1",
    "contesto": "pvl-at",
    "tipo": "metodo",
    "rilevante": true,
    "titolo": {
-    "it": "Mappa Amministrazione trasparente: incluse le sezioni dei siti che bloccano le reti datacenter",
-    "en": "Transparent Administration map: sections of sites blocking datacenter networks now included"
+    "it": "Controprova da rete non di datacenter estesa agli accessi negati del PVL livello 1",
+    "en": "Non-datacenter network countercheck extended to PVL level 1 access denials"
    },
    "sintesi": {
-    "it": "Alcuni siti della PA respingono le richieste provenienti da reti di datacenter ma sono accessibili da una connessione ordinaria. Le loro sezioni Amministrazione trasparente, individuate dai link del monitoraggio PVL, vengono ora rilevate ed entrano nella mappa con un'indicazione esplicita del blocco verso i datacenter. L'elaborazione parte automaticamente dopo la controprova ed è in corso.",
-    "en": "Some PA websites reject requests coming from datacenter networks but are accessible from an ordinary connection. Their Transparent Administration sections, identified through links from the PVL monitoring, are now collected and added to the map with an explicit flag for the datacenter block. Processing starts automatically after the cross-check and is ongoing."
+    "it": "La controprova ripete da una rete diversa da quella del server le verifiche dei siti che respingono gli accessi da datacenter. Ora copre anche gli accessi negati del PVL livello 1 (WAF, risposte 401/403/429, CAPTCHA, pagine vuote, errori dello strumento): 17.211 URL su 3.973 host. Una verifica più rigorosa del collegamento ha fatto rimettere in coda 8.309 esiti sospetti, per evitare falsi esiti negativi; la rilevazione è in corso.",
+    "en": "The countercheck repeats, from a network other than the server's, the checks on sites that reject datacenter access. It now also covers PVL level 1 access denials (WAF, 401/403/429 responses, CAPTCHA, empty pages, tool errors): 17,211 URLs on 3,973 hosts. A stricter check of the connection led to 8,309 suspect results being requeued, to avoid false negatives; the survey is in progress."
    },
    "commit": [],
-   "n_commit": 1,
+   "n_commit": 8,
    "issue": [],
    "link": []
   },
   {
-   "id": "2026-11-24-pvl-at-1",
+   "id": "2026-11-24-pvl-at-3",
    "contesto": "pvl-at",
-   "tipo": "bugfix",
-   "rilevante": false,
+   "tipo": "metodo",
+   "rilevante": true,
    "titolo": {
-    "it": "Controprova di raggiungibilità più affidabile: 8.309 esiti rimessi in verifica",
-    "en": "More reliable reachability cross-check: 8,309 results queued for re-verification"
+    "it": "Decisioni di Fabio: repository dati pubblico e Transparency Monitor sui dati reali",
+    "en": "Fabio's decisions: public data repository and Transparency Monitor on real data"
    },
    "sintesi": {
-    "it": "La controprova sui siti della PA che risultavano irraggiungibili ora verifica con una richiesta reale che il canale di verifica funzioni, invece di limitarsi a un controllo superficiale. In precedenza un malfunzionamento poteva registrare falsi esiti negativi: 8.309 esiti sospetti sono stati rimessi in coda per una nuova verifica.",
-    "en": "The cross-check on PA websites that appeared unreachable now confirms with a real request that the verification channel is working, instead of relying on a superficial check. Previously a malfunction could record false negative results: 8,309 suspicious results have been put back in the queue for re-verification."
+    "it": "Chiudendo il ciclo di novembre, Fabio ha deciso di pubblicare tutti i dataset in un repository dati pubblico, di basare il Transparency Monitor sui dati reali e ha confermato il campione della controprova (metodo residential-countercheck-0.1). È stato definito anche il piano di chiusura del ciclo: ritest, dataset, cruscotto pubblico e decisioni.",
+    "en": "Closing the November cycle, Fabio decided to publish all datasets in a public data repository and to base the Transparency Monitor on real data, and confirmed the countercheck sample (method residential-countercheck-0.1). The cycle closure plan was also defined: retests, datasets, public dashboard and decisions."
    },
    "commit": [],
-   "n_commit": 1,
+   "n_commit": 4,
+   "issue": [],
+   "link": []
+  },
+  {
+   "id": "2026-11-24-pvl-at-2",
+   "contesto": "pvl-at",
+   "tipo": "dati",
+   "rilevante": false,
+   "titolo": {
+    "it": "Mappa di Amministrazione trasparente: incluse le sezioni bloccate solo per i datacenter",
+    "en": "Transparency section map: sections blocked only for datacenters now included"
+   },
+   "sintesi": {
+    "it": "Le sezioni Amministrazione trasparente individuate dai link PVL, respinte dal server ma raggiungibili dalla rete di controprova, entrano ora nella mappa con un'indicazione esplicita che l'accesso è bloccato per i datacenter. Così la mappa distingue le sezioni assenti da quelle che filtrano determinati accessi.",
+    "en": "Transparency sections identified via PVL links, rejected from the server but reachable from the countercheck network, now enter the map with an explicit flag that access is blocked for datacenters. The map thus distinguishes missing sections from those that filter certain kinds of access."
+   },
+   "commit": [],
+   "n_commit": 2,
+   "issue": [],
+   "link": []
+  },
+  {
+   "id": "2026-11-24-pvl-at-4",
+   "contesto": "pvl-at",
+   "tipo": "dati",
+   "rilevante": false,
+   "titolo": {
+    "it": "Preparati i sei dataset di novembre e il Transparency Monitor sui dati reali",
+    "en": "Six November datasets and Transparency Monitor on real data prepared"
+   },
+   "sintesi": {
+    "it": "I sei dataset di novembre sono stati esportati nel formato del repository dati, con manifest, schemi e README, escludendo dati personali e dati tecnici delle connessioni di verifica. Una versione del Transparency Monitor basata sui dati reali è stata generata per la revisione interna; la pubblicazione non è ancora avvenuta.",
+    "en": "The six November datasets were exported in the data repository format, with manifest, schemas and README, excluding personal data and technical data about the verification connections. A version of the Transparency Monitor based on real data was built for internal review; it has not been published yet."
+   },
+   "commit": [],
+   "n_commit": 4,
    "issue": [],
    "link": []
   }

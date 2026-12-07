@@ -3,7 +3,7 @@
  "settimana": "2026-W47",
  "fonte": {
   "spesa-ict": "2684dce75d8ee803",
-  "pvl-at": "77d71574cd1221fb"
+  "pvl-at": "560ac9b7e7c5b700"
  },
  "voci": [
   {
@@ -62,15 +62,15 @@
    "tipo": "metodo",
    "rilevante": false,
    "titolo": {
-    "it": "Controprova da una rete diversa per i siti PA risultati non raggiungibili",
-    "en": "Cross-check from a different network for PA sites found unreachable"
+    "it": "Controprova degli esiti negativi nel monitoraggio di visibilità dei siti della PA",
+    "en": "Cross-check of negative results in the PA website visibility monitoring"
    },
    "sintesi": {
-    "it": "I siti della PA risultati non raggiungibili nel monitoraggio di visibilità (PVL) vengono ora ricontrollati anche da una rete di accesso diversa da quella del data center. Così si distinguono i siti che bloccano solo le connessioni dai data center da quelli irraggiungibili ovunque, e si evita di contare come errori quelli che sono solo blocchi selettivi. Lo strumento è in fase di avvio e non ha ancora prodotto risultati pubblicati.",
-    "en": "PA websites found unreachable in the visibility monitoring (PVL) are now also rechecked from an access network other than the data centre. This separates sites that block only data-centre connections from those that are unreachable everywhere, so that selective blocks are not counted as errors. The tool is being rolled out and has not yet produced published results."
+    "it": "I siti risultati non raggiungibili durante il monitoraggio vengono ora ricontrollati su un campione di pagine da una seconda rete di misura e poi subito riverificati dalla rete principale. Così è possibile distinguere i siti che bloccano solo le connessioni provenienti dai data center da quelli irraggiungibili ovunque, e ridurre i falsi negativi nelle rilevazioni future.",
+    "en": "Sites found unreachable during monitoring are now re-checked on a sample of pages from a second measurement network and then immediately re-verified from the main network. This makes it possible to distinguish sites that only block connections coming from data centres from those unreachable everywhere, and to reduce false negatives in future surveys."
    },
    "commit": [],
-   "n_commit": 2,
+   "n_commit": 4,
    "issue": [],
    "link": []
   }

@@ -4,7 +4,7 @@
  "fonte": {
   "mxmap": "91caf326a664af47",
   "osservatorio": "7a33ebfeef2cf604",
-  "pvl-at": "dd8f2a85ca4460b3"
+  "pvl-at": "09e851c89561c514"
  },
  "voci": [
   {
@@ -157,17 +157,17 @@
    "id": "2026-11-07-pvl-at-1",
    "contesto": "pvl-at",
    "tipo": "metodo",
-   "rilevante": false,
+   "rilevante": true,
    "titolo": {
-    "it": "Amministrazione trasparente: verifica immediata dei siti che sembrano bloccare la rilevazione",
-    "en": "Transparency sections: immediate re-check of sites that appear to block the survey"
+    "it": "Amministrazione trasparente: seconda verifica automatica dei siti che sembrano bloccati",
+    "en": "Transparency sections: automatic second check of sites that appear blocked"
    },
    "sintesi": {
-    "it": "Quando una sezione Amministrazione trasparente sembra bloccata da un filtro di sicurezza, la rilevazione viene subito ripetuta da una rete diversa da quella dei centri dati. Se la pagina risulta accessibile, la sezione è conteggiata come raggiungibile e si annota che il blocco riguarda solo l'accesso dai centri dati; altrimenti il caso resta da verificare nei controlli successivi. Questo evita di classificare come inaccessibili siti che sono invece consultabili dai cittadini.",
-    "en": "When a Transparent Administration section appears to be blocked by a security filter, the survey is immediately repeated from a network other than data-centre networks. If the page turns out to be accessible, the section is counted as reachable and the record notes that the block only concerns access from data centres; otherwise the case remains to be verified in subsequent checks. This avoids classifying as inaccessible sites that citizens can in fact consult."
+    "it": "Quando una sezione Amministrazione trasparente risulta bloccata da un firewall alle richieste provenienti da data center, il controllo viene ora ripetuto subito da una rete di accesso diversa. Se da lì la sezione risponde, viene conteggiata come raggiungibile, annotando che il blocco riguarda solo l'accesso da data center; altrimenti il caso resta da verificare nel ciclo successivo. La modifica, già verificata su siti reali, evita di classificare come inaccessibili sezioni che i cittadini possono invece consultare.",
+    "en": "When a Transparent administration section appears to be blocked by a firewall for requests coming from data centres, the check is now repeated immediately from a different access network. If the section responds from there, it is counted as reachable, with a note that the block only affects data-centre access; otherwise the case remains pending verification in the next cycle. The change, already verified on real sites, avoids classifying as inaccessible sections that citizens can in fact consult."
    },
    "commit": [],
-   "n_commit": 2,
+   "n_commit": 4,
    "issue": [],
    "link": []
   }

@@ -4,7 +4,7 @@
  "fonte": {
   "spesa-ict": "de62184945e7841a",
   "osservatorio": "3679c837978a25f7",
-  "pvl-at": "32685895f78ed4f5"
+  "pvl-at": "09d4cd69d875c628"
  },
  "voci": [
   {
@@ -212,51 +212,33 @@
    "tipo": "pubblicazione",
    "rilevante": true,
    "titolo": {
-    "it": "Pubblicate la sintesi del 7 novembre e una parte pubblica del cruscotto di lavoro",
-    "en": "7 November summary and a public section of the work dashboard published"
+    "it": "Pubblicata la parte pubblica del cruscotto e la sintesi del 7 novembre",
+    "en": "Public section of the dashboard and the 7 November summary published"
    },
    "sintesi": {
-    "it": "Su decisione di Fabio del 18 novembre, una parte del cruscotto che segue lo stato dei lavori su PVL, IndicePA e Amministrazione trasparente è ora consultabile pubblicamente. Anche la sintesi del 7 novembre è diventata una pagina pubblica del sito, così chiunque può leggerla e citarla.",
-    "en": "Following Fabio's decision of 18 November, part of the dashboard that tracks the status of work on PVL, IndicePA and Amministrazione trasparente can now be viewed publicly. The 7 November summary has also become a public page on the site, so anyone can read and cite it."
+    "it": "Su decisione di Fabio, una parte del cruscotto di avanzamento del progetto è ora consultabile pubblicamente. Anche la sintesi dei lavori del 7 novembre è diventata una pagina pubblica stabile del sito, così che stato e risultati siano verificabili da chiunque.",
+    "en": "Following a decision by Fabio, part of the project's progress dashboard can now be viewed publicly. The summary of the work of 7 November has also become a stable public page on the site, so that status and results can be checked by anyone."
    },
    "commit": [],
-   "n_commit": 2,
+   "n_commit": 4,
    "issue": [],
    "link": []
   },
   {
    "id": "2026-11-18-pvl-at-2",
    "contesto": "pvl-at",
-   "tipo": "sviluppo",
+   "tipo": "bugfix",
    "rilevante": false,
    "titolo": {
-    "it": "Incrocio tra Amministrazione trasparente e PVL più affidabile; correzione nell'espansione IndicePA",
-    "en": "More reliable cross-check between Amministrazione trasparente and PVL; IndicePA expansion fix"
+    "it": "Più robusti l'incrocio PVL–Amministrazione trasparente e l'espansione di IndicePA",
+    "en": "More robust PVL–Transparent Administration cross-check and IndicePA expansion"
    },
    "sintesi": {
-    "it": "L'incrocio tra le sezioni Amministrazione trasparente e i dati PVL ora può riprendere da dove si era interrotto senza ripetere le coppie già analizzate. Gli indirizzi web malformati vengono registrati invece di bloccare l'elaborazione, e gli errori sui singoli casi non fermano più l'intero run. Nell'espansione dell'anagrafe IndicePA, il nuovo tentativo sugli enti con errori non ripete più in ciclo sempre gli stessi casi.",
-    "en": "The cross-check between Amministrazione trasparente sections and PVL data can now resume from where it stopped, without repeating pairs already analysed. Malformed web addresses are logged instead of halting processing, and errors on individual cases no longer stop the entire run. In the IndicePA registry expansion, retries on entities that returned errors no longer loop over the same cases."
+    "it": "L'incrocio tra i dati di visibilità dei siti (PVL) e le sezioni Amministrazione trasparente può ora riprendere da dove si era interrotto, senza rifare le coppie già analizzate; gli indirizzi web malformati e gli errori sui singoli casi vengono registrati senza bloccare l'intera elaborazione. Nell'espansione dell'anagrafe IndicePA, i nuovi tentativi sugli enti non raggiunti non ripetono più all'infinito gli stessi casi.",
+    "en": "The cross-check between site visibility data (PVL) and the Transparent Administration sections can now resume from where it stopped, without redoing pairs already analysed; malformed web addresses and errors on individual cases are recorded without halting the whole run. In the IndicePA registry expansion, retries on unreached entities no longer loop endlessly over the same cases."
    },
    "commit": [],
-   "n_commit": 1,
-   "issue": [],
-   "link": []
-  },
-  {
-   "id": "2026-11-18-pvl-at-3",
-   "contesto": "pvl-at",
-   "tipo": "infrastruttura",
-   "rilevante": false,
-   "titolo": {
-    "it": "Controlli automatici sui lavori di lunga durata",
-    "en": "Automated checks on long-running jobs"
-   },
-   "sintesi": {
-    "it": "Sono stati aggiunti controlli automatici che sorvegliano le elaborazioni di lunga durata, ed è stata dismessa l'automazione legata al run PVL ormai concluso.",
-    "en": "Automated checks now monitor long-running processing jobs, and the automation tied to the PVL run, which has now finished, has been retired."
-   },
-   "commit": [],
-   "n_commit": 1,
+   "n_commit": 2,
    "issue": [],
    "link": []
   }
