@@ -2,27 +2,28 @@
  "data": "2026-12-07",
  "settimana": "2026-W50",
  "fonte": {
-  "spesa-ict": "01761e7f229b2730",
+  "spesa-ict": "d55b5d1ba2abeeb9",
   "pvl-at": "2f4cbddbac47459f"
  },
  "voci": [
   {
    "id": "2026-12-07-spesa-ict-1",
    "contesto": "spesa-ict",
-   "tipo": "analisi",
+   "tipo": "pubblicazione",
    "rilevante": true,
    "titolo": {
-    "it": "Risultato parziale 1.0: spesa ICT certa e incerta per giurisdizione dal 2024",
-    "en": "Partial result 1.0: certain and uncertain ICT spending by jurisdiction since 2024"
+    "it": "Rendiconto del risultato parziale 1.0 e dati aperti su 667.303 contratti",
+    "en": "Partial result report 1.0 and open data on 667,303 contracts"
    },
    "sintesi": {
-    "it": "Pubblicato il primo rendiconto del risultato parziale, che separa la spesa attribuita con certezza a una giurisdizione da quella ancora incerta. Dal 2024 la spesa certa è di 3,37 miliardi di euro, di cui 1,29 miliardi di cloud esterno, che per il 74,8% va a fornitori extra-UE; la spesa incerta è di 11,94 miliardi, di cui 7,61 miliardi (63,7%) coperti dalle campagne di richiesta A-E. Restano 1.730 CIG da 40.000 euro che non rientrano né nell'elenco dei mancanti né nelle campagne; i dati sono dichiaratamente parziali.",
-    "en": "The first statement of the partial result has been published, separating spending attributed with certainty to a jurisdiction from spending that is still uncertain. Since 2024 certain spending amounts to 3.37 billion euros, of which 1.29 billion is external cloud, 74.8% of which goes to non-EU providers; uncertain spending amounts to 11.94 billion, of which 7.61 billion (63.7%) is covered by request campaigns A-E. There remain 1,730 CIGs of 40,000 euros that are neither in the list of missing items nor in the campaigns; the figures are explicitly partial."
+    "it": "Pubblicato il primo rendiconto del risultato parziale, con spesa certa, incerta e forbice per giurisdizione dal 2024: spesa certa 3,37 mld, di cui 1,29 mld di cloud esterno, per il 74,8% verso fornitori extra-UE; spesa incerta 11,94 mld, di cui 7,61 mld (63,7%) coperti dalle campagne di richiesta A-E. Il risultato è parziale. I dati per contratto (667.303 CIG, con dizionario e somme di controllo) sono disponibili in licenza CC BY-SA 4.0 e l'intera catena di calcolo si può rieseguire da una copia pulita del repository.",
+    "en": "The first partial result report has been published, with certain spending, uncertain spending and the range by jurisdiction since 2024: certain spending is 3.37 bn, of which 1.29 bn is external cloud, 74.8% of it going to non-EU suppliers; uncertain spending is 11.94 bn, of which 7.61 bn (63.7%) is covered by request campaigns A-E. The result is partial. Per-contract data (667,303 CIGs, with data dictionary and checksums) are available under a CC BY-SA 4.0 licence, and the whole calculation chain can be re-run from a clean copy of the repository."
    },
    "commit": [
-    "mxmap-it/analisi-spesa-ict@d9160921c1"
+    "mxmap-it/analisi-spesa-ict@d9160921c1",
+    "mxmap-it/analisi-spesa-ict@b51e9a92ca"
    ],
-   "n_commit": 1,
+   "n_commit": 2,
    "issue": [
     "mxmap-it/analisi-spesa-ict#78"
    ],
@@ -36,19 +37,19 @@
    "tipo": "metodo",
    "rilevante": true,
    "titolo": {
-    "it": "Campagna E definitiva e campagne di richiesta ricalcolate: 12.891 richieste a 8.053 enti",
-    "en": "Campaign E finalised and request campaigns recalculated: 12,891 requests to 8,053 bodies"
+    "it": "Nuova regola di perimetro: 1,63 mld passano da incerti a non ICT",
+    "en": "New scope rule: 1.63 bn moved from uncertain to non-ICT"
    },
    "sintesi": {
-    "it": "Le campagne di richiesta agli enti sono state ricalcolate (versione 0.9): 12.891 richieste a 8.053 enti, di cui la campagna E, ora definitiva, conta 4.119 richieste a 4.102 enti per 5.177 CIG. La programmazione mensile prevede 20.944 PEC; per il vincolo dei 4 mesi, 475 enti e 1.516 richieste restano fuori. L'anagrafe degli enti usa ora l'IndicePA arricchito di dicembre 2026; negli 11 casi di conflitto prevale l'ambito soggettivo dell'analisi.",
-    "en": "The request campaigns to public bodies have been recalculated (version 0.9): 12,891 requests to 8,053 bodies, of which campaign E, now final, accounts for 4,119 requests to 4,102 bodies covering 5,177 CIGs. The monthly schedule includes 20,944 certified emails (PEC); because of the 4-month constraint, 475 bodies and 1,516 requests are left out. The register of bodies now uses the enriched IndicePA release of December 2026; in the 11 conflicting cases the analysis's subject scope prevails."
+    "it": "Una nuova regola esclude come non ICT i contratti che la classificazione automatica giudica non ICT, che non hanno codici CPV informatici e il cui testo non contiene segnali cloud (390 CIG). Su un campione di 48 contratti letti, 46 erano non ICT, 2 ICT ma non cloud e nessuno cloud. Dal 2024 la regola sposta 308 CIG, cioè 1,63 mld netti, da incerto a non ICT. La campagna D è stata inoltre estesa ai 1.730 contratti da 40.000 euro in su rimasti fuori dalle liste e ora conta 7.438 richieste per 20.606 CIG.",
+    "en": "A new rule excludes as non-ICT the contracts that the automatic classification judges non-ICT, that have no IT CPV codes and whose text contains no cloud signals (390 CIGs). In a sample of 48 contracts that were read, 46 were non-ICT, 2 were ICT but not cloud and none were cloud. Since 2024 the rule moves 308 CIGs, or 1.63 bn net, from uncertain to non-ICT. Campaign D has also been extended to the 1,730 contracts of 40,000 euros or more that had been left out of the lists, and now counts 7,438 requests covering 20,606 CIGs."
    },
    "commit": [
-    "mxmap-it/analisi-spesa-ict@60e30fdb9e"
+    "mxmap-it/analisi-spesa-ict@22db6853a8"
    ],
    "n_commit": 1,
    "issue": [
-    "mxmap-it/analisi-spesa-ict#86"
+    "mxmap-it/analisi-spesa-ict#78"
    ],
    "link": [
     "https://analisi-spesa-ict.mxmap.it/"
@@ -57,15 +58,15 @@
   {
    "id": "2026-12-07-spesa-ict-3",
    "contesto": "spesa-ict",
-   "tipo": "dati",
+   "tipo": "metodo",
    "rilevante": false,
    "titolo": {
-    "it": "Ricerca documentale sui CIG PNRR: avanzamento al 7 dicembre",
-    "en": "Document search on PNRR CIGs: progress as of 7 December"
+    "it": "Campagna E definitiva e avanzamento della ricerca sui contratti PNRR",
+    "en": "Campaign E finalised and progress on the PNRR contract search"
    },
    "sintesi": {
-    "it": "Conclusa il 4 dicembre la ricerca di livello L3-L4 sui contratti PNRR: su 8.301 CIG ne sono stati provati 8.049 e trovati 2.134, ma solo 29 con un documento che cita il CIG. Il residuo, 8.272 CIG per 129,6 milioni di euro, è stato congelato come base per le fasi successive.",
-    "en": "The L3-L4 search on PNRR contracts was completed on 4 December: of 8,301 CIGs, 8,049 were tested and 2,134 found, but only 29 with a document citing the CIG. The remainder, 8,272 CIGs worth 129.6 million euros, has been frozen as the basis for the next phases."
+    "it": "La campagna E di richieste agli enti è definitiva: 4.119 richieste a 4.102 enti per 5.177 CIG. In caso di conflitto con l'elenco IndicePA arricchito, ora prevale l'ambito soggettivo, cioè l'elenco degli enti che rientrano nell'analisi. Per i contratti PNRR la ricerca dei documenti è conclusa al 4/12: su 8.301 CIG, 8.049 sono stati verificati e 2.134 trovati, ma solo 29 hanno un documento che cita il CIG; restano 8.272 CIG per 129,6 M€.",
+    "en": "Campaign E of requests to public bodies has been finalised: 4,119 requests to 4,102 bodies covering 5,177 CIGs. When it conflicts with the enriched IndicePA list, the subjective scope (the list of bodies covered by the analysis) now takes precedence. For PNRR contracts, the document search was completed on 4/12: of 8,301 CIGs, 8,049 were checked and 2,134 found, but only 29 have a document citing the CIG; 8,272 CIGs worth 129.6 M€ remain."
    },
    "commit": [
     "mxmap-it/analisi-spesa-ict@60e30fdb9e"
@@ -73,6 +74,29 @@
    "n_commit": 1,
    "issue": [
     "mxmap-it/analisi-spesa-ict#86"
+   ],
+   "link": []
+  },
+  {
+   "id": "2026-12-07-spesa-ict-4",
+   "contesto": "spesa-ict",
+   "tipo": "dati",
+   "rilevante": false,
+   "titolo": {
+    "it": "Abruzzo verificato sul bollettino regionale, Basilicata ancora da verificare",
+    "en": "Abruzzo verified in the regional bulletin, Basilicata still to be verified"
+   },
+   "sintesi": {
+    "it": "La legge regionale dell'Abruzzo che definisce il perimetro degli enti è stata verificata sul Bollettino ufficiale regionale. La legge della Basilicata non è ancora raggiungibile da fonti istituzionali e il tentativo è stato documentato. Dopo gli stati finali del 7/12 le campagne sono state ricalcolate: 12.867 richieste a 8.040 enti, 20.907 PEC programmate, 474 enti fuori dal vincolo dei 4 mesi.",
+    "en": "The Abruzzo regional law that defines the scope of bodies has been verified in the official Regional Bulletin. The Basilicata law cannot yet be reached through institutional sources, and the attempt has been documented. After the final states of 7/12 the campaigns were recalculated: 12,867 requests to 8,040 bodies, 20,907 certified emails (PEC) scheduled, 474 bodies outside the 4-month limit."
+   },
+   "commit": [
+    "mxmap-it/analisi-spesa-ict@e86552a891"
+   ],
+   "n_commit": 1,
+   "issue": [
+    "mxmap-it/analisi-spesa-ict#86",
+    "mxmap-it/analisi-spesa-ict#88"
    ],
    "link": []
   },

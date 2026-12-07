@@ -1,0 +1,53 @@
+{
+ "settimana": "2026-W49",
+ "dal": "2026-11-30",
+ "al": "2026-12-06",
+ "fonte": "a7a8551ef7031c06",
+ "titolo": {
+  "it": "Monitor AT e PVL pubblico, con dati confermati e candidati separati; campagne ICT pianificate",
+  "en": "AT and PVL Monitor made public, confirmed and candidate figures kept apart; ICT campaigns planned"
+ },
+ "sintesi": {
+  "it": "Il cruscotto del Transparency Monitor è ora consultabile senza password. Ogni numero di testa riporta separate le non conformità confermate da una controprova indipendente e quelle solo candidate. È uscito il primo rilascio mensile di IndicePA arricchito (31.956 enti), e l'elenco degli enti che dovrebbero stare in IndicePA è sceso a 966 grazie a regole riproducibili. Sulla spesa ICT sono state pianificate le campagne di accesso civico, con l'ambito soggettivo verificato su fonti primarie e un rendiconto giuridico pubblicato. Non è stata ancora inviata nessuna richiesta né comunicazione agli enti.",
+  "en": "The Transparency Monitor dashboard can now be viewed without a password. Each headline figure keeps non-compliance confirmed by an independent counter-check separate from non-compliance that is only a candidate. The first monthly release of the enriched IndicePA came out (31,956 bodies), and reproducible rules brought the list of bodies that should be in IndicePA down to 966. For ICT spending, the civic access campaigns were planned, with the scope of bodies covered verified against primary sources and a legal report published. No requests or communications have been sent to bodies yet."
+ },
+ "punti": [
+  {
+   "contesto": "mxmap",
+   "testo": {
+    "it": "Sono stati messi sotto controllo di versione lo storico delle scansioni, i dati grezzi dell'Indice PA e i file presenti solo sul server di scansione. Nella settimana la scansione notturna è rimasta stabile: la copertura è passata dal 94,23% al 94,31% su 22.941 enti, e la quota extra-UE dal 43,4% al 43,5%.",
+    "en": "The scan history, the raw IndicePA data and the files that existed only on the scan server were put under version control. The nightly scan was stable over the week: coverage went from 94.23% to 94.31% across 22,941 bodies, and the non-EU share from 43.4% to 43.5%."
+   },
+   "voci": [
+    "2026-12-01-mxmap-1"
+   ]
+  },
+  {
+   "contesto": "spesa-ict",
+   "testo": {
+    "it": "Le richieste di accesso civico riguarderanno solo la spesa ICT e saranno organizzate in cinque campagne (A-E). Le caselle PEC e il calendario sono stati definiti, ma lo strumento arriva per ora alla prova a secco, senza invii. L'ambito soggettivo si basa ora sull'art. 2-bis del d.lgs. 33/2013 verificato su fonti primarie: sono stati pubblicati il rendiconto giuridico 1.0 e una pagina con 22 schede di società. Gli enti in calendario senza recapito PEC sono scesi da 117 a 34. Corretto un doppio conteggio negli importi: le società quotate passano da 939,8 a 233,9 M€.",
+    "en": "Civic access requests will cover ICT spending only and will be organised into five campaigns (A-E). The PEC mailboxes and the schedule have been defined, but for now the tool only goes as far as a dry run, with nothing sent. The scope of bodies covered now rests on Art. 2-bis of Legislative Decree 33/2013, verified against primary sources: legal report 1.0 was published, along with a page holding 22 company profiles. Scheduled bodies with no PEC address fell from 117 to 34. A double count in the amounts was fixed: listed companies go from €939.8M to €233.9M."
+   },
+   "voci": [
+    "2026-12-02-spesa-ict-1",
+    "2026-12-02-spesa-ict-3",
+    "2026-12-03-spesa-ict-1",
+    "2026-12-03-spesa-ict-2"
+   ]
+  },
+  {
+   "contesto": "pvl-at",
+   "testo": {
+    "it": "Il Monitor è pubblico e riporta separate, senza mai sommarle, le non conformità confermate e quelle candidate: per AT 733 confermate e 1.167 candidate, per PVL 93.758 confermate e 253.636 candidate. Un KO conta come confermato solo con una controprova da una seconda rete. È uscito il primo rilascio di IndicePA arricchito (31.956 enti), e gli enti candidati a entrare in IndicePA sono scesi a 966, con run riproducibili byte per byte. Su decisione del fondatore, i casi «non trovato» saranno trattati prima come possibili errori della rilevazione e verificati insieme agli enti; finora non è stato inviato nessun messaggio.",
+    "en": "The Monitor is public and reports confirmed and candidate non-compliance separately, never adding them together: for AT, 733 confirmed and 1,167 candidates; for PVL, 93,758 confirmed and 253,636 candidates. A failure counts as confirmed only after a counter-check from a second network. The first release of the enriched IndicePA came out (31,956 bodies), and the bodies that are candidates to join IndicePA fell to 966, with runs reproducible byte for byte. By decision of the founder, \"not found\" cases will be treated first as possible errors in the survey and checked together with the bodies concerned; no messages have been sent so far."
+   },
+   "voci": [
+    "2026-12-02-pvl-at-4",
+    "2026-12-01-pvl-at-4",
+    "2026-12-02-pvl-at-1",
+    "2026-12-05-pvl-at-1"
+   ]
+  }
+ ],
+ "n_voci": 56
+}
