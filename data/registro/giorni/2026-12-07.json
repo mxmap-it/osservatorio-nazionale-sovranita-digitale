@@ -3,7 +3,7 @@
  "settimana": "2026-W50",
  "fonte": {
   "spesa-ict": "424972c25000ac26",
-  "pvl-at": "4c16b6415d8f8447"
+  "pvl-at": "d480c4682f64680e"
  },
  "voci": [
   {
@@ -137,12 +137,12 @@
    "tipo": "analisi",
    "rilevante": true,
    "titolo": {
-    "it": "Amministrazione trasparente: con gli ingressi alternativi trovate 332 sezioni su 857 casi negativi",
-    "en": "Transparent Administration: alternative entry points find 332 sections out of 857 negative cases"
+    "it": "Amministrazione trasparente: 332 sezioni ritrovate su 857 enti risultati negativi",
+    "en": "Transparency section: 332 sections found among 857 entities that had tested negative"
    },
    "sintesi": {
-    "it": "Un pilota di controllo ha mostrato che in 10 dei 20 enti classificati senza sezione «Amministrazione trasparente» la sezione esiste, e l'ha trovata una contro-ricerca con modelli linguistici. Per ridurre questi falsi negativi l'imbuto di scoperta ora parte anche da ingressi alternativi al sito registrato in IndicePA: siti ricavati dall'email dell'ente, sezioni già note e nomi di dominio corretti. Il primo giro ha trovato 332 sezioni su 857 casi negativi con candidati; i risultati sono provvisori.",
-    "en": "A control pilot showed that in 10 of the 20 bodies classified as lacking a «Transparent Administration» section the section does exist, and a counter-search with language models found it. To reduce these false negatives, the discovery funnel now also starts from entry points other than the website registered in IndicePA: sites derived from the body's email address, already known sections and corrected domain names. The first round found 332 sections out of 857 negative cases with candidates; the results are provisional."
+    "it": "Un pilota su 20 enti in cui la sezione Amministrazione trasparente non era stata trovata ha mostrato che in 10 casi la sezione c'era, individuata con una contro-ricerca tramite modelli linguistici. Per questo sono stati aggiunti alla ricerca altri punti di accesso, oltre al sito registrato in IndicePA: indirizzi ricavati dalle email dell'ente, sezioni già note e nomi di dominio corretti. Nel primo giro sono state trovate 332 sezioni tra gli 857 enti negativi per cui c'erano candidati. I risultati sono provvisori.",
+    "en": "A pilot on 20 entities whose Transparent Administration section had not been found showed that in 10 cases the section did exist; it was located through a cross-check search using language models. Other entry points were therefore added to the search besides the website registered in IndicePA: addresses derived from the entity's email, already known sections and corrected domain names. The first round found 332 sections among the 857 negative entities for which candidates were available. The results are provisional."
    },
    "commit": [],
    "n_commit": 8,
@@ -152,36 +152,36 @@
   {
    "id": "2026-12-07-pvl-at-2",
    "contesto": "pvl-at",
-   "tipo": "metodo",
+   "tipo": "sviluppo",
    "rilevante": true,
    "titolo": {
-    "it": "Decisioni di metodo: ogni mancato rilevamento è un errore, violazione solo dopo conferma",
-    "en": "Method decisions: every missed detection is a bug, a violation only after confirmation"
+    "it": "Nuovo esito «sito IndicePA errato» nelle schede degli enti",
+    "en": "New “wrong IndicePA website” outcome on entity pages"
    },
    "sintesi": {
-    "it": "Fabio ha deciso che ogni sezione non rilevata va trattata come un errore del metodo da correggere, che la contro-ricerca con modelli linguistici avviene solo a fine processo e che un ente risulta non in regola solo dopo l'intero imbuto di conferma; a regime si useranno modelli open-weight. Dal ciclo di gennaio le pagine verranno visitate come da un normale browser Chrome, e ogni pagina pubblica porterà l'avviso che i dati sono assolutamente provvisori. Sono previsti una pagina pubblica che spiega l'imbuto anche a un giurista e un articolo sulle esenzioni PVL con dati e domande aperte.",
-    "en": "Fabio decided that every undetected section is to be treated as a method error to be fixed, that the counter-search with language models takes place only at the end of the process, and that a body is reported as non-compliant only after the full confirmation funnel; at steady state open-weight models will be used. From the January cycle pages will be visited as by an ordinary Chrome browser, and every public page will carry a notice that the data are absolutely provisional. A public page explaining the funnel, including for legal readers, and an article on PVL exemptions with data and open questions are planned."
+    "it": "Se il sito vero di un ente è diverso da quello registrato in IndicePA, ora la scheda dell'ente lo segnala con una nota che indica il sito corretto e la fonte. Il totale di questi casi compare nella panoramica. Il caso viene registrato ma non conta come violazione.",
+    "en": "When an entity's real website differs from the one registered in IndicePA, the entity's page now flags it with a note giving the correct website and the source. The total of these cases appears in the overview. The case is recorded but does not count as a violation."
    },
    "commit": [],
-   "n_commit": 6,
+   "n_commit": 2,
    "issue": [],
    "link": []
   },
   {
    "id": "2026-12-07-pvl-at-3",
    "contesto": "pvl-at",
-   "tipo": "pubblicazione",
+   "tipo": "metodo",
    "rilevante": true,
    "titolo": {
-    "it": "Nuovo sito del Transparency Monitor con statistiche avanzate e gruppo della comunità",
-    "en": "New Transparency Monitor website with advanced statistics and a community group"
+    "it": "Scelte di metodo: violazione solo dopo l'imbuto di conferma, dati dichiarati provvisori",
+    "en": "Method choices: a violation only after the confirmation funnel, data labelled provisional"
    },
    "sintesi": {
-    "it": "Il sito del Monitor, realizzato con Bootstrap Italia, presenta i quattro pilastri del progetto, la documentazione dei metodi, i lavori in corso aggiornati quasi in tempo reale, la roadmap con le decisioni attese, i moduli di segnalazione e la verifica partecipata. Una nuova pagina di statistiche avanzate riporta esiti di Amministrazione trasparente, imbuto di scoperta, gestori, regioni, categorie e accesso civico, con grafici leggibili anche come tabelle accessibili. Si aggiungono un gruppo Telegram della comunità, un avviso di versione beta con rinvio alle segnalazioni su GitHub e una pagina con logo e materiali grafici.",
-    "en": "The Monitor website, built with Bootstrap Italia, presents the project's four pillars, the method documentation, work in progress updated in near real time, the roadmap with pending decisions, reporting forms and participatory verification. A new advanced statistics page shows Transparent Administration outcomes, the discovery funnel, providers, regions, categories and civic access, with charts also readable as accessible tables. A community Telegram group, a beta notice pointing to GitHub Issues and a page with the logo and brand materials have been added."
+    "it": "Fabio ha deciso che una violazione si attribuisce solo dopo l'intero imbuto di conferma. La contro-ricerca con modelli linguistici si fa solo alla fine della procedura, e ogni mancato rilevamento va trattato come un errore da correggere. Ogni pagina pubblica porterà l'avviso «dati assolutamente provvisori». La sintesi del 7 novembre, ormai superata, resta pubblica. Dal ciclo di gennaio le pagine saranno visitate come le vede un normale browser, e a regime si useranno modelli open-weight. Sono previsti anche una pagina pubblica che spiega l'imbuto a un giurista, con diagramma di flusso, e un articolo con dati e domande sulle esenzioni PVL.",
+    "en": "Fabio decided that a violation is attributed only after the full confirmation funnel. The cross-check search with language models is done only at the end of the procedure, and every missed detection is to be treated as an error to fix. Every public page will carry the notice “data absolutely provisional”. The 7 November summary, now superseded, remains public. From the January cycle pages will be visited as an ordinary browser sees them, and open-weight models will be used once in steady operation. Also planned are a public page explaining the funnel to a legal expert, with a flowchart, and an article with data and questions on PVL exemptions."
    },
    "commit": [],
-   "n_commit": 10,
+   "n_commit": 6,
    "issue": [],
    "link": []
   },
@@ -191,12 +191,12 @@
    "tipo": "dati",
    "rilevante": true,
    "titolo": {
-    "it": "Nel Monitor entrano 876 enti assenti da IndicePA, come gruppo separato",
-    "en": "876 bodies missing from IndicePA join the Monitor as a separate group"
+    "it": "876 enti fuori IndicePA entrano nel Monitor come gruppo a parte",
+    "en": "876 entities outside IndicePA join the Monitor as a separate group"
    },
    "sintesi": {
-    "it": "Su decisione di Fabio, gli 876 enti individuati fuori da IndicePA (967 in tutto, di cui 91 già presenti) entrano nel perimetro del Monitor come gruppo distinto. Su 702 di essi, non ancora misurati, è stata avviata la ricerca della sezione Amministrazione trasparente, insieme a un giro sull'accesso civico; gli esiti sono in corso.",
-    "en": "Following Fabio's decision, the 876 bodies identified outside IndicePA (967 in total, 91 of which were already included) join the Monitor's scope as a distinct group. On 702 of them, not yet measured, the search for the Transparent Administration section has started, together with a round on civic access; results are in progress."
+    "it": "Dei 967 enti aggiunti con l'espansione dell'anagrafe, 876 non sono in IndicePA (91 c'erano già) ed entrano nel Monitor come gruppo separato, per decisione di Fabio. L'analisi della sezione Amministrazione trasparente è partita sui 702 di questi enti non ancora misurati, ed è stato completato il giro sull'accesso civico. Il numero di enti nella panoramica ora si calcola dai dati della rilevazione.",
+    "en": "Of the 967 entities added through the expansion of the registry, 876 are not in IndicePA (91 were already there) and join the Monitor as a separate group, as decided by Fabio. The analysis of the Transparent Administration section has started on the 702 of these entities not yet measured, and the round on civic access has been completed. The number of entities in the overview is now calculated from the survey data."
    },
    "commit": [],
    "n_commit": 6,
@@ -206,20 +206,47 @@
   {
    "id": "2026-12-07-pvl-at-5",
    "contesto": "pvl-at",
+   "tipo": "pubblicazione",
+   "rilevante": true,
+   "titolo": {
+    "it": "Nuovo sito del Transparency Monitor con pagina di Statistiche avanzate",
+    "en": "New Transparency Monitor website with an Advanced statistics page"
+   },
+   "sintesi": {
+    "it": "Il sito del Monitor, costruito con Bootstrap Italia, ha ora: panoramica dei quattro pilastri, documentazione dei metodi, lavori in corso aggiornati quasi in tempo reale, roadmap con le decisioni attese, segnalazioni e verifica partecipata, gruppo Telegram della comunità e kit del logo. La nuova pagina Statistiche avanzate mostra gli esiti per Amministrazione trasparente, gestori, regioni e categorie, e l'accesso civico (enti in IndicePA ed enti fuori IndicePA sommati). I grafici sono leggibili anche come tabelle accessibili.",
+    "en": "The Monitor website, built with Bootstrap Italia, now has: an overview of the four pillars, documentation of the methods, work in progress updated almost in real time, a roadmap with pending decisions, reports and participatory verification, the community Telegram group and a logo kit. The new Advanced statistics page shows the outcomes for Transparent Administration, providers, regions and categories, and civic access (entities in IndicePA and entities outside IndicePA added together). The charts can also be read as accessible tables."
+   },
+   "commit": [],
+   "n_commit": 10,
+   "issue": [],
+   "link": []
+  },
+  {
+   "id": "2026-12-07-pvl-at-6",
+   "contesto": "pvl-at",
    "tipo": "documentazione",
    "rilevante": false,
    "titolo": {
-    "it": "Dati delle rilevazioni pubblicati in parti più piccole, con strumento di ricomposizione",
-    "en": "Survey data published in smaller parts, with a reassembly tool"
+    "it": "Dati delle rilevazioni pubblicati in parti più piccole, con istruzioni per riunirle",
+    "en": "Survey data published in smaller parts, with instructions to rejoin them"
    },
    "sintesi": {
-    "it": "I file di ciascuna rilevazione sono ora divisi in parti sotto i 50 MB, elencate in un manifest, con uno strumento per verificarle, ricomporle e caricarle in un database e le relative istruzioni. Questo rende i dati più facili da scaricare e riutilizzare.",
-    "en": "Each survey's files are now split into parts under 50 MB, listed in a manifest, with a tool to verify, reassemble and load them into a database, plus instructions. This makes the data easier to download and reuse."
+    "it": "Ora i file di ogni rilevazione sono divisi in parti sotto i 50 MB, elencate in un manifest. Le istruzioni spiegano come verificare le parti, riunirle e caricarle in un database, così i dati si scaricano e si riutilizzano più facilmente.",
+    "en": "The files of each survey are now split into parts under 50 MB, listed in a manifest. The instructions explain how to verify the parts, rejoin them and load them into a database, so the data are easier to download and reuse."
    },
    "commit": [],
    "n_commit": 2,
    "issue": [],
    "link": []
   }
- ]
+ ],
+ "kpi": {
+  "n_enti": 22941,
+  "copertura": 94.3,
+  "extra_eu": 43.5,
+  "eu_non_it": 0.5,
+  "it": 50.3,
+  "unknown": 5.7,
+  "delta_extra_eu": 0.0
+ }
 }
