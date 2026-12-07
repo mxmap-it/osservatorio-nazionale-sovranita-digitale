@@ -3,7 +3,7 @@
  "settimana": "2026-W50",
  "fonte": {
   "spesa-ict": "3f702783fae9f06c",
-  "pvl-at": "2f4cbddbac47459f"
+  "pvl-at": "ed08d7a03162dac0"
  },
  "voci": [
   {
@@ -135,30 +135,66 @@
    "tipo": "analisi",
    "rilevante": true,
    "titolo": {
-    "it": "Amministrazione trasparente: il pilota rivela falsi negativi nella rilevazione delle sezioni",
-    "en": "Transparent Administration: pilot reveals false negatives in section detection"
+    "it": "Pilota Amministrazione trasparente: metà dei casi negativi aveva una sezione vera",
+    "en": "Transparent Administration pilot: half of the negative cases had a real section"
    },
    "sintesi": {
-    "it": "Un pilota di verifica ha mostrato che 10 dei 20 enti classificati come privi della sezione «Amministrazione trasparente» ne hanno in realtà una, individuata con l'ausilio di modelli linguistici. Per l'accesso civico sono state scartate 35 pagine, ma non a causa di contenuti generati in JavaScript. Si tratta di risultati preliminari: sono state aperte due linee di lavoro per cercare ingressi alternativi al sito registrato in IndicePA e per gestire le sezioni ospitate su piattaforme esterne.",
-    "en": "A verification pilot showed that 10 of the 20 bodies classified as lacking a «Transparent Administration» section actually have one, identified with the help of language models. For civic access, 35 pages were discarded, but not because of JavaScript-generated content. These are preliminary results: two lines of work have been opened to look for alternative entry points to the website registered in IndicePA and to handle sections hosted on external platforms."
+    "it": "Nel pilota, per 10 dei 20 enti in cui la sezione Amministrazione trasparente risultava assente, una ricerca di controllo con modelli linguistici ha trovato una sezione effettivamente esistente. Per l'accesso civico, 35 pagine erano state scartate per motivi diversi dall'uso di JavaScript. Ne nascono due nuovi filoni di lavoro, su ingressi alternativi al sito registrato in IndicePA e su piattaforme esterne; nel frattempo l'estrazione degli indirizzi è stata resa più tollerante e i dati sono stati rielaborati.",
+    "en": "In the pilot, for 10 of the 20 bodies where the Transparent Administration section appeared to be missing, a control search using language models found a section that actually exists. For civic access requests, 35 pages had been discarded for reasons other than the use of JavaScript. This leads to two new lines of work, on alternative entry points to the website registered in IndicePA and on external platforms; meanwhile URL extraction was made more tolerant and the data was reprocessed."
    },
    "commit": [],
-   "n_commit": 2,
+   "n_commit": 4,
    "issue": [],
    "link": []
   },
   {
    "id": "2026-12-07-pvl-at-2",
    "contesto": "pvl-at",
-   "tipo": "bugfix",
-   "rilevante": false,
+   "tipo": "metodo",
+   "rilevante": true,
    "titolo": {
-    "it": "Estrazione più robusta degli indirizzi web restituiti dai modelli e nuove verifiche",
-    "en": "More robust extraction of web addresses returned by models and new checks"
+    "it": "Decisioni di metodo: violazione solo dopo l'imbuto di conferma, dati dichiarati provvisori",
+    "en": "Method decisions: violation only after the confirmation funnel, data declared provisional"
    },
    "sintesi": {
-    "it": "L'estrazione degli indirizzi web dalle risposte dei modelli linguistici ora tollera interruzioni di riga e indirizzi privi del prefisso iniziale, e i risultati sono stati rielaborati. Sono state aggiunte opzioni di verifica per ripetere i controlli sui siti risultati irraggiungibili.",
-    "en": "The extraction of web addresses from language model responses now tolerates line breaks and addresses missing the initial prefix, and the results have been reprocessed. Verification options have been added to repeat checks on sites found to be unreachable."
+    "it": "Fabio ha deciso che una violazione sarà indicata solo dopo un imbuto di conferma, che la contro-ricerca con modelli linguistici avverrà solo a fine processo e che ogni mancato rilevamento sarà trattato come un errore da correggere; a regime si useranno modelli open-weight. Dal ciclo di gennaio il programma di rilevazione si presenterà ai siti come un normale browser Chrome. Ogni pagina pubblica riporterà l'avviso «dati assolutamente provvisori»; la sintesi del 7 novembre, ormai superata, resta pubblica e gli articoli saranno pubblicati subito, compreso uno sulle esenzioni PVL con dati e domande aperte.",
+    "en": "Fabio decided that a violation will be reported only after a confirmation funnel, that the counter-search with language models will take place only at the end of the process, and that every missed detection will be treated as an error to be fixed; at full operation, open-weight models will be used. From the January cycle, the survey program will present itself to websites as a normal Chrome browser. Every public page will carry the notice «data absolutely provisional»; the 7 November summary, now superseded, remains public, and articles will be published immediately, including one on PVL exemptions with data and open questions."
+   },
+   "commit": [],
+   "n_commit": 4,
+   "issue": [],
+   "link": []
+  },
+  {
+   "id": "2026-12-07-pvl-at-3",
+   "contesto": "pvl-at",
+   "tipo": "pubblicazione",
+   "rilevante": true,
+   "titolo": {
+    "it": "Nuovo sito del Transparency Monitor con metodi, lavori in corso e roadmap",
+    "en": "New Transparency Monitor website with methods, work in progress and roadmap"
+   },
+   "sintesi": {
+    "it": "Il sito del Transparency Monitor, realizzato con Bootstrap Italia, presenta i quattro pilastri del progetto, la documentazione dei metodi, lo stato dei lavori aggiornato ogni 5 minuti, la roadmap con le attività da avviare e le decisioni attese, una sezione per le segnalazioni con il modulo della verifica partecipata e una pagina per la comunità. In roadmap è prevista una pagina pubblica che spiega l'imbuto di conferma con un diagramma pensato anche per i giuristi.",
+    "en": "The Transparency Monitor website, built with Bootstrap Italia, presents the project's four pillars, the documentation of methods, work status updated every 5 minutes, the roadmap with activities to be started and pending decisions, a reporting section with the participatory verification form, and a community page. The roadmap includes a public page explaining the confirmation funnel with a diagram designed for legal experts as well."
+   },
+   "commit": [],
+   "n_commit": 4,
+   "issue": [],
+   "link": []
+  },
+  {
+   "id": "2026-12-07-pvl-at-4",
+   "contesto": "pvl-at",
+   "tipo": "dati",
+   "rilevante": false,
+   "titolo": {
+    "it": "Dati delle rilevazioni distribuiti in parti sotto i 50 MB con strumento di ricomposizione",
+    "en": "Survey data distributed in parts under 50 MB with a reassembly tool"
+   },
+   "sintesi": {
+    "it": "I file delle rilevazioni, compresi quelli in formato Parquet, sono ora divisi in parti sotto i 50 MB elencate in un manifest. Uno strumento dedicato permette di verificarle, ricomporle e caricarle in un database SQLite, con istruzioni nella documentazione dei dati.",
+    "en": "Survey files, including those in Parquet format, are now split into parts under 50 MB listed in a manifest. A dedicated tool makes it possible to verify, reassemble and load them into an SQLite database, with instructions in the data documentation."
    },
    "commit": [],
    "n_commit": 2,
