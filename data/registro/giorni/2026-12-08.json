@@ -2,7 +2,7 @@
  "data": "2026-12-08",
  "settimana": "2026-W50",
  "fonte": {
-  "pvl-at": "9654120f377503e7",
+  "pvl-at": "cbd73a121854e97a",
   "spesa-ict": "79b67993b198eaf8"
  },
  "voci": [
@@ -33,15 +33,15 @@
   {
    "id": "2026-12-08-pvl-at-1",
    "contesto": "pvl-at",
-   "tipo": "analisi",
+   "tipo": "metodo",
    "rilevante": true,
    "titolo": {
-    "it": "Amministrazione trasparente: nuovo stato «solo a browser» e conferme salite da 732 a 2.944",
-    "en": "Transparency sections: new 'browser-only' status, confirmations rise from 732 to 2,944"
+    "it": "Amministrazione trasparente: nuovo stato «solo a browser» e più sezioni confermate",
+    "en": "Transparency sections: new \"browser only\" status and more confirmed sections"
    },
    "sintesi": {
-    "it": "Le sezioni Amministrazione trasparente che respingono ogni client automatico ma si aprono con un browser reale sono ora classificate come «solo a browser»: 717 sezioni sono state integrate con questo stato. Inoltre gli esiti del ricontrollo della mappa entrano nello stato e nel grado di confidenza, e le sezioni confermate passano da 732 a 2.944.",
-    "en": "Transparency sections that reject every automated client but open in a real browser are now classified as 'browser-only': 717 sections have been integrated with this status. In addition, the results of the map re-check now feed into the status and confidence level, and confirmed sections rise from 732 to 2,944."
+    "it": "Le sezioni Amministrazione trasparente che rifiutano tutti i client automatici ma si aprono con un browser Chrome vengono ora classificate come «solo a browser»: 717 sezioni sono state integrate con questo stato. Inoltre le conferme ottenute dal ricontrollo della mappa entrano nello stato e nella confidenza del Monitor: le sezioni confermate passano da 732 a 2.944.",
+    "en": "Transparency sections (Amministrazione trasparente) that reject every automated client but open in a Chrome browser are now classified as \"browser only\": 717 sections have been added with this status. In addition, confirmations from the re-check of the map now feed into the Monitor's status and confidence: confirmed sections rise from 732 to 2,944."
    },
    "commit": [],
    "n_commit": 4,
@@ -54,15 +54,15 @@
    "tipo": "metodo",
    "rilevante": true,
    "titolo": {
-    "it": "Certificati TLS: ciò che un browser reale apre diventa avviso tecnico, non criticità",
-    "en": "TLS certificates: what a real browser opens becomes a technical notice, not a finding"
+    "it": "Certificati TLS: i siti che si aprono in un browser reale diventano avviso tecnico",
+    "en": "TLS certificates: sites that open in a real browser become a technical warning"
    },
    "sintesi": {
-    "it": "I siti il cui certificato TLS non viene verificato da uno strumento automatico, ma che un browser reale apre regolarmente, sono ora trattati come avviso tecnico e non come criticità. Con questo criterio i CIG con criticità confermate nelle categorie C2/C3 passano da 96.054 a 92.476.",
-    "en": "Sites whose TLS certificate cannot be verified by an automated tool, but which a real browser opens normally, are now treated as a technical notice rather than a finding. Under this criterion, CIGs with confirmed findings in categories C2/C3 go from 96,054 to 92,476."
+    "it": "Un sito con certificato TLS che lo strumento automatico non riesce a verificare, ma che un browser Chrome reale apre regolarmente, è ora trattato come avviso tecnico e non come violazione. Di conseguenza i casi confermati nelle categorie C2/C3 passano da 96.054 a 92.476 CIG. La mappa ora gestisce anche i server con chiave di scambio DH corta, purché il certificato sia verificato, e lo registra.",
+    "en": "A site whose TLS certificate the automated tool cannot verify, but which a real Chrome browser opens normally, is now treated as a technical warning rather than a violation. As a result, confirmed cases in categories C2/C3 go from 96,054 to 92,476 CIGs. The map now also handles servers using a short DH key exchange, provided the certificate is verified, and records this."
    },
    "commit": [],
-   "n_commit": 2,
+   "n_commit": 4,
    "issue": [],
    "link": []
   },
@@ -72,15 +72,33 @@
    "tipo": "metodo",
    "rilevante": true,
    "titolo": {
-    "it": "Decisione di Fabio: pagina di trasparenza senza struttura obbligatoria è uno stato a sé",
-    "en": "Fabio's decision: a transparency page lacking the mandatory structure is a separate status"
+    "it": "Pagine di trasparenza senza la struttura obbligatoria: uno stato distinto",
+    "en": "Transparency pages without the mandatory structure: a separate status"
    },
    "sintesi": {
-    "it": "Per decisione di Fabio, una pagina Amministrazione trasparente che esiste ma non presenta la struttura obbligatoria non viene più contata come «non trovata», ma ha uno stato proprio. Per queste pagine vengono registrati intestazione, sottosezioni, titolare e titolo, così da documentare che cosa è stato effettivamente trovato.",
-    "en": "By Fabio's decision, a Transparency page that exists but lacks the mandatory structure is no longer counted as 'not found' and has its own status instead. For these pages, the heading, subsections, owner and title are recorded, so as to document what was actually found."
+    "it": "Per decisione di Fabio, una pagina Amministrazione trasparente che esiste ma non ha la struttura obbligatoria viene classificata in uno stato a sé, non più come «non trovata». Per queste pagine vengono registrati intestazione, sottosezioni, titolare e titolo, così da documentare che cosa è stato effettivamente rilevato.",
+    "en": "By Fabio's decision, a Transparency page that exists but lacks the mandatory structure is classified under a separate status, no longer as \"not found\". For these pages the header, sub-sections, owner and title are recorded, documenting what was actually observed."
    },
    "commit": [],
-   "n_commit": 4,
+   "n_commit": 2,
+   "issue": [],
+   "link": []
+  },
+  {
+   "id": "2026-12-08-pvl-at-5",
+   "contesto": "pvl-at",
+   "tipo": "analisi",
+   "rilevante": true,
+   "titolo": {
+    "it": "Sezioni sfuggite alla rilevazione: 46 su 1.203, cause individuate e corrette",
+    "en": "Sections missed by the survey: 46 out of 1,203, causes identified and fixed"
+   },
+   "sintesi": {
+    "it": "La procedura di conferma ha trovato 46 sezioni Amministrazione trasparente, su 1.203 verificate, che la rilevazione principale non aveva individuato; le cause, tra cui certificati TLS non validi e server con chiave DH corta, sono state corrette nella rilevazione. Le sezioni individuate con l'ausilio di un modello linguistico hanno ora un'etichetta di fonte dedicata. È inoltre in corso la misura di 1.221 sezioni trovate con una verifica supplementare che il Monitor non vedeva.",
+    "en": "The confirmation procedure found 46 Transparency sections, out of 1,203 checked, that the main survey had missed; the causes, including invalid TLS certificates and servers with a short DH key, have been fixed in the survey. Sections identified with the help of a language model now carry a dedicated source label. Measurement of 1,221 sections found through a supplementary check, which the Monitor did not see, is also in progress."
+   },
+   "commit": [],
+   "n_commit": 6,
    "issue": [],
    "link": []
   },
@@ -90,15 +108,15 @@
    "tipo": "sviluppo",
    "rilevante": false,
    "titolo": {
-    "it": "Avviata una verifica più approfondita delle sezioni trasparenza non trovate, su 1.097 enti",
-    "en": "More thorough check of transparency sections not found launched on 1,097 bodies"
+    "it": "Nuova procedura per confermare le sezioni Amministrazione trasparente non trovate",
+    "en": "New procedure to confirm Transparency sections not found"
    },
    "sintesi": {
-    "it": "Un nuovo processo ricontrolla gli enti per i quali la sezione Amministrazione trasparente risultava assente: esplora tutti i menu e i collegamenti generati in JavaScript, rilegge la pagina fino a tre volte per gli elenchi caricati in ritardo e usa schermate con riconoscimento del testo (OCR). Il controllo, avviato su 1.097 enti, ha già individuato cause di mancati rilevamenti (certificati non validi, connessioni cifrate datate) che ora vengono gestite e registrate. È in corso anche la misura di 1.221 sezioni trovate con un livello di ricerca aggiuntivo e prima non viste dal Monitor.",
-    "en": "A new process re-checks bodies whose Transparency section appeared to be missing: it explores all menus and JavaScript-generated links, re-reads the page up to three times to catch lists loaded late, and uses screenshots with text recognition (OCR). The check, launched on 1,097 bodies, has already identified causes of missed detections (invalid certificates, outdated encrypted connections) that are now handled and recorded. Measurement is also under way for 1,221 sections found through an additional search level and previously not seen by the Monitor."
+    "it": "Prima di dichiarare assente una sezione Amministrazione trasparente, una procedura di conferma esplora tutti i menu e tutti i link generati in JavaScript, acquisisce schermate e ne legge il testo visibile anche con OCR; le pagine vengono rilette fino a tre volte per gli elenchi caricati in ritardo. È stato avviato un primo giro su 1.097 enti, ancora in corso.",
+    "en": "Before declaring a Transparency section missing, a confirmation procedure explores every menu and every JavaScript-generated link, takes screenshots and reads their visible text, including via OCR; pages are re-read up to three times to catch lists that load late. A first run on 1,097 bodies has started and is still in progress."
    },
    "commit": [],
-   "n_commit": 10,
+   "n_commit": 6,
    "issue": [],
    "link": []
   }
