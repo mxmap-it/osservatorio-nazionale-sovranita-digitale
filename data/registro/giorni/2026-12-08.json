@@ -2,7 +2,7 @@
  "data": "2026-12-08",
  "settimana": "2026-W50",
  "fonte": {
-  "pvl-at": "c8e5a531f311e78a",
+  "pvl-at": "fa41b26f9c105b08",
   "spesa-ict": "79b67993b198eaf8"
  },
  "voci": [
@@ -36,48 +36,12 @@
    "tipo": "metodo",
    "rilevante": true,
    "titolo": {
-    "it": "Amministrazione trasparente: nuovo stato «presente, ma senza la struttura obbligatoria»",
-    "en": "Transparency sections: new status \"present, but without the mandatory structure\""
+    "it": "Certificati TLS che solo il browser accetta: avviso tecnico, non violazione",
+    "en": "TLS certificates accepted only by the browser: technical warning, not a violation"
    },
    "sintesi": {
-    "it": "Per decisione di Fabio, una pagina di Amministrazione trasparente che esiste ma non ha la struttura obbligatoria viene ora classificata come stato a sé, non più come «non trovata». Con questa regola e la verifica di conferma dei negativi, il Monitor integra 64 sezioni prima mancate e 96 pagine senza struttura. È stato anche avviato un censimento della struttura di ogni sezione (primo e secondo livello, obblighi per tipo di ente).",
-    "en": "Following a decision by Fabio, a Transparent Administration page that exists but lacks the mandatory structure is now classified as a status of its own, no longer as \"not found\". With this rule and the confirmation check on negatives, the Monitor adds 64 previously missed sections and 96 pages without structure. A census of the structure of each section (first and second level, obligations by type of body) has also been started."
-   },
-   "commit": [],
-   "n_commit": 10,
-   "issue": [],
-   "link": []
-  },
-  {
-   "id": "2026-12-08-pvl-at-3",
-   "contesto": "pvl-at",
-   "tipo": "dati",
-   "rilevante": true,
-   "titolo": {
-    "it": "Monitor AT: più sezioni misurate, non misurate scese da 4.298 a 3.593",
-    "en": "Transparency Monitor: more sections measured, unmeasured down from 4,298 to 3,593"
-   },
-   "sintesi": {
-    "it": "Il Monitor integra le sezioni trovate dal livello più approfondito della ricerca: 420 misurate direttamente e 861 che bloccano le connessioni dai datacenter, registrate come candidate; le sezioni non misurate passano da 4.298 a 3.593. Sono state integrate anche 717 sezioni accessibili solo da browser e 61 sezioni da siti proposti da modelli linguistici (59 attive misurate), mentre le conferme del ricontrollo portano le sezioni confermate da 732 a 2.944.",
-    "en": "The Monitor now includes the sections found by the deepest level of the search: 420 measured directly and 861 that block connections from data centres, recorded as candidates; unmeasured sections drop from 4,298 to 3,593. Also added were 717 sections accessible only from a browser and 61 sections from sites proposed by language models (59 live ones measured), while recheck confirmations raise confirmed sections from 732 to 2,944."
-   },
-   "commit": [],
-   "n_commit": 10,
-   "issue": [],
-   "link": []
-  },
-  {
-   "id": "2026-12-08-pvl-at-4",
-   "contesto": "pvl-at",
-   "tipo": "metodo",
-   "rilevante": true,
-   "titolo": {
-    "it": "Certificati TLS: i siti che il browser apre sono un avviso tecnico, non un rilievo",
-    "en": "TLS certificates: sites the browser opens are a technical warning, not a finding"
-   },
-   "sintesi": {
-    "it": "I siti il cui certificato non viene verificato da uno strumento automatico ma che un browser reale apre normalmente sono ora classificati come avviso tecnico e non come rilievo; le segnalazioni confermate C2/C3 scendono da 96.054 a 92.476 CIG. La mappatura gestisce inoltre i siti con configurazioni crittografiche datate, registrandolo.",
-    "en": "Sites whose certificate is not verified by an automated tool but which a real browser opens normally are now classified as a technical warning rather than a finding; confirmed C2/C3 findings drop from 96,054 to 92,476 CIG. The mapping also handles sites with outdated cryptographic configurations, and records this."
+    "it": "I siti il cui certificato non viene verificato dai client automatici ma che un vero browser Chrome apre regolarmente sono ora classificati come avviso tecnico e non come violazione. Le violazioni confermate collegate ai contratti scendono così da 96.054 a 92.476 CIG. Inoltre le conferme del ricontrollo della mappa di Amministrazione trasparente entrano nello stato e nel grado di confidenza: le sezioni confermate passano da 732 a 2.944.",
+    "en": "Sites whose certificate is not verified by automated clients but which a real Chrome browser opens normally are now classified as a technical warning rather than a violation. Confirmed violations linked to contracts thus drop from 96,054 to 92,476 CIGs. In addition, confirmations from the re-check of the Transparent Administration map now feed into status and confidence level: confirmed sections rise from 732 to 2,944."
    },
    "commit": [],
    "n_commit": 4,
@@ -88,17 +52,53 @@
    "id": "2026-12-08-pvl-at-2",
    "contesto": "pvl-at",
    "tipo": "metodo",
-   "rilevante": false,
+   "rilevante": true,
    "titolo": {
-    "it": "Verifica di conferma delle sezioni non trovate e correzione della ricerca",
-    "en": "Confirmation check of sections not found and fixes to the search"
+    "it": "Nuovo stato: sezione Amministrazione trasparente presente ma senza struttura obbligatoria",
+    "en": "New status: Transparent Administration section present but lacking the mandatory structure"
    },
    "sintesi": {
-    "it": "È stata introdotta una verifica approfondita degli enti dove la sezione Amministrazione trasparente risultava assente (tutti i menu, link in JavaScript, schermate con lettura del testo), avviata su 1.097 enti. Ha trovato 46 sezioni mancate su 1.203: le cause sono state corrette e sono state aggiunte le piattaforme multi-ente note. Sette casi su una piattaforma di un fornitore erano falsi positivi (pagine dimostrative): ora la pagina trovata deve nominare l'ente.",
-    "en": "An in-depth check was introduced for bodies whose Transparent Administration section appeared to be missing (all menus, JavaScript links, screenshots with text reading), started on 1,097 bodies. It found 46 missed sections out of 1,203: the causes were fixed and known multi-body platforms were added. Seven cases on a vendor platform were false positives (demo pages): the page found must now name the body."
+    "it": "Per decisione di Fabio, una pagina «Amministrazione trasparente» che esiste ma non segue la struttura obbligatoria è registrata come stato a sé e non più come «non trovata». Nel Monitor risultano 96 pagine in questo stato; per ciascuna si registrano intestazione, sottosezioni, titolare e titolo. È stato anche avviato un censimento della struttura di ogni sezione (primo e secondo livello, obblighi per tipo di ente).",
+    "en": "By Fabio's decision, a «Transparent Administration» page that exists but does not follow the mandatory structure is recorded as a status of its own, no longer as «not found». The Monitor lists 96 pages in this status; for each one the heading, subsections, owner and title are recorded. A census of the structure of every section (first and second level, obligations by type of body) has also been started."
    },
    "commit": [],
-   "n_commit": 18,
+   "n_commit": 8,
+   "issue": [],
+   "link": []
+  },
+  {
+   "id": "2026-12-08-pvl-at-3",
+   "contesto": "pvl-at",
+   "tipo": "analisi",
+   "rilevante": true,
+   "titolo": {
+    "it": "Verifica dei casi «non trovata»: 64 sezioni recuperate e falsi positivi esclusi",
+    "en": "Checking «not found» cases: 64 sections recovered and false positives excluded"
+   },
+   "sintesi": {
+    "it": "Un nuovo processo di conferma riesamina gli enti per cui la sezione Amministrazione trasparente risultava assente (tutti i menu, i link in JavaScript, screenshot con lettura del testo visibile), su un giro di 1.097 enti; nel Monitor entrano 64 sezioni trovate in questo modo. Dall'analisi dei 46 casi mancati su 1.203 sono state ricavate cause e correzioni alla ricerca principale (certificati non validi, handshake TLS datati, criteri più ampi per i link). Sette risultati che puntavano a pagine dimostrative di un fornitore sono stati riconosciuti come falsi positivi: ora la pagina trovata deve nominare l'ente, anche tramite sigla, e la regola vale anche per le piattaforme condivise tra più enti.",
+    "en": "A new confirmation process re-examines bodies whose Transparent Administration section appeared to be missing (all menus, JavaScript links, screenshots with reading of visible text), in a run over 1,097 bodies; 64 sections found this way enter the Monitor. Analysis of the 46 missed cases out of 1,203 yielded causes and fixes for the main search (invalid certificates, outdated TLS handshakes, broader link criteria). Seven results pointing to a vendor's demo pages were recognised as false positives: the page found must now name the body, including by acronym, and the rule also applies to platforms shared by multiple bodies."
+   },
+   "commit": [],
+   "n_commit": 22,
+   "issue": [],
+   "link": []
+  },
+  {
+   "id": "2026-12-08-pvl-at-4",
+   "contesto": "pvl-at",
+   "tipo": "dati",
+   "rilevante": true,
+   "titolo": {
+    "it": "Sezioni visibili solo a un browser: misurate 420, non misurate da 4.298 a 3.593",
+    "en": "Sections visible only to a browser: 420 measured, unmeasured down from 4,298 to 3,593"
+   },
+   "sintesi": {
+    "it": "Le sezioni che respingono ogni client automatico ma si aprono con un browser vero sono ora classificate «solo a browser» (717 integrate). Delle sezioni trovate solo da una connessione domestica, 420 sono state misurate e 861 risultano bloccate ai datacenter, per ora come candidate in attesa di una controprova; le sezioni non misurate scendono da 4.298 a 3.593. Entrano nel Monitor anche 59 sezioni misurate su 61 trovate in siti proposti da modelli linguistici.",
+    "en": "Sections that reject every automated client but open in a real browser are now classified as «browser-only» (717 integrated). Of the sections found only from a home connection, 420 have been measured and 861 appear blocked to datacenters, for now as candidates pending a counter-check; unmeasured sections drop from 4,298 to 3,593. The Monitor also gains 59 measured sections out of 61 found on sites proposed by language models."
+   },
+   "commit": [],
+   "n_commit": 10,
    "issue": [],
    "link": []
   }
