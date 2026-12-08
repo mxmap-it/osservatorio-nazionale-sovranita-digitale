@@ -2,7 +2,7 @@
  "data": "2026-12-08",
  "settimana": "2026-W50",
  "fonte": {
-  "pvl-at": "fcc313f91168946b",
+  "pvl-at": "30f82fe073d6a3df",
   "spesa-ict": "79b67993b198eaf8"
  },
  "voci": [
@@ -33,15 +33,15 @@
   {
    "id": "2026-12-08-pvl-at-1",
    "contesto": "pvl-at",
-   "tipo": "metodo",
+   "tipo": "analisi",
    "rilevante": true,
    "titolo": {
-    "it": "Amministrazione trasparente: nuove categorie e conferme portano le sezioni confermate da 732 a 2.944",
-    "en": "Transparent Administration: new categories and confirmations raise confirmed sections from 732 to 2,944"
+    "it": "Amministrazione trasparente: sezioni confermate da 732 a 2.944, nuovo stato «solo a browser»",
+    "en": "Transparency sections: confirmed from 732 to 2,944, new «browser-only» status"
    },
    "sintesi": {
-    "it": "Le sezioni «Amministrazione trasparente» che rifiutano ogni client automatico ma si aprono con un browser reale sono ora classificate come «solo a browser» invece che assenti: 717 sezioni sono state integrate così. Inoltre le conferme ottenute dal ricontrollo della mappa entrano nello stato e nel grado di confidenza del monitoraggio, e le sezioni confermate passano da 732 a 2.944.",
-    "en": "\"Transparent Administration\" sections that refuse every automated client but open in a real browser are now classified as \"browser only\" instead of missing: 717 sections were added this way. In addition, confirmations from the map re-check now feed into the monitoring status and confidence level, and confirmed sections rise from 732 to 2,944."
+    "it": "Le conferme del ricontrollo della mappa delle sezioni Amministrazione trasparente ora entrano nello stato e nel grado di confidenza del Monitor: le sezioni confermate passano da 732 a 2.944. Inoltre, 717 sezioni che respingono ogni client automatico ma si aprono con un browser reale sono state integrate con lo stato distinto «solo a browser».",
+    "en": "Confirmations from the recheck of the Transparency section map now feed into the Monitor's status and confidence level: confirmed sections rise from 732 to 2,944. In addition, 717 sections that reject every automated client but open in a real browser have been integrated under the distinct status «browser-only»."
    },
    "commit": [],
    "n_commit": 4,
@@ -54,12 +54,30 @@
    "tipo": "metodo",
    "rilevante": true,
    "titolo": {
-    "it": "Certificati TLS non verificabili dagli strumenti ma aperti dal browser: avviso tecnico, non violazione",
-    "en": "TLS certificates not verifiable by tools but opened by the browser: technical warning, not a violation"
+    "it": "Certificati TLS: se un browser reale apre il sito è un avviso tecnico, non una violazione",
+    "en": "TLS certificates: if a real browser opens the site it is a technical warning, not a breach"
    },
    "sintesi": {
-    "it": "Quando un sito non supera la verifica del certificato TLS con uno strumento automatico ma si apre regolarmente in un browser reale, il caso è ora registrato come avviso tecnico e non come violazione. Di conseguenza i CIG con criticità confermate nelle categorie C2/C3 scendono da 96.054 a 92.476.",
-    "en": "When a site fails TLS certificate verification with an automated tool but opens normally in a real browser, the case is now recorded as a technical warning rather than a violation. As a result, CIGs with confirmed issues in categories C2/C3 drop from 96,054 to 92,476."
+    "it": "I siti il cui certificato TLS non viene verificato da uno strumento automatico ma che un browser Chrome reale apre regolarmente sono ora classificati come avviso tecnico e non come violazione. Le segnalazioni confermate di tipo C2/C3 scendono così da 96.054 a 92.476 CIG.",
+    "en": "Sites whose TLS certificate cannot be verified by an automated tool but which a real Chrome browser opens normally are now classified as a technical warning rather than a breach. Confirmed C2/C3 findings thus fall from 96,054 to 92,476 CIGs."
+   },
+   "commit": [],
+   "n_commit": 2,
+   "issue": [],
+   "link": []
+  },
+  {
+   "id": "2026-12-08-pvl-at-4",
+   "contesto": "pvl-at",
+   "tipo": "metodo",
+   "rilevante": true,
+   "titolo": {
+    "it": "Pagina di Amministrazione trasparente senza struttura obbligatoria diventa uno stato a sé",
+    "en": "Transparency page without the mandatory structure becomes a status of its own"
+   },
+   "sintesi": {
+    "it": "Con una decisione di Fabio dell'8 dicembre, una pagina Amministrazione trasparente presente ma priva della struttura obbligatoria viene classificata in uno stato distinto e non più come «non trovata». La distinzione rende più precisi i conteggi sugli enti.",
+    "en": "Following a decision by Fabio on 8 December, a Transparency page that exists but lacks the mandatory structure is classified under a distinct status and no longer as «not found». The distinction makes the counts per body more precise."
    },
    "commit": [],
    "n_commit": 2,
@@ -72,33 +90,15 @@
    "tipo": "sviluppo",
    "rilevante": false,
    "titolo": {
-    "it": "Verifica approfondita dei casi in cui la sezione Amministrazione trasparente risulta assente",
-    "en": "In-depth verification of cases where the Transparent Administration section appears missing"
+    "it": "Nuovo imbuto di conferma per le sezioni Amministrazione trasparente non trovate",
+    "en": "New confirmation funnel for Transparency sections not found"
    },
    "sintesi": {
-    "it": "È stata introdotta una procedura di conferma dei risultati negativi che esplora tutti i menu e i link generati in JavaScript, acquisisce schermate e ne legge il testo visibile anche tramite OCR, rileggendo le pagine fino a tre volte per gli elenchi caricati in ritardo. Il primo giro su 1.097 enti è avviato ed è in corso anche la misura di 1.221 sezioni individuate con una verifica separata e non rilevate dal monitoraggio: i risultati sono ancora provvisori.",
-    "en": "A confirmation procedure for negative results has been introduced: it explores all menus and JavaScript-generated links, takes screenshots and reads their visible text, including via OCR, re-reading pages up to three times for lists that load late. The first run on 1,097 entities has started, and measurement of 1,221 sections found through a separate check but not detected by the monitoring is also under way: results are still provisional."
+    "it": "Prima di dichiarare assente una sezione Amministrazione trasparente, un nuovo controllo esplora tutti i menu e i link in JavaScript, rilegge la pagina fino a tre volte per gli elenchi caricati in ritardo e analizza schermate con testo visibile e OCR; è in corso un giro su 1.097 enti. Le cause dei mancati ritrovamenti emerse (siti con certificati non validi o configurazioni crittografiche datate) sono state corrette nella mappa e nell'imbuto di ricerca; è in corso anche la misura di 1.221 sezioni trovate con una verifica separata che il Monitor non vedeva.",
+    "en": "Before declaring a Transparency section missing, a new check explores all menus and JavaScript links, rereads the page up to three times for lists loaded late, and analyses screenshots using visible text and OCR; a run on 1,097 bodies is in progress. The causes of missed detections it uncovered (sites with invalid certificates or outdated cryptographic configurations) have been fixed in the map and in the search funnel; measurement of 1,221 sections found by a separate check that the Monitor did not see is also in progress."
    },
    "commit": [],
-   "n_commit": 6,
-   "issue": [],
-   "link": []
-  },
-  {
-   "id": "2026-12-08-pvl-at-4",
-   "contesto": "pvl-at",
-   "tipo": "bugfix",
-   "rilevante": false,
-   "titolo": {
-    "it": "Rilevazione estesa ai siti con certificati TLS non validi o configurazioni crittografiche datate",
-    "en": "Detection extended to sites with invalid TLS certificates or outdated cryptographic settings"
-   },
-   "sintesi": {
-    "it": "Grazie alle cause di mancata rilevazione emerse dalla procedura di conferma, gli strumenti di ricerca della sezione Amministrazione trasparente leggono ora anche i siti con certificato non valido o con chiavi di scambio crittografico corte, registrando l'anomalia invece di scartare il sito.",
-    "en": "Drawing on the causes of missed detections identified by the confirmation procedure, the tools that look for the Transparent Administration section now also read sites with invalid certificates or short cryptographic key-exchange parameters, recording the anomaly instead of discarding the site."
-   },
-   "commit": [],
-   "n_commit": 4,
+   "n_commit": 10,
    "issue": [],
    "link": []
   }
