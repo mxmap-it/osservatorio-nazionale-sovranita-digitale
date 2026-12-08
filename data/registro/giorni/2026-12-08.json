@@ -2,7 +2,7 @@
  "data": "2026-12-08",
  "settimana": "2026-W50",
  "fonte": {
-  "pvl-at": "163013dd508e0feb"
+  "pvl-at": "d998bae221017776"
  },
  "voci": [
   {
@@ -11,66 +11,48 @@
    "tipo": "metodo",
    "rilevante": true,
    "titolo": {
-    "it": "Amministrazione trasparente: nuova categoria per le sezioni accessibili «solo da browser»",
-    "en": "Transparency sections: new category for sections reachable \"browser only\""
+    "it": "Amministrazione trasparente: nuova categoria «solo a browser» e 2.944 sezioni confermate",
+    "en": "Transparency sections: new \"browser-only\" category and 2,944 confirmed sections"
    },
    "sintesi": {
-    "it": "Le sezioni Amministrazione trasparente che respingono ogni client automatico ma si aprono con un browser reale vengono ora classificate come «solo a browser» invece che come non raggiungibili. Con questa regola sono state integrate 717 sezioni nella rilevazione.",
-    "en": "Transparency (Amministrazione trasparente) sections that reject every automated client but open in a real browser are now classified as \"browser only\" instead of unreachable. Under this rule, 717 sections were added to the survey."
+    "it": "Le sezioni «Amministrazione trasparente» che rifiutano ogni client automatico ma si aprono con un normale browser Chrome sono ora classificate come «solo a browser»: 717 casi sono stati integrati nella mappa. Inoltre le conferme ottenute dal ricontrollo della mappa entrano nello stato e nel livello di confidenza di ciascun ente, e le sezioni confermate passano da 732 a 2.944.",
+    "en": "\"Amministrazione trasparente\" (transparency) sections that reject every automated client but open in a regular Chrome browser are now classified as \"browser-only\": 717 cases have been added to the map. In addition, confirmations from the map recheck now feed into each body's status and confidence level, and confirmed sections rise from 732 to 2,944."
    },
    "commit": [],
-   "n_commit": 2,
+   "n_commit": 4,
    "issue": [],
    "link": []
   },
   {
    "id": "2026-12-08-pvl-at-2",
    "contesto": "pvl-at",
-   "tipo": "analisi",
+   "tipo": "metodo",
    "rilevante": true,
    "titolo": {
-    "it": "Le verifiche ripetute della mappa AT contano nella confidenza: sezioni confermate da 732 a 2.944",
-    "en": "Repeated checks of the transparency map now count towards confidence: confirmed sections from 732 to 2,944"
+    "it": "Certificati TLS non verificabili in automatico ma aperti dal browser: avviso tecnico, non violazione",
+    "en": "TLS certificates not verifiable automatically but opened by the browser: technical warning, not a violation"
    },
    "sintesi": {
-    "it": "Le conferme ottenute ricontrollando la mappa delle sezioni Amministrazione trasparente vengono ora registrate nello stato di ciascuna sezione e nel suo livello di confidenza. Le sezioni confermate salgono così da 732 a 2.944.",
-    "en": "Confirmations obtained by rechecking the map of transparency sections are now recorded in each section's status and confidence level. As a result, confirmed sections rise from 732 to 2,944."
+    "it": "I siti il cui certificato TLS non viene verificato dagli strumenti automatici ma che un vero browser Chrome apre regolarmente sono ora trattati come avviso tecnico e non come violazione. Con questa scelta i casi confermati nelle verifiche C2/C3 scendono da 96.054 a 92.476 CIG. La mappa ora completa anche le connessioni verso siti con chiavi di cifratura datate, verificando comunque il certificato, e registra il caso.",
+    "en": "Sites whose TLS certificate is not verified by automated tools but which a real Chrome browser opens normally are now treated as a technical warning rather than a violation. With this choice, confirmed cases in the C2/C3 checks drop from 96,054 to 92,476 CIGs. The map now also completes connections to sites using outdated encryption keys, still verifying the certificate, and records the case."
    },
    "commit": [],
-   "n_commit": 2,
+   "n_commit": 4,
    "issue": [],
    "link": []
   },
   {
    "id": "2026-12-08-pvl-at-3",
    "contesto": "pvl-at",
-   "tipo": "metodo",
-   "rilevante": true,
-   "titolo": {
-    "it": "Certificati TLS: avviso tecnico, non violazione, se il sito si apre in un browser reale",
-    "en": "TLS certificates: technical warning, not a violation, if the site opens in a real browser"
-   },
-   "sintesi": {
-    "it": "I siti il cui certificato TLS non viene verificato dagli strumenti automatici ma che un browser reale apre regolarmente sono ora segnalati come avviso tecnico e non come violazione. Di conseguenza i CIG con violazioni C2/C3 confermate scendono da 96.054 a 92.476.",
-    "en": "Sites whose TLS certificate is not verified by automated tools but which a real browser opens normally are now flagged as a technical warning rather than a violation. As a result, CIGs with confirmed C2/C3 violations drop from 96,054 to 92,476."
-   },
-   "commit": [],
-   "n_commit": 2,
-   "issue": [],
-   "link": []
-  },
-  {
-   "id": "2026-12-08-pvl-at-4",
-   "contesto": "pvl-at",
-   "tipo": "bugfix",
+   "tipo": "sviluppo",
    "rilevante": false,
    "titolo": {
-    "it": "La mappatura AT raggiunge anche i siti con configurazione TLS datata",
-    "en": "Transparency mapping now also reaches sites with outdated TLS configuration"
+    "it": "Nuova procedura di conferma degli enti senza sezione Amministrazione trasparente rilevata",
+    "en": "New confirmation procedure for bodies with no transparency section detected"
    },
    "sintesi": {
-    "it": "Quando un sito usa una chiave di scambio TLS troppo corta per le impostazioni standard, la mappatura ritenta la connessione con impostazioni più permissive, verificando comunque il certificato, e registra il caso. In questo modo questi siti non risultano più irraggiungibili e la loro configurazione datata resta documentata.",
-    "en": "When a site uses a TLS key exchange that is too short for standard settings, the mapping retries the connection with more permissive settings, still verifying the certificate, and records the case. This way these sites no longer appear unreachable and their outdated configuration remains documented."
+    "it": "Prima di considerare assente una sezione «Amministrazione trasparente», una nuova procedura esplora tutti i menu del sito, segue anche i link generati in JavaScript e analizza schermate con il testo visibile e il riconoscimento ottico dei caratteri (OCR). È stato avviato un primo giro su 1.097 enti; i risultati non sono ancora disponibili.",
+    "en": "Before treating an \"Amministrazione trasparente\" section as missing, a new procedure explores all of a site's menus, also follows links generated in JavaScript, and analyses screenshots using the visible text and optical character recognition (OCR). A first run on 1,097 bodies has started; results are not yet available."
    },
    "commit": [],
    "n_commit": 2,
