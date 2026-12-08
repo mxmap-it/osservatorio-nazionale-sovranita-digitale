@@ -2,7 +2,7 @@
  "data": "2026-12-08",
  "settimana": "2026-W50",
  "fonte": {
-  "pvl-at": "c193063cf71ef54a"
+  "pvl-at": "163013dd508e0feb"
  },
  "voci": [
   {
@@ -11,12 +11,12 @@
    "tipo": "metodo",
    "rilevante": true,
    "titolo": {
-    "it": "Amministrazione trasparente: nuova categoria «solo a browser» per le sezioni",
-    "en": "Transparency sections: new «browser-only» category"
+    "it": "Amministrazione trasparente: nuova categoria per le sezioni accessibili «solo da browser»",
+    "en": "Transparency sections: new category for sections reachable \"browser only\""
    },
    "sintesi": {
-    "it": "Le sezioni Amministrazione trasparente che respingono ogni client automatico ma si aprono con un normale browser (Chrome) nella sequenza di verifiche sono ora classificate come «solo a browser». La nuova categoria è stata applicata a 717 sezioni e distingue i siti consultabili dai cittadini ma non accessibili a strumenti automatici.",
-    "en": "Transparency («Amministrazione trasparente») sections that reject every automated client but open with a regular browser (Chrome) in the verification sequence are now classified as «browser-only». The new category has been applied to 717 sections and separates sites that citizens can consult but automated tools cannot access."
+    "it": "Le sezioni Amministrazione trasparente che respingono ogni client automatico ma si aprono con un browser reale vengono ora classificate come «solo a browser» invece che come non raggiungibili. Con questa regola sono state integrate 717 sezioni nella rilevazione.",
+    "en": "Transparency (Amministrazione trasparente) sections that reject every automated client but open in a real browser are now classified as \"browser only\" instead of unreachable. Under this rule, 717 sections were added to the survey."
    },
    "commit": [],
    "n_commit": 2,
@@ -29,12 +29,48 @@
    "tipo": "analisi",
    "rilevante": true,
    "titolo": {
-    "it": "Mappa di Amministrazione trasparente: sezioni confermate da 732 a 2.944",
-    "en": "Transparency section map: confirmed sections rise from 732 to 2,944"
+    "it": "Le verifiche ripetute della mappa AT contano nella confidenza: sezioni confermate da 732 a 2.944",
+    "en": "Repeated checks of the transparency map now count towards confidence: confirmed sections from 732 to 2,944"
    },
    "sintesi": {
-    "it": "Le conferme ottenute dal ricontrollo della mappa delle sezioni Amministrazione trasparente sono ora incluse nello stato di ciascun ente e nel livello di confidenza del monitoraggio. Di conseguenza le sezioni confermate passano da 732 a 2.944.",
-    "en": "Confirmations obtained from the recheck of the transparency section map are now included in each body's status and in the monitoring confidence level. As a result, confirmed sections rise from 732 to 2,944."
+    "it": "Le conferme ottenute ricontrollando la mappa delle sezioni Amministrazione trasparente vengono ora registrate nello stato di ciascuna sezione e nel suo livello di confidenza. Le sezioni confermate salgono così da 732 a 2.944.",
+    "en": "Confirmations obtained by rechecking the map of transparency sections are now recorded in each section's status and confidence level. As a result, confirmed sections rise from 732 to 2,944."
+   },
+   "commit": [],
+   "n_commit": 2,
+   "issue": [],
+   "link": []
+  },
+  {
+   "id": "2026-12-08-pvl-at-3",
+   "contesto": "pvl-at",
+   "tipo": "metodo",
+   "rilevante": true,
+   "titolo": {
+    "it": "Certificati TLS: avviso tecnico, non violazione, se il sito si apre in un browser reale",
+    "en": "TLS certificates: technical warning, not a violation, if the site opens in a real browser"
+   },
+   "sintesi": {
+    "it": "I siti il cui certificato TLS non viene verificato dagli strumenti automatici ma che un browser reale apre regolarmente sono ora segnalati come avviso tecnico e non come violazione. Di conseguenza i CIG con violazioni C2/C3 confermate scendono da 96.054 a 92.476.",
+    "en": "Sites whose TLS certificate is not verified by automated tools but which a real browser opens normally are now flagged as a technical warning rather than a violation. As a result, CIGs with confirmed C2/C3 violations drop from 96,054 to 92,476."
+   },
+   "commit": [],
+   "n_commit": 2,
+   "issue": [],
+   "link": []
+  },
+  {
+   "id": "2026-12-08-pvl-at-4",
+   "contesto": "pvl-at",
+   "tipo": "bugfix",
+   "rilevante": false,
+   "titolo": {
+    "it": "La mappatura AT raggiunge anche i siti con configurazione TLS datata",
+    "en": "Transparency mapping now also reaches sites with outdated TLS configuration"
+   },
+   "sintesi": {
+    "it": "Quando un sito usa una chiave di scambio TLS troppo corta per le impostazioni standard, la mappatura ritenta la connessione con impostazioni più permissive, verificando comunque il certificato, e registra il caso. In questo modo questi siti non risultano più irraggiungibili e la loro configurazione datata resta documentata.",
+    "en": "When a site uses a TLS key exchange that is too short for standard settings, the mapping retries the connection with more permissive settings, still verifying the certificate, and records the case. This way these sites no longer appear unreachable and their outdated configuration remains documented."
    },
    "commit": [],
    "n_commit": 2,
