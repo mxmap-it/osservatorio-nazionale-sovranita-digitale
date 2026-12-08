@@ -2,7 +2,7 @@
  "data": "2026-12-08",
  "settimana": "2026-W50",
  "fonte": {
-  "pvl-at": "bd96cb4b30fe3b7e",
+  "pvl-at": "372b7ca7316fe9ce",
   "spesa-ict": "79b67993b198eaf8"
  },
  "voci": [
@@ -37,11 +37,11 @@
    "rilevante": true,
    "titolo": {
     "it": "Amministrazione trasparente: nuovo stato «presente, ma senza la struttura obbligatoria»",
-    "en": "Transparent Administration: new status \"present, but without the mandatory structure\""
+    "en": "Transparency section: new status «present, but without the mandatory structure»"
    },
    "sintesi": {
-    "it": "Per decisione di Fabio, una pagina «Amministrazione trasparente» che esiste ma non ha la struttura prevista dalla norma viene ora classificata come stato a sé, e non più come sezione «non trovata». Così la misura distingue meglio tra assenza della sezione e sezione incompleta.",
-    "en": "Following Fabio's decision, a \"Transparent Administration\" page that exists but lacks the structure required by law is now classified as a status of its own, no longer as a section \"not found\". This lets the measurement better distinguish between a missing section and an incomplete one."
+    "it": "Per decisione di Fabio, una pagina «Amministrazione trasparente» che esiste ma non ha la struttura prevista dalla norma è ora classificata come stato a sé e non più come «non trovata». Cambia così il modo in cui sono contati gli enti senza sezione.",
+    "en": "By Fabio's decision, an «Amministrazione trasparente» (transparency) page that exists but lacks the structure required by law is now classified as a separate status, no longer as «not found». This changes how entities without a section are counted."
    },
    "commit": [],
    "n_commit": 4,
@@ -54,30 +54,48 @@
    "tipo": "analisi",
    "rilevante": true,
    "titolo": {
-    "it": "Verifica dei negativi AT: 64 sezioni recuperate e 96 pagine senza struttura",
-    "en": "Check of TA negatives: 64 sections recovered and 96 pages without structure"
+    "it": "Verifica dei negativi: 64 sezioni trovate e 96 pagine senza struttura aggiunte al Monitor",
+    "en": "Negative-result check: 64 sections found and 96 unstructured pages added to the Monitor"
    },
    "sintesi": {
-    "it": "Un nuovo controllo di conferma riesamina gli enti per cui non era stata trovata la sezione Amministrazione trasparente, esplorando tutti i menu, i link in JavaScript e il testo visibile delle schermate (anche con OCR); il giro è partito su 1.097 enti. Le sezioni sfuggite al primo rilevamento sono risultate 46 su 1.203, con cause individuate e corrette; sette falsi positivi, dovuti a una pagina dimostrativa di un fornitore, hanno portato a richiedere che la pagina trovata nomini l'ente e a validare a parte le piattaforme condivise da più enti. Nel Monitor entrano 64 sezioni trovate con questo controllo e 96 pagine AT senza struttura.",
-    "en": "A new confirmation check re-examines the bodies for which no Transparent Administration section had been found, exploring all menus, JavaScript links and the visible text of screenshots (including OCR); the run started on 1,097 bodies. Sections missed by the first detection turned out to be 46 out of 1,203, with causes identified and fixed; seven false positives, caused by a vendor's demo page, led to requiring that the page found names the body and to validating separately the platforms shared by several bodies. The Monitor now includes 64 sections found by this check and 96 TA pages without structure."
+    "it": "È stata introdotta una procedura di conferma per gli enti in cui la sezione Amministrazione trasparente risultava assente: esplora tutti i menu e i link, rilegge le pagine caricate in ritardo e usa screenshot con riconoscimento del testo; il giro è partito su 1.097 enti. Il risultato integrato nel Monitor è di 64 sezioni trovate e 96 pagine senza struttura obbligatoria; 46 sezioni su 1.203 erano sfuggite alla rilevazione ordinaria, di cui sono state analizzate le cause. Sette apparenti ritrovamenti erano pagine dimostrative di un fornitore e sono stati esclusi: ora la pagina deve nominare l'ente, anche tramite sigla.",
+    "en": "A confirmation procedure was introduced for entities whose transparency section appeared to be missing: it explores all menus and links, re-reads late-loading pages and uses screenshots with text recognition; the run started on 1,097 entities. The result integrated into the Monitor is 64 sections found and 96 pages without the mandatory structure; 46 sections out of 1,203 had been missed by the regular detection, and their causes were analysed. Seven apparent finds were a vendor's demo pages and were excluded: the page must now name the entity, including by its acronym."
    },
    "commit": [],
-   "n_commit": 18,
+   "n_commit": 16,
    "issue": [],
    "link": []
   },
   {
    "id": "2026-12-08-pvl-at-3",
    "contesto": "pvl-at",
+   "tipo": "metodo",
+   "rilevante": true,
+   "titolo": {
+    "it": "Siti aperti solo da browser o con certificati difettosi: criteri rivisti, criticità confermate in calo",
+    "en": "Sites opening only in a browser or with faulty certificates: revised criteria, fewer confirmed issues"
+   },
+   "sintesi": {
+    "it": "Le sezioni che respingono ogni client automatico ma si aprono in un normale browser sono ora classificate «solo a browser» (717 integrate). I siti con certificato che lo strumento automatico non verifica ma che un browser apre sono trattati come avviso tecnico e non come violazione: le segnalazioni confermate nei controlli C2 e C3 passano da 96.054 a 92.476 CIG. Anche le connessioni con cifratura datata ma certificato valido vengono ora lette e registrate.",
+    "en": "Sections that reject every automated client but open in a regular browser are now classified as «browser only» (717 integrated). Sites whose certificate the automated tool cannot verify but which a browser opens are treated as a technical warning rather than a violation: confirmed findings in checks C2 and C3 go from 96,054 to 92,476 CIGs. Connections with outdated encryption but a valid certificate are now also read and recorded."
+   },
+   "commit": [],
+   "n_commit": 8,
+   "issue": [],
+   "link": []
+  },
+  {
+   "id": "2026-12-08-pvl-at-4",
+   "contesto": "pvl-at",
    "tipo": "dati",
    "rilevante": true,
    "titolo": {
-    "it": "Monitor AT: sezioni confermate da 732 a 2.944 e 717 sezioni «solo a browser»",
-    "en": "TA Monitor: confirmed sections from 732 to 2,944 and 717 \"browser-only\" sections"
+    "it": "Monitor: sezioni confermate da 732 a 2.944 grazie al ricontrollo",
+    "en": "Monitor: confirmed sections rise from 732 to 2,944 thanks to the recheck"
    },
    "sintesi": {
-    "it": "Le conferme del ricontrollo della mappa delle sezioni Amministrazione trasparente ora contano nello stato e nella confidenza: le sezioni confermate passano da 732 a 2.944. Sono state inoltre integrate 717 sezioni che respingono ogni client automatico ma si aprono con un normale browser, classificate come «solo a browser». Si aggiungono le sezioni dai siti proposti da modelli linguistici: 61 trovate, 59 attive e misurate.",
-    "en": "Confirmations from the re-check of the Transparent Administration section map now count toward status and confidence: confirmed sections rise from 732 to 2,944. In addition, 717 sections that reject every automated client but open in a regular browser have been integrated, classified as \"browser-only\". Sections from sites proposed by language models are also added: 61 found, 59 live and measured."
+    "it": "Le conferme ottenute dal ricontrollo della mappa delle sezioni Amministrazione trasparente entrano ora nello stato e nel grado di confidenza del Monitor: le sezioni confermate passano da 732 a 2.944. Sono inoltre state misurate 59 delle 61 sezioni trovate sui siti proposti da modelli linguistici, ed è in corso la misura di 1.221 sezioni individuate con una verifica aggiuntiva che il Monitor non vedeva.",
+    "en": "Confirmations from the recheck of the transparency-section map now feed into the Monitor's status and confidence level: confirmed sections go from 732 to 2,944. In addition, 59 of the 61 sections found on sites proposed by language models were measured, and measurement is under way for 1,221 sections identified through an additional check that the Monitor did not see."
    },
    "commit": [],
    "n_commit": 6,
@@ -85,17 +103,17 @@
    "link": []
   },
   {
-   "id": "2026-12-08-pvl-at-4",
+   "id": "2026-12-08-pvl-at-5",
    "contesto": "pvl-at",
-   "tipo": "metodo",
-   "rilevante": true,
+   "tipo": "sviluppo",
+   "rilevante": false,
    "titolo": {
-    "it": "Certificati TLS: avviso tecnico se il sito si apre in un browser reale",
-    "en": "TLS certificates: technical warning if the site opens in a real browser"
+    "it": "Rilevazione delle sezioni più ampia e censimento della loro struttura",
+    "en": "Broader section detection and census of their structure"
    },
    "sintesi": {
-    "it": "I siti il cui certificato non supera la verifica automatica ma che si aprono regolarmente in un browser reale sono ora trattati come avviso tecnico, non come rilievo: i casi C2/C3 confermati scendono da 96.054 a 92.476 CIG. La rilevazione ora gestisce anche le connessioni con chiavi di cifratura deboli e legge i siti con certificato non valido, registrando l'anomalia invece di scartarli.",
-    "en": "Sites whose certificate fails automated verification but open normally in a real browser are now treated as a technical warning, not as a finding: confirmed C2/C3 cases drop from 96,054 to 92,476 CIGs. The survey now also handles connections with weak encryption keys and reads sites with invalid certificates, recording the anomaly instead of discarding them."
+    "it": "La ricerca delle sezioni riconosce ora le piattaforme di trasparenza usate da più enti e link meno espliciti (abbreviazioni, immagini, anticorruzione, d.lgs. 33), questi ultimi con punteggio basso. È stato avviato il censimento della struttura di ogni sezione, al primo e secondo livello, rispetto agli obblighi per tipo di ente.",
+    "en": "Section detection now recognises transparency platforms shared by multiple entities and less explicit links (abbreviations, images, anti-corruption, Legislative Decree 33), the latter with a low score. A census of each section's structure, at first and second level, against the obligations by type of entity has been started."
    },
    "commit": [],
    "n_commit": 6,
