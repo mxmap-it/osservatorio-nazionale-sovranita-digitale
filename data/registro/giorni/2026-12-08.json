@@ -2,7 +2,7 @@
  "data": "2026-12-08",
  "settimana": "2026-W50",
  "fonte": {
-  "pvl-at": "d998bae221017776"
+  "pvl-at": "f133b0d413b0d9ed"
  },
  "voci": [
   {
@@ -11,12 +11,12 @@
    "tipo": "metodo",
    "rilevante": true,
    "titolo": {
-    "it": "Amministrazione trasparente: nuova categoria «solo a browser» e 2.944 sezioni confermate",
-    "en": "Transparency sections: new \"browser-only\" category and 2,944 confirmed sections"
+    "it": "Amministrazione trasparente: nuova categoria «solo a browser» e più sezioni confermate",
+    "en": "Transparent Administration: new «browser-only» category and more confirmed sections"
    },
    "sintesi": {
-    "it": "Le sezioni «Amministrazione trasparente» che rifiutano ogni client automatico ma si aprono con un normale browser Chrome sono ora classificate come «solo a browser»: 717 casi sono stati integrati nella mappa. Inoltre le conferme ottenute dal ricontrollo della mappa entrano nello stato e nel livello di confidenza di ciascun ente, e le sezioni confermate passano da 732 a 2.944.",
-    "en": "\"Amministrazione trasparente\" (transparency) sections that reject every automated client but open in a regular Chrome browser are now classified as \"browser-only\": 717 cases have been added to the map. In addition, confirmations from the map recheck now feed into each body's status and confidence level, and confirmed sections rise from 732 to 2,944."
+    "it": "Le sezioni Amministrazione trasparente che respingono ogni client automatico ma si aprono con un browser reale sono ora classificate come «solo a browser»: 717 sezioni sono state integrate così. Inoltre le conferme del ricontrollo della mappa entrano nello stato e nel grado di confidenza del Monitor, e le sezioni confermate passano da 732 a 2.944.",
+    "en": "Transparent Administration sections that reject every automated client but open in a real browser are now classified as «browser-only»: 717 sections were integrated this way. In addition, confirmations from the map re-check now feed into the Monitor's status and confidence level, and confirmed sections rise from 732 to 2,944."
    },
    "commit": [],
    "n_commit": 4,
@@ -29,12 +29,12 @@
    "tipo": "metodo",
    "rilevante": true,
    "titolo": {
-    "it": "Certificati TLS non verificabili in automatico ma aperti dal browser: avviso tecnico, non violazione",
-    "en": "TLS certificates not verifiable automatically but opened by the browser: technical warning, not a violation"
+    "it": "Certificati TLS: ciò che un browser reale apre diventa avviso tecnico, non violazione",
+    "en": "TLS certificates: what a real browser opens becomes a technical warning, not a violation"
    },
    "sintesi": {
-    "it": "I siti il cui certificato TLS non viene verificato dagli strumenti automatici ma che un vero browser Chrome apre regolarmente sono ora trattati come avviso tecnico e non come violazione. Con questa scelta i casi confermati nelle verifiche C2/C3 scendono da 96.054 a 92.476 CIG. La mappa ora completa anche le connessioni verso siti con chiavi di cifratura datate, verificando comunque il certificato, e registra il caso.",
-    "en": "Sites whose TLS certificate is not verified by automated tools but which a real Chrome browser opens normally are now treated as a technical warning rather than a violation. With this choice, confirmed cases in the C2/C3 checks drop from 96,054 to 92,476 CIGs. The map now also completes connections to sites using outdated encryption keys, still verifying the certificate, and records the case."
+    "it": "I siti con certificato che lo strumento automatico non riesce a verificare, ma che un browser reale apre regolarmente, sono ora trattati come avviso tecnico e non come violazione: le criticità confermate in due controlli scendono da 96.054 a 92.476 CIG. La mappatura gestisce anche i server con chiavi di scambio crittografico deboli, verificando comunque il certificato e annotando il caso.",
+    "en": "Sites whose certificate the automated tool cannot verify, but which a real browser opens normally, are now treated as a technical warning rather than a violation: confirmed issues in two checks fall from 96,054 to 92,476 CIGs. The mapping also handles servers with weak cryptographic key exchange, while still verifying the certificate and recording the case."
    },
    "commit": [],
    "n_commit": 4,
@@ -44,18 +44,18 @@
   {
    "id": "2026-12-08-pvl-at-3",
    "contesto": "pvl-at",
-   "tipo": "sviluppo",
+   "tipo": "metodo",
    "rilevante": false,
    "titolo": {
-    "it": "Nuova procedura di conferma degli enti senza sezione Amministrazione trasparente rilevata",
-    "en": "New confirmation procedure for bodies with no transparency section detected"
+    "it": "Avviata la verifica approfondita delle sezioni Amministrazione trasparente non trovate",
+    "en": "In-depth verification of Transparent Administration sections not found has started"
    },
    "sintesi": {
-    "it": "Prima di considerare assente una sezione «Amministrazione trasparente», una nuova procedura esplora tutti i menu del sito, segue anche i link generati in JavaScript e analizza schermate con il testo visibile e il riconoscimento ottico dei caratteri (OCR). È stato avviato un primo giro su 1.097 enti; i risultati non sono ancora disponibili.",
-    "en": "Before treating an \"Amministrazione trasparente\" section as missing, a new procedure explores all of a site's menus, also follows links generated in JavaScript, and analyses screenshots using the visible text and optical character recognition (OCR). A first run on 1,097 bodies has started; results are not yet available."
+    "it": "Un nuovo procedimento di conferma esamina tutti i menu, i link generati in JavaScript e schermate con lettura del testo visibile (OCR) prima di dichiarare assente una sezione; il primo giro su 1.097 enti è in corso. È in corso anche la misura di 1.221 sezioni individuate con una rilevazione aggiuntiva che il Monitor non rilevava: i risultati sono provvisori.",
+    "en": "A new confirmation procedure examines all menus, JavaScript-generated links and screenshots with visible-text recognition (OCR) before declaring a section missing; the first run on 1,097 entities is under way. Measurement of 1,221 sections identified through an additional survey that the Monitor was not detecting is also in progress: results are provisional."
    },
    "commit": [],
-   "n_commit": 2,
+   "n_commit": 4,
    "issue": [],
    "link": []
   }
