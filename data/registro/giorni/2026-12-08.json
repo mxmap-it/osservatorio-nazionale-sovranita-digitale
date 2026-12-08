@@ -2,7 +2,7 @@
  "data": "2026-12-08",
  "settimana": "2026-W50",
  "fonte": {
-  "pvl-at": "e214d2c70d75462b"
+  "pvl-at": "c193063cf71ef54a"
  },
  "voci": [
   {
@@ -11,12 +11,30 @@
    "tipo": "metodo",
    "rilevante": true,
    "titolo": {
-    "it": "Amministrazione trasparente: nuova categoria «solo a browser», 717 sezioni integrate",
-    "en": "Transparent Administration: new “browser-only” category, 717 sections integrated"
+    "it": "Amministrazione trasparente: nuova categoria «solo a browser» per le sezioni",
+    "en": "Transparency sections: new «browser-only» category"
    },
    "sintesi": {
-    "it": "Le sezioni Amministrazione trasparente che respingono ogni client automatico ma si aprono con il browser Chrome nella sequenza di verifiche sono ora classificate come «solo a browser», anziché come irraggiungibili. Con questa regola sono state integrate 717 sezioni, distinguendo i siti davvero non accessibili da quelli che bloccano solo gli accessi automatici.",
-    "en": "Transparent Administration sections that reject every automated client but open with the Chrome browser in the verification sequence are now classified as “browser-only” rather than unreachable. Under this rule 717 sections have been integrated, distinguishing sites that are truly inaccessible from those that block only automated access."
+    "it": "Le sezioni Amministrazione trasparente che respingono ogni client automatico ma si aprono con un normale browser (Chrome) nella sequenza di verifiche sono ora classificate come «solo a browser». La nuova categoria è stata applicata a 717 sezioni e distingue i siti consultabili dai cittadini ma non accessibili a strumenti automatici.",
+    "en": "Transparency («Amministrazione trasparente») sections that reject every automated client but open with a regular browser (Chrome) in the verification sequence are now classified as «browser-only». The new category has been applied to 717 sections and separates sites that citizens can consult but automated tools cannot access."
+   },
+   "commit": [],
+   "n_commit": 2,
+   "issue": [],
+   "link": []
+  },
+  {
+   "id": "2026-12-08-pvl-at-2",
+   "contesto": "pvl-at",
+   "tipo": "analisi",
+   "rilevante": true,
+   "titolo": {
+    "it": "Mappa di Amministrazione trasparente: sezioni confermate da 732 a 2.944",
+    "en": "Transparency section map: confirmed sections rise from 732 to 2,944"
+   },
+   "sintesi": {
+    "it": "Le conferme ottenute dal ricontrollo della mappa delle sezioni Amministrazione trasparente sono ora incluse nello stato di ciascun ente e nel livello di confidenza del monitoraggio. Di conseguenza le sezioni confermate passano da 732 a 2.944.",
+    "en": "Confirmations obtained from the recheck of the transparency section map are now included in each body's status and in the monitoring confidence level. As a result, confirmed sections rise from 732 to 2,944."
    },
    "commit": [],
    "n_commit": 2,
