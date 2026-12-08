@@ -1,0 +1,27 @@
+{
+ "data": "2026-12-08",
+ "settimana": "2026-W50",
+ "fonte": {
+  "pvl-at": "e214d2c70d75462b"
+ },
+ "voci": [
+  {
+   "id": "2026-12-08-pvl-at-1",
+   "contesto": "pvl-at",
+   "tipo": "metodo",
+   "rilevante": true,
+   "titolo": {
+    "it": "Amministrazione trasparente: nuova categoria «solo a browser», 717 sezioni integrate",
+    "en": "Transparent Administration: new “browser-only” category, 717 sections integrated"
+   },
+   "sintesi": {
+    "it": "Le sezioni Amministrazione trasparente che respingono ogni client automatico ma si aprono con il browser Chrome nella sequenza di verifiche sono ora classificate come «solo a browser», anziché come irraggiungibili. Con questa regola sono state integrate 717 sezioni, distinguendo i siti davvero non accessibili da quelli che bloccano solo gli accessi automatici.",
+    "en": "Transparent Administration sections that reject every automated client but open with the Chrome browser in the verification sequence are now classified as “browser-only” rather than unreachable. Under this rule 717 sections have been integrated, distinguishing sites that are truly inaccessible from those that block only automated access."
+   },
+   "commit": [],
+   "n_commit": 2,
+   "issue": [],
+   "link": []
+  }
+ ]
+}
