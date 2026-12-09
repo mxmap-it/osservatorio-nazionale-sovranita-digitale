@@ -2,21 +2,39 @@
  "data": "2026-12-09",
  "settimana": "2026-W50",
  "fonte": {
-  "pvl-at": "e6c04ab9207b7442"
+  "pvl-at": "8cbae8a397be666d"
  },
  "voci": [
   {
    "id": "2026-12-09-pvl-at-1",
    "contesto": "pvl-at",
-   "tipo": "analisi",
+   "tipo": "dati",
    "rilevante": false,
    "titolo": {
-    "it": "Amministrazione trasparente: completato il terzo lotto di siti proposti nel Monitor",
-    "en": "Transparent Administration: third batch of sites proposed in the Monitor completed"
+    "it": "Amministrazione trasparente: chiuso il terzo lotto di siti proposti nel Monitor",
+    "en": "Transparent administration: third batch of sites proposed in the Monitor completed"
    },
    "sintesi": {
-    "it": "Si è concluso il passaggio di analisi automatica, svolto con un modello linguistico, sul terzo lotto di siti proposti nel Monitor delle sezioni Amministrazione trasparente: 139 sezioni risultano attive. Restano 3.513 sezioni non ancora misurate, quindi il quadro è ancora parziale.",
-    "en": "The automated analysis pass, carried out with a language model, on the third batch of sites proposed in the Transparent Administration Monitor has been completed: 139 sections are live. 3,513 sections have not yet been measured, so the picture is still partial."
+    "it": "Si è concluso il giro di classificazione assistita da un modello linguistico sul terzo lotto di siti proposti nel Monitor: le sezioni «Amministrazione trasparente» raggiungibili risultano 139, mentre 3.513 siti restano ancora non misurati. Il dato è parziale e la rilevazione prosegue.",
+    "en": "The language-model-assisted classification round on the third batch of sites proposed in the Monitor has been completed: 139 reachable «Transparent administration» sections were found, while 3,513 sites remain unmeasured. The figure is partial and the survey is ongoing."
+   },
+   "commit": [],
+   "n_commit": 2,
+   "issue": [],
+   "link": []
+  },
+  {
+   "id": "2026-12-09-pvl-at-2",
+   "contesto": "pvl-at",
+   "tipo": "metodo",
+   "rilevante": false,
+   "titolo": {
+    "it": "Ricerca delle sezioni Amministrazione trasparente: regole aggiornate alla versione 0.3.1",
+    "en": "Search for Transparent administration sections: rules updated to version 0.3.1"
+   },
+   "sintesi": {
+    "it": "La procedura che individua la sezione «Amministrazione trasparente» di ogni ente non scarta più due casi finora persi: i siti a pagina unica che usano indirizzi con «#!» e quelli in cui la home registrata è già la sezione ospitata su una piattaforma dedicata. Su 38 casi di verifica, 31 sono ora trovati in automatico; dei 7 mancati, 4 hanno come home in IndicePA la pagina dell'ente su trasparenza-pa.net e 1 ha la sezione su un indirizzo «#!».",
+    "en": "The procedure that locates each body's «Transparent administration» section no longer discards two previously missed cases: single-page sites using «#!» addresses, and sites whose registered home page is already the section hosted on a dedicated platform. Out of 38 verification cases, 31 are now found automatically; of the 7 missed, 4 have the body's page on trasparenza-pa.net as their IndicePA home page and 1 has the section on a «#!» address."
    },
    "commit": [],
    "n_commit": 2,
