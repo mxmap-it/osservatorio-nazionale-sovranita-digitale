@@ -2,7 +2,7 @@
  "data": "2026-12-09",
  "settimana": "2026-W50",
  "fonte": {
-  "pvl-at": "fbe0aefc7da58545",
+  "pvl-at": "fa86660dc3e1e62f",
   "spesa-ict": "7774a7984ea58a69"
  },
  "voci": [
@@ -33,15 +33,15 @@
   {
    "id": "2026-12-09-pvl-at-1",
    "contesto": "pvl-at",
-   "tipo": "dati",
-   "rilevante": false,
+   "tipo": "analisi",
+   "rilevante": true,
    "titolo": {
-    "it": "Amministrazione trasparente: chiuso il terzo lotto di siti, 139 sezioni individuate",
-    "en": "Transparent Administration: third batch of sites completed, 139 sections identified"
+    "it": "Amministrazione trasparente: 643 sezioni confermate non raggiungibili da reti di datacenter",
+    "en": "Transparency sections: 643 confirmed unreachable from datacenter networks"
    },
    "sintesi": {
-    "it": "È stata completata la classificazione assistita da un modello linguistico del terzo lotto di siti proposti nel Monitor: individuate 139 sezioni «Amministrazione trasparente» attive. Restano 3.513 siti non ancora misurati, quindi il dato è parziale e la rilevazione prosegue.",
-    "en": "The language-model-assisted classification of the third batch of sites proposed in the Monitor has been completed: 139 active \"Transparent Administration\" sections were identified. 3,513 sites have not yet been measured, so the figure is partial and the survey continues."
+    "it": "Si è conclusa la controprova da una connessione non di datacenter: 643 sezioni «Amministrazione trasparente» risultano accessibili ai cittadini ma bloccate agli accessi da datacenter, il che le rende invisibili a molti strumenti automatici di consultazione. Le sezioni di Amministrazione trasparente confermate salgono a 3.317.",
+    "en": "The cross-check from a non-datacenter connection has been completed: 643 \"Amministrazione trasparente\" (transparency) sections are reachable by citizens but blocked to datacenter traffic, which makes them invisible to many automated consultation tools. Confirmed transparency sections now total 3,317."
    },
    "commit": [],
    "n_commit": 2,
@@ -54,15 +54,33 @@
    "tipo": "metodo",
    "rilevante": false,
    "titolo": {
-    "it": "Regole più precise per riconoscere le sezioni Amministrazione trasparente: 35 casi su 38",
-    "en": "More precise rules to detect Transparent Administration sections: 35 of 38 cases"
+    "it": "Regole più precise per individuare la sezione Amministrazione trasparente",
+    "en": "More precise rules for locating the transparency section"
    },
    "sintesi": {
-    "it": "Le regole di individuazione sono state aggiornate: non vengono più scartate le sezioni raggiungibili tramite rotte «#!» nei siti a pagina unica né le home che coincidono già con la sezione su una piattaforma dedicata alla trasparenza, mentre i link al testo della legge (Normattiva, Gazzetta Ufficiale, EUR-Lex) non sono più scambiati per una sezione. Su un campione di verifica di 38 casi, le sezioni correttamente trovate sono salite da 31 a 35.",
-    "en": "The detection rules have been updated: sections reached through \"#!\" routes on single-page sites, and home pages that already coincide with the section on a dedicated transparency platform, are no longer discarded, while links to the text of the law (Normattiva, Gazzetta Ufficiale, EUR-Lex) are no longer mistaken for a section. On a verification sample of 38 cases, correctly found sections rose from 31 to 35."
+    "it": "Le regole di ricerca della sezione sono state affinate: non vengono più scartate le sezioni raggiunte tramite indirizzi interni delle pagine a una via, né i casi in cui la home registrata in IndicePA è già la pagina dell'ente su una piattaforma dedicata alla trasparenza; i link al testo della legge (Normattiva, Gazzetta Ufficiale, EUR-Lex) non sono più scambiati per una sezione. Su un campione di verifica di 38 casi noti, quelli trovati automaticamente passano da 31 a 35.",
+    "en": "The rules for locating the section have been refined: sections reached through internal addresses of single-page sites are no longer discarded, nor are cases where the homepage registered in IndicePA is already the body's page on a dedicated transparency platform; links to the text of the law (Normattiva, Gazzetta Ufficiale, EUR-Lex) are no longer mistaken for a section. On a verification sample of 38 known cases, those found automatically rise from 31 to 35."
    },
    "commit": [],
    "n_commit": 4,
+   "issue": [],
+   "link": []
+  },
+  {
+   "id": "2026-12-09-pvl-at-3",
+   "contesto": "pvl-at",
+   "tipo": "dati",
+   "rilevante": false,
+   "titolo": {
+    "it": "Verificato il terzo lotto di siti proposti nel Monitor",
+    "en": "Third batch of sites proposed in the Monitor verified"
+   },
+   "sintesi": {
+    "it": "Si è chiuso il ciclo di verifica assistita da un modello linguistico sul terzo lotto di siti proposti nel Monitor: 139 sezioni risultano attive. Restano 3.513 sezioni non ancora misurate, quindi il quadro è ancora parziale.",
+    "en": "The language-model-assisted verification round on the third batch of sites proposed in the Monitor has been completed: 139 sections are live. 3,513 sections remain unmeasured, so the picture is still partial."
+   },
+   "commit": [],
+   "n_commit": 2,
    "issue": [],
    "link": []
   }
