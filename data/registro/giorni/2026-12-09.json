@@ -2,7 +2,7 @@
  "data": "2026-12-09",
  "settimana": "2026-W50",
  "fonte": {
-  "pvl-at": "fa86660dc3e1e62f",
+  "pvl-at": "c6dfb58618ba3c47",
   "spesa-ict": "7774a7984ea58a69"
  },
  "voci": [
@@ -33,15 +33,15 @@
   {
    "id": "2026-12-09-pvl-at-1",
    "contesto": "pvl-at",
-   "tipo": "analisi",
+   "tipo": "pubblicazione",
    "rilevante": true,
    "titolo": {
-    "it": "Amministrazione trasparente: 643 sezioni confermate non raggiungibili da reti di datacenter",
-    "en": "Transparency sections: 643 confirmed unreachable from datacenter networks"
+    "it": "Pagina Violazioni riorganizzata, con un diagramma per ogni classe di violazione",
+    "en": "Violations page reorganised, with one diagram for each class of violation"
    },
    "sintesi": {
-    "it": "Si è conclusa la controprova da una connessione non di datacenter: 643 sezioni «Amministrazione trasparente» risultano accessibili ai cittadini ma bloccate agli accessi da datacenter, il che le rende invisibili a molti strumenti automatici di consultazione. Le sezioni di Amministrazione trasparente confermate salgono a 3.317.",
-    "en": "The cross-check from a non-datacenter connection has been completed: 643 \"Amministrazione trasparente\" (transparency) sections are reachable by citizens but blocked to datacenter traffic, which makes them invisible to many automated consultation tools. Confirmed transparency sections now total 3,317."
+    "it": "La pagina Violazioni ha ora una prefazione e raggruppa le violazioni in due famiglie: Amministrazione trasparente (AT) e visibilità dei siti (PVL). Ogni classe ha un diagramma che mostra la catena tecnica e il presupposto normativo, disponibile anche in SVG per presentazioni. Per decisione di Fabio, d'ora in poi ogni classe di violazione deve avere la sua spiegazione grafica.",
+    "en": "The Violations page now has a preface and groups violations into two families: Transparent Administration (AT) and site visibility (PVL). Each class has a diagram showing the technical chain and the legal basis, also available as SVG for presentations. By Fabio's decision, every class of violation must from now on have its own graphical explanation."
    },
    "commit": [],
    "n_commit": 2,
@@ -51,15 +51,15 @@
   {
    "id": "2026-12-09-pvl-at-2",
    "contesto": "pvl-at",
-   "tipo": "metodo",
-   "rilevante": false,
+   "tipo": "dati",
+   "rilevante": true,
    "titolo": {
-    "it": "Regole più precise per individuare la sezione Amministrazione trasparente",
-    "en": "More precise rules for locating the transparency section"
+    "it": "Controprova da rete non di datacenter: 643 sezioni AT bloccate solo ai datacenter",
+    "en": "Cross-check from a non-datacenter network: 643 AT sections blocked only to datacenters"
    },
    "sintesi": {
-    "it": "Le regole di ricerca della sezione sono state affinate: non vengono più scartate le sezioni raggiunte tramite indirizzi interni delle pagine a una via, né i casi in cui la home registrata in IndicePA è già la pagina dell'ente su una piattaforma dedicata alla trasparenza; i link al testo della legge (Normattiva, Gazzetta Ufficiale, EUR-Lex) non sono più scambiati per una sezione. Su un campione di verifica di 38 casi noti, quelli trovati automaticamente passano da 31 a 35.",
-    "en": "The rules for locating the section have been refined: sections reached through internal addresses of single-page sites are no longer discarded, nor are cases where the homepage registered in IndicePA is already the body's page on a dedicated transparency platform; links to the text of the law (Normattiva, Gazzetta Ufficiale, EUR-Lex) are no longer mistaken for a section. On a verification sample of 38 known cases, those found automatically rise from 31 to 35."
+    "it": "Le sezioni Amministrazione trasparente risultate irraggiungibili dal server di misura sono state ricontrollate da una connessione ordinaria, non di datacenter: 643 sezioni sono confermate come bloccate agli accessi da datacenter, e le sezioni AT confermate salgono a 3.317. È stata avviata anche la controprova per gli enti AT non ancora misurati (792 sezioni di 593 enti).",
+    "en": "Transparent Administration sections that were unreachable from the measurement server were rechecked from an ordinary, non-datacenter connection: 643 sections are confirmed as blocked to datacenter access, and confirmed AT sections rise to 3,317. A cross-check was also started for AT entities not yet measured (792 sections from 593 entities)."
    },
    "commit": [],
    "n_commit": 4,
@@ -72,15 +72,33 @@
    "tipo": "dati",
    "rilevante": false,
    "titolo": {
-    "it": "Verificato il terzo lotto di siti proposti nel Monitor",
-    "en": "Third batch of sites proposed in the Monitor verified"
+    "it": "Terzo lotto di siti proposti nel Monitor: 139 sezioni AT attive",
+    "en": "Third batch of sites proposed in the Monitor: 139 live AT sections"
    },
    "sintesi": {
-    "it": "Si è chiuso il ciclo di verifica assistita da un modello linguistico sul terzo lotto di siti proposti nel Monitor: 139 sezioni risultano attive. Restano 3.513 sezioni non ancora misurate, quindi il quadro è ancora parziale.",
-    "en": "The language-model-assisted verification round on the third batch of sites proposed in the Monitor has been completed: 139 sections are live. 3,513 sections remain unmeasured, so the picture is still partial."
+    "it": "Si è chiuso il passaggio di classificazione assistita da un modello linguistico sul terzo lotto di siti proposti nel Monitor: 139 sezioni Amministrazione trasparente risultano attive. Restano 3.513 sezioni non ancora misurate; il dato è parziale.",
+    "en": "The language-model-assisted classification pass on the third batch of sites proposed in the Monitor has been completed: 139 Transparent Administration sections are live. 3,513 sections remain not yet measured; the figure is partial."
    },
    "commit": [],
    "n_commit": 2,
+   "issue": [],
+   "link": []
+  },
+  {
+   "id": "2026-12-09-pvl-at-4",
+   "contesto": "pvl-at",
+   "tipo": "metodo",
+   "rilevante": false,
+   "titolo": {
+    "it": "Regole più precise per individuare le sezioni Amministrazione trasparente",
+    "en": "More precise rules for locating Transparent Administration sections"
+   },
+   "sintesi": {
+    "it": "Le regole di ricerca delle sezioni AT ora riconoscono le pagine a navigazione interna e i casi in cui la home registrata in IndicePA è già la sezione su una piattaforma dedicata, ed escludono i link al testo della legge (Normattiva, Gazzetta Ufficiale, EUR-Lex). Su 38 casi di verifica, le nuove regole ne individuano correttamente 35.",
+    "en": "The rules for locating AT sections now recognise single-page navigation routes and cases where the home page registered in IndicePA is already the section on a dedicated platform, and exclude links to the text of the law (Normattiva, Gazzetta Ufficiale, EUR-Lex). Out of 38 test cases, the new rules correctly identify 35."
+   },
+   "commit": [],
+   "n_commit": 4,
    "issue": [],
    "link": []
   }
