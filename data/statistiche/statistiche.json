@@ -1,10 +1,10 @@
 {
- "aggiornato": "2026-12-08T05:10",
+ "aggiornato": "2026-12-09T05:10",
  "dal": "2026-11-19",
- "al": "2026-12-07",
+ "al": "2026-12-08",
  "finestra": {
-  "dal": "2026-11-08",
-  "al": "2026-12-07",
+  "dal": "2026-11-09",
+  "al": "2026-12-08",
   "giorni": 30
  },
  "soglia": 5,
@@ -94,16 +94,20 @@
     [
      "2026-12-07",
      13
+    ],
+    [
+     "2026-12-08",
+     5
     ]
    ],
-   "ultimi_7": 77,
-   "precedenti_7": 64,
-   "ultimi_30": 164,
-   "totale": 164,
+   "ultimi_7": 72,
+   "precedenti_7": 69,
+   "ultimi_30": 169,
+   "totale": 170,
    "pagine": [
     {
      "path": "/",
-     "n": 65,
+     "n": 67,
      "titolo": "Osservatorio Nazionale Sovranità Digitale — Posta elettronica della PA italiana",
      "url": "https://mxmap.it/"
     },
@@ -127,7 +131,7 @@
     },
     {
      "path": "/templates/it_search_template.html",
-     "n": 7,
+     "n": 8,
      "titolo": "Osservatorio Nazionale Sovranità Digitale — Ricerca Ente",
      "url": "https://mxmap.it/templates/it_search_template.html"
     },
@@ -144,7 +148,7 @@
      "url": "https://mxmap.it/index.html"
     }
    ],
-   "pagine_altro": 20
+   "pagine_altro": 22
   },
   {
    "host": "osservatorio.mxmap.it",
@@ -231,12 +235,16 @@
     [
      "2026-12-07",
      3
+    ],
+    [
+     "2026-12-08",
+     1
     ]
    ],
-   "ultimi_7": 24,
-   "precedenti_7": 37,
-   "ultimi_30": 89,
-   "totale": 89,
+   "ultimi_7": 21,
+   "precedenti_7": 39,
+   "ultimi_30": 90,
+   "totale": 90,
    "pagine": [
     {
      "path": "/",
@@ -257,7 +265,7 @@
      "url": "https://osservatorio.mxmap.it/registro"
     }
    ],
-   "pagine_altro": 30
+   "pagine_altro": 31
   },
   {
    "host": "analisi-spesa-ict.mxmap.it",
@@ -344,6 +352,10 @@
     [
      "2026-12-07",
      11
+    ],
+    [
+     "2026-12-08",
+     0
     ]
    ],
    "ultimi_7": 24,
@@ -373,12 +385,12 @@
    "pagine_altro": 26
   }
  ],
- "altri_host_30": 37,
+ "altri_host_30": 42,
  "fonti": {
   "voci": [
    {
     "nome": "diretto",
-    "n": 210
+    "n": 218
    },
    {
     "nome": "osservatorio.mxmap.it",
@@ -386,7 +398,7 @@
    },
    {
     "nome": "mxmap.it",
-    "n": 34
+    "n": 36
    },
    {
     "nome": "linkedin.com",
@@ -397,28 +409,32 @@
     "n": 14
    },
    {
+    "nome": "Google",
+    "n": 5
+   },
+   {
     "nome": "eu-china-commons.eu",
     "n": 5
    }
   ],
-  "altro": 16,
-  "totale": 340
+  "altro": 12,
+  "totale": 351
  },
  "paesi": {
   "voci": [
    {
     "nome": "Italia",
-    "n": 204,
+    "n": 206,
     "nome_en": "Italy"
    },
    {
     "nome": "Stati Uniti",
-    "n": 58,
+    "n": 64,
     "nome_en": "United States"
    },
    {
     "nome": "Cina",
-    "n": 15,
+    "n": 17,
     "nome_en": "China"
    },
    {
@@ -427,14 +443,19 @@
     "nome_en": "Finland"
    },
    {
+    "nome": "Australia",
+    "n": 6,
+    "nome_en": "Australia"
+   },
+   {
     "nome": "The Netherlands",
     "n": 5,
     "nome_en": "The Netherlands"
    },
    {
-    "nome": "Australia",
+    "nome": "Singapore",
     "n": 5,
-    "nome_en": "Australia"
+    "nome_en": "Singapore"
    },
    {
     "nome": "Ungheria",
@@ -442,8 +463,8 @@
     "nome_en": "Hungary"
    }
   ],
-  "altro": 39,
-  "totale": 340
+  "altro": 37,
+  "totale": 354
  },
  "regioni_visitatori": {
   "voci": [],
@@ -454,32 +475,32 @@
   "voci": [
    {
     "nome": "computer",
-    "n": 183,
+    "n": 192,
     "nome_en": "computer"
    },
    {
     "nome": "telefono",
-    "n": 123,
+    "n": 126,
     "nome_en": "phone"
    },
    {
     "nome": "tablet",
-    "n": 32,
+    "n": 34,
     "nome_en": "tablet"
    }
   ],
   "altro": 0,
-  "totale": 338
+  "totale": 352
  },
  "browser": {
   "voci": [
    {
     "nome": "Chrome",
-    "n": 222
+    "n": 235
    },
    {
     "nome": "Safari",
-    "n": 82
+    "n": 83
    },
    {
     "nome": "Firefox",
@@ -487,17 +508,17 @@
    }
   ],
   "altro": 6,
-  "totale": 340
+  "totale": 354
  },
  "sistemi": {
   "voci": [
    {
     "nome": "Windows",
-    "n": 124
+    "n": 131
    },
    {
     "nome": "iOS",
-    "n": 75
+    "n": 76
    },
    {
     "nome": "macOS",
@@ -505,25 +526,25 @@
    },
    {
     "nome": "Android",
-    "n": 55
+    "n": 59
    },
    {
     "nome": "Linux",
-    "n": 27
+    "n": 29
    }
   ],
   "altro": 0,
-  "totale": 340
+  "totale": 354
  },
  "mxmap": {
   "tipi_pagina": {
-   "mappa": 70,
-   "altre": 78,
+   "mappa": 72,
+   "altre": 80,
    "aree": 7,
-   "ente": 9
+   "ente": 10
   },
-  "visite_pagine_ente": 9,
-  "enti_distinti": 9,
+  "visite_pagine_ente": 10,
+  "enti_distinti": 10,
   "enti_totali": 22941,
   "per_regione": [
    {
@@ -565,19 +586,24 @@
     "nome": "Lombardia",
     "n": 1,
     "enti": 1
+   },
+   {
+    "nome": "Friuli-Venezia Giulia",
+    "n": 1,
+    "enti": 1
    }
   ],
   "per_provincia": {
    "voci": [],
-   "altro": 9,
-   "totale": 9
+   "altro": 10,
+   "totale": 10
   },
   "per_categoria": [
    {
     "chiave": "education",
     "nome": "Istruzione (Scuole, Università, AFAM)",
     "nome_en": "Education (schools, universities)",
-    "n": 5
+    "n": 6
    },
    {
     "chiave": "orders",
@@ -609,7 +635,7 @@
     "chiave": "extra_eu",
     "nome": "Extra-UE",
     "nome_en": "Non-EU",
-    "n": 4
+    "n": 5
    },
    {
     "chiave": "unknown",
