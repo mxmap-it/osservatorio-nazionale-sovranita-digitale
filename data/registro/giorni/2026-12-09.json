@@ -1,0 +1,27 @@
+{
+ "data": "2026-12-09",
+ "settimana": "2026-W50",
+ "fonte": {
+  "pvl-at": "e6c04ab9207b7442"
+ },
+ "voci": [
+  {
+   "id": "2026-12-09-pvl-at-1",
+   "contesto": "pvl-at",
+   "tipo": "analisi",
+   "rilevante": false,
+   "titolo": {
+    "it": "Amministrazione trasparente: completato il terzo lotto di siti proposti nel Monitor",
+    "en": "Transparent Administration: third batch of sites proposed in the Monitor completed"
+   },
+   "sintesi": {
+    "it": "Si è concluso il passaggio di analisi automatica, svolto con un modello linguistico, sul terzo lotto di siti proposti nel Monitor delle sezioni Amministrazione trasparente: 139 sezioni risultano attive. Restano 3.513 sezioni non ancora misurate, quindi il quadro è ancora parziale.",
+    "en": "The automated analysis pass, carried out with a language model, on the third batch of sites proposed in the Transparent Administration Monitor has been completed: 139 sections are live. 3,513 sections have not yet been measured, so the picture is still partial."
+   },
+   "commit": [],
+   "n_commit": 2,
+   "issue": [],
+   "link": []
+  }
+ ]
+}
