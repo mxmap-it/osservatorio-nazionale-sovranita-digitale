@@ -2,7 +2,7 @@
  "data": "2026-12-09",
  "settimana": "2026-W50",
  "fonte": {
-  "pvl-at": "d429ceb226cf5ca2",
+  "pvl-at": "55daeccf06bbc07c",
   "spesa-ict": "7774a7984ea58a69"
  },
  "voci": [
@@ -36,12 +36,12 @@
    "tipo": "pubblicazione",
    "rilevante": true,
    "titolo": {
-    "it": "Pagina Violazioni riorganizzata: gruppi AT, PVL, Accesso civico e Whistleblowing con diagrammi",
-    "en": "Violations page reorganised: AT, PVL, Civic access and Whistleblowing groups with diagrams"
+    "it": "Pagina Violazioni riorganizzata: gruppi, norme e un diagramma per ogni classe",
+    "en": "Violations page reorganised: groups, rules and a diagram for each class"
    },
    "sintesi": {
-    "it": "La pagina Violazioni ha ora una prefazione e raggruppa le classi in Amministrazione trasparente, Pubblicità a valore legale, Accesso civico e Whistleblowing, indicando per ciascuna la norma e come si misura. Per una regola di progetto fissata da Fabio, ogni classe di violazione ha un proprio diagramma che collega la catena tecnica al presupposto normativo, disponibile anche in SVG per le presentazioni.",
-    "en": "The Violations page now has a preface and groups its classes into Transparent Administration, Legally Valid Publication, Civic access and Whistleblowing, stating for each the relevant law and how it is measured. Under a project rule set by Fabio, each violation class has its own diagram linking the technical chain to the legal requirement, also available as SVG for presentations."
+    "it": "La pagina Violazioni ha ora una prefazione ed è divisa in gruppi (Amministrazione trasparente, PVL, Accesso civico, Whistleblowing). Ogni classe indica la norma di riferimento e come viene misurata, con un diagramma che collega la catena tecnica al presupposto normativo, disponibile anche in SVG per le presentazioni. Per decisione di Fabio, ogni classe di violazione deve avere la propria spiegazione grafica.",
+    "en": "The Violations page now has a preface and is divided into groups (Transparent administration, PVL, Civic access, Whistleblowing). Each class states its legal basis and how it is measured, with a diagram linking the technical chain to the legal requirement, also available as SVG for presentations. By Fabio's decision, every violation class must have its own graphic explanation."
    },
    "commit": [],
    "n_commit": 3,
@@ -54,12 +54,12 @@
    "tipo": "pubblicazione",
    "rilevante": true,
    "titolo": {
-    "it": "Nuova pagina Enti sull'origine dell'anagrafe e pagina dedicata al pilastro PVL",
-    "en": "New Entities page on the origin of the registry and a dedicated page for the PVL pillar"
+    "it": "Nuove pagine: provenienza degli enti e pilastro Pubblicità a valore legale",
+    "en": "New pages: where the entities come from and the Legal-value publication pillar"
    },
    "sintesi": {
-    "it": "La pagina Enti spiega, con un grafico a imbuto, da dove provengono gli enti monitorati: IndicePA, registro ANAC, espansione dell'anagrafe e selezione dei soggetti tenuti alla trasparenza. La «Pubblicità a valore legale» ha ora una propria pagina, raggiungibile anche dal menu Dati.",
-    "en": "The Entities page explains, with a funnel chart, where the monitored entities come from: IndicePA, the ANAC register, the registry expansion and the selection of bodies subject to transparency obligations. «Legally Valid Publication» now has its own page, also reachable from the Data menu."
+    "it": "La pagina Enti spiega, con un imbuto grafico, da dove provengono gli enti monitorati: IndicePA, registro ANAC, espansione dell'anagrafe e criteri per stabilire chi è soggetto agli obblighi di trasparenza. Il pilastro «Pubblicità a valore legale» (PVL) ha ora una propria pagina, raggiungibile anche dal menu Dati.",
+    "en": "The Entities page explains, with a funnel graphic, where the monitored entities come from: IndicePA, the ANAC register, the expansion of the registry and the criteria for determining who is subject to transparency obligations. The «Legal-value publication» (PVL) pillar now has its own page, also reachable from the Data menu."
    },
    "commit": [],
    "n_commit": 1,
@@ -72,15 +72,15 @@
    "tipo": "dati",
    "rilevante": true,
    "titolo": {
-    "it": "Amministrazione trasparente: 3.317 sezioni confermate, 643 inaccessibili dai datacenter",
-    "en": "Transparent Administration: 3,317 sections confirmed, 643 unreachable from datacenters"
+    "it": "Controprova delle sezioni irraggiungibili: sezioni Amministrazione trasparente confermate salgono a 3.711",
+    "en": "Cross-check of unreachable sections: confirmed Transparent administration sections rise to 3,711"
    },
    "sintesi": {
-    "it": "Una controprova da una rete non di datacenter sulle sezioni risultate irraggiungibili dal server (792 sezioni di 593 enti) ha confermato che 643 sezioni bloccano gli accessi provenienti dai datacenter; le sezioni Amministrazione trasparente confermate salgono a 3.317. Si è chiuso inoltre il terzo lotto di classificazione assistita da modello linguistico dei siti proposti nel Monitor, con 139 sezioni attive; restano 3.513 sezioni non misurate.",
-    "en": "A cross-check from a non-datacenter network of the sections that were unreachable from the server (792 sections across 593 entities) confirmed that 643 sections block access coming from datacenters; confirmed Transparent Administration sections rise to 3,317. The third batch of language-model-assisted classification of the sites proposed in the Monitor was also completed, with 139 live sections; 3,513 sections remain unmeasured."
+    "it": "Le sezioni Amministrazione trasparente che non rispondevano alle richieste dai server sono state ricontrollate da una connessione ordinaria: 643 risultano bloccate solo per gli accessi da datacenter (sezioni confermate 3.317); una seconda verifica su 792 sezioni di 593 enti non misurati ne ha confermate 403, portando il totale a 3.711. Si è chiuso inoltre il terzo lotto di classificazione assistita da modello linguistico (139 sezioni attive; 3.513 enti ancora non misurati). I dati sono in corso di consolidamento.",
+    "en": "Transparent administration sections that did not respond to requests from servers were re-checked from an ordinary connection: 643 turned out to be blocked only for datacenter access (confirmed sections 3,317); a second check of 792 sections from 593 unmeasured entities confirmed 403, bringing the total to 3,711. The third batch of language-model-assisted classification was also completed (139 live sections; 3,513 entities still unmeasured). The data are still being consolidated."
    },
    "commit": [],
-   "n_commit": 3,
+   "n_commit": 4,
    "issue": [],
    "link": []
   },
@@ -90,12 +90,12 @@
    "tipo": "metodo",
    "rilevante": false,
    "titolo": {
-    "it": "Ricerca delle sezioni Amministrazione trasparente più precisa: 35 casi su 38 ritrovati",
-    "en": "More accurate detection of Transparent Administration sections: 35 of 38 cases found"
+    "it": "Regole più precise per individuare la sezione Amministrazione trasparente",
+    "en": "More precise rules for locating the Transparent administration section"
    },
    "sintesi": {
-    "it": "Le regole per individuare la sezione Amministrazione trasparente ora gestiscono i siti a pagina singola e i casi in cui la home dell'ente è già la sezione su una piattaforma dedicata, e non scambiano più per sezione un link al testo di legge (Normattiva, Gazzetta Ufficiale, EUR-Lex). Su un campione di verifica di 38 casi noti, la procedura ne ritrova ora 35.",
-    "en": "The rules for locating the Transparent Administration section now handle single-page sites and cases where the entity's home page is already the section on a dedicated platform, and no longer mistake a link to the text of the law (Normattiva, Official Gazette, EUR-Lex) for a section. On a verification sample of 38 known cases, the procedure now finds 35."
+    "it": "La procedura di individuazione delle sezioni non scarta più le pagine raggiungibili tramite indirizzi con «#!» né le home che coincidono già con la sezione su una piattaforma dedicata, e non considera più sezione il link al testo di legge (Normattiva, Gazzetta Ufficiale, EUR-Lex). Su 38 casi di verifica, la procedura ne trova ora 35.",
+    "en": "The section-detection procedure no longer discards pages reached via «#!» addresses or home pages that already coincide with the section on a dedicated platform, and no longer treats a link to the legal text (Normattiva, Official Gazette, EUR-Lex) as a section. Out of 38 test cases, the procedure now finds 35."
    },
    "commit": [],
    "n_commit": 2,
