@@ -1,10 +1,10 @@
 {
- "aggiornato": "2026-12-09T05:10",
+ "aggiornato": "2026-12-10T05:10",
  "dal": "2026-11-19",
- "al": "2026-12-08",
+ "al": "2026-12-09",
  "finestra": {
-  "dal": "2026-11-09",
-  "al": "2026-12-08",
+  "dal": "2026-11-10",
+  "al": "2026-12-09",
   "giorni": 30
  },
  "soglia": 5,
@@ -98,42 +98,46 @@
     [
      "2026-12-08",
      5
+    ],
+    [
+     "2026-12-09",
+     13
     ]
    ],
-   "ultimi_7": 72,
-   "precedenti_7": 69,
-   "ultimi_30": 169,
-   "totale": 170,
+   "ultimi_7": 70,
+   "precedenti_7": 81,
+   "ultimi_30": 182,
+   "totale": 183,
    "pagine": [
     {
      "path": "/",
-     "n": 67,
+     "n": 74,
      "titolo": "Osservatorio Nazionale Sovranità Digitale — Posta elettronica della PA italiana",
      "url": "https://mxmap.it/"
     },
     {
      "path": "/eu-security",
-     "n": 40,
+     "n": 41,
      "titolo": "EU Security Mail Map",
      "url": "https://mxmap.it/eu-security"
     },
     {
      "path": "/templates/it_table_template.html",
-     "n": 11,
+     "n": 12,
      "titolo": "Osservatorio Nazionale Sovranità Digitale — PA Centrale (Sovranità email)",
      "url": "https://mxmap.it/templates/it_table_template.html"
+    },
+    {
+     "path": "/templates/it_search_template.html",
+     "n": 10,
+     "titolo": "Osservatorio Nazionale Sovranità Digitale — Ricerca Ente",
+     "url": "https://mxmap.it/templates/it_search_template.html"
     },
     {
      "path": "/statistiche.html",
      "n": 9,
      "titolo": "Statistiche — Osservatorio Nazionale Sovranità Digitale · Sovranità digitale della posta della PA italiana",
      "url": "https://mxmap.it/statistiche.html"
-    },
-    {
-     "path": "/templates/it_search_template.html",
-     "n": 8,
-     "titolo": "Osservatorio Nazionale Sovranità Digitale — Ricerca Ente",
-     "url": "https://mxmap.it/templates/it_search_template.html"
     },
     {
      "path": "/report.html",
@@ -143,12 +147,12 @@
     },
     {
      "path": "/index.html",
-     "n": 5,
+     "n": 6,
      "titolo": "Osservatorio Nazionale Sovranità Digitale — Posta elettronica della PA italiana",
      "url": "https://mxmap.it/index.html"
     }
    ],
-   "pagine_altro": 22
+   "pagine_altro": 23
   },
   {
    "host": "osservatorio.mxmap.it",
@@ -239,30 +243,34 @@
     [
      "2026-12-08",
      1
+    ],
+    [
+     "2026-12-09",
+     3
     ]
    ],
-   "ultimi_7": 21,
-   "precedenti_7": 39,
-   "ultimi_30": 90,
-   "totale": 90,
+   "ultimi_7": 8,
+   "precedenti_7": 54,
+   "ultimi_30": 93,
+   "totale": 93,
    "pagine": [
     {
      "path": "/",
-     "n": 40,
+     "n": 42,
      "titolo": "Osservatorio Nazionale Sovranità Digitale",
      "url": "https://osservatorio.mxmap.it/"
+    },
+    {
+     "path": "/registro",
+     "n": 10,
+     "titolo": "Registro attività | Osservatorio Nazionale Sovranità Digitale",
+     "url": "https://osservatorio.mxmap.it/registro"
     },
     {
      "path": "/statistiche",
      "n": 10,
      "titolo": "Statistiche di accesso | Osservatorio Nazionale Sovranità Digitale",
      "url": "https://osservatorio.mxmap.it/statistiche"
-    },
-    {
-     "path": "/registro",
-     "n": 9,
-     "titolo": "Registro attività | Osservatorio Nazionale Sovranità Digitale",
-     "url": "https://osservatorio.mxmap.it/registro"
     }
    ],
    "pagine_altro": 31
@@ -356,16 +364,20 @@
     [
      "2026-12-08",
      0
+    ],
+    [
+     "2026-12-09",
+     4
     ]
    ],
-   "ultimi_7": 24,
-   "precedenti_7": 16,
-   "ultimi_30": 50,
-   "totale": 50,
+   "ultimi_7": 22,
+   "precedenti_7": 22,
+   "ultimi_30": 54,
+   "totale": 54,
    "pagine": [
     {
      "path": "/",
-     "n": 14,
+     "n": 16,
      "titolo": "Analisi della spesa ICT della PA",
      "url": "https://analisi-spesa-ict.mxmap.it/"
     },
@@ -376,29 +388,35 @@
      "url": "https://analisi-spesa-ict.mxmap.it/rendiconti/societa-ict-pubbliche"
     },
     {
+     "path": "/progetto/societa-quotate-obbligazioni",
+     "n": 5,
+     "titolo": "Società con obbligazioni quotate: chi è escluso dall'accesso civico e perché | Analisi della spesa ICT della PA",
+     "url": "https://analisi-spesa-ict.mxmap.it/progetto/societa-quotate-obbligazioni"
+    },
+    {
      "path": "/rendiconti/risultato-parziale",
      "n": 5,
      "titolo": "Risultato parziale: spesa ICT e cloud per giurisdizione prima dell'accesso civico | Analisi della spesa ICT della PA",
      "url": "https://analisi-spesa-ict.mxmap.it/rendiconti/risultato-parziale"
     }
    ],
-   "pagine_altro": 26
+   "pagine_altro": 23
   }
  ],
- "altri_host_30": 42,
+ "altri_host_30": 48,
  "fonti": {
   "voci": [
    {
     "nome": "diretto",
-    "n": 218
-   },
-   {
-    "nome": "osservatorio.mxmap.it",
-    "n": 38
+    "n": 236
    },
    {
     "nome": "mxmap.it",
-    "n": 36
+    "n": 39
+   },
+   {
+    "nome": "osservatorio.mxmap.it",
+    "n": 39
    },
    {
     "nome": "linkedin.com",
@@ -406,30 +424,30 @@
    },
    {
     "nome": "analisi-spesa-ict.mxmap.it",
-    "n": 14
+    "n": 16
    },
    {
     "nome": "Google",
-    "n": 5
+    "n": 6
    },
    {
     "nome": "eu-china-commons.eu",
     "n": 5
    }
   ],
-  "altro": 12,
-  "totale": 351
+  "altro": 13,
+  "totale": 377
  },
  "paesi": {
   "voci": [
    {
     "nome": "Italia",
-    "n": 206,
+    "n": 223,
     "nome_en": "Italy"
    },
    {
     "nome": "Stati Uniti",
-    "n": 64,
+    "n": 67,
     "nome_en": "United States"
    },
    {
@@ -463,8 +481,8 @@
     "nome_en": "Hungary"
    }
   ],
-  "altro": 37,
-  "totale": 354
+  "altro": 41,
+  "totale": 378
  },
  "regioni_visitatori": {
   "voci": [],
@@ -475,28 +493,28 @@
   "voci": [
    {
     "nome": "computer",
-    "n": 192,
+    "n": 209,
     "nome_en": "computer"
    },
    {
     "nome": "telefono",
-    "n": 126,
+    "n": 132,
     "nome_en": "phone"
    },
    {
     "nome": "tablet",
-    "n": 34,
+    "n": 35,
     "nome_en": "tablet"
    }
   ],
   "altro": 0,
-  "totale": 352
+  "totale": 376
  },
  "browser": {
   "voci": [
    {
     "nome": "Chrome",
-    "n": 235
+    "n": 254
    },
    {
     "nome": "Safari",
@@ -504,42 +522,42 @@
    },
    {
     "nome": "Firefox",
-    "n": 30
+    "n": 35
    }
   ],
   "altro": 6,
-  "totale": 354
+  "totale": 378
  },
  "sistemi": {
   "voci": [
    {
     "nome": "Windows",
-    "n": 131
+    "n": 144
    },
    {
     "nome": "iOS",
     "n": 76
    },
    {
+    "nome": "Android",
+    "n": 65
+   },
+   {
     "nome": "macOS",
     "n": 59
    },
    {
-    "nome": "Android",
-    "n": 59
-   },
-   {
     "nome": "Linux",
-    "n": 29
+    "n": 34
    }
   ],
   "altro": 0,
-  "totale": 354
+  "totale": 378
  },
  "mxmap": {
   "tipi_pagina": {
-   "mappa": 72,
-   "altre": 80,
+   "mappa": 80,
+   "altre": 85,
    "aree": 7,
    "ente": 10
   },
