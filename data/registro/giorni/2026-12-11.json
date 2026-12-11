@@ -29,5 +29,14 @@
     "https://analisi-spesa-ict.mxmap.it/"
    ]
   }
- ]
+ ],
+ "kpi": {
+  "n_enti": 22937,
+  "copertura": 94.29,
+  "extra_eu": 43.5,
+  "eu_non_it": 0.5,
+  "it": 50.2,
+  "unknown": 5.7,
+  "delta_extra_eu": -0.1
+ }
 }
