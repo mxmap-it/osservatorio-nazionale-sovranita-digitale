@@ -2,8 +2,10 @@
  "data": "2026-12-12",
  "settimana": "2026-W50",
  "fonte": {
-  "pvl-at": "bb36a0be64768e88",
-  "spesa-ict": "2db04a7832389451"
+  "pvl-at": "e96e940bfdb962a6",
+  "spesa-ict": "2db04a7832389451",
+  "osservatorio": "fa736cafcd722163",
+  "valutazione-comparativa": "fb0f212dc5439525"
  },
  "voci": [
   {
@@ -31,6 +33,28 @@
    ]
   },
   {
+   "id": "2026-12-12-osservatorio-1",
+   "contesto": "osservatorio",
+   "tipo": "infrastruttura",
+   "rilevante": false,
+   "titolo": {
+    "it": "Il registro attività include ora il progetto Valutazione Comparativa di Hermes Center",
+    "en": "The activity register now includes Hermes Center's Valutazione Comparativa project"
+   },
+   "sintesi": {
+    "it": "Nel registro è stato aggiunto un nuovo contesto di lavoro: Valutazione Comparativa, il progetto di Hermes Center sull'art. 68 del CAD. I suoi aggiornamenti compariranno nel registro e nel canale @osservatoriops, come quelli degli altri contesti già seguiti.",
+    "en": "A new work context has been added to the register: Valutazione Comparativa, Hermes Center's project on Article 68 of the CAD (Italy's Digital Administration Code). Its updates will appear in the register and on the @osservatoriops channel, like those of the other contexts already tracked."
+   },
+   "commit": [
+    "mxmap-it/osservatorio-nazionale-sovranita-digitale@4829b93b7a"
+   ],
+   "n_commit": 1,
+   "issue": [],
+   "link": [
+    "https://osservatorio.mxmap.it/"
+   ]
+  },
+  {
    "id": "2026-12-12-pvl-at-1",
    "contesto": "pvl-at",
    "tipo": "dati",
@@ -40,13 +64,53 @@
     "en": "December Transparent Administration recheck closed; PVL round completed"
    },
    "sintesi": {
-    "it": "Il ricontrollo di dicembre delle sezioni Amministrazione trasparente è concluso e i risultati sono stati integrati nei dati dell'Osservatorio. È terminato anche il giro di rilevazione PVL di dicembre su robots.txt e accessibilità dei siti della PA: i risultati non sono ancora integrati e restano in attesa della verifica di Fabio.",
-    "en": "The December recheck of the Transparent Administration sections is complete and its results have been integrated into the Observatory's data. The December PVL survey round on robots.txt and accessibility of public administration websites has also finished: its results are not yet integrated and are awaiting Fabio's review."
+    "it": "Il ricontrollo di dicembre delle sezioni Amministrazione trasparente è terminato e i risultati sono stati integrati nei dati. Anche il giro di dicembre del monitoraggio PVL (robots.txt e accessibilità dei siti della PA) è terminato, ma l'integrazione dei risultati attende la revisione di Fabio: i dati PVL di dicembre non sono quindi ancora definitivi.",
+    "en": "The December recheck of the Transparent Administration sections has ended and its results have been integrated into the data. The December PVL monitoring round (robots.txt and accessibility of public administration websites) has also ended, but integrating its results is awaiting Fabio's review, so the December PVL data are not yet final."
    },
    "commit": [],
    "n_commit": 2,
    "issue": [],
    "link": []
+  },
+  {
+   "id": "2026-12-12-pvl-at-2",
+   "contesto": "pvl-at",
+   "tipo": "infrastruttura",
+   "rilevante": false,
+   "titolo": {
+    "it": "Rilevazioni più parallele tra siti diversi, ritmo invariato verso ogni singolo sito",
+    "en": "More parallel data collection across different sites, unchanged pace towards each site"
+   },
+   "sintesi": {
+    "it": "Su indicazione di Fabio, durante le finestre di recupero il sistema di rilevazione può interrogare in parallelo un numero maggiore di siti diversi, fino a un tetto prefissato. Il ritmo delle richieste verso ciascun singolo sito resta invariato, così da accelerare i controlli senza appesantire i siti delle amministrazioni.",
+    "en": "At Fabio's direction, during catch-up windows the collection system can query a larger number of different sites in parallel, up to a fixed cap. The pace of requests towards each individual site is unchanged, so checks run faster without placing extra load on administrations' websites."
+   },
+   "commit": [],
+   "n_commit": 2,
+   "issue": [],
+   "link": []
+  },
+  {
+   "id": "2026-12-12-valutazione-comparativa-1",
+   "contesto": "valutazione-comparativa",
+   "tipo": "bugfix",
+   "rilevante": false,
+   "titolo": {
+    "it": "Registro del sito: la pagina ora mostra le voci e gli aggiornamenti arrivano all'Osservatorio",
+    "en": "Site log: the page now shows its entries and updates reach the Observatory"
+   },
+   "sintesi": {
+    "it": "La pagina del registro di valutazionecomparativa.it risultava vuota per un problema nell'ordinamento dei giorni; ora le voci vengono visualizzate correttamente. Gli aggiornamenti del progetto confluiscono anche nel registro dell'Osservatorio e sull'account @osservatoriops. È stata inoltre rinumerata in D-31 la decisione sulla sovranità digitale, che aveva lo stesso numero (D-29) di quella sulla campagna FOIA.",
+    "en": "The log page of valutazionecomparativa.it was empty because of a problem in how the days were sorted; entries are now displayed correctly. Project updates also flow into the Observatory's log and to the @osservatoriops account. The decision on digital sovereignty was also renumbered D-31, as it shared its number (D-29) with the decision on the FOIA campaign."
+   },
+   "commit": [
+    "hermescenter/valutazionecomparativa@1daf1e3ae2"
+   ],
+   "n_commit": 1,
+   "issue": [],
+   "link": [
+    "https://valutazionecomparativa.it/"
+   ]
   }
  ]
 }

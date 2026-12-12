@@ -2,7 +2,8 @@
  "data": "2026-12-11",
  "settimana": "2026-W50",
  "fonte": {
-  "spesa-ict": "c11121d955812fce"
+  "spesa-ict": "c11121d955812fce",
+  "valutazione-comparativa": "8c25a42498c8eb8f"
  },
  "voci": [
   {
@@ -27,6 +28,105 @@
    ],
    "link": [
     "https://analisi-spesa-ict.mxmap.it/"
+   ]
+  },
+  {
+   "id": "2026-12-11-valutazione-comparativa-1",
+   "contesto": "valutazione-comparativa",
+   "tipo": "dati",
+   "rilevante": true,
+   "titolo": {
+    "it": "Raccolta delle valutazioni completata sui 120 siti di partenza, cruscotto a 114 schede",
+    "en": "Collection of assessments completed on the 120 seed sites, dashboard at 114 records"
+   },
+   "sintesi": {
+    "it": "Il crawler 0.2 scarica anche gli atti di pubblicazione obbligatoria esclusi da robots.txt e registra il divieto, richiamando l'art. 9 del d.lgs. 33/2013. Una seconda prova con Chrome e connessione residenziale ha scaricato tutti i 120 siti di partenza. L'analisi automatica di 51 documenti di CSI Piemonte e di altri 49 documenti (CSI Piemonte, Insubria, Regione Marche) porta il cruscotto a 114 schede. È stata pubblicata anche una pagina sugli skill per LLM usati nell'analisi.",
+    "en": "Crawler 0.2 also downloads mandatory-publication documents excluded by robots.txt and records the prohibition, citing art. 9 of Legislative Decree 33/2013. A second test with Chrome and a residential connection downloaded all 120 seed sites. Automated analysis of 51 documents from CSI Piemonte and a further 49 documents (CSI Piemonte, Insubria, Regione Marche) brings the dashboard to 114 records. A page on the LLM skills used in the analysis was also published."
+   },
+   "commit": [
+    "hermescenter/valutazionecomparativa@12464655ba",
+    "hermescenter/valutazionecomparativa@4dbb59a254",
+    "hermescenter/valutazionecomparativa@1f168cf3c7"
+   ],
+   "n_commit": 3,
+   "issue": [
+    "hermescenter/valutazionecomparativa#15",
+    "hermescenter/valutazionecomparativa#22",
+    "hermescenter/valutazionecomparativa#26"
+   ],
+   "link": [
+    "https://valutazionecomparativa.it/"
+   ]
+  },
+  {
+   "id": "2026-12-11-valutazione-comparativa-2",
+   "contesto": "valutazione-comparativa",
+   "tipo": "metodo",
+   "rilevante": true,
+   "titolo": {
+    "it": "Requisiti e skill 0.4: tolta la sovranità digitale, valutazione più sobria",
+    "en": "Requirements and skills 0.4: digital sovereignty removed, more restrained assessment"
+   },
+   "sintesi": {
+    "it": "La versione 0.4 dei requisiti e degli skill per LLM toglie il criterio della sovranità digitale da tutto il progetto e rende la valutazione più sobria. La rianalisi delle schede con la nuova versione è parziale: completate le prime 18 su 114, poi interrotta per limiti di memoria del server.",
+    "en": "Version 0.4 of the requirements and LLM skills removes the digital sovereignty criterion from the whole project and makes the assessment more restrained. Re-analysis of the records with the new version is partial: the first 18 of 114 were completed, then it was interrupted because of server memory limits."
+   },
+   "commit": [
+    "hermescenter/valutazionecomparativa@7b95899142",
+    "hermescenter/valutazionecomparativa@2998b19b19"
+   ],
+   "n_commit": 2,
+   "issue": [
+    "hermescenter/valutazionecomparativa#25",
+    "hermescenter/valutazionecomparativa#26"
+   ],
+   "link": []
+  },
+  {
+   "id": "2026-12-11-valutazione-comparativa-3",
+   "contesto": "valutazione-comparativa",
+   "tipo": "metodo",
+   "rilevante": true,
+   "titolo": {
+    "it": "Campagna FOIA: fino a 10 CIG per ogni ente che dal 2024 ha acquistato software",
+    "en": "FOIA campaign: up to 10 CIGs for every body that has bought software since 2024"
+   },
+   "sintesi": {
+    "it": "Con una decisione di Fabio, la campagna di accesso civico si estende a tutti gli enti che dal 2024 hanno acquistato software, fino a 10 CIG per ente invece di 2. Il SaaS (es. Office 365) conta come software, il cloud infrastrutturale no (1.401 CIG esclusi); per ogni ente si sceglie un CIG Microsoft, uno Google e uno per ciascun gestionale principale, il resto per importo. L'estrazione attuale conta 11.713 enti e 44.594 CIG; la prova a secco su Accesso Civico Online è stata accettata senza alcun invio e la partenza è prevista a gennaio 2027.",
+    "en": "Following a decision by Fabio, the civic access campaign is extended to every body that has bought software since 2024, with up to 10 CIGs per body instead of 2. SaaS (e.g. Office 365) counts as software, infrastructure cloud does not (1,401 CIGs excluded); for each body one Microsoft CIG, one Google CIG and one for each main management system are chosen, the rest by amount. The current extraction covers 11,713 bodies and 44,594 CIGs; the dry run on Accesso Civico Online was accepted with nothing sent, and the launch is planned for January 2027."
+   },
+   "commit": [
+    "hermescenter/valutazionecomparativa@71fdc3b435",
+    "hermescenter/valutazionecomparativa@534ec7047e"
+   ],
+   "n_commit": 2,
+   "issue": [
+    "hermescenter/valutazionecomparativa#19",
+    "hermescenter/valutazionecomparativa#21"
+   ],
+   "link": []
+  },
+  {
+   "id": "2026-12-11-valutazione-comparativa-4",
+   "contesto": "valutazione-comparativa",
+   "tipo": "infrastruttura",
+   "rilevante": false,
+   "titolo": {
+    "it": "Registro attività e aggiornamenti nel gruppo Telegram, corretto un errore di build del sito",
+    "en": "Activity log and updates in the Telegram group, site build error fixed"
+   },
+   "sintesi": {
+    "it": "Il progetto ha ora un registro attività e un bot che pubblica gli aggiornamenti nel gruppo Telegram, nello stesso formato dell'Osservatorio. Corretto un errore per cui la build del sito si fermava in assenza del primo riepilogo settimanale, lasciando il sito non aggiornato dalle 11:30.",
+    "en": "The project now has an activity log and a bot that posts updates to the Telegram group, in the same format as the Observatory. Fixed an error that stopped the site build when the first weekly summary was missing, leaving the site un-updated from 11:30."
+   },
+   "commit": [
+    "hermescenter/valutazionecomparativa@02605c6bf2",
+    "hermescenter/valutazionecomparativa@0220fcc266"
+   ],
+   "n_commit": 2,
+   "issue": [],
+   "link": [
+    "https://valutazionecomparativa.it/"
    ]
   }
  ],
