@@ -5,7 +5,7 @@
   "pvl-at": "a7c647edef4b7670",
   "spesa-ict": "2db04a7832389451",
   "osservatorio": "fa736cafcd722163",
-  "valutazione-comparativa": "48ec422926cfe9d4"
+  "valutazione-comparativa": "1b9964e97f72220e"
  },
  "voci": [
   {
@@ -93,20 +93,21 @@
   {
    "id": "2026-12-12-valutazione-comparativa-1",
    "contesto": "valutazione-comparativa",
-   "tipo": "analisi",
+   "tipo": "metodo",
    "rilevante": true,
    "titolo": {
-    "it": "Rianalisi delle 114 valutazioni comparative con requisiti e skill 0.4",
-    "en": "Re-analysis of the 114 comparative assessments with requirements and skills 0.4"
+    "it": "Nuovi criteri 0.5: completezza, conformità formale per fasi e merito valutati separatamente",
+    "en": "New 0.5 criteria: completeness, formal compliance by phase and merit assessed separately"
    },
    "sintesi": {
-    "it": "Le 114 schede raccolte sono state rianalizzate con la versione 0.4 dei requisiti e delle skill: 24 risultano parzialmente conformi, 47 non conformi, 43 non valutabili e nessuna conforme (con la versione 0.3 erano 25, 47, 42 e 0). Cambia l'esito di 32 schede; le sintesi sono ora più sobrie e non trattano più la sovranità digitale.",
-    "en": "The 114 collected records were re-analysed with version 0.4 of the requirements and skills: 24 are partially compliant, 47 non-compliant, 43 not assessable and none compliant (with version 0.3 the figures were 25, 47, 42 and 0). The outcome changes for 32 records; the summaries are now more sober and no longer address digital sovereignty."
+    "it": "Con la versione 0.5 di requisiti e skill, l'esito unico è sostituito da tre risposte separate: se la valutazione comparativa è nel documento o in un altro atto (con gli estremi), se sono presenti le tre fasi delle Linee guida AgID e con quale grado di dettaglio, e quanto il documento preferisca nei fatti riuso e open source (alto, medio, basso). Sui 114 documenti analizzati: 35 conformi, 34 non conformi e 45 non determinabili sul piano formale; il merito risulta alto in 7 casi, medio in 21 e basso in 41. Sono stati annotati anche 33 atti richiamati.",
+    "en": "With version 0.5 of the requirements and skills, the single outcome is replaced by three separate answers: whether the comparative assessment is in the document or in another act (with its references), whether the three phases of the AgID Guidelines are present and in how much detail, and how far the document actually favours reuse and open source (high, medium, low). Across the 114 documents analysed: 35 compliant, 34 non-compliant and 45 undeterminable on formal grounds; merit is high in 7 cases, medium in 21 and low in 41. 33 referenced acts were also annotated."
    },
    "commit": [
-    "hermescenter/valutazionecomparativa@dda8cb5d78"
+    "hermescenter/valutazionecomparativa@c2116a1930",
+    "hermescenter/valutazionecomparativa@0faaa168e2"
    ],
-   "n_commit": 1,
+   "n_commit": 2,
    "issue": [],
    "link": [
     "https://valutazionecomparativa.it/"
@@ -115,24 +116,22 @@
   {
    "id": "2026-12-12-valutazione-comparativa-2",
    "contesto": "valutazione-comparativa",
-   "tipo": "metodo",
-   "rilevante": true,
+   "tipo": "analisi",
+   "rilevante": false,
    "titolo": {
-    "it": "Requisiti e skill 0.5: completezza, conformità formale per fasi e merito valutati separatamente",
-    "en": "Requirements and skills 0.5: completeness, formal compliance by phase and merit assessed separately"
+    "it": "Rianalisi delle 114 schede con requisiti e skill 0.4",
+    "en": "Re-analysis of the 114 records with requirements and skills 0.4"
    },
    "sintesi": {
-    "it": "L'esito unico viene sostituito da tre risposte distinte: completezza del documento (se la valutazione è nell'atto o in un altro, con gli estremi), conformità formale rispetto alle tre fasi delle Linee guida AgID con il grado di sviluppo di ciascuna (assente, sommario, descritto, documentato) e merito alto, medio o basso sull'effettiva preferenza per riuso e open source; il criterio «bloccante» diventa «essenziale». Programma, test, cruscotto e pagine sono stati allineati; la rianalisi dei 114 documenti è in corso, quindi i risultati con il nuovo schema non sono ancora disponibili.",
-    "en": "The single outcome is replaced by three separate answers: completeness of the document (whether the assessment is in the act itself or in another one, with its references), formal compliance with the three phases of the AgID Guidelines with the level of development of each (absent, summary, described, documented), and high, medium or low merit on the actual preference for reuse and open source; the \"blocking\" criterion becomes \"essential\". Software, tests, dashboard and pages have been aligned; the re-analysis of the 114 documents is in progress, so results under the new scheme are not yet available."
+    "it": "La rianalisi con la versione 0.4 ha dato 24 schede parzialmente conformi, 47 non conformi, 43 non valutabili e nessuna conforme (con la 0.3 erano 25, 47, 42 e 0); 32 schede hanno cambiato esito. Le sintesi sono state rese più sobrie e non trattano più la sovranità digitale. Nello stesso giorno questi risultati sono stati superati dall'analisi con la versione 0.5.",
+    "en": "The re-analysis with version 0.4 produced 24 partially compliant records, 47 non-compliant, 43 not assessable and none compliant (with 0.3 the figures were 25, 47, 42 and 0); 32 records changed outcome. Summaries were made more restrained and no longer address digital sovereignty. On the same day these results were superseded by the analysis with version 0.5."
    },
    "commit": [
-    "hermescenter/valutazionecomparativa@c2116a1930"
+    "hermescenter/valutazionecomparativa@dda8cb5d78"
    ],
    "n_commit": 1,
    "issue": [],
-   "link": [
-    "https://valutazionecomparativa.it/"
-   ]
+   "link": []
   },
   {
    "id": "2026-12-12-valutazione-comparativa-3",
@@ -140,12 +139,12 @@
    "tipo": "bugfix",
    "rilevante": false,
    "titolo": {
-    "it": "Il registro del progetto torna visibile sul sito e confluisce nell'Osservatorio",
-    "en": "The project log is visible again on the website and feeds into the Observatory"
+    "it": "Registro del progetto: la pagina web ora mostra le voci e alimenta l'Osservatorio",
+    "en": "Project log: the web page now shows its entries and feeds the Observatory"
    },
    "sintesi": {
-    "it": "La pagina del registro risultava vuota per un problema di ordinamento delle voci, ora corretto. Gli aggiornamenti del progetto compaiono anche nel registro dell'Osservatorio e su @osservatoriops; la decisione sulla sovranità digitale è stata rinumerata D-31 per evitare un doppione con la D-29 della campagna FOIA.",
-    "en": "The log page was empty due to a problem sorting the entries, now fixed. Project updates also appear in the Observatory's log and on @osservatoriops; the decision on digital sovereignty has been renumbered D-31 to avoid duplicating D-29 of the FOIA campaign."
+    "it": "La pagina del registro risultava vuota per un problema nell'ordinamento dei giorni ed è stata corretta. Gli aggiornamenti del progetto confluiscono ora anche nel registro dell'Osservatorio e su @osservatoriops; la numerazione delle decisioni è stata riordinata per eliminare un doppione.",
+    "en": "The log page was empty because of a problem in sorting the days and has been fixed. Project updates now also flow into the Observatory's log and to @osservatoriops; the numbering of decisions was rearranged to remove a duplicate."
    },
    "commit": [
     "hermescenter/valutazionecomparativa@1daf1e3ae2"
