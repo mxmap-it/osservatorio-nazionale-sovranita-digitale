@@ -5,7 +5,7 @@
   "pvl-at": "e96e940bfdb962a6",
   "spesa-ict": "2db04a7832389451",
   "osservatorio": "fa736cafcd722163",
-  "valutazione-comparativa": "fb0f212dc5439525"
+  "valutazione-comparativa": "3a1426655bb18fce"
  },
  "voci": [
   {
@@ -93,15 +93,37 @@
   {
    "id": "2026-12-12-valutazione-comparativa-1",
    "contesto": "valutazione-comparativa",
+   "tipo": "analisi",
+   "rilevante": true,
+   "titolo": {
+    "it": "Rianalisi delle 114 schede con requisiti e skill 0.4: nessuna valutazione conforme",
+    "en": "Re-analysis of 114 records with requirements and skills 0.4: no assessment found compliant"
+   },
+   "sintesi": {
+    "it": "Le 114 valutazioni comparative raccolte sono state rianalizzate con la versione 0.4 dei requisiti e delle skill: 24 risultano parzialmente conformi, 47 non conformi, 43 non valutabili e nessuna conforme (con la versione 0.3 erano 25, 47, 42 e 0). Rispetto alla versione precedente, 32 schede cambiano esito. Le sintesi sono ora più sobrie e, come stabilito dalla decisione D-31, non trattano la sovranità digitale.",
+    "en": "The 114 comparative assessments collected were re-analysed with version 0.4 of the requirements and skills: 24 are partially compliant, 47 non-compliant, 43 not assessable and none compliant (with version 0.3 the figures were 25, 47, 42 and 0). Compared with the previous version, 32 records change outcome. Summaries are now more restrained and, as set out in decision D-31, do not address digital sovereignty."
+   },
+   "commit": [
+    "hermescenter/valutazionecomparativa@dda8cb5d78"
+   ],
+   "n_commit": 1,
+   "issue": [],
+   "link": [
+    "https://valutazionecomparativa.it/"
+   ]
+  },
+  {
+   "id": "2026-12-12-valutazione-comparativa-2",
+   "contesto": "valutazione-comparativa",
    "tipo": "bugfix",
    "rilevante": false,
    "titolo": {
-    "it": "Registro del sito: la pagina ora mostra le voci e gli aggiornamenti arrivano all'Osservatorio",
-    "en": "Site log: the page now shows its entries and updates reach the Observatory"
+    "it": "Il registro del sito ora mostra le voci e confluisce nel registro dell'Osservatorio",
+    "en": "The site's activity log now shows its entries and feeds into the Observatory's log"
    },
    "sintesi": {
-    "it": "La pagina del registro di valutazionecomparativa.it risultava vuota per un problema nell'ordinamento dei giorni; ora le voci vengono visualizzate correttamente. Gli aggiornamenti del progetto confluiscono anche nel registro dell'Osservatorio e sull'account @osservatoriops. È stata inoltre rinumerata in D-31 la decisione sulla sovranità digitale, che aveva lo stesso numero (D-29) di quella sulla campagna FOIA.",
-    "en": "The log page of valutazionecomparativa.it was empty because of a problem in how the days were sorted; entries are now displayed correctly. Project updates also flow into the Observatory's log and to the @osservatoriops account. The decision on digital sovereignty was also renumbered D-31, as it shared its number (D-29) with the decision on the FOIA campaign."
+    "it": "La pagina del registro su valutazionecomparativa.it risultava vuota per un problema di ordinamento delle voci, ora corretto. Gli aggiornamenti del progetto compaiono anche nel registro dell'Osservatorio e su @osservatoriops (decisione D-32). La decisione sulla sovranità digitale è stata rinumerata D-31, perché duplicava il numero D-29 già usato per la campagna FOIA.",
+    "en": "The activity log page on valutazionecomparativa.it was empty because of an entry-sorting problem, now fixed. Project updates also appear in the Observatory's activity log and on @osservatoriops (decision D-32). The decision on digital sovereignty was renumbered D-31, as it duplicated the number D-29 already used for the FOIA campaign."
    },
    "commit": [
     "hermescenter/valutazionecomparativa@1daf1e3ae2"
