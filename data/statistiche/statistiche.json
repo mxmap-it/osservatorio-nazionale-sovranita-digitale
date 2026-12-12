@@ -1,10 +1,10 @@
 {
- "aggiornato": "2026-12-11T05:10",
+ "aggiornato": "2026-12-12T05:10",
  "dal": "2026-11-19",
- "al": "2026-12-10",
+ "al": "2026-12-11",
  "finestra": {
-  "dal": "2026-11-11",
-  "al": "2026-12-10",
+  "dal": "2026-11-12",
+  "al": "2026-12-11",
   "giorni": 30
  },
  "soglia": 5,
@@ -106,16 +106,20 @@
     [
      "2026-12-10",
      8
+    ],
+    [
+     "2026-12-11",
+     32
     ]
    ],
-   "ultimi_7": 60,
-   "precedenti_7": 97,
-   "ultimi_30": 190,
-   "totale": 191,
+   "ultimi_7": 80,
+   "precedenti_7": 75,
+   "ultimi_30": 222,
+   "totale": 222,
    "pagine": [
     {
      "path": "/",
-     "n": 80,
+     "n": 93,
      "titolo": "Osservatorio Nazionale Sovranità Digitale — Posta elettronica della PA italiana",
      "url": "https://mxmap.it/"
     },
@@ -127,13 +131,13 @@
     },
     {
      "path": "/templates/it_table_template.html",
-     "n": 12,
+     "n": 14,
      "titolo": "Osservatorio Nazionale Sovranità Digitale — PA Centrale (Sovranità email)",
      "url": "https://mxmap.it/templates/it_table_template.html"
     },
     {
      "path": "/templates/it_search_template.html",
-     "n": 11,
+     "n": 13,
      "titolo": "Osservatorio Nazionale Sovranità Digitale — Ricerca Ente",
      "url": "https://mxmap.it/templates/it_search_template.html"
     },
@@ -156,7 +160,7 @@
      "url": "https://mxmap.it/index.html"
     }
    ],
-   "pagine_altro": 24
+   "pagine_altro": 39
   },
   {
    "host": "osservatorio.mxmap.it",
@@ -255,16 +259,20 @@
     [
      "2026-12-10",
      1
+    ],
+    [
+     "2026-12-11",
+     3
     ]
    ],
-   "ultimi_7": 9,
-   "precedenti_7": 54,
-   "ultimi_30": 94,
-   "totale": 94,
+   "ultimi_7": 12,
+   "precedenti_7": 53,
+   "ultimi_30": 97,
+   "totale": 97,
    "pagine": [
     {
      "path": "/",
-     "n": 43,
+     "n": 46,
      "titolo": "Osservatorio Nazionale Sovranità Digitale",
      "url": "https://osservatorio.mxmap.it/"
     },
@@ -380,18 +388,28 @@
     [
      "2026-12-10",
      0
+    ],
+    [
+     "2026-12-11",
+     1
     ]
    ],
-   "ultimi_7": 15,
+   "ultimi_7": 16,
    "precedenti_7": 29,
-   "ultimi_30": 54,
-   "totale": 54,
+   "ultimi_30": 55,
+   "totale": 56,
    "pagine": [
     {
      "path": "/",
      "n": 16,
      "titolo": "Analisi della spesa ICT della PA",
      "url": "https://analisi-spesa-ict.mxmap.it/"
+    },
+    {
+     "path": "/rendiconti/risultato-parziale",
+     "n": 6,
+     "titolo": "Risultato parziale: spesa ICT e cloud per giurisdizione prima dell'accesso civico | Analisi della spesa ICT della PA",
+     "url": "https://analisi-spesa-ict.mxmap.it/rendiconti/risultato-parziale"
     },
     {
      "path": "/rendiconti/societa-ict-pubbliche",
@@ -404,31 +422,29 @@
      "n": 5,
      "titolo": "Società con obbligazioni quotate: chi è escluso dall'accesso civico e perché | Analisi della spesa ICT della PA",
      "url": "https://analisi-spesa-ict.mxmap.it/progetto/societa-quotate-obbligazioni"
-    },
-    {
-     "path": "/rendiconti/risultato-parziale",
-     "n": 5,
-     "titolo": "Risultato parziale: spesa ICT e cloud per giurisdizione prima dell'accesso civico | Analisi della spesa ICT della PA",
-     "url": "https://analisi-spesa-ict.mxmap.it/rendiconti/risultato-parziale"
     }
    ],
    "pagine_altro": 23
   }
  ],
- "altri_host_30": 114,
+ "altri_host_30": 165,
  "fonti": {
   "voci": [
    {
     "nome": "diretto",
-    "n": 291
+    "n": 334
    },
    {
     "nome": "mxmap.it",
-    "n": 40
+    "n": 56
    },
    {
     "nome": "osservatorio.mxmap.it",
-    "n": 40
+    "n": 41
+   },
+   {
+    "nome": "valutazionecomparativa.it",
+    "n": 31
    },
    {
     "nome": "linkedin.com",
@@ -439,31 +455,31 @@
     "n": 16
    },
    {
-    "nome": "valutazionecomparativa.it",
-    "n": 14
+    "nome": "Google",
+    "n": 10
    },
    {
-    "nome": "Google",
-    "n": 8
+    "nome": "informapirata.it",
+    "n": 7
    },
    {
     "nome": "eu-china-commons.eu",
     "n": 5
    }
   ],
-  "altro": 15,
-  "totale": 452
+  "altro": 16,
+  "totale": 539
  },
  "paesi": {
   "voci": [
    {
     "nome": "Italia",
-    "n": 262,
+    "n": 321,
     "nome_en": "Italy"
    },
    {
     "nome": "Stati Uniti",
-    "n": 94,
+    "n": 103,
     "nome_en": "United States"
    },
    {
@@ -472,14 +488,19 @@
     "nome_en": "China"
    },
    {
+    "nome": "The Netherlands",
+    "n": 12,
+    "nome_en": "The Netherlands"
+   },
+   {
     "nome": "Finlandia",
     "n": 9,
     "nome_en": "Finland"
    },
    {
-    "nome": "The Netherlands",
+    "nome": "Germania",
     "n": 6,
-    "nome_en": "The Netherlands"
+    "nome_en": "Germany"
    },
    {
     "nome": "Australia",
@@ -492,6 +513,11 @@
     "nome_en": "United Kingdom"
    },
    {
+    "nome": "Canada",
+    "n": 6,
+    "nome_en": "Canada"
+   },
+   {
     "nome": "Singapore",
     "n": 5,
     "nome_en": "Singapore"
@@ -500,10 +526,15 @@
     "nome": "Ungheria",
     "n": 5,
     "nome_en": "Hungary"
+   },
+   {
+    "nome": "Norvegia",
+    "n": 5,
+    "nome_en": "Norway"
    }
   ],
-  "altro": 43,
-  "totale": 453
+  "altro": 38,
+  "totale": 539
  },
  "regioni_visitatori": {
   "voci": [],
@@ -514,36 +545,36 @@
   "voci": [
    {
     "nome": "computer",
-    "n": 241,
+    "n": 287,
     "nome_en": "computer"
    },
    {
     "nome": "telefono",
-    "n": 163,
+    "n": 199,
     "nome_en": "phone"
    },
    {
     "nome": "tablet",
-    "n": 47,
+    "n": 50,
     "nome_en": "tablet"
    }
   ],
   "altro": 0,
-  "totale": 451
+  "totale": 536
  },
  "browser": {
   "voci": [
    {
     "nome": "Chrome",
-    "n": 301
+    "n": 342
    },
    {
     "nome": "Safari",
-    "n": 101
+    "n": 131
    },
    {
     "nome": "Firefox",
-    "n": 42
+    "n": 57
    },
    {
     "nome": "Edge",
@@ -551,45 +582,50 @@
    }
   ],
   "altro": 2,
-  "totale": 453
+  "totale": 539
  },
  "sistemi": {
   "voci": [
    {
     "nome": "Windows",
-    "n": 156
+    "n": 172
    },
    {
     "nome": "iOS",
-    "n": 94
+    "n": 122
    },
    {
     "nome": "Android",
-    "n": 83
+    "n": 95
    },
    {
     "nome": "macOS",
-    "n": 66
+    "n": 80
    },
    {
     "nome": "Linux",
-    "n": 54
+    "n": 70
    }
   ],
   "altro": 0,
-  "totale": 453
+  "totale": 539
  },
  "mxmap": {
   "tipi_pagina": {
-   "mappa": 86,
-   "altre": 86,
-   "aree": 7,
-   "ente": 11
+   "mappa": 99,
+   "altre": 91,
+   "aree": 16,
+   "ente": 16
   },
-  "visite_pagine_ente": 11,
-  "enti_distinti": 11,
-  "enti_totali": 22941,
+  "visite_pagine_ente": 16,
+  "enti_distinti": 16,
+  "enti_totali": 22937,
   "per_regione": [
+   {
+    "nome": "Veneto",
+    "n": 6,
+    "enti": 6
+   },
    {
     "nome": "Sardegna",
     "n": 2,
@@ -621,11 +657,6 @@
     "enti": 1
    },
    {
-    "nome": "Veneto",
-    "n": 1,
-    "enti": 1
-   },
-   {
     "nome": "Lombardia",
     "n": 1,
     "enti": 1
@@ -642,16 +673,21 @@
    }
   ],
   "per_provincia": {
-   "voci": [],
+   "voci": [
+    {
+     "nome": "PD",
+     "n": 5
+    }
+   ],
    "altro": 11,
-   "totale": 11
+   "totale": 16
   },
   "per_categoria": [
    {
     "chiave": "education",
     "nome": "Istruzione (Scuole, Università, AFAM)",
     "nome_en": "Education (schools, universities)",
-    "n": 6
+    "n": 8
    },
    {
     "chiave": "orders",
@@ -663,6 +699,12 @@
     "chiave": "territorial",
     "nome": "Enti territoriali (Comuni, Province, Città metrop., Regioni)",
     "nome_en": "Local authorities (municipalities, provinces, regions)",
+    "n": 3
+   },
+   {
+    "chiave": "consortia",
+    "nome": "Consorzi, Unioni di Comuni, Comunità montane",
+    "nome_en": "Consortia, unions of municipalities",
     "n": 1
    }
   ],
@@ -671,7 +713,7 @@
     "chiave": "it",
     "nome": "Italiano",
     "nome_en": "Italian",
-    "n": 6
+    "n": 7
    },
    {
     "chiave": "eu_non_it",
@@ -683,13 +725,13 @@
     "chiave": "extra_eu",
     "nome": "Extra-UE",
     "nome_en": "Non-EU",
-    "n": 5
+    "n": 8
    },
    {
     "chiave": "unknown",
     "nome": "Non determinato",
     "nome_en": "Undetermined",
-    "n": 0
+    "n": 1
    }
   ],
   "enti_top": []
