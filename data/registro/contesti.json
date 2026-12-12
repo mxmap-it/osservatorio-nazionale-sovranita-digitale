@@ -47,5 +47,17 @@
     "colore": "#A66300",
     "emoji": "🔎",
     "escludi": ["^Merge (pull request|branch)"]
+  },
+  {
+    "id": "valutazione-comparativa",
+    "nome": {"it": "Valutazione Comparativa — art. 68 CAD", "en": "Valutazione Comparativa — software comparative assessment (art. 68 CAD)"},
+    "breve": {"it": "Valutazione Comparativa", "en": "Comparative assessment"},
+    "descrizione": "Progetto di Hermes Center sulla valutazione comparativa del software nella PA (art. 68 del CAD): raccolta delle valutazioni pubblicate in Amministrazione trasparente, requisiti e skill per LLM, analisi automatica con revisione umana, cruscotto, sito valutazionecomparativa.it.",
+    "repo": ["hermescenter/valutazionecomparativa"],
+    "pubblico": true,
+    "sito": "https://valutazionecomparativa.it/",
+    "colore": "#17324D",
+    "emoji": "⚖️",
+    "escludi": ["^Registro attività: aggiornamento automatico", "^Merge (pull request|branch)"]
   }
 ]
