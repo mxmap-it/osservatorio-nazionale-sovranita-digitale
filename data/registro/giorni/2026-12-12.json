@@ -1,0 +1,27 @@
+{
+ "data": "2026-12-12",
+ "settimana": "2026-W50",
+ "fonte": {
+  "pvl-at": "bb36a0be64768e88"
+ },
+ "voci": [
+  {
+   "id": "2026-12-12-pvl-at-1",
+   "contesto": "pvl-at",
+   "tipo": "dati",
+   "rilevante": false,
+   "titolo": {
+    "it": "Chiuso il ricontrollo di dicembre su Amministrazione trasparente; completato il giro PVL",
+    "en": "December Transparent Administration recheck closed; PVL round completed"
+   },
+   "sintesi": {
+    "it": "Il ricontrollo di dicembre delle sezioni Amministrazione trasparente è concluso e i risultati sono stati integrati nei dati dell'Osservatorio. È terminato anche il giro di rilevazione PVL di dicembre su robots.txt e accessibilità dei siti della PA: i risultati non sono ancora integrati e restano in attesa della verifica di Fabio.",
+    "en": "The December recheck of the Transparent Administration sections is complete and its results have been integrated into the Observatory's data. The December PVL survey round on robots.txt and accessibility of public administration websites has also finished: its results are not yet integrated and are awaiting Fabio's review."
+   },
+   "commit": [],
+   "n_commit": 2,
+   "issue": [],
+   "link": []
+  }
+ ]
+}
