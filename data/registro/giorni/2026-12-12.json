@@ -2,7 +2,7 @@
  "data": "2026-12-12",
  "settimana": "2026-W50",
  "fonte": {
-  "pvl-at": "e96e940bfdb962a6",
+  "pvl-at": "a7c647edef4b7670",
   "spesa-ict": "2db04a7832389451",
   "osservatorio": "fa736cafcd722163",
   "valutazione-comparativa": "3a1426655bb18fce"
@@ -60,12 +60,12 @@
    "tipo": "dati",
    "rilevante": false,
    "titolo": {
-    "it": "Chiuso il ricontrollo di dicembre su Amministrazione trasparente; completato il giro PVL",
-    "en": "December Transparent Administration recheck closed; PVL round completed"
+    "it": "Concluso il ricontrollo di Amministrazione trasparente, completato il giro PVL",
+    "en": "Transparency section recheck concluded, PVL round completed"
    },
    "sintesi": {
-    "it": "Il ricontrollo di dicembre delle sezioni Amministrazione trasparente è terminato e i risultati sono stati integrati nei dati. Anche il giro di dicembre del monitoraggio PVL (robots.txt e accessibilità dei siti della PA) è terminato, ma l'integrazione dei risultati attende la revisione di Fabio: i dati PVL di dicembre non sono quindi ancora definitivi.",
-    "en": "The December recheck of the Transparent Administration sections has ended and its results have been integrated into the data. The December PVL monitoring round (robots.txt and accessibility of public administration websites) has also ended, but integrating its results is awaiting Fabio's review, so the December PVL data are not yet final."
+    "it": "Il ricontrollo di dicembre delle sezioni Amministrazione trasparente è terminato e i risultati sono stati integrati nei dati. È terminato anche il giro di dicembre del monitoraggio PVL (robots.txt e accessibilità). I risultati entreranno nei dati solo dopo la verifica del fondatore.",
+    "en": "The December recheck of the Transparent Administration sections has been completed and the results have been integrated into the data. The December round of PVL monitoring (robots.txt and accessibility) has also been completed. Its results will enter the data only after the founder's review."
    },
    "commit": [],
    "n_commit": 2,
@@ -75,18 +75,18 @@
   {
    "id": "2026-12-12-pvl-at-2",
    "contesto": "pvl-at",
-   "tipo": "infrastruttura",
+   "tipo": "metodo",
    "rilevante": false,
    "titolo": {
-    "it": "Rilevazioni più parallele tra siti diversi, ritmo invariato verso ogni singolo sito",
-    "en": "More parallel data collection across different sites, unchanged pace towards each site"
+    "it": "Rilevazioni parallele su siti diversi e verifica dei falsi esiti «non raggiungibile»",
+    "en": "Parallel checks across different sites and review of false \"unreachable\" results"
    },
    "sintesi": {
-    "it": "Su indicazione di Fabio, durante le finestre di recupero il sistema di rilevazione può interrogare in parallelo un numero maggiore di siti diversi, fino a un tetto prefissato. Il ritmo delle richieste verso ciascun singolo sito resta invariato, così da accelerare i controlli senza appesantire i siti delle amministrazioni.",
-    "en": "At Fabio's direction, during catch-up windows the collection system can query a larger number of different sites in parallel, up to a fixed cap. The pace of requests towards each individual site is unchanged, so checks run faster without placing extra load on administrations' websites."
+    "it": "Su indicazione di Fabio, durante i recuperi le verifiche possono ora interrogare in parallelo più siti diversi (fino a 64 alla volta). Resta invariata la pausa di 5 secondi fra due richieste allo stesso sito. Con 3, 6, 24 e 50 richieste simultanee si è misurato quando la saturazione della connessione usata per le misure fa risultare irraggiungibili siti che in realtà funzionano. Sono stati documentati un rimedio e una proposta per evitare questi falsi negativi.",
+    "en": "At Fabio's direction, checks during recovery runs can now query several different sites in parallel (up to 64 at a time). The 5-second pause between two requests to the same site remains unchanged. Using 3, 6, 24 and 50 simultaneous requests, it was measured when saturation of the connection used for measurements makes sites that actually work appear unreachable. A remedy and a proposal to avoid these false negatives have been documented."
    },
    "commit": [],
-   "n_commit": 2,
+   "n_commit": 4,
    "issue": [],
    "link": []
   },
