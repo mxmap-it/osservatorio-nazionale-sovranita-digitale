@@ -2,7 +2,8 @@
  "data": "2026-12-13",
  "settimana": "2026-W50",
  "fonte": {
-  "spesa-ict": "e6a2780224d8e59f"
+  "spesa-ict": "e6a2780224d8e59f",
+  "valutazione-comparativa": "59934f189b5636bb"
  },
  "voci": [
   {
@@ -28,6 +29,48 @@
    "link": [
     "https://analisi-spesa-ict.mxmap.it/"
    ]
+  },
+  {
+   "id": "2026-12-13-valutazione-comparativa-1",
+   "contesto": "valutazione-comparativa",
+   "tipo": "pubblicazione",
+   "rilevante": true,
+   "titolo": {
+    "it": "Cruscotto: pubblicata la metodologia completa e le spiegazioni su titoli e valori",
+    "en": "Dashboard: full methodology and explanations for headings and values published"
+   },
+   "sintesi": {
+    "it": "Il cruscotto ha ora una sezione Metodologia, che copre raccolta, requisiti e scala, le tre risposte con le fasi, sforzo e merito, modello, controlli, revisione, limiti e dati. Ogni titolo di colonna e ogni valore ha una spiegazione che compare passando il mouse, con il tasto Tab o con un tocco. Per merito, fasi e indice la spiegazione mostra il calcolo fatto sul singolo documento, così ogni punteggio si può verificare.",
+    "en": "The dashboard now has a Methodology section, covering collection, requirements and scale, the three answers with their phases, effort and merit, model, checks, review, limitations and data. Every column heading and every value has an explanation that appears on mouse hover, with the Tab key or with a tap. For merit, phases and index, the explanation shows the calculation for the individual document, so each score can be checked."
+   },
+   "commit": [
+    "hermescenter/valutazionecomparativa@5ef159f2d3"
+   ],
+   "n_commit": 1,
+   "issue": [],
+   "link": [
+    "https://valutazionecomparativa.it/"
+   ]
+  },
+  {
+   "id": "2026-12-13-valutazione-comparativa-2",
+   "contesto": "valutazione-comparativa",
+   "tipo": "bugfix",
+   "rilevante": false,
+   "titolo": {
+    "it": "Cruscotto: risolto un conflitto di stile tra i riquadri di sforzo e le fasi della roadmap",
+    "en": "Dashboard: style conflict between effort boxes and roadmap phases fixed"
+   },
+   "sintesi": {
+    "it": "La classe usata per i riquadri di sforzo è stata rinominata (vc-sf), così non va più in conflitto con quella delle fasi della roadmap. È una correzione tecnica minore della visualizzazione.",
+    "en": "The class used for the effort boxes has been renamed (vc-sf), so it no longer conflicts with the one used for the roadmap phases. This is a minor technical fix to the display."
+   },
+   "commit": [
+    "hermescenter/valutazionecomparativa@09df8d4533"
+   ],
+   "n_commit": 1,
+   "issue": [],
+   "link": []
   }
  ]
 }
