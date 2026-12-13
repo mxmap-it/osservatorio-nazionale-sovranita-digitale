@@ -10,3 +10,6 @@ __pycache__/
 
 # Registro attività: cache dei commit (contiene messaggi di repo privati)
 /.registro-cache/
+
+# Snapshot settimanale: cartella di lavoro temporanea (tools/release/weekly_snapshot.sh)
+/pubblicazione/

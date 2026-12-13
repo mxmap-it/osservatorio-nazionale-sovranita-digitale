@@ -1,0 +1,13 @@
+{
+  "project": "osservatorio",
+  "code_repo": "mxmap-it/osservatorio-nazionale-sovranita-digitale",
+  "store": "/home/mxmap.it/snapshots/osservatorio",
+  "public_url": "https://visibilita.51-158-36-151.sslip.io/snapshots/osservatorio",
+  "include": ["pubblicazione", "data", "static", "progetti"],
+  "append_only": [],
+  "exclude": ["*.lock", "*.pid", "*.part", "*.pyc", "*/__pycache__/*", "*/.DS_Store"],
+  "external": [],
+  "nota_pulizia": "Tutto ciò che è pubblico, senza pulizie salvo l'eventuale IP della linea di casa. Restano fuori, perché non sono dati pubblici: i messaggi della comunità Telegram (dati personali), il database di GoatCounter (conteggi sotto la soglia di 5 e account), la cache dei commit dei repo privati, i segreti",
+  "nota_indice": "`pubblicazione/git/` contiene il repository completo come bundle git (storia compresa), `pubblicazione/sito/` il sito costruito con Hugo; `data/`, `static/` e `progetti/` sono anche in chiaro, per chi non usa git. Come rifare tutto da zero: [CLAUDE.md §0](CLAUDE.md).",
+  "replica_poi": "```\ngit clone ./{project}/pubblicazione/git/osservatorio.bundle codice && cd codice\ngit checkout {commit}\nhugo --quiet --gc          # rifà il sito in public/; confronta con ./{project}/pubblicazione/sito/\n```\n\nIl bundle è il repository completo (`git clone` funziona senza GitHub); il codice è anche su https://github.com/{repo}."
+}
