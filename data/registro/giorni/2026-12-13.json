@@ -3,7 +3,7 @@
  "settimana": "2026-W50",
  "fonte": {
   "spesa-ict": "e6a2780224d8e59f",
-  "valutazione-comparativa": "59934f189b5636bb"
+  "valutazione-comparativa": "5f1bd91c059f02b5"
  },
  "voci": [
   {
@@ -36,17 +36,18 @@
    "tipo": "pubblicazione",
    "rilevante": true,
    "titolo": {
-    "it": "Cruscotto: pubblicata la metodologia completa e le spiegazioni su titoli e valori",
-    "en": "Dashboard: full methodology and explanations for headings and values published"
+    "it": "Cruscotto: pubblicata la metodologia completa, con spiegazioni su ogni colonna e valore",
+    "en": "Dashboard: full methodology published, with explanations for every column and value"
    },
    "sintesi": {
-    "it": "Il cruscotto ha ora una sezione Metodologia, che copre raccolta, requisiti e scala, le tre risposte con le fasi, sforzo e merito, modello, controlli, revisione, limiti e dati. Ogni titolo di colonna e ogni valore ha una spiegazione che compare passando il mouse, con il tasto Tab o con un tocco. Per merito, fasi e indice la spiegazione mostra il calcolo fatto sul singolo documento, così ogni punteggio si può verificare.",
-    "en": "The dashboard now has a Methodology section, covering collection, requirements and scale, the three answers with their phases, effort and merit, model, checks, review, limitations and data. Every column heading and every value has an explanation that appears on mouse hover, with the Tab key or with a tap. For merit, phases and index, the explanation shows the calculation for the individual document, so each score can be checked."
+    "it": "Il cruscotto ha ora una sezione Metodologia. Spiega come sono raccolte le valutazioni, quali sono i requisiti e la scala, le tre risposte con le fasi, lo sforzo e il merito, il modello usato, i controlli, la revisione, i limiti e i dati. Ogni titolo di colonna e ogni valore ha una spiegazione, che si apre con il mouse, con il tasto Tab o con un tocco. Per merito, fasi e indice la spiegazione mostra il calcolo fatto sul singolo documento, così ogni punteggio si può verificare.",
+    "en": "The dashboard now has a Methodology section. It explains how the assessments are collected, what the requirements and the scale are, the three answers with their phases, effort and merit, the model used, the checks, the review, the limitations and the data. Every column heading and every value has an explanation, which opens with the mouse, the Tab key or a tap. For merit, phases and index the explanation shows the calculation made on the individual document, so every score can be checked."
    },
    "commit": [
-    "hermescenter/valutazionecomparativa@5ef159f2d3"
+    "hermescenter/valutazionecomparativa@5ef159f2d3",
+    "hermescenter/valutazionecomparativa@09df8d4533"
    ],
-   "n_commit": 1,
+   "n_commit": 2,
    "issue": [],
    "link": [
     "https://valutazionecomparativa.it/"
@@ -55,21 +56,28 @@
   {
    "id": "2026-12-13-valutazione-comparativa-2",
    "contesto": "valutazione-comparativa",
-   "tipo": "bugfix",
+   "tipo": "metodo",
    "rilevante": false,
    "titolo": {
-    "it": "Cruscotto: risolto un conflitto di stile tra i riquadri di sforzo e le fasi della roadmap",
-    "en": "Dashboard: style conflict between effort boxes and roadmap phases fixed"
+    "it": "Roadmap: aggiunte a bassa priorità le interfacce web per gli skill",
+    "en": "Roadmap: web interfaces for the skills added at low priority"
    },
    "sintesi": {
-    "it": "La classe usata per i riquadri di sforzo è stata rinominata (vc-sf), così non va più in conflitto con quella delle fasi della roadmap. È una correzione tecnica minore della visualizzazione.",
-    "en": "The class used for the effort boxes has been renamed (vc-sf), so it no longer conflicts with the one used for the roadmap phases. This is a minor technical fix to the display."
+    "it": "La roadmap ha una nuova epica a bassa priorità (#30). Comprende le interfacce web per l'analisi (#31) e per la produzione (#32), le prove comuni (#33) e gli scenari su dove far girare il modello (#34-#37). Tra questi scenari c'è Gemini Nano, come esperimento.",
+    "en": "The roadmap has a new low-priority epic (#30). It covers web interfaces for analysis (#31) and for production (#32), shared tests (#33) and scenarios for where to run the model (#34-#37). One of these scenarios is Gemini Nano, as an experiment."
    },
    "commit": [
-    "hermescenter/valutazionecomparativa@09df8d4533"
+    "hermescenter/valutazionecomparativa@40c5ab1120"
    ],
    "n_commit": 1,
-   "issue": [],
+   "issue": [
+    "hermescenter/valutazionecomparativa#30",
+    "hermescenter/valutazionecomparativa#31",
+    "hermescenter/valutazionecomparativa#32",
+    "hermescenter/valutazionecomparativa#33",
+    "hermescenter/valutazionecomparativa#34",
+    "hermescenter/valutazionecomparativa#37"
+   ],
    "link": []
   }
  ]
