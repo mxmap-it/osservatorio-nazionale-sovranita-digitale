@@ -1065,7 +1065,13 @@
   "hermescenter/valutazionecomparativa@534ec7047e",
   "hermescenter/valutazionecomparativa@dda8cb5d78",
   "hermescenter/valutazionecomparativa@c2116a1930",
-  "hermescenter/valutazionecomparativa@5ef159f2d3"
+  "hermescenter/valutazionecomparativa@5ef159f2d3",
+  "mxmap-it/mxmap.it@e25adb4b4a",
+  "mxmap-it/mxmap.it@33af04f880",
+  "mxmap-it/analisi-spesa-ict@2733458c0a",
+  "mxmap-it/analisi-spesa-ict@64e3395657",
+  "2026-12-13-pvl-at-1",
+  "2026-12-13-pvl-at-2"
  ],
  "voci_postate": [
   "2026-05-02-mxmap-1",
@@ -1461,7 +1467,11 @@
   "2026-12-11-valutazione-comparativa-3",
   "2026-12-12-valutazione-comparativa-1",
   "2026-12-12-valutazione-comparativa-2",
-  "2026-12-13-valutazione-comparativa-1"
+  "2026-12-13-valutazione-comparativa-1",
+  "2026-12-13-mxmap-1",
+  "2026-12-13-spesa-ict-1",
+  "2026-12-13-pvl-at-1",
+  "2026-12-13-pvl-at-2"
  ],
  "giornaliero": "2026-12-12",
  "settimanale": "2026-W49"
