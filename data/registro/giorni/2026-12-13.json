@@ -3,10 +3,10 @@
  "settimana": "2026-W50",
  "fonte": {
   "spesa-ict": "58e889248ea67184",
-  "valutazione-comparativa": "0723ddf065fc8280",
+  "valutazione-comparativa": "6527b14d9721ad25",
   "mxmap": "3cf049c8be831f5e",
   "osservatorio": "7d087777bed1b424",
-  "pvl-at": "82a98dc428b27327"
+  "pvl-at": "cdaa38e09d1b6d39"
  },
  "voci": [
   {
@@ -224,36 +224,36 @@
   {
    "id": "2026-12-13-pvl-at-1",
    "contesto": "pvl-at",
-   "tipo": "metodo",
+   "tipo": "pubblicazione",
    "rilevante": true,
    "titolo": {
-    "it": "Collaborazione aperta: pipeline documentata e coda di 136 compiti sugli enti non trovati",
-    "en": "Open collaboration: documented pipeline and a queue of 136 tasks on entities not found"
+    "it": "Primo snapshot pubblico settimanale dei dati, prove comprese (2026-W50, 24,3 GB)",
+    "en": "First weekly public snapshot of the data, evidence included (2026-W50, 24.3 GB)"
    },
    "sintesi": {
-    "it": "Con una decisione di Fabio, la pipeline del monitoraggio è descritta in 12 stadi con ingressi e uscite dichiarati, eseguibile anche in modalità dimostrativa con dati di prova. È disponibile una guida per i contributori che lavorano con un proprio agente AI. È nata una coda di lavoro generata dai buchi nei dati: oggi sono i 3.119 enti per cui non è stata trovata la sezione Amministrazione trasparente, divisi in 136 compiti per regione. I risultati dei contributori valgono come segnalazioni da verificare, mai come verdetti, e i contributi esterni entrano tramite pull request approvate dal fondatore.",
-    "en": "Following a decision by Fabio, the monitoring pipeline is described in 12 stages with declared inputs and outputs, and can also run in demo mode with test data. A guide is available for contributors working with their own AI agent. A work queue generated from gaps in the data has been created: currently the 3,119 entities for which no Amministrazione trasparente (transparency) section was found, split into 136 tasks by region. Contributors' results count as reports to be verified, never as verdicts, and external contributions are accepted via pull requests approved by the founder."
+    "it": "È stato pubblicato il primo snapshot settimanale di tutti i dati del monitoraggio, comprese le prove raccolte: 64 pacchetti da 24,3 GB complessivi, con impronte sha256 verificate e comandi per replicare l'intero insieme in locale. Per tutelare la rete di rilevazione sono stati esclusi 3.632 file di prova, elencati nel manifest; da ora lo snapshot verrà aggiornato ogni settimana, così chiunque può ricontrollare i risultati partendo dagli stessi dati.",
+    "en": "The first weekly snapshot of all monitoring data, including the collected evidence, has been published: 64 packages totalling 24.3 GB, with verified sha256 checksums and commands to replicate the full dataset locally. To protect the measurement network, 3,632 evidence files were excluded and are listed in the manifest; the snapshot will now be updated every week, so anyone can recheck the results starting from the same data."
    },
    "commit": [],
-   "n_commit": 3,
+   "n_commit": 6,
    "issue": [],
    "link": []
   },
   {
    "id": "2026-12-13-pvl-at-2",
    "contesto": "pvl-at",
-   "tipo": "dati",
+   "tipo": "metodo",
    "rilevante": true,
    "titolo": {
-    "it": "Snapshot settimanale pubblico di tutti i dati, prove comprese, con replica verificabile",
-    "en": "Weekly public snapshot of all data, evidence included, with verifiable replication"
+    "it": "Collaborazione aperta: pipeline documentata e coda di ricerca sui 3.119 enti AT non trovati",
+    "en": "Open collaboration: documented pipeline and research queue for the 3,119 entities with no Transparency section found"
    },
    "sintesi": {
-    "it": "Con una decisione di Fabio, i dati di partenza del monitoraggio (misurati in 6,8 GB) e l'archivio delle prove saranno pubblicati ogni settimana in pacchetti con impronta sha256, insieme a un comando che permette a chiunque di scaricarli, verificarli e replicare l'analisi. L'unica omissione riguarda dati tecnici di connessione riservati. L'indirizzo pubblico è /snapshots/visibilita-pa; la documentazione del primo pacchetto è ancora in completamento.",
-    "en": "Following a decision by Fabio, the monitoring's input data (measured at 6.8 GB) and the evidence archive will be published weekly in packages with sha256 fingerprints, together with a command that lets anyone download, verify and replicate the analysis. The only omission concerns confidential technical connection data. The public address is /snapshots/visibilita-pa; documentation for the first package is still being completed."
+    "it": "Con una decisione di Fabio, il lavoro è stato reso aperto a contributori esterni: la pipeline è descritta in 12 stadi con ingressi e uscite dichiarati, è disponibile una versione dimostrativa che gira senza rete su dati di prova, e una guida spiega come far lavorare il proprio agente sul progetto. Una coda di ricerca generata dai buchi nei dati raccoglie oggi i 3.119 enti per cui la sezione Amministrazione trasparente non è stata trovata, suddivisi in 136 compiti per regione; i risultati dei contributori valgono come segnalazioni, mai come verdetti da soli, e ogni contributo passa da una pull request approvata da Fabio.",
+    "en": "By a decision of Fabio, the work has been opened to external contributors: the pipeline is described in 12 stages with declared inputs and outputs, a demo version runs offline on sample data, and a guide explains how to have one's own agent work on the project. A research queue generated from gaps in the data currently lists the 3,119 entities for which no Transparency section (Amministrazione trasparente) was found, split into 136 tasks by region; contributors' results count as reports, never as verdicts on their own, and every contribution goes through a pull request approved by Fabio."
    },
    "commit": [],
-   "n_commit": 5,
+   "n_commit": 4,
    "issue": [],
    "link": []
   },
@@ -263,30 +263,12 @@
    "tipo": "metodo",
    "rilevante": false,
    "titolo": {
-    "it": "Un ticket pubblico per ogni lavoro, aggiornato e chiuso con l'esito",
-    "en": "One public ticket for each piece of work, kept updated and closed with the outcome"
+    "it": "Nuova regola di lavoro: un ticket pubblico per ogni attività, aggiornato e chiuso con l'esito",
+    "en": "New working rule: one public ticket per activity, kept up to date and closed with the outcome"
    },
    "sintesi": {
-    "it": "Con una regola di Fabio, valida per tutti i progetti, ogni attività ha un ticket GitHub aperto prima di iniziare, aggiornato durante il lavoro e chiuso con l'esito. Se un tema riprende in seguito, si apre un nuovo ticket collegato al precedente, così che il lavoro resti tracciabile.",
-    "en": "Under a rule set by Fabio for all projects, every activity has a GitHub ticket that is opened before work starts, updated while it is under way and closed with the outcome. If a topic is taken up again later, a new ticket is opened and linked to the previous one, so the work remains traceable."
-   },
-   "commit": [],
-   "n_commit": 2,
-   "issue": [],
-   "link": []
-  },
-  {
-   "id": "2026-12-13-pvl-at-4",
-   "contesto": "pvl-at",
-   "tipo": "infrastruttura",
-   "rilevante": false,
-   "titolo": {
-    "it": "Controprova PVL di dicembre affidata all'esecuzione automatica",
-    "en": "December PVL cross-check moved to automated execution"
-   },
-   "sintesi": {
-    "it": "La controprova di dicembre sulla visibilità dei siti della PA non viene più seguita a mano ma con un controllo automatico. Al termine sarà integrata nei dati PVL di dicembre.",
-    "en": "The December cross-check of the visibility of public administration websites is no longer followed manually but through an automated check. Once complete, it will be merged into the December PVL data."
+    "it": "Secondo una regola fissata da Fabio per tutti i progetti, ogni lavoro ha un ticket GitHub aperto prima di iniziare, aggiornato durante l'avanzamento e chiuso con l'esito; i seguiti si aprono in un nuovo ticket collegato. Questo rende tracciabile chi ha fatto cosa e perché.",
+    "en": "Under a rule set by Fabio for all projects, every piece of work has a GitHub ticket opened before it starts, updated as it progresses and closed with the outcome; follow-ups are opened as a new linked ticket. This makes it traceable who did what and why."
    },
    "commit": [],
    "n_commit": 2,
@@ -296,15 +278,40 @@
   {
    "id": "2026-12-13-valutazione-comparativa-1",
    "contesto": "valutazione-comparativa",
+   "tipo": "dati",
+   "rilevante": true,
+   "titolo": {
+    "it": "Base dati: 153 nuove fonti da ricerca web, scaricate e analizzate",
+    "en": "Database: 153 new sources from web search, downloaded and analysed"
+   },
+   "sintesi": {
+    "it": "Le ricerche web per area geografica (Nord, Centro, Sud, Isole) e per tipo di ente (enti centrali e regioni, università e sanità) e per prodotto hanno portato 153 nuovi punti di partenza, esclusi i 123 indirizzi già noti. Una nuova procedura, che può riprendere da dove si è interrotta, importa, scarica, classifica, analizza e pubblica i documenti; i nuovi documenti sono già stati scaricati e analizzati, e i numeri sono riportati nel ticket #47.",
+    "en": "Web searches by geographic area (North, Centre, South, Islands), by type of body (central bodies and regions, universities and healthcare) and by product yielded 153 new starting points, excluding the 123 addresses already known. A new procedure, which can resume where it stopped, imports, downloads, classifies, analyses and publishes the documents; the new documents have already been downloaded and analysed, and the figures are reported in ticket #47."
+   },
+   "commit": [
+    "hermescenter/valutazionecomparativa@f3b99aebd5",
+    "hermescenter/valutazionecomparativa@979b23dfec"
+   ],
+   "n_commit": 2,
+   "issue": [
+    "hermescenter/valutazionecomparativa#47"
+   ],
+   "link": [
+    "https://valutazionecomparativa.it/"
+   ]
+  },
+  {
+   "id": "2026-12-13-valutazione-comparativa-2",
+   "contesto": "valutazione-comparativa",
    "tipo": "pubblicazione",
    "rilevante": true,
    "titolo": {
-    "it": "Cruscotto: pubblicata la metodologia completa e una spiegazione per ogni titolo e valore",
-    "en": "Dashboard: full methodology published, with an explanation for every heading and value"
+    "it": "Cruscotto: pubblicata la metodologia completa, con spiegazioni su ogni titolo e valore",
+    "en": "Dashboard: full methodology published, with explanations for every heading and value"
    },
    "sintesi": {
-    "it": "Il cruscotto ha ora una sezione Metodologia che descrive raccolta, requisiti e scala, le tre risposte con le fasi, sforzo e merito, modello, controlli, revisione umana, limiti e dati. Ogni titolo di colonna e ogni valore ha una spiegazione consultabile con il mouse, la tastiera o un tocco; per merito, fasi e indice mostra il calcolo sul singolo documento, così ogni numero è verificabile.",
-    "en": "The dashboard now has a Methodology section describing collection, requirements and scale, the three answers with their phases, effort and merit, the model, checks, human review, limitations and data. Every column heading and every value has an explanation available via mouse, keyboard or touch; for merit, phases and index it shows the calculation for the individual document, so every number can be verified."
+    "it": "Il cruscotto ha ora una sezione Metodologia: raccolta, requisiti e scala, le tre risposte con le fasi, sforzo e merito, modello, controlli, revisione, limiti e dati. Ogni titolo di colonna e ogni valore ha una spiegazione, che si apre con il mouse, con il tasto Tab o con un tocco; per merito, fasi e indice la spiegazione mostra il calcolo fatto su quel documento, così i risultati si possono verificare.",
+    "en": "The dashboard now has a Methodology section: collection, requirements and scale, the three answers with their phases, effort and merit, model, checks, review, limitations and data. Every column heading and every value has an explanation, shown on mouse hover, with the Tab key or with a tap; for merit, phases and index the explanation shows the calculation for that document, so results can be verified."
    },
    "commit": [
     "hermescenter/valutazionecomparativa@5ef159f2d3",
@@ -317,39 +324,43 @@
    ]
   },
   {
-   "id": "2026-12-13-valutazione-comparativa-2",
+   "id": "2026-12-13-valutazione-comparativa-3",
    "contesto": "valutazione-comparativa",
-   "tipo": "dati",
-   "rilevante": true,
+   "tipo": "metodo",
+   "rilevante": false,
    "titolo": {
-    "it": "Base dati: 153 nuove fonti candidate e procedura di arricchimento riprendibile",
-    "en": "Database: 153 new candidate sources and a resumable enrichment pipeline"
+    "it": "Regola di lavoro: un ticket GitHub per ogni attività, aggiornato e chiuso con l'esito",
+    "en": "Working rule: one GitHub ticket per task, kept updated and closed with the outcome"
    },
    "sintesi": {
-    "it": "Ricerche web suddivise per area (Nord, Centro, Sud, Isole, enti centrali e regioni, università e sanità, prodotti) hanno individuato 153 nuovi punti di partenza per trovare valutazioni comparative, esclusi i 123 indirizzi già noti. Una nuova procedura importa, scarica, classifica, analizza e pubblica questi documenti riprendendo da dove si è fermata; l'arricchimento è in corso (ticket #47).",
-    "en": "Web searches split by area (North, Centre, South, Islands, central bodies and regions, universities and healthcare, products) identified 153 new starting points for finding comparative assessments, excluding the 123 addresses already known. A new pipeline imports, downloads, classifies, analyses and publishes these documents, resuming from where it stopped; the enrichment is in progress (ticket #47)."
+    "it": "Con la decisione D-34 ogni lavoro ha un ticket aperto prima di iniziare, documentato, aggiornato durante il lavoro e chiuso con l'esito; i seguiti vanno in un ticket nuovo collegato al precedente. Il lavoro già svolto è stato documentato a posteriori (ticket #38-#46) e quello in corso ha i suoi ticket (#47-#50), per rendere tracciabile ogni passaggio.",
+    "en": "With decision D-34, every task has a ticket opened before starting, documented, updated during the work and closed with the outcome; follow-ups go in a new ticket linked to the previous one. Work already done was documented retroactively (tickets #38-#46) and ongoing work has its own tickets (#47-#50), so that every step can be traced."
    },
    "commit": [
-    "hermescenter/valutazionecomparativa@f3b99aebd5"
+    "hermescenter/valutazionecomparativa@401119d94f"
    ],
    "n_commit": 1,
    "issue": [
-    "hermescenter/valutazionecomparativa#47"
+    "hermescenter/valutazionecomparativa#38",
+    "hermescenter/valutazionecomparativa#46",
+    "hermescenter/valutazionecomparativa#47",
+    "hermescenter/valutazionecomparativa#50",
+    "hermescenter/valutazionecomparativa#51"
    ],
    "link": []
   },
   {
-   "id": "2026-12-13-valutazione-comparativa-3",
+   "id": "2026-12-13-valutazione-comparativa-4",
    "contesto": "valutazione-comparativa",
-   "tipo": "documentazione",
+   "tipo": "metodo",
    "rilevante": false,
    "titolo": {
     "it": "Roadmap: interfacce web per gli skill, a priorità bassa",
-    "en": "Roadmap: web interfaces for the skills, low priority"
+    "en": "Roadmap: web interfaces for the skills, at low priority"
    },
    "sintesi": {
-    "it": "Aggiunta alla roadmap un'epica (#30) per le interfacce web di analisi (#31) e di produzione (#32), con prove comuni (#33) e scenari su dove far girare il modello (#34-#37), tra cui Gemini Nano come esperimento.",
-    "en": "An epic (#30) was added to the roadmap for web interfaces for analysis (#31) and production (#32), with shared tests (#33) and scenarios on where to run the model (#34-#37), including Gemini Nano as an experiment."
+    "it": "Aggiunto alla roadmap, con priorità bassa, un gruppo di attività per offrire interfacce web agli skill di analisi e di produzione delle valutazioni, con prove comuni e diversi scenari su dove far girare il modello, tra cui un esperimento con Gemini Nano.",
+    "en": "A group of tasks was added to the roadmap, at low priority, to provide web interfaces for the skills that analyse and produce assessments, with shared tests and several scenarios for where the model runs, including an experiment with Gemini Nano."
    },
    "commit": [
     "hermescenter/valutazionecomparativa@40c5ab1120"
@@ -362,32 +373,6 @@
     "hermescenter/valutazionecomparativa#33",
     "hermescenter/valutazionecomparativa#34",
     "hermescenter/valutazionecomparativa#37"
-   ],
-   "link": []
-  },
-  {
-   "id": "2026-12-13-valutazione-comparativa-4",
-   "contesto": "valutazione-comparativa",
-   "tipo": "metodo",
-   "rilevante": false,
-   "titolo": {
-    "it": "Regola di lavoro: un ticket GitHub per ogni attività, aggiornato e chiuso con l'esito",
-    "en": "Working rule: one GitHub ticket per task, kept updated and closed with the outcome"
-   },
-   "sintesi": {
-    "it": "Per decisione del fondatore, ogni lavoro ha un ticket aperto prima di iniziare, documentato, aggiornato e chiuso con l'esito; i seguiti vanno in un ticket nuovo collegato al precedente. Il lavoro già svolto è stato documentato a posteriori (#38-#46) e quello in corso tracciato (#47-#50).",
-    "en": "By decision of the founder, every task has a ticket opened before starting, documented, kept updated and closed with the outcome; follow-ups go into a new ticket linked to the previous one. Work already done was documented retrospectively (#38-#46) and ongoing work is tracked (#47-#50)."
-   },
-   "commit": [
-    "hermescenter/valutazionecomparativa@401119d94f"
-   ],
-   "n_commit": 1,
-   "issue": [
-    "hermescenter/valutazionecomparativa#38",
-    "hermescenter/valutazionecomparativa#46",
-    "hermescenter/valutazionecomparativa#47",
-    "hermescenter/valutazionecomparativa#50",
-    "hermescenter/valutazionecomparativa#51"
    ],
    "link": []
   }
