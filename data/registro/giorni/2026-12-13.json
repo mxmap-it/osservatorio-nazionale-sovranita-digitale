@@ -2,11 +2,11 @@
  "data": "2026-12-13",
  "settimana": "2026-W50",
  "fonte": {
-  "spesa-ict": "2f0f764dcc37a4d1",
-  "valutazione-comparativa": "0ac0fde92e4392fe",
-  "mxmap": "a1910569fe84eb8c",
-  "osservatorio": "7e523c5de1a494b6",
-  "pvl-at": "a81deb3074877f5f"
+  "spesa-ict": "58e889248ea67184",
+  "valutazione-comparativa": "0723ddf065fc8280",
+  "mxmap": "75671894bf09ec2e",
+  "osservatorio": "7d087777bed1b424",
+  "pvl-at": "82a98dc428b27327"
  },
  "voci": [
   {
@@ -15,12 +15,12 @@
    "tipo": "sviluppo",
    "rilevante": true,
    "titolo": {
-    "it": "MxMap.it si apre ai contributi esterni, anche di agenti AI, con una coda di 1.544 attività",
-    "en": "MxMap.it opens to external contributions, including AI agents, with a queue of 1,544 tasks"
+    "it": "MxMap si apre ai contributi esterni, anche di agenti AI, con regole, coda di lavoro e prove",
+    "en": "MxMap opens to external contributions, including AI agents, with rules, a work queue and evidence"
    },
    "sintesi": {
-    "it": "Il progetto ha pubblicato regole comuni per chi contribuisce, persone o agenti AI: si lavora solo tramite branch e pull request, ognuna approvata dal proprietario e accompagnata da un rendiconto automatico. È disponibile una coda di 1.544 attività (625 IT-DOMAIN, 685 IT-BACKEND, 120 IT-VERIFY, 114 EU-DOMAIN) prenotabili per 21 giorni; le correzioni ai domini di posta degli enti sono accettate solo se documentate da una fonte ufficiale. La pipeline di elaborazione è ora descritta in 33 stadi dichiarati, e una prova completa ha restituito indicatori identici a quelli precedenti.",
-    "en": "The project has published common rules for contributors, whether people or AI agents: work happens only through branches and pull requests, each approved by the owner and accompanied by an automatic report. A queue of 1,544 tasks is available (625 IT-DOMAIN, 685 IT-BACKEND, 120 IT-VERIFY, 114 EU-DOMAIN), each reservable for 21 days; corrections to public bodies' mail domains are accepted only when documented by an official source. The processing pipeline is now described in 33 declared stages, and a full test run produced indicators identical to the previous ones."
+    "it": "Il progetto ha pubblicato le regole per contribuire, valide per persone e agenti AI: si lavora solo con proposte di modifica (PR) che il proprietario deve approvare, e ognuna riceve un rendiconto automatico. La pipeline è ora descritta in 33 stadi dichiarati ed è nata una coda pubblica di 1.544 compiti (625 domini di enti da individuare, 685 fornitori da identificare, 120 verifiche, 114 domini UE); le correzioni dei contributori sono accettate solo se il dominio di posta viene da una fonte ufficiale.",
+    "en": "The project published contribution rules that apply to both people and AI agents: work happens only through change proposals (PRs) that the owner must approve, and each one gets an automatic report. The pipeline is now described in 33 declared stages, and a public queue of 1,544 tasks has been created (625 public-body domains to find, 685 providers to identify, 120 verifications, 114 EU domains); contributor corrections are accepted only if the mail domain comes from an official source."
    },
    "commit": [
     "mxmap-it/mxmap.it@e25adb4b4a",
@@ -30,22 +30,89 @@
    "issue": [
     "mxmap-it/mxmap.it#38"
    ],
+   "link": []
+  },
+  {
+   "id": "2026-12-13-mxmap-2",
+   "contesto": "mxmap",
+   "tipo": "pubblicazione",
+   "rilevante": true,
+   "titolo": {
+    "it": "Snapshot settimanale pubblico e completo dei dati, con replica verificata",
+    "en": "Public, complete weekly data snapshot, with verified replication"
+   },
+   "sintesi": {
+    "it": "Ogni settimana viene pubblicato un pacchetto completo dei dati, comprese le risposte DNS che fanno da prova, per consentire a chiunque di rifare l'analisi. Il primo snapshot (2026-W50, 53 MB in 28 pacchetti) è stato replicato da zero dall'indirizzo pubblico: 1.149 file identici, 872 test superati e indicatori identici all'originale. Per decisione di Fabio si conserva solo l'ultima settimana, mentre la storia dei dati resta su GitHub.",
+    "en": "Each week a complete data package is published, including the DNS responses that serve as evidence, so that anyone can redo the analysis. The first snapshot (2026-W50, 53 MB in 28 packages) was replicated from scratch from the public address: 1,149 identical files, 872 tests passed and indicators identical to the original. By Fabio's decision only the latest week is kept, while the data history remains on GitHub."
+   },
+   "commit": [
+    "mxmap-it/mxmap.it@a40437f13e",
+    "mxmap-it/mxmap.it@4455491572"
+   ],
+   "n_commit": 2,
+   "issue": [
+    "mxmap-it/mxmap.it#40"
+   ],
+   "link": []
+  },
+  {
+   "id": "2026-12-13-mxmap-3",
+   "contesto": "mxmap",
+   "tipo": "metodo",
+   "rilevante": true,
+   "titolo": {
+    "it": "Un errore DNS temporaneo non cambia più la classificazione di un ente",
+    "en": "A temporary DNS error no longer changes a public body's classification"
+   },
+   "sintesi": {
+    "it": "Finora, se la lettura del record di posta di un ente falliva per un problema temporaneo, l'ente risultava «sconosciuto»: da 0 a 19 enti a notte oscillavano così, come dieci comuni della provincia di Bologna il 9/12. Con la regola decisa da Fabio si mantiene la classificazione precedente per al massimo 7 giorni, segnalandolo; la verifica su 11 notti ha mantenuto 15 enti (9 dei 10 bolognesi) e accettato tutte le assenze definitive.",
+    "en": "Until now, if reading a public body's mail record failed because of a temporary problem, the body was marked \"unknown\": between 0 and 19 bodies per night fluctuated this way, such as ten municipalities in the province of Bologna on 9/12. Under the rule decided by Fabio, the previous classification is kept for up to 7 days and flagged; a check over 11 nights kept 15 bodies (9 of the 10 in Bologna) and accepted all definitive absences."
+   },
+   "commit": [
+    "mxmap-it/mxmap.it@4fe4b25314"
+   ],
+   "n_commit": 1,
+   "issue": [
+    "mxmap-it/mxmap.it#41"
+   ],
    "link": [
     "https://mxmap.it/"
    ]
   },
   {
-   "id": "2026-12-13-spesa-ict-1",
-   "contesto": "spesa-ict",
-   "tipo": "pubblicazione",
-   "rilevante": true,
+   "id": "2026-12-13-mxmap-4",
+   "contesto": "mxmap",
+   "tipo": "infrastruttura",
+   "rilevante": false,
    "titolo": {
-    "it": "Aperta la contribuzione esterna con agenti AI: guida, pipeline per fasi e coda di 696 compiti",
-    "en": "External contribution with AI agents opened: guide, staged pipeline and a queue of 696 tasks"
+    "it": "La scansione notturna non si ferma più se l'IndicePA non risponde",
+    "en": "The nightly scan no longer stops when IndicePA does not respond"
    },
    "sintesi": {
-    "it": "Su decisione di Fabio, il progetto accetta contributi esterni preparati con un proprio agente AI: una nuova pagina del sito «Contribuisci con il tuo agente AI», raggiungibile dal menu e dalla home, rimanda a una guida rapida in italiano e inglese e a un prompt unico. Il lavoro è organizzato in una pipeline di 39 fasi curate, che censisce 287 strumenti, e in una coda di 696 compiti prenotabili per 14 giorni. Per lavorare a valle senza scaricare tutto, un'istantanea riduce i dati di ingresso da 283 MB a 67,8 MB.",
-    "en": "Following a decision by Fabio, the project accepts external contributions prepared with one's own AI agent: a new site page, \"Contribute with your AI agent\", linked from the menu and the home page, points to a quick-start guide in Italian and English and to a single prompt. The work is organised in a pipeline of 39 curated stages, which catalogues 287 tools, and in a queue of 696 tasks that can be reserved for 14 days. To work downstream without downloading everything, a snapshot reduces the input data from 283 MB to 67.8 MB."
+    "it": "Il 10/12 e il 12/12 l'IndicePA ha rifiutato la connessione e l'intera scansione notturna è saltata, lasciando il sito fermo. Ora, se il download fallisce, si usa l'elenco degli enti del giorno precedente e la scansione prosegue con un avviso.",
+    "en": "On 10/12 and 12/12 IndicePA refused the connection and the entire nightly scan was skipped, leaving the site frozen. Now, if the download fails, the previous day's list of public bodies is used and the scan continues with a warning."
+   },
+   "commit": [
+    "mxmap-it/mxmap.it@f4363c07bd"
+   ],
+   "n_commit": 1,
+   "issue": [
+    "mxmap-it/mxmap.it#37"
+   ],
+   "link": []
+  },
+  {
+   "id": "2026-12-13-spesa-ict-1",
+   "contesto": "spesa-ict",
+   "tipo": "sviluppo",
+   "rilevante": true,
+   "titolo": {
+    "it": "Aperta la contribuzione esterna con agenti AI: guida, pagina sul sito e coda di 696 compiti",
+    "en": "External contributions with AI agents opened: guide, website page and a queue of 696 tasks"
+   },
+   "sintesi": {
+    "it": "Su decisione di Fabio, chi vuole contribuire all'analisi può farlo anche con un proprio agente AI: ci sono una guida rapida in italiano e inglese, le regole di contribuzione e una nuova pagina «Contribuisci con il tuo agente AI» raggiungibile dal menu e dalla home. I compiti disponibili sono raccolti in una coda pubblica di 696 voci, prenotabili con una scadenza di 14 giorni.",
+    "en": "Following a decision by Fabio, anyone who wants to contribute to the analysis can now do so with their own AI agent as well: there is a quick-start guide in Italian and English, contribution rules and a new \"Contribute with your AI agent\" page, reachable from the menu and the home page. Available tasks are collected in a public queue of 696 items, which can be reserved for 14 days."
    },
    "commit": [
     "mxmap-it/analisi-spesa-ict@2733458c0a",
@@ -60,17 +127,42 @@
    ]
   },
   {
+   "id": "2026-12-13-spesa-ict-3",
+   "contesto": "spesa-ict",
+   "tipo": "metodo",
+   "rilevante": true,
+   "titolo": {
+    "it": "Il codice dell'analisi è pubblicato con licenza AGPL-3.0",
+    "en": "The analysis code is released under the AGPL-3.0 licence"
+   },
+   "sintesi": {
+    "it": "Il repository adotta la licenza open source AGPL-3.0, con Fabio come responsabile delle revisioni del codice. È inoltre stabilito che a ogni congelamento dei dati venga pubblicata una nuova istantanea, e che i ripristini del sito avvengano su tre livelli.",
+    "en": "The repository adopts the AGPL-3.0 open source licence, with Fabio as the code review owner. It is also established that a new snapshot is published at every data freeze, and that website redeployments happen at three levels."
+   },
+   "commit": [
+    "mxmap-it/analisi-spesa-ict@0293b9661d"
+   ],
+   "n_commit": 1,
+   "issue": [
+    "mxmap-it/analisi-spesa-ict#93",
+    "mxmap-it/analisi-spesa-ict#94"
+   ],
+   "link": [
+    "https://analisi-spesa-ict.mxmap.it/"
+   ]
+  },
+  {
    "id": "2026-12-13-spesa-ict-2",
    "contesto": "spesa-ict",
    "tipo": "infrastruttura",
    "rilevante": false,
    "titolo": {
-    "it": "Pipeline verificata da un clone pulito e istantanea del 2026-12-13 pubblicata",
-    "en": "Pipeline verified from a clean clone and 2026-12-13 snapshot published"
+    "it": "Pipeline per fasi e istantanea dei dati per riprodurre l'analisi da un clone pulito",
+    "en": "Staged pipeline and data snapshot to reproduce the analysis from a clean clone"
    },
    "sintesi": {
-    "it": "Partendo da un clone pulito, la pipeline gira in 10,7 secondi e rigenera un sito identico a quello pubblicato. La prova ha fatto emergere una fase mancante per i dati ANAC: senza di essa la pagina dei problemi ANAC risultava con «0 problemi», ed è stata aggiunta. L'istantanea da 67,8 MB è stata pubblicata e verificata scaricandola. Due pagine il cui generatore non è ancora allineato alla versione pubblicata sono segnate come manuali e affidate a un compito della coda.",
-    "en": "Starting from a clean clone, the pipeline runs in 10.7 seconds and regenerates a site identical to the published one. The test revealed a missing stage for the ANAC data: without it, the ANAC issues page showed \"0 issues\", and the stage was added. The 67.8 MB snapshot was published and checked by downloading it. Two pages whose generator is not yet aligned with the published version are marked as manual and assigned to a task in the queue."
+    "it": "Il processo di analisi è ora descritto in 39 fasi curate, con un censimento di 287 strumenti, controlli di integrità sugli ingressi e un'istantanea dei dati necessari ridotta da 283 MB a 67,8 MB, pubblicata e verificata. Una prova da clone pulito ha rigenerato il sito identico in 10,7 secondi; due pagine non ancora allineate al generatore sono state segnalate come compito nella coda.",
+    "en": "The analysis process is now described in 39 curated stages, with an inventory of 287 tools, integrity checks on inputs and a snapshot of the required data reduced from 283 MB to 67.8 MB, published and verified. A test from a clean clone regenerated the identical website in 10.7 seconds; two pages not yet aligned with the generator were flagged as a task in the queue."
    },
    "commit": [
     "mxmap-it/analisi-spesa-ict@b8349ae1b7"
@@ -83,39 +175,42 @@
    "link": []
   },
   {
-   "id": "2026-12-13-spesa-ict-3",
-   "contesto": "spesa-ict",
-   "tipo": "dati",
-   "rilevante": false,
+   "id": "2026-12-13-osservatorio-1",
+   "contesto": "osservatorio",
+   "tipo": "infrastruttura",
+   "rilevante": true,
    "titolo": {
-    "it": "Cruscotto ANAC: misura periodica del 2026-12-13",
-    "en": "ANAC dashboard: periodic measurement of 2026-12-13"
+    "it": "Snapshot settimanale pubblico dei dati e del sito, per consentire la replica",
+    "en": "Weekly public snapshot of data and site, to enable replication"
    },
    "sintesi": {
-    "it": "Registrata la misura periodica del cruscotto sui dati ANAC del 13 dicembre 2026.",
-    "en": "The periodic measurement of the ANAC data dashboard for 13 December 2026 was recorded."
+    "it": "L'Osservatorio ha introdotto uno snapshot pubblico settimanale che comprende l'intera storia del repository, il sito già costruito e le cartelle dei dati e dei progetti. Restano esclusi la comunità Telegram, le statistiche di visita, la copia locale dei repository privati e le credenziali. Lo scopo è permettere a chiunque di verificare e replicare il lavoro in modo indipendente.",
+    "en": "The Observatory has introduced a weekly public snapshot that includes the full repository history, the built site, and the data and project folders. The Telegram community, visit statistics, the local copy of private repositories and credentials are left out. The aim is to allow anyone to verify and replicate the work independently."
    },
    "commit": [
-    "mxmap-it/analisi-spesa-ict@c2bbc24b71"
+    "mxmap-it/osservatorio-nazionale-sovranita-digitale@a0e00897ae",
+    "mxmap-it/osservatorio-nazionale-sovranita-digitale@e527c9b1ca"
    ],
-   "n_commit": 1,
+   "n_commit": 2,
    "issue": [
-    "mxmap-it/analisi-spesa-ict#23"
+    "mxmap-it/osservatorio-nazionale-sovranita-digitale#12"
    ],
-   "link": []
+   "link": [
+    "https://osservatorio.mxmap.it/"
+   ]
   },
   {
-   "id": "2026-12-13-osservatorio-1",
+   "id": "2026-12-13-osservatorio-2",
    "contesto": "osservatorio",
    "tipo": "metodo",
    "rilevante": false,
    "titolo": {
-    "it": "Nuova regola di lavoro: un ticket GitHub per ogni attività, aggiornato e chiuso",
-    "en": "New working rule: one GitHub ticket for every task, kept updated and closed"
+    "it": "Nuova regola di lavoro: un ticket GitHub per ogni attività",
+    "en": "New working rule: one GitHub ticket for every task"
    },
    "sintesi": {
-    "it": "Per decisione di Fabio, da oggi ogni lavoro del progetto ha un ticket GitHub, che viene tenuto aggiornato e chiuso alla fine con l'esito. Quando un tema riprende in seguito, si apre un nuovo ticket collegato al precedente. La regola vale per tutti i progetti e rende più facile ricostruire e verificare il lavoro svolto.",
-    "en": "Following a decision by Fabio, from today every task in the project has a GitHub ticket, which is kept updated and closed at the end with the outcome. When a topic is picked up again later, a new ticket linked to the previous one is opened. The rule applies to all projects and makes the work done easier to trace and verify."
+    "it": "Per decisione di Fabio, da oggi ogni attività di tutti i progetti ha un ticket GitHub aperto prima di iniziare, tenuto aggiornato e chiuso con l'esito; se un tema riprende più avanti si apre un ticket nuovo collegato al precedente. La regola rende il lavoro più tracciabile.",
+    "en": "By decision of Fabio, from today every task in all projects has a GitHub ticket opened before work starts, kept up to date and closed with the outcome; if a topic is picked up again later, a new ticket linked to the previous one is opened. The rule makes the work more traceable."
    },
    "commit": [
     "mxmap-it/osservatorio-nazionale-sovranita-digitale@d57a38a6de"
@@ -130,30 +225,48 @@
    "tipo": "metodo",
    "rilevante": true,
    "titolo": {
-    "it": "Aperta la collaborazione esterna con agenti: pipeline dichiarata e coda di 3.119 enti da verificare",
-    "en": "External agent-based collaboration opened: declared pipeline and a queue of 3,119 entities to check"
+    "it": "Collaborazione aperta: pipeline documentata e coda di 136 compiti sugli enti non trovati",
+    "en": "Open collaboration: documented pipeline and a queue of 136 tasks on entities not found"
    },
    "sintesi": {
-    "it": "Su decisione del fondatore, il processo di analisi è descritto in 12 stadi documentati, eseguibili anche senza rete su dati dimostrativi, e c'è un prompt pronto che i contributori possono dare al proprio agente AI. I 3.119 enti per cui non è stata trovata la sezione Amministrazione trasparente diventano 136 compiti di ricerca suddivisi per regione; i risultati dei contributori valgono come segnalazioni da verificare, mai come verdetti. I contributi esterni passano da pull request con revisione e approvazione del fondatore, e chi migliora il metodo lo documenta nella stessa proposta.",
-    "en": "Following the founder's decision, the analysis process is described in 12 documented stages, which can also run offline on demo data, and a ready-made prompt is available for contributors to give to their own AI agent. The 3,119 entities for which no Amministrazione trasparente section was found become 136 research tasks split by region; contributors' results count as reports to be verified, never as verdicts. External contributions go through pull requests reviewed and approved by the founder, and anyone improving the method documents it in the same proposal."
+    "it": "Con una decisione di Fabio, la pipeline del monitoraggio è descritta in 12 stadi con ingressi e uscite dichiarati, eseguibile anche in modalità dimostrativa con dati di prova. È disponibile una guida per i contributori che lavorano con un proprio agente AI. È nata una coda di lavoro generata dai buchi nei dati: oggi sono i 3.119 enti per cui non è stata trovata la sezione Amministrazione trasparente, divisi in 136 compiti per regione. I risultati dei contributori valgono come segnalazioni da verificare, mai come verdetti, e i contributi esterni entrano tramite pull request approvate dal fondatore.",
+    "en": "Following a decision by Fabio, the monitoring pipeline is described in 12 stages with declared inputs and outputs, and can also run in demo mode with test data. A guide is available for contributors working with their own AI agent. A work queue generated from gaps in the data has been created: currently the 3,119 entities for which no Amministrazione trasparente (transparency) section was found, split into 136 tasks by region. Contributors' results count as reports to be verified, never as verdicts, and external contributions are accepted via pull requests approved by the founder."
    },
    "commit": [],
-   "n_commit": 4,
+   "n_commit": 3,
    "issue": [],
    "link": []
   },
   {
    "id": "2026-12-13-pvl-at-2",
    "contesto": "pvl-at",
-   "tipo": "sviluppo",
+   "tipo": "dati",
    "rilevante": true,
    "titolo": {
     "it": "Snapshot settimanale pubblico di tutti i dati, prove comprese, con replica verificabile",
     "en": "Weekly public snapshot of all data, evidence included, with verifiable replication"
    },
    "sintesi": {
-    "it": "Su decisione del fondatore, ogni settimana tutti i dati di partenza dell'analisi, comprese le prove raccolte, saranno pubblicati in pacchetti con impronte sha256 e un comando che permette a chiunque di scaricarli, verificarli e replicare il lavoro. Dai pacchetti sono rimossi soltanto dati tecnici di rete non pubblicabili; il resto è integrale.",
-    "en": "Following the founder's decision, every week all of the analysis's input data, including the collected evidence, will be published in packages with sha256 fingerprints and a command that lets anyone download, verify and replicate the work. Only non-publishable technical network data is removed from the packages; everything else is complete."
+    "it": "Con una decisione di Fabio, i dati di partenza del monitoraggio (misurati in 6,8 GB) e l'archivio delle prove saranno pubblicati ogni settimana in pacchetti con impronta sha256, insieme a un comando che permette a chiunque di scaricarli, verificarli e replicare l'analisi. L'unica omissione riguarda dati tecnici di connessione riservati. L'indirizzo pubblico è /snapshots/visibilita-pa; la documentazione del primo pacchetto è ancora in completamento.",
+    "en": "Following a decision by Fabio, the monitoring's input data (measured at 6.8 GB) and the evidence archive will be published weekly in packages with sha256 fingerprints, together with a command that lets anyone download, verify and replicate the analysis. The only omission concerns confidential technical connection data. The public address is /snapshots/visibilita-pa; documentation for the first package is still being completed."
+   },
+   "commit": [],
+   "n_commit": 5,
+   "issue": [],
+   "link": []
+  },
+  {
+   "id": "2026-12-13-pvl-at-3",
+   "contesto": "pvl-at",
+   "tipo": "metodo",
+   "rilevante": false,
+   "titolo": {
+    "it": "Un ticket pubblico per ogni lavoro, aggiornato e chiuso con l'esito",
+    "en": "One public ticket for each piece of work, kept updated and closed with the outcome"
+   },
+   "sintesi": {
+    "it": "Con una regola di Fabio, valida per tutti i progetti, ogni attività ha un ticket GitHub aperto prima di iniziare, aggiornato durante il lavoro e chiuso con l'esito. Se un tema riprende in seguito, si apre un nuovo ticket collegato al precedente, così che il lavoro resti tracciabile.",
+    "en": "Under a rule set by Fabio for all projects, every activity has a GitHub ticket that is opened before work starts, updated while it is under way and closed with the outcome. If a topic is taken up again later, a new ticket is opened and linked to the previous one, so the work remains traceable."
    },
    "commit": [],
    "n_commit": 2,
@@ -161,17 +274,17 @@
    "link": []
   },
   {
-   "id": "2026-12-13-pvl-at-3",
+   "id": "2026-12-13-pvl-at-4",
    "contesto": "pvl-at",
-   "tipo": "documentazione",
+   "tipo": "infrastruttura",
    "rilevante": false,
    "titolo": {
-    "it": "Nuova regola di lavoro: un ticket pubblico per ogni attività, aggiornato e chiuso con l'esito",
-    "en": "New working rule: one public ticket per activity, kept updated and closed with the outcome"
+    "it": "Controprova PVL di dicembre affidata all'esecuzione automatica",
+    "en": "December PVL cross-check moved to automated execution"
    },
    "sintesi": {
-    "it": "Il fondatore ha stabilito che ogni lavoro, in tutti i progetti, abbia un ticket GitHub aperto prima di iniziare, aggiornato durante e chiuso con l'esito; i seguiti di un tema vanno in un ticket nuovo collegato al precedente. Serve a rendere tracciabile ogni avanzamento.",
-    "en": "The founder established that every piece of work, across all projects, has a GitHub ticket opened before starting, updated along the way and closed with the outcome; follow-ups on a topic go into a new ticket linked to the previous one. The aim is to make every step traceable."
+    "it": "La controprova di dicembre sulla visibilità dei siti della PA non viene più seguita a mano ma con un controllo automatico. Al termine sarà integrata nei dati PVL di dicembre.",
+    "en": "The December cross-check of the visibility of public administration websites is no longer followed manually but through an automated check. Once complete, it will be merged into the December PVL data."
    },
    "commit": [],
    "n_commit": 2,
@@ -184,12 +297,12 @@
    "tipo": "pubblicazione",
    "rilevante": true,
    "titolo": {
-    "it": "Cruscotto: pubblicata la metodologia completa, con spiegazioni su ogni titolo e valore",
-    "en": "Dashboard: full methodology published, with explanations for every heading and value"
+    "it": "Cruscotto: pubblicata la metodologia completa e una spiegazione per ogni titolo e valore",
+    "en": "Dashboard: full methodology published, with an explanation for every heading and value"
    },
    "sintesi": {
     "it": "Il cruscotto ha ora una sezione Metodologia che descrive raccolta, requisiti e scala, le tre risposte con le fasi, sforzo e merito, modello, controlli, revisione umana, limiti e dati. Ogni titolo di colonna e ogni valore ha una spiegazione consultabile con il mouse, la tastiera o un tocco; per merito, fasi e indice mostra il calcolo sul singolo documento, così ogni numero è verificabile.",
-    "en": "The dashboard now has a Methodology section describing collection, requirements and scale, the three answers with their phases, effort and merit, model, checks, human review, limitations and data. Every column heading and every value has an explanation available via mouse, keyboard or tap; for merit, phases and index it shows the calculation for the individual document, so every number can be verified."
+    "en": "The dashboard now has a Methodology section describing collection, requirements and scale, the three answers with their phases, effort and merit, the model, checks, human review, limitations and data. Every column heading and every value has an explanation available via mouse, keyboard or touch; for merit, phases and index it shows the calculation for the individual document, so every number can be verified."
    },
    "commit": [
     "hermescenter/valutazionecomparativa@5ef159f2d3",
@@ -204,15 +317,37 @@
   {
    "id": "2026-12-13-valutazione-comparativa-2",
    "contesto": "valutazione-comparativa",
-   "tipo": "metodo",
-   "rilevante": false,
+   "tipo": "dati",
+   "rilevante": true,
    "titolo": {
-    "it": "Roadmap: interfacce web per gli skill aggiunte con priorità bassa",
-    "en": "Roadmap: web interfaces for the skills added at low priority"
+    "it": "Base dati: 153 nuove fonti candidate e procedura di arricchimento riprendibile",
+    "en": "Database: 153 new candidate sources and a resumable enrichment pipeline"
    },
    "sintesi": {
-    "it": "Pianificate, con priorità bassa, interfacce web per gli skill di analisi e di produzione delle valutazioni, con prove comuni e diversi scenari su dove far girare il modello, tra cui un esperimento con Gemini Nano.",
-    "en": "Web interfaces for the assessment analysis and production skills have been planned at low priority, with shared tests and several scenarios for where the model runs, including an experiment with Gemini Nano."
+    "it": "Ricerche web suddivise per area (Nord, Centro, Sud, Isole, enti centrali e regioni, università e sanità, prodotti) hanno individuato 153 nuovi punti di partenza per trovare valutazioni comparative, esclusi i 123 indirizzi già noti. Una nuova procedura importa, scarica, classifica, analizza e pubblica questi documenti riprendendo da dove si è fermata; l'arricchimento è in corso (ticket #47).",
+    "en": "Web searches split by area (North, Centre, South, Islands, central bodies and regions, universities and healthcare, products) identified 153 new starting points for finding comparative assessments, excluding the 123 addresses already known. A new pipeline imports, downloads, classifies, analyses and publishes these documents, resuming from where it stopped; the enrichment is in progress (ticket #47)."
+   },
+   "commit": [
+    "hermescenter/valutazionecomparativa@f3b99aebd5"
+   ],
+   "n_commit": 1,
+   "issue": [
+    "hermescenter/valutazionecomparativa#47"
+   ],
+   "link": []
+  },
+  {
+   "id": "2026-12-13-valutazione-comparativa-3",
+   "contesto": "valutazione-comparativa",
+   "tipo": "documentazione",
+   "rilevante": false,
+   "titolo": {
+    "it": "Roadmap: interfacce web per gli skill, a priorità bassa",
+    "en": "Roadmap: web interfaces for the skills, low priority"
+   },
+   "sintesi": {
+    "it": "Aggiunta alla roadmap un'epica (#30) per le interfacce web di analisi (#31) e di produzione (#32), con prove comuni (#33) e scenari su dove far girare il modello (#34-#37), tra cui Gemini Nano come esperimento.",
+    "en": "An epic (#30) was added to the roadmap for web interfaces for analysis (#31) and production (#32), with shared tests (#33) and scenarios on where to run the model (#34-#37), including Gemini Nano as an experiment."
    },
    "commit": [
     "hermescenter/valutazionecomparativa@40c5ab1120"
@@ -229,17 +364,17 @@
    "link": []
   },
   {
-   "id": "2026-12-13-valutazione-comparativa-3",
+   "id": "2026-12-13-valutazione-comparativa-4",
    "contesto": "valutazione-comparativa",
    "tipo": "metodo",
    "rilevante": false,
    "titolo": {
-    "it": "Nuova regola di lavoro: un ticket GitHub per ogni attività, aggiornato e chiuso con l'esito",
-    "en": "New working rule: one GitHub ticket per task, kept updated and closed with the outcome"
+    "it": "Regola di lavoro: un ticket GitHub per ogni attività, aggiornato e chiuso con l'esito",
+    "en": "Working rule: one GitHub ticket per task, kept updated and closed with the outcome"
    },
    "sintesi": {
-    "it": "Con la decisione D-34 ogni lavoro ha un ticket aperto prima di iniziare, documentato, aggiornato e chiuso con l'esito; i seguiti vanno in un ticket nuovo collegato al precedente. Il lavoro già svolto è stato documentato con ticket a posteriori, per rendere tracciabile l'avanzamento del progetto.",
-    "en": "Under decision D-34, every task has a ticket opened before work starts, documented, kept updated and closed with the outcome; follow-ups go into a new ticket linked to the previous one. Work already completed has been documented with retrospective tickets, making the project's progress traceable."
+    "it": "Per decisione del fondatore, ogni lavoro ha un ticket aperto prima di iniziare, documentato, aggiornato e chiuso con l'esito; i seguiti vanno in un ticket nuovo collegato al precedente. Il lavoro già svolto è stato documentato a posteriori (#38-#46) e quello in corso tracciato (#47-#50).",
+    "en": "By decision of the founder, every task has a ticket opened before starting, documented, kept updated and closed with the outcome; follow-ups go into a new ticket linked to the previous one. Work already done was documented retrospectively (#38-#46) and ongoing work is tracked (#47-#50)."
    },
    "commit": [
     "hermescenter/valutazionecomparativa@401119d94f"
