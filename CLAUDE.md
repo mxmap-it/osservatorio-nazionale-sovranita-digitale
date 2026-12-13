@@ -261,6 +261,15 @@ data/kpi.json → site.Data.kpi → layout (homepage, decisori, press) → deplo
    altre pagine, `0` nel feed. Queste pagine possono restare **solo in italiano**
    quando sono documenti di lavoro per interlocutori italiani: la regola 6 vieta
    una pagina EN mezza tradotta, non impone che ogni pagina esista in EN.
+12. **Un ticket GitHub per ogni lavoro** (regola di Fabio del 13/12/2026, valida per
+   tutti i progetti). Ogni funzionalità da fare, base dati da creare o analisi ha un
+   ticket aperto **prima di iniziare**, ben documentato (che cosa, perché, piano a
+   caselle, quando è fatto), **tenuto aggiornato** (caselle, commenti con commit e
+   numeri) e **chiuso** alla fine con l'esito. Se lo stesso tema riprende più avanti
+   si apre un **ticket nuovo** che rimanda al vecchio («Seguito di #n»), senza
+   riaprirlo. Ogni commit cita il suo ticket (`#n`). Ticket del sito e del registro:
+   https://github.com/mxmap-it/osservatorio-nazionale-sovranita-digitale/issues; per i
+   dati, le issue del progetto che li produce (es. MxMap).
 
 ---
 
