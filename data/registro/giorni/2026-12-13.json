@@ -4,7 +4,7 @@
  "fonte": {
   "spesa-ict": "58e889248ea67184",
   "valutazione-comparativa": "0723ddf065fc8280",
-  "mxmap": "75671894bf09ec2e",
+  "mxmap": "3cf049c8be831f5e",
   "osservatorio": "7d087777bed1b424",
   "pvl-at": "82a98dc428b27327"
  },
@@ -15,12 +15,12 @@
    "tipo": "sviluppo",
    "rilevante": true,
    "titolo": {
-    "it": "MxMap si apre ai contributi esterni, anche di agenti AI, con regole, coda di lavoro e prove",
-    "en": "MxMap opens to external contributions, including AI agents, with rules, a work queue and evidence"
+    "it": "Collaborazione aperta anche ad agenti AI, con coda di 1.544 compiti e regole pubbliche",
+    "en": "Collaboration opened to AI agents too, with a queue of 1,544 tasks and public rules"
    },
    "sintesi": {
-    "it": "Il progetto ha pubblicato le regole per contribuire, valide per persone e agenti AI: si lavora solo con proposte di modifica (PR) che il proprietario deve approvare, e ognuna riceve un rendiconto automatico. La pipeline è ora descritta in 33 stadi dichiarati ed è nata una coda pubblica di 1.544 compiti (625 domini di enti da individuare, 685 fornitori da identificare, 120 verifiche, 114 domini UE); le correzioni dei contributori sono accettate solo se il dominio di posta viene da una fonte ufficiale.",
-    "en": "The project published contribution rules that apply to both people and AI agents: work happens only through change proposals (PRs) that the owner must approve, and each one gets an automatic report. The pipeline is now described in 33 declared stages, and a public queue of 1,544 tasks has been created (625 public-body domains to find, 685 providers to identify, 120 verifications, 114 EU domains); contributor corrections are accepted only if the mail domain comes from an official source."
+    "it": "Il progetto ha pubblicato regole neutrali per chi contribuisce, persone o agenti automatici: si lavora solo tramite branch e pull request, e ogni modifica va approvata dal proprietario. La pipeline è ora descritta in 33 stadi dichiarati ed è nata una coda di 1.544 compiti (625 domini e 685 fornitori di posta da individuare, 120 verifiche, 114 domini europei). Le correzioni accettate vengono solo da fonti ufficiali e ogni pull request riceve un rendiconto automatico dei suoi effetti sui numeri.",
+    "en": "The project has published neutral rules for contributors, whether people or automated agents: work happens only through branches and pull requests, and every change must be approved by the owner. The pipeline is now described as 33 declared stages, and a queue of 1,544 tasks has been created (625 domains and 685 mail providers to identify, 120 checks, 114 European domains). Accepted corrections must come from official sources only, and every pull request gets an automatic report of its effect on the figures."
    },
    "commit": [
     "mxmap-it/mxmap.it@e25adb4b4a",
@@ -30,7 +30,9 @@
    "issue": [
     "mxmap-it/mxmap.it#38"
    ],
-   "link": []
+   "link": [
+    "https://mxmap.it/"
+   ]
   },
   {
    "id": "2026-12-13-mxmap-2",
@@ -38,12 +40,12 @@
    "tipo": "pubblicazione",
    "rilevante": true,
    "titolo": {
-    "it": "Snapshot settimanale pubblico e completo dei dati, con replica verificata",
-    "en": "Public, complete weekly data snapshot, with verified replication"
+    "it": "Snapshot settimanale pubblico e completo dei dati, verificato con una replica da zero",
+    "en": "Complete public weekly data snapshot, verified by a replication from scratch"
    },
    "sintesi": {
-    "it": "Ogni settimana viene pubblicato un pacchetto completo dei dati, comprese le risposte DNS che fanno da prova, per consentire a chiunque di rifare l'analisi. Il primo snapshot (2026-W50, 53 MB in 28 pacchetti) è stato replicato da zero dall'indirizzo pubblico: 1.149 file identici, 872 test superati e indicatori identici all'originale. Per decisione di Fabio si conserva solo l'ultima settimana, mentre la storia dei dati resta su GitHub.",
-    "en": "Each week a complete data package is published, including the DNS responses that serve as evidence, so that anyone can redo the analysis. The first snapshot (2026-W50, 53 MB in 28 packages) was replicated from scratch from the public address: 1,149 identical files, 872 tests passed and indicators identical to the original. By Fabio's decision only the latest week is kept, while the data history remains on GitHub."
+    "it": "Ogni settimana viene pubblicato un pacchetto completo dei dati, comprese le risposte DNS che fanno da prova, così chiunque può riprodurre i risultati. Il primo snapshot (2026-W50, 53 MB, 28 pacchetti) è stato replicato da zero dall'indirizzo pubblico: 1.149 file identici, 872 test superati e indicatori identici all'originale. Per decisione di Fabio si conserva solo l'ultima settimana, perché la storia dei dati è già su GitHub.",
+    "en": "Every week a complete data package is published, including the DNS responses that serve as evidence, so anyone can reproduce the results. The first snapshot (2026-W50, 53 MB, 28 packages) was replicated from scratch from the public address: 1,149 identical files, 872 tests passed and indicators identical to the original. By Fabio's decision only the latest week is kept, since the data history is already on GitHub."
    },
    "commit": [
     "mxmap-it/mxmap.it@a40437f13e",
@@ -53,7 +55,9 @@
    "issue": [
     "mxmap-it/mxmap.it#40"
    ],
-   "link": []
+   "link": [
+    "https://mxmap.it/"
+   ]
   },
   {
    "id": "2026-12-13-mxmap-3",
@@ -61,12 +65,12 @@
    "tipo": "metodo",
    "rilevante": true,
    "titolo": {
-    "it": "Un errore DNS temporaneo non cambia più la classificazione di un ente",
-    "en": "A temporary DNS error no longer changes a public body's classification"
+    "it": "Un errore DNS temporaneo non fa più sparire la classificazione di un ente",
+    "en": "A temporary DNS error no longer erases a body's classification"
    },
    "sintesi": {
-    "it": "Finora, se la lettura del record di posta di un ente falliva per un problema temporaneo, l'ente risultava «sconosciuto»: da 0 a 19 enti a notte oscillavano così, come dieci comuni della provincia di Bologna il 9/12. Con la regola decisa da Fabio si mantiene la classificazione precedente per al massimo 7 giorni, segnalandolo; la verifica su 11 notti ha mantenuto 15 enti (9 dei 10 bolognesi) e accettato tutte le assenze definitive.",
-    "en": "Until now, if reading a public body's mail record failed because of a temporary problem, the body was marked \"unknown\": between 0 and 19 bodies per night fluctuated this way, such as ten municipalities in the province of Bologna on 9/12. Under the rule decided by Fabio, the previous classification is kept for up to 7 days and flagged; a check over 11 nights kept 15 bodies (9 of the 10 in Bologna) and accepted all definitive absences."
+    "it": "Finora, se la lettura dei record di posta falliva per un problema temporaneo, l'ente risultava «sconosciuto»: da 0 a 19 enti a notte oscillavano, come dieci comuni della provincia di Bologna il 9/12. Con la regola di Fabio si mantiene la classificazione precedente per al massimo 7 giorni, marcandola come riportata; le assenze definitive restano accettate. Riapplicata a 11 notti, la regola ha mantenuto 15 enti, tra cui 9 dei 10 comuni bolognesi.",
+    "en": "Until now, if reading an entity's mail records failed because of a temporary problem, the entity was marked \"unknown\": between 0 and 19 entities fluctuated each night, such as ten municipalities in the province of Bologna on 9/12. Under Fabio's rule the previous classification is kept for up to 7 days and flagged as carried forward; definitive absences are still accepted. Replayed over 11 nights, the rule kept 15 entities, including 9 of the 10 Bologna municipalities."
    },
    "commit": [
     "mxmap-it/mxmap.it@4fe4b25314"
@@ -75,9 +79,7 @@
    "issue": [
     "mxmap-it/mxmap.it#41"
    ],
-   "link": [
-    "https://mxmap.it/"
-   ]
+   "link": []
   },
   {
    "id": "2026-12-13-mxmap-4",
@@ -85,12 +87,12 @@
    "tipo": "infrastruttura",
    "rilevante": false,
    "titolo": {
-    "it": "La scansione notturna non si ferma più se l'IndicePA non risponde",
-    "en": "The nightly scan no longer stops when IndicePA does not respond"
+    "it": "La scansione notturna non si ferma più se l'elenco IndicePA non è raggiungibile",
+    "en": "The nightly scan no longer stops when the IndicePA list is unreachable"
    },
    "sintesi": {
-    "it": "Il 10/12 e il 12/12 l'IndicePA ha rifiutato la connessione e l'intera scansione notturna è saltata, lasciando il sito fermo. Ora, se il download fallisce, si usa l'elenco degli enti del giorno precedente e la scansione prosegue con un avviso.",
-    "en": "On 10/12 and 12/12 IndicePA refused the connection and the entire nightly scan was skipped, leaving the site frozen. Now, if the download fails, the previous day's list of public bodies is used and the scan continues with a warning."
+    "it": "Il 10/12 e il 12/12 il servizio IndicePA ha rifiutato la connessione e l'intera scansione notturna è saltata, lasciando il sito fermo. Ora in quel caso si usa l'ultimo elenco scaricato e la scansione prosegue con un avviso.",
+    "en": "On 10/12 and 12/12 the IndicePA service refused the connection and the entire nightly scan was skipped, leaving the site stale. Now, in that case, the last downloaded list is used and the scan continues with a warning."
    },
    "commit": [
     "mxmap-it/mxmap.it@f4363c07bd"
