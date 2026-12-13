@@ -482,6 +482,24 @@ Pagine **`/statistiche/`** e **`/privacy/`** (IT+EN). Un solo contatore per i tr
   categoria, sovranità del provider. **Soglia 5**: sotto, una voce non si pubblica.
   Il lunedì alle 8:30 il bot posta la settimana con il grafico.
 
+### 13.2 Snapshot settimanale pubblico (ticket #12)
+
+Regola di Fabio (13/12/2026) per tutti i progetti: ogni settimana uno snapshot **completo** e
+replicabile dei dati, sul nostro server, con link e comandi in **`SNAPSHOTS.md`**. Strumento comune a
+visibilita-pa: `tools/release/snapshot.py` (pacchetti `tar.zst` deterministici, deduplicati per
+sha256 fra le settimane; `verify` controlla sha256 e assenza dell'IP di casa), configurazione
+`pipeline/snapshot.json`, replica `pipeline/replica.sh`, test `tests/test_snapshot.py`.
+
+- **Contenuto:** `pubblicazione/git/osservatorio.bundle` (repo completo, `git clone` senza GitHub),
+  `pubblicazione/sito/` (Hugo costruito), `data/`, `static/`, `progetti/`. **Fuori:** comunità
+  Telegram, GoatCounter, `.registro-cache/`, segreti — non sono dati pubblici.
+- **Store** `/home/mxmap.it/snapshots/osservatorio`, servito (provvisoriamente, finché non c'è un
+  host comune) da `https://visibilita.51-158-36-151.sslip.io/snapshots/osservatorio/`. File 644.
+- **Giro settimanale:** `tools/release/weekly_snapshot.sh` sul clone del bot (spazio libero ≥ 25 GB,
+  tiene 3 settimane, test prima del commit di `SNAPSHOTS.md`).
+- **Replica provata da zero** (13/12): scaricati e verificati 15 pacchetti, il bundle si clona, e
+  Hugo al commit del manifest rifà un sito identico a quello dello snapshot (205 file, 0 differenze).
+
 ---
 
 ## 11. Repo e contatti collegati
