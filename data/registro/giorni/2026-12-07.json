@@ -3,7 +3,9 @@
  "settimana": "2026-W50",
  "fonte": {
   "spesa-ict": "103ea02fb36da7e2",
-  "pvl-at": "b44e0f535d22d9da"
+  "pvl-at": "b44e0f535d22d9da",
+  "eu-reuse": "",
+  "opensource1st": "95ff290f1b18c469"
  },
  "voci": [
   {
@@ -243,6 +245,51 @@
    "n_commit": 10,
    "issue": [],
    "link": []
+  },
+  {
+   "id": "2026-12-07-opensource1st-1",
+   "contesto": "opensource1st",
+   "tipo": "pubblicazione",
+   "rilevante": true,
+   "titolo": {
+    "it": "Pubblicata l'analisi della proposta di riforma del CAD (A.G. 476)",
+    "en": "Analysis of the Italian CAD reform proposal (A.G. 476) published"
+   },
+   "sintesi": {
+    "it": "È online una nuova analisi dedicata alla proposta di riforma del Codice dell'Amministrazione Digitale (atto del Governo n. 476), raggiungibile anche dalla pagina dedicata all'Italia. Questa analisi colloca la proposta italiana nel confronto europeo sulle regole che impongono di valutare riuso e open source prima di acquistare software.",
+    "en": "A new analysis of the proposed reform of Italy's Digital Administration Code (Government act no. 476) is now online and can also be reached from the Italy country page. The analysis places the Italian proposal within the European comparison of rules that require reuse and open source to be assessed before software is purchased."
+   },
+   "commit": [
+    "hermescenter/opensource1st@5851c6f3ad"
+   ],
+   "n_commit": 1,
+   "issue": [],
+   "link": [
+    "https://hermescenter.github.io/opensource1st/"
+   ]
+  },
+  {
+   "id": "2026-12-07-opensource1st-2",
+   "contesto": "opensource1st",
+   "tipo": "dati",
+   "rilevante": false,
+   "titolo": {
+    "it": "Elenco pubblico delle organizzazioni da coinvolgere, senza dati personali",
+    "en": "Public directory of organisations to involve, with no personal data"
+   },
+   "sintesi": {
+    "it": "Per coinvolgere il mondo della ricerca e della società civile è stato creato un elenco pubblico di 4.138 organizzazioni, ricavato da OpenAlex e Wikidata (dati CC0), con lo script per ricostruirlo. A queste si sono aggiunte 1.503 organizzazioni tratte dal Registro per la trasparenza dell'UE. Nell'elenco pubblico non compaiono dati personali: i dati su persone e contatti restano in un archivio privato, fuori dal repository.",
+    "en": "To involve the research community and civil society, a public directory of 4,138 organisations was created from OpenAlex and Wikidata (CC0 data), together with the script that rebuilds it. A further 1,503 organisations were then added from the EU Transparency Register. The public directory contains no personal data: data on people and contacts are kept in a private store outside the repository."
+   },
+   "commit": [
+    "hermescenter/opensource1st@f6cde4297b",
+    "hermescenter/opensource1st@3e3d499216"
+   ],
+   "n_commit": 2,
+   "issue": [],
+   "link": [
+    "https://hermescenter.github.io/opensource1st/"
+   ]
   }
  ],
  "kpi": {

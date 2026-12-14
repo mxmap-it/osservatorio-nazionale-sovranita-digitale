@@ -3,7 +3,9 @@
  "settimana": "2026-W49",
  "fonte": {
   "pvl-at": "30d677979d7fe3f8",
-  "spesa-ict": "46566542067f4a12"
+  "spesa-ict": "46566542067f4a12",
+  "eu-reuse": "",
+  "opensource1st": "4d3a3b18734e87c7"
  },
  "voci": [
   {
@@ -99,6 +101,92 @@
    },
    "commit": [],
    "n_commit": 4,
+   "issue": [],
+   "link": []
+  },
+  {
+   "id": "2026-12-05-opensource1st-1",
+   "contesto": "opensource1st",
+   "tipo": "pubblicazione",
+   "rilevante": true,
+   "titolo": {
+    "it": "Open Source First v0.2.0: analisi giuridiche per i 27 Stati membri e le istituzioni UE",
+    "en": "Open Source First v0.2.0: legal analyses for the 27 member states and EU institutions"
+   },
+   "sintesi": {
+    "it": "Pubblicata la versione 0.2.0, con una scheda di analisi giuridica per ciascuno dei 27 Stati membri e per le istituzioni UE: strumenti normativi con link alle fonti ufficiali, analisi in 8 parti, questioni aperte e grado di affidabilità, consultabili anche come dati aperti (API JSON). Le schede sono redatte da agenti AI e restano in attesa di revisione umana; la matrice della v0.1.0 non è stata modificata finché la revisione non sarà completata. La versione aggiunge anche una pagina delle modifiche con feed Atom e migliora la reperibilità del sito da parte di motori di ricerca e sistemi AI.",
+    "en": "Version 0.2.0 has been published, with a legal analysis sheet for each of the 27 member states and for the EU institutions: legal instruments linked to official sources, an 8-part analysis, open questions and a confidence level, also available as open data (JSON API). The sheets were drafted by AI agents and are awaiting human review; the v0.1.0 matrix has not been changed until that review is complete. The release also adds a changelog page with an Atom feed and improves the site's discoverability by search engines and AI systems."
+   },
+   "commit": [
+    "hermescenter/opensource1st@44a301de66"
+   ],
+   "n_commit": 1,
+   "issue": [],
+   "link": [
+    "https://hermescenter.github.io/opensource1st/"
+   ]
+  },
+  {
+   "id": "2026-12-05-opensource1st-2",
+   "contesto": "opensource1st",
+   "tipo": "sviluppo",
+   "rilevante": false,
+   "titolo": {
+    "it": "Invito a contribuire: canale Telegram e contributi tramite GitHub",
+    "en": "Call to contribute: Telegram channel and contributions via GitHub"
+   },
+   "sintesi": {
+    "it": "Il sito presenta un invito a contribuire in 24 lingue, collegato al canale Telegram della comunità, e specifica che i contributi passano da GitHub. Per chi vuole partecipare, anche con agenti AI, sono disponibili guide, modelli e strumenti di validazione.",
+    "en": "The site now shows a call to contribute in 24 languages, linked to the community Telegram channel, and states that contributions go through GitHub. Guides, templates and validation tools are available for anyone who wants to take part, including with AI agents."
+   },
+   "commit": [
+    "hermescenter/opensource1st@dddc6512d7",
+    "hermescenter/opensource1st@d90bc371c5"
+   ],
+   "n_commit": 2,
+   "issue": [],
+   "link": [
+    "https://hermescenter.github.io/opensource1st/"
+   ]
+  },
+  {
+   "id": "2026-12-05-opensource1st-3",
+   "contesto": "opensource1st",
+   "tipo": "metodo",
+   "rilevante": false,
+   "titolo": {
+    "it": "Traduzioni verificate in 23 lingue con due modelli indipendenti: 12 correzioni applicate",
+    "en": "Translations checked in 23 languages with two independent models: 12 fixes applied"
+   },
+   "sintesi": {
+    "it": "Le traduzioni del sito in 23 lingue sono state controllate con ChatGPT e Gemini, usando lo stesso prompt. Sono state applicate solo 12 correzioni segnalate da entrambi sugli stessi termini e ritenute sicure; le altre segnalazioni sono state registrate e attendono la revisione di madrelingua. Dopo questa verifica è stato tolto l'avviso di traduzione automatica e l'invito a contribuire ora elenca il tipo di supporto che serve al progetto.",
+    "en": "The site's translations in 23 languages were checked with ChatGPT and Gemini, using the same prompt. Only 12 fixes flagged by both on the same words and judged safe were applied; the other findings were recorded and await review by native speakers. Following this check, the machine-translation notice was removed and the call to contribute now lists the kind of support the project needs."
+   },
+   "commit": [
+    "hermescenter/opensource1st@8b1da15732",
+    "hermescenter/opensource1st@3220f25230"
+   ],
+   "n_commit": 2,
+   "issue": [],
+   "link": []
+  },
+  {
+   "id": "2026-12-05-opensource1st-4",
+   "contesto": "opensource1st",
+   "tipo": "documentazione",
+   "rilevante": false,
+   "titolo": {
+    "it": "Bozza del piano di coinvolgimento di organizzazioni, ricercatori e giuristi",
+    "en": "Draft outreach plan for organisations, researchers and lawyers"
+   },
+   "sintesi": {
+    "it": "È stata redatta una bozza di piano per coinvolgere organizzazioni, ricercatori e giuristi nella revisione e nell'ampliamento dell'analisi.",
+    "en": "A draft plan has been written to involve organisations, researchers and lawyers in reviewing and expanding the analysis."
+   },
+   "commit": [
+    "hermescenter/opensource1st@a76335805c"
+   ],
+   "n_commit": 1,
    "issue": [],
    "link": []
   }

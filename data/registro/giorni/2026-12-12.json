@@ -5,7 +5,9 @@
   "pvl-at": "a7c647edef4b7670",
   "spesa-ict": "2db04a7832389451",
   "osservatorio": "fa736cafcd722163",
-  "valutazione-comparativa": "1b9964e97f72220e"
+  "valutazione-comparativa": "1b9964e97f72220e",
+  "eu-reuse": "",
+  "opensource1st": "9612a3e7e214d8fb"
  },
  "voci": [
   {
@@ -154,6 +156,190 @@
    "link": [
     "https://valutazionecomparativa.it/"
    ]
+  },
+  {
+   "id": "2026-12-12-opensource1st-1",
+   "contesto": "opensource1st",
+   "tipo": "pubblicazione",
+   "rilevante": true,
+   "titolo": {
+    "it": "Online la pagina di mappatura: regioni, città e società IT pubbliche che pubblicano open source",
+    "en": "Mapping page online: regions, cities and public in-house IT companies publishing open source"
+   },
+   "sintesi": {
+    "it": "Il sito ha una nuova pagina di mappatura, con API, che elenca regioni, grandi città e società informatiche pubbliche che pubblicano software open source. Nel corso della giornata la pagina è stata estesa a tutti e tre i gruppi di paesi.",
+    "en": "The site has a new mapping page, with an API, listing regions, large cities and public in-house IT companies that publish open-source software. During the day the page was extended to all three groups of countries."
+   },
+   "commit": [
+    "hermescenter/opensource1st@748e0b6328",
+    "hermescenter/opensource1st@09992e0d8b"
+   ],
+   "n_commit": 2,
+   "issue": [],
+   "link": [
+    "https://hermescenter.github.io/opensource1st/"
+   ]
+  },
+  {
+   "id": "2026-12-12-opensource1st-2",
+   "contesto": "opensource1st",
+   "tipo": "dati",
+   "rilevante": true,
+   "titolo": {
+    "it": "Ricerca approfondita su enti IT pubblici, cataloghi e norme in tutta l'UE",
+    "en": "In-depth research on public IT bodies, catalogues and rules across the EU"
+   },
+   "sintesi": {
+    "it": "Raccolti i dati su enti informatici pubblici, città, regioni, cataloghi di software e strumenti normativi: 160 enti per IT, ES, PT, GR, MT e CY (con 39 cataloghi, di cui 23 attivi e 12 cataloghi regionali del riuso non più attivi); 208 schede per DE, AT e LU (154 nuove, 54 arricchite), con 12 nuovi cataloghi e 25 leggi e strategie; 244 schede per FR, BE e NL, con 27 cataloghi; 350 enti per paesi nordici, baltici, Europa centro-orientale, Irlanda e istituzioni UE, con 140 schede sulle prime dieci città e 42 sulle regioni da statistiche ufficiali, 101 leggi, politiche e iniziative e 35 nuovi cataloghi. Il numero di repository è stato contato tramite le API di GitHub e GitLab il 12/12/2026. I dati sono compilati da agenti e in attesa di revisione umana; mancano le città rumene perché la fonte statistica nazionale (INS) non era raggiungibile.",
+    "en": "Data were collected on public IT bodies, cities, regions, software catalogues and policy instruments: 160 entities for IT, ES, PT, GR, MT and CY (with 39 catalogues, 23 of them active and 12 defunct regional reuse catalogues); 208 records for DE, AT and LU (154 new, 54 enriched), with 12 new catalogues and 25 laws and strategies; 244 records for FR, BE and NL, with 27 catalogues; 350 bodies for the Nordic and Baltic countries, Central and Eastern Europe, Ireland and EU institutions, with 140 records on the top ten cities and 42 on regions from official statistics, 101 laws, policies and initiatives and 35 new catalogues. Repository counts were taken through the GitHub and GitLab APIs on 12/12/2026. The data are agent-compiled and pending human review; Romanian cities are missing because the national statistics source (INS) was unreachable."
+   },
+   "commit": [
+    "hermescenter/opensource1st@a7ec269dc4",
+    "hermescenter/opensource1st@f37fc4cc7b",
+    "hermescenter/opensource1st@8714865b98",
+    "hermescenter/opensource1st@b2191308b9",
+    "hermescenter/opensource1st@b854f7cc26"
+   ],
+   "n_commit": 5,
+   "issue": [],
+   "link": [
+    "https://hermescenter.github.io/opensource1st/"
+   ]
+  },
+  {
+   "id": "2026-12-12-opensource1st-3",
+   "contesto": "opensource1st",
+   "tipo": "dati",
+   "rilevante": true,
+   "titolo": {
+    "it": "Censite 400 associazioni e reti al servizio delle pubbliche amministrazioni",
+    "en": "400 associations and networks serving public administrations recorded"
+   },
+   "sintesi": {
+    "it": "Censite le associazioni e reti che lavorano con le pubbliche amministrazioni (fornitori IT pubblici, enti locali e regionali, gruppi open source, responsabili IT pubblici, reti per gli acquisti, enti di standardizzazione): 186 schede per 13 paesi dell'Europa occidentale e meridionale e 214 per paesi nordici, baltici, Europa centro-orientale e livello UE. Ogni scheda riguarda solo organizzazioni, senza dati personali, e cita le fonti consultate con un livello di affidabilità.",
+    "en": "Associations and networks working with public administrations were recorded (public IT providers, local and regional governments, open-source groups, public IT officers, procurement networks, standards bodies): 186 records for 13 western and southern European countries and 214 for the Nordic and Baltic countries, Central and Eastern Europe and the EU level. Every record covers organisations only, with no personal data, and cites the sources consulted with a confidence level."
+   },
+   "commit": [
+    "hermescenter/opensource1st@75715ab3a7",
+    "hermescenter/opensource1st@f3c3484eff"
+   ],
+   "n_commit": 2,
+   "issue": [],
+   "link": [
+    "https://hermescenter.github.io/opensource1st/"
+   ]
+  },
+  {
+   "id": "2026-12-12-opensource1st-4",
+   "contesto": "opensource1st",
+   "tipo": "analisi",
+   "rilevante": true,
+   "titolo": {
+    "it": "Tassonomia del software pubblico: 25 domini e 109 categorie",
+    "en": "Public-sector software taxonomy: 25 domains and 109 categories"
+   },
+   "sintesi": {
+    "it": "Costruita una tassonomia unica a due livelli del software per la PA, armonizzando i vocabolari di numerosi cataloghi e standard europei e nazionali (tra cui publiccode.yml, catalogo OSS dell'UE, Developers Italia, SILL, openCoDE). Per ogni fonte c'è una tabella di corrispondenza, con esempi open source verificati e 3.315 offerte di 625 organizzazioni; gli script sono pubblicati perché il lavoro sia riproducibile.",
+    "en": "A single two-level taxonomy of public-sector software was built, harmonising the vocabularies of many European and national catalogues and standards (including publiccode.yml, the EU OSS Catalogue, Developers Italia, SILL, openCoDE). Each source has a crosswalk table, with verified open-source examples and 3,315 offers from 625 organisations; the scripts are published so that the work is reproducible."
+   },
+   "commit": [
+    "hermescenter/opensource1st@dc86d87bad",
+    "hermescenter/opensource1st@6575021b27"
+   ],
+   "n_commit": 2,
+   "issue": [],
+   "link": [
+    "https://hermescenter.github.io/opensource1st/"
+   ]
+  },
+  {
+   "id": "2026-12-12-opensource1st-5",
+   "contesto": "opensource1st",
+   "tipo": "dati",
+   "rilevante": true,
+   "titolo": {
+    "it": "Inventario completo di openCoDE: 1.074 gruppi e 4.211 progetti pubblici",
+    "en": "Complete openCoDE inventory: 1,074 groups and 4,211 public projects"
+   },
+   "sintesi": {
+    "it": "Completato l'inventario della piattaforma tedesca openCoDE per il codice pubblico: 1.074 gruppi e 4.211 progetti pubblici, esclusi gli spazi personali. È stata anche verificata l'accessibilità della piattaforma da più percorsi di rete.",
+    "en": "The inventory of openCoDE, the German platform for public code, was completed: 1,074 groups and 4,211 public projects, excluding personal namespaces. Access to the platform was also tested over several network routes."
+   },
+   "commit": [
+    "hermescenter/opensource1st@6298689e45"
+   ],
+   "n_commit": 1,
+   "issue": [],
+   "link": [
+    "https://hermescenter.github.io/opensource1st/"
+   ]
+  },
+  {
+   "id": "2026-12-12-opensource1st-6",
+   "contesto": "opensource1st",
+   "tipo": "metodo",
+   "rilevante": false,
+   "titolo": {
+    "it": "Interrogazione incrociata di più modelli linguistici su 28 giurisdizioni (parziale)",
+    "en": "Cross-model query of several language models on 28 jurisdictions (partial)"
+   },
+   "sintesi": {
+    "it": "Come parte del metodo, più modelli linguistici (Gemini, ChatGPT, Grok, Qwen e altri) sono stati interrogati per proporre enti e fonti in 28 giurisdizioni: ne sono emersi 1.145 candidati, di cui 917 verificati con controlli automatici. Il lavoro è parziale: Gemini è completo, gli altri modelli no; gli script per ripetere l'interrogazione sono pubblicati.",
+    "en": "As part of the method, several language models (Gemini, ChatGPT, Grok, Qwen and others) were queried to suggest bodies and sources in 28 jurisdictions: this produced 1,145 candidates, 917 of which were verified with automated checks. The work is partial: Gemini is complete, the other models are not; the scripts to re-run the query are published."
+   },
+   "commit": [
+    "hermescenter/opensource1st@6b8eb8139e",
+    "hermescenter/opensource1st@2247047025",
+    "hermescenter/opensource1st@a1ab45ac6d",
+    "hermescenter/opensource1st@b1f22cc045"
+   ],
+   "n_commit": 4,
+   "issue": [],
+   "link": []
+  },
+  {
+   "id": "2026-12-12-opensource1st-7",
+   "contesto": "opensource1st",
+   "tipo": "infrastruttura",
+   "rilevante": false,
+   "titolo": {
+    "it": "Elenco delle fonti non leggibili e nuovi tentativi di accesso",
+    "en": "List of unreadable sources and new access attempts"
+   },
+   "sintesi": {
+    "it": "Creato un elenco di tutte le risorse che non è stato possibile leggere, da riprovare. Su 192 indirizzi sono stati fatti nuovi tentativi da reti diverse, con browser automatico e archivio Wayback; i siti con dominio non più esistente sono stati segnalati. Sono inclusi anche gli indirizzi bloccati proposti dai modelli linguistici.",
+    "en": "A list of all resources that could not be read was created, to be retried. New attempts on 192 URLs were made from different networks, with an automated browser and the Wayback archive; sites whose domain no longer exists were flagged. URLs proposed by the language models that were blocked are also included."
+   },
+   "commit": [
+    "hermescenter/opensource1st@0655749ec1",
+    "hermescenter/opensource1st@48fdf85a69",
+    "hermescenter/opensource1st@33424429b8",
+    "hermescenter/opensource1st@91c9cf01ee"
+   ],
+   "n_commit": 4,
+   "issue": [],
+   "link": []
+  },
+  {
+   "id": "2026-12-12-opensource1st-8",
+   "contesto": "opensource1st",
+   "tipo": "metodo",
+   "rilevante": false,
+   "titolo": {
+    "it": "Regole di contributo per agenti e modello di identità del software",
+    "en": "Contribution rules for agents and software identity model"
+   },
+   "sintesi": {
+    "it": "Definite le linee di ricerca, una coda di lavoro generata e le regole con cui agenti AI possono contribuire alla pipeline. Introdotto inoltre un modello che distingue il software in sé dalle sue schede nei cataloghi, con relazioni tipizzate (mirror, fork, variante, distribuzione, installazione) e differenze tipizzate.",
+    "en": "Research tracks, a generated work queue and the rules under which AI agents can contribute to the pipeline were defined. A model was also introduced that distinguishes software itself from its catalogue listings, with typed relations (mirror, fork, variant, distribution, deployment) and typed differences."
+   },
+   "commit": [
+    "hermescenter/opensource1st@a8081eef2b",
+    "hermescenter/opensource1st@ad68961b69"
+   ],
+   "n_commit": 2,
+   "issue": [],
+   "link": []
   }
  ]
 }

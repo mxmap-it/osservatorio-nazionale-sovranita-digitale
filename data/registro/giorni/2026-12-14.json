@@ -4,9 +4,10 @@
  "fonte": {
   "spesa-ict": "84acd01c774db98c",
   "pvl-at": "4f13b342f05c41ea",
-  "valutazione-comparativa": "ac0afc086fd6cd27",
-  "osservatorio": "9ce66879e136dae4",
-  "eu-reuse": "c5630a67d9eec105"
+  "valutazione-comparativa": "4f91d3bf3d17ffe4",
+  "osservatorio": "9831ac3395f1403b",
+  "eu-reuse": "8dae8f5d1c5b1a9c",
+  "opensource1st": "b8987b30fb7781dc"
  },
  "voci": [
   {
@@ -39,19 +40,23 @@
    "tipo": "infrastruttura",
    "rilevante": false,
    "titolo": {
-    "it": "Il registro attività segue anche l'EU Reuse Software Catalogue",
-    "en": "The activity log now also covers the EU Reuse Software Catalogue"
+    "it": "Il registro attività si estende ai progetti EU Reuse Software Catalogue e Open Source First",
+    "en": "The activity log now covers the EU Reuse Software Catalogue and Open Source First projects"
    },
    "sintesi": {
-    "it": "Su richiesta di Fabio, il catalogo europeo del software in riuso è stato aggiunto ai contesti di lavoro del registro. Da ora i suoi avanzamenti compariranno anche nel registro dell'Osservatorio e su @osservatoriops. Non cambia il codice del sito: è stata aggiunta solo la nuova voce nell'elenco dei contesti, lasciando il resto del file com'era.",
-    "en": "At Fabio's request, the European catalogue of reusable software has been added to the log's work contexts. From now on its progress will also appear in the Observatory's activity log and on @osservatoriops. The site code is unchanged: only the new entry was added to the list of contexts, leaving the rest of the file as it was."
+    "it": "Nel registro dell'Osservatorio sono stati aggiunti due nuovi contesti di lavoro: il catalogo europeo del software in riuso (EU Reuse Software Catalogue) e Open Source First. Su richiesta di Fabio, gli avanzamenti del catalogo saranno riportati anche qui e sul canale @osservatoriops. Non ci sono modifiche al codice: è cambiata solo la configurazione dei contesti.",
+    "en": "Two new work contexts have been added to the Observatory's log: the European catalogue of reusable software (EU Reuse Software Catalogue) and Open Source First. At Fabio's request, progress on the catalogue will also be reported here and on the @osservatoriops channel. There are no code changes: only the context configuration has changed."
    },
    "commit": [
     "mxmap-it/osservatorio-nazionale-sovranita-digitale@33ec284d05",
-    "mxmap-it/osservatorio-nazionale-sovranita-digitale@ef87b752a4"
+    "mxmap-it/osservatorio-nazionale-sovranita-digitale@ef87b752a4",
+    "mxmap-it/osservatorio-nazionale-sovranita-digitale@ceb2462ec9",
+    "mxmap-it/osservatorio-nazionale-sovranita-digitale@2c5700d8b4"
    ],
-   "n_commit": 2,
-   "issue": [],
+   "n_commit": 4,
+   "issue": [
+    "mxmap-it/osservatorio-nazionale-sovranita-digitale#13"
+   ],
    "link": [
     "https://osservatorio.mxmap.it/"
    ]
@@ -113,24 +118,23 @@
   {
    "id": "2026-12-14-valutazione-comparativa-1",
    "contesto": "valutazione-comparativa",
-   "tipo": "sviluppo",
-   "rilevante": false,
+   "tipo": "metodo",
+   "rilevante": true,
    "titolo": {
-    "it": "Avviata la raccolta degli atti di acquisto di software della PA",
-    "en": "Collection of public administration software purchase records started"
+    "it": "Requisiti e skill 0.6: il divieto di indicare marchi diventa un obbligo di conformità",
+    "en": "Requirements and skills 0.6: the ban on naming brands becomes a compliance obligation"
    },
    "sintesi": {
-    "it": "Una nuova procedura raccoglie un campione stratificato di gare di software (CIG), recupera gli atti pubblicati e vi cerca riferimenti all'art. 68, alla valutazione comparativa, al riuso e all'open source, per preparare l'analisi automatica con revisione umana. I file scaricati vengono archiviati subito, perché alcuni link non si riaprono in seguito. La raccolta è in corso: sui primi 257 CIG gli atti sono stati recuperati per l'11%; la pagina con i numeri sarà completata a raccolta finita.",
-    "en": "A new procedure collects a stratified sample of software tenders (CIG codes), retrieves the published records and searches them for references to art. 68, comparative assessment, reuse and open source, in preparation for automated analysis with human review. Downloaded files are archived immediately, because some links cannot be reopened later. Collection is in progress: for the first 257 CIGs, records were retrieved in 11% of cases; the numbers page will be completed once collection ends."
+    "it": "Il requisito B4, che vieta di indicare marchi nelle specifiche, passa a OBBLIGO con fonte il d.lgs. 36/2023 (art. 79 e allegato II.5) e diventa requisito chiave della fase «esigenze»; i marchi restano ammessi solo con eccezione motivata e la formula «o equivalente». Test, cruscotto e metodologia sono stati allineati; la rianalisi delle valutazioni è in corso, quindi i risultati del cruscotto possono cambiare.",
+    "en": "Requirement B4, which forbids naming brands in specifications, becomes an OBLIGATION based on Legislative Decree 36/2023 (art. 79 and annex II.5) and a key requirement of the «needs» phase; brands remain allowed only with a justified exception and the wording «or equivalent». Tests, dashboard and methodology have been aligned; the re-analysis of the assessments is in progress, so dashboard results may change."
    },
    "commit": [
-    "hermescenter/valutazionecomparativa@3cd3e4264e",
-    "hermescenter/valutazionecomparativa@f4d472412a",
-    "hermescenter/valutazionecomparativa@4c5d472181"
+    "hermescenter/valutazionecomparativa@fb02484bde",
+    "hermescenter/valutazionecomparativa@44de540488"
    ],
-   "n_commit": 3,
+   "n_commit": 2,
    "issue": [
-    "hermescenter/valutazionecomparativa#53"
+    "hermescenter/valutazionecomparativa#55"
    ],
    "link": [
     "https://valutazionecomparativa.it/"
@@ -142,19 +146,22 @@
    "tipo": "sviluppo",
    "rilevante": false,
    "titolo": {
-    "it": "Recupero degli atti esteso a più tipi di portali delle amministrazioni",
-    "en": "Record retrieval extended to more types of administration portals"
+    "it": "Avviata la raccolta degli atti di acquisto di software della PA: recupero all'11% sui primi 257 CIG",
+    "en": "Collection of PA software purchase records started: 11% retrieved on the first 257 CIGs"
    },
    "sintesi": {
-    "it": "La raccolta ora interroga i moduli di ricerca pubblici per CIG, apre le pagine di dettaglio dei portali ASP.NET e i siti con configurazioni di sicurezza datate, e smette di interrogare un sito dopo tre rifiuti consecutivi. Una pagina che ripete il CIG solo nel campo di ricerca non viene più contata come atto che lo cita, evitando falsi riscontri.",
-    "en": "Collection now queries public search forms by CIG, opens detail pages on ASP.NET portals and sites with outdated security configurations, and stops querying a site after three consecutive refusals. A page that repeats the CIG only in the search field is no longer counted as a record citing it, avoiding false matches."
+    "it": "Una nuova procedura raccoglie, su un campione stratificato di CIG di software, gli atti pubblicati dalle amministrazioni e vi cerca riferimenti all'art. 68, alla valutazione comparativa, al riuso e all'open source, per preparare l'analisi automatica. Sono stati aggiunti adattamenti per portali di gara diversi e per siti con configurazioni datate; il dato è provvisorio (recupero all'11% sui primi 257 CIG) e la pagina dei numeri sarà completata a raccolta finita.",
+    "en": "A new procedure collects, on a stratified sample of software CIGs, the records published by administrations and searches them for references to art. 68, comparative assessment, reuse and open source, to prepare the automated analysis. Adaptations were added for different tender portals and for sites with outdated configurations; the figure is provisional (11% retrieved on the first 257 CIGs) and the numbers page will be completed once collection ends."
    },
    "commit": [
+    "hermescenter/valutazionecomparativa@3cd3e4264e",
+    "hermescenter/valutazionecomparativa@f4d472412a",
     "hermescenter/valutazionecomparativa@8ad665a2b0",
     "hermescenter/valutazionecomparativa@18d72eb449",
-    "hermescenter/valutazionecomparativa@de64aecec8"
+    "hermescenter/valutazionecomparativa@de64aecec8",
+    "hermescenter/valutazionecomparativa@4c5d472181"
    ],
-   "n_commit": 3,
+   "n_commit": 6,
    "issue": [
     "hermescenter/valutazionecomparativa#53"
    ],
@@ -166,12 +173,12 @@
    "tipo": "documentazione",
    "rilevante": false,
    "titolo": {
-    "it": "Collegamento allo skill sulle specifiche tecniche ICT negli appalti di ingegneri.ai",
-    "en": "Link to the ingegneri.ai skill on ICT technical specifications in procurement"
+    "it": "Pagina sugli skill: collegamento allo skill di ingegneri.ai sulle specifiche tecniche ICT",
+    "en": "Skills page: link to the ingegneri.ai skill on ICT technical specifications"
    },
    "sintesi": {
-    "it": "La pagina sugli skill ha una nuova sezione dedicata agli skill di altri progetti: descrive lo skill di ingegneri.ai sulle specifiche tecniche ICT negli appalti, dove si sovrappone, dove è complementare e come usarli in sequenza.",
-    "en": "The skills page has a new section on skills from other projects: it describes the ingegneri.ai skill on ICT technical specifications in procurement, where it overlaps, where it is complementary and how to use them in sequence."
+    "it": "La pagina sugli skill ha una nuova sezione sugli skill collegati di altri progetti, che descrive lo skill di ingegneri.ai per le specifiche tecniche ICT negli appalti: sovrapposizioni, complementarità e uso in sequenza.",
+    "en": "The skills page has a new section on related skills from other projects, describing the ingegneri.ai skill for ICT technical specifications in procurement: overlaps, complementarity and use in sequence."
    },
    "commit": [
     "hermescenter/valutazionecomparativa@6dbfc47045"
@@ -180,9 +187,7 @@
    "issue": [
     "hermescenter/valutazionecomparativa#54"
    ],
-   "link": [
-    "https://valutazionecomparativa.it/"
-   ]
+   "link": []
   },
   {
    "id": "2026-12-14-eu-reuse-1",
@@ -190,39 +195,40 @@
    "tipo": "pubblicazione",
    "rilevante": true,
    "titolo": {
-    "it": "Studio dell'EU OSS Catalogue: pagina di copertura e piano di miglioramento",
-    "en": "EU OSS Catalogue study: coverage page and improvement plan"
+    "it": "EU OSS Catalogue: pubblicata la pagina di copertura e il piano di miglioramento",
+    "en": "EU OSS Catalogue: coverage page and improvement plan published"
    },
    "sintesi": {
-    "it": "È completata la raccolta delle schede dell'EU OSS Catalogue, con lo stato di salute dei relativi repository e una ricostruzione delle fonti federate a partire dal codice pubblico del portale. La nuova pagina /en/eu-oss/ indica per ogni software se è presente, presente solo indirettamente o assente, con il primo ostacolo rilevato, e riporta le quote per paese e catalogo, le perdite nella sincronizzazione, le schede ferme e i campi persi. Il piano di miglioramento (/en/eu-oss/plan/) fissa obiettivi che vengono seguiti sulla pagina.",
-    "en": "Harvesting of the EU OSS Catalogue listings is complete, with repository health for its repositories and a reconstruction of the federated sources from the portal's public source code. The new /en/eu-oss/ page shows for each software whether it is covered, covered only indirectly or missing, with the first blocker found, and reports shares by country and catalogue, synchronisation loss, frozen entries and lost fields. The improvement plan (/en/eu-oss/plan/) sets targets that are tracked on the page."
+    "it": "Completata la raccolta delle schede dell'EU OSS Catalogue, con controllo dello stato dei relativi repository, e ricostruito dal codice sorgente pubblico del portale come funziona e da quali fonti è alimentato. La nuova pagina /en/eu-oss/ indica per ogni software se è presente, presente solo indirettamente o mancante, e il primo motivo del blocco. Riporta inoltre le quote per paese e per catalogo, le perdite nella sincronizzazione, le schede ferme e i campi persi, e offre i dati da scaricare. Un piano di miglioramento con obiettivi verificati sulla pagina accompagna l'analisi, che comprende anche una mappatura delle informazioni utili prima dell'acquisto tra publiccode.yml, ADMS-AP ed EU OSS.",
+    "en": "Collection of the EU OSS Catalogue listings was completed, with a health check of the related repositories, and the public source code of the portal was used to reconstruct how it works and which sources feed it. The new /en/eu-oss/ page shows for each software whether it is covered, covered only indirectly or missing, and the first reason it is blocked. It also reports shares by country and by catalogue, losses during synchronisation, frozen entries and lost fields, and provides the data for download. An improvement plan whose targets are tracked on the page accompanies the analysis, which also maps the information useful before purchase across publiccode.yml, ADMS-AP and EU OSS."
    },
    "commit": [
     "hermescenter/eu-reuse-software-catalogue@bb91b09cbe",
     "hermescenter/eu-reuse-software-catalogue@ce1628843c",
     "hermescenter/eu-reuse-software-catalogue@4c6f5f4159",
     "hermescenter/eu-reuse-software-catalogue@8c946a4809",
+    "hermescenter/eu-reuse-software-catalogue@830e80740a",
     "hermescenter/eu-reuse-software-catalogue@41addafbcb",
     "hermescenter/eu-reuse-software-catalogue@c67edf4cb9"
    ],
-   "n_commit": 6,
+   "n_commit": 7,
    "issue": [],
    "link": [
     "https://hermescenter.github.io/eu-reuse-software-catalogue/"
    ]
   },
   {
-   "id": "2026-12-14-eu-reuse-3",
+   "id": "2026-12-14-eu-reuse-4",
    "contesto": "eu-reuse",
-   "tipo": "pubblicazione",
+   "tipo": "infrastruttura",
    "rilevante": true,
    "titolo": {
-    "it": "EU Reuse Software Catalogue diventa un progetto autonomo con sito proprio",
-    "en": "EU Reuse Software Catalogue becomes a standalone project with its own site"
+    "it": "Il catalogo diventa un progetto autonomo: EU Reuse Software Catalogue",
+    "en": "The catalogue becomes a standalone project: EU Reuse Software Catalogue"
    },
    "sintesi": {
-    "it": "Il catalogo è stato separato da Open Source First e trasferito in un repository dedicato insieme alla sua storia, con build propria, reindirizzamenti dal vecchio sito e trasferimento dei ticket aperti. Il nuovo sito ha una home con i numeri principali, un'identità visiva propria e la documentazione del progetto. Il codice è rilasciato con licenza AGPL-3.0, mentre dati e contenuti restano CC BY 4.0.",
-    "en": "The catalogue was separated from Open Source First and moved, with its history, to a dedicated repository, with its own build, redirects from the old site and transfer of the open issues. The new site has a home page with headline numbers, its own visual identity and project documentation. The code is released under the AGPL-3.0 licence, while data and content remain CC BY 4.0."
+    "it": "Il catalogo è stato separato da Open Source First in un repository proprio, mantenendo la storia delle modifiche, con un sito autonomo e un nuovo nome. Il progetto ha una propria pipeline di costruzione, una home con i numeri principali, documentazione e un kit d'identità visiva (logo, copertine, badge). Le segnalazioni sull'EU OSS Catalogue sono state trasferite al nuovo repository (#2–#12 diventano #6–#16) e dal vecchio sito sono previsti reindirizzamenti.",
+    "en": "The catalogue was split from Open Source First into its own repository, keeping the change history, with a standalone site and a new name. The project has its own build pipeline, a home page with the headline numbers, documentation and a visual identity kit (logo, covers, badges). Issues on the EU OSS Catalogue were transferred to the new repository (#2–#12 become #6–#16), and redirects are provided from the old site."
    },
    "commit": [
     "hermescenter/eu-reuse-software-catalogue@472e7c6225",
@@ -232,34 +238,32 @@
     "hermescenter/eu-reuse-software-catalogue@ab64059fc1",
     "hermescenter/eu-reuse-software-catalogue@8ba8ce9114",
     "hermescenter/eu-reuse-software-catalogue@bd3e0c8854",
-    "hermescenter/eu-reuse-software-catalogue@44a779659d",
-    "hermescenter/eu-reuse-software-catalogue@863236863e"
+    "hermescenter/eu-reuse-software-catalogue@44a779659d"
    ],
-   "n_commit": 9,
+   "n_commit": 8,
    "issue": [
     "hermescenter/eu-reuse-software-catalogue#1",
     "hermescenter/eu-reuse-software-catalogue#2",
     "hermescenter/eu-reuse-software-catalogue#6",
     "hermescenter/eu-reuse-software-catalogue#12",
-    "hermescenter/eu-reuse-software-catalogue#16",
-    "hermescenter/eu-reuse-software-catalogue#18"
+    "hermescenter/eu-reuse-software-catalogue#16"
    ],
    "link": [
     "https://hermescenter.github.io/eu-reuse-software-catalogue/"
    ]
   },
   {
-   "id": "2026-12-14-eu-reuse-4",
+   "id": "2026-12-14-eu-reuse-5",
    "contesto": "eu-reuse",
    "tipo": "pubblicazione",
    "rilevante": true,
    "titolo": {
-    "it": "Nuova sezione sulle regole per paese prima dell'acquisto di software",
-    "en": "New section on per-country rules before buying software"
+    "it": "Nuova sezione /en/legal/: regole per paese prima dell'acquisto di software",
+    "en": "New /en/legal/ section: per-country rules before buying software"
    },
    "sintesi": {
-    "it": "La sezione /en/legal/ riporta la sintesi per paese ripresa da Open Source First, sincronizzata automaticamente, con la verifica del riuso collegata ai cataloghi.",
-    "en": "The /en/legal/ section presents the per-country summary taken from Open Source First, synchronised automatically, with the reuse check linked to the catalogues."
+    "it": "Il sito pubblica una sintesi, paese per paese, delle regole da rispettare prima di acquistare software. I contenuti vengono importati e tenuti allineati da Open Source First. La verifica del riuso rimanda direttamente ai cataloghi.",
+    "en": "The site publishes a country-by-country summary of the rules to follow before buying software. The content is imported from Open Source First and kept in sync with it. The reuse check links directly to the catalogues."
    },
    "commit": [
     "hermescenter/eu-reuse-software-catalogue@e029700c78"
@@ -273,39 +277,17 @@
    ]
   },
   {
-   "id": "2026-12-14-eu-reuse-2",
-   "contesto": "eu-reuse",
-   "tipo": "metodo",
-   "rilevante": false,
-   "titolo": {
-    "it": "Proposte per l'EU OSS Catalogue: campi pre-acquisto, API di esportazione, ticket in bozza",
-    "en": "Proposals for the EU OSS Catalogue: pre-market fields, export API, draft tickets"
-   },
-   "sintesi": {
-    "it": "È stato definito uno schema di informazioni utili prima dell'acquisto, confrontato con publiccode.yml, ADMS-AP e l'EU OSS Catalogue, con la copertura misurata e una proposta di estensione. Sono pronte in bozza, non ancora inviate, una proposta di modifica per un'API di esportazione, un flusso delle modifiche e identificativi delle fonti, oltre ai ticket da aprire presso i gestori del catalogo.",
-    "en": "A schema of pre-market information was defined and compared with publiccode.yml, ADMS-AP and the EU OSS Catalogue, with measured coverage and an extension proposal. A patch proposal for an export API, a change feed and source IDs, together with the tickets to be filed with the catalogue's maintainers, are ready in draft and have not yet been submitted."
-   },
-   "commit": [
-    "hermescenter/eu-reuse-software-catalogue@830e80740a",
-    "hermescenter/eu-reuse-software-catalogue@e94719a204",
-    "hermescenter/eu-reuse-software-catalogue@fa2b352c40"
-   ],
-   "n_commit": 3,
-   "issue": [],
-   "link": []
-  },
-  {
-   "id": "2026-12-14-eu-reuse-5",
+   "id": "2026-12-14-eu-reuse-6",
    "contesto": "eu-reuse",
    "tipo": "sviluppo",
-   "rilevante": false,
+   "rilevante": true,
    "titolo": {
-    "it": "Canali per la community: pagina di adesione, gruppo Telegram, registro attività",
-    "en": "Community channels: join page, Telegram group, activity log"
+    "it": "Partecipazione: pagina per contribuire, bot e gruppo Telegram, registro attività",
+    "en": "Participation: contribution page, Telegram bot and group, activity log"
    },
    "sintesi": {
-    "it": "Sono online una pagina per partecipare con moduli di segnalazione e badge di collaborazione, una pagina su statistiche e privacy con conteggio delle visite senza cookie, un bot e un gruppo Telegram e la pagina /en/log/ del registro attività, che pubblica aggiornamenti in inglese. La storia importata da Open Source First non viene annunciata di nuovo.",
-    "en": "Now online: a join page with issue forms and collaboration badges, a statistics and privacy page with cookieless visit counting, a Telegram bot and group, and the /en/log/ activity log page, which posts updates in English. The history imported from Open Source First is not re-announced."
+    "it": "Aggiunta una pagina per partecipare, con moduli di segnalazione e badge di collaborazione da incorporare. Sono attivi un bot Telegram (@EuReuseSoftwareCatalogueBot) e un gruppo che riceve in inglese il registro attività, pubblicato anche alla pagina /en/log/: avvisi immediati, sintesi quotidiana alle 8:30 e settimanale il lunedì. Le statistiche di visita sono raccolte senza cookie, con una pagina dedicata alla privacy.",
+    "en": "A participation page was added, with issue forms and embeddable collaboration badges. A Telegram bot (@EuReuseSoftwareCatalogueBot) is active, together with a group that receives the activity log in English, also published at /en/log/: live notices, a daily digest at 8:30 and a weekly one on Mondays. Visit statistics are collected without cookies, with a dedicated privacy page."
    },
    "commit": [
     "hermescenter/eu-reuse-software-catalogue@88aca83821",
@@ -322,21 +304,193 @@
    ]
   },
   {
-   "id": "2026-12-14-eu-reuse-6",
+   "id": "2026-12-14-eu-reuse-7",
+   "contesto": "eu-reuse",
+   "tipo": "metodo",
+   "rilevante": true,
+   "titolo": {
+    "it": "Codice sotto licenza AGPL-3.0, dati e contenuti restano CC BY 4.0",
+    "en": "Code licensed under AGPL-3.0, data and content remain CC BY 4.0"
+   },
+   "sintesi": {
+    "it": "Il codice del progetto è rilasciato con licenza AGPL-3.0, mentre dati e contenuti restano sotto CC BY 4.0. Per decisione di Fabio, sul sito e nella documentazione non viene citata in modo specifico l'organizzazione promotrice. Resta indicata solo dove ha valore legale.",
+    "en": "The project code is released under the AGPL-3.0 licence, while data and content remain under CC BY 4.0. Following a decision by Fabio, the promoting organisation is not specifically mentioned on the site or in the documentation. It is named only where this has legal meaning."
+   },
+   "commit": [
+    "hermescenter/eu-reuse-software-catalogue@863236863e",
+    "hermescenter/eu-reuse-software-catalogue@5bb32ee320"
+   ],
+   "n_commit": 2,
+   "issue": [
+    "hermescenter/eu-reuse-software-catalogue#5",
+    "hermescenter/eu-reuse-software-catalogue#18"
+   ],
+   "link": [
+    "https://hermescenter.github.io/eu-reuse-software-catalogue/"
+   ]
+  },
+  {
+   "id": "2026-12-14-eu-reuse-2",
+   "contesto": "eu-reuse",
+   "tipo": "metodo",
+   "rilevante": false,
+   "titolo": {
+    "it": "EU OSS Catalogue: bozze di segnalazioni e proposta di API di esportazione, non ancora inviate",
+    "en": "EU OSS Catalogue: draft reports and export API proposal, not yet submitted"
+   },
+   "sintesi": {
+    "it": "Preparate le bozze di segnalazioni per i gestori dell'EU OSS Catalogue e una proposta di modifica al codice per aggiungere un'API di esportazione, un flusso delle modifiche e identificativi delle fonti. Nessuna delle due è stata ancora inviata. Lo scopo è rendere il catalogo più facile da riutilizzare e da verificare.",
+    "en": "Draft reports for the maintainers of the EU OSS Catalogue were prepared, along with a code change proposal that adds an export API, a change feed and source identifiers. Neither has been submitted yet. The aim is to make the catalogue easier to reuse and to check."
+   },
+   "commit": [
+    "hermescenter/eu-reuse-software-catalogue@e94719a204",
+    "hermescenter/eu-reuse-software-catalogue@fa2b352c40"
+   ],
+   "n_commit": 2,
+   "issue": [],
+   "link": []
+  },
+  {
+   "id": "2026-12-14-eu-reuse-3",
    "contesto": "eu-reuse",
    "tipo": "dati",
    "rilevante": false,
    "titolo": {
-    "it": "Interrogazioni ripetute a ChatGPT e DeepSeek: prime risposte grezze",
-    "en": "Repeated queries to ChatGPT and DeepSeek: first raw answers"
+    "it": "Rilevazione sui modelli linguistici: ripresi i run con ChatGPT e DeepSeek",
+    "en": "Language model survey: ChatGPT and DeepSeek runs resumed"
    },
    "sintesi": {
-    "it": "Dopo una fase di attesa per un nuovo accesso, sono state raccolte le prime risposte grezze di ChatGPT e DeepSeek previste dalla rilevazione sui modelli linguistici; la raccolta è ancora in corso ed è stato corretto un problema con le risposte bloccate.",
-    "en": "After a pause pending a new login, the first raw answers from ChatGPT and DeepSeek planned in the language-model survey were collected; collection is still in progress and an issue with stalled answers was fixed."
+    "it": "Le interrogazioni a ChatGPT e DeepSeek, bloccate in attesa di un nuovo accesso, sono state messe in coda e poi riprese. Le prime risposte grezze sono state salvate ed è stato corretto un problema con le risposte che restavano bloccate. La rilevazione è ancora in corso.",
+    "en": "Queries to ChatGPT and DeepSeek, which were blocked until a new login, were queued and then resumed. The first raw answers were saved and a problem with stalled answers was fixed. The survey is still in progress."
    },
    "commit": [
     "hermescenter/eu-reuse-software-catalogue@895c8f602f",
     "hermescenter/eu-reuse-software-catalogue@e7d57729b6"
+   ],
+   "n_commit": 2,
+   "issue": [],
+   "link": []
+  },
+  {
+   "id": "2026-12-14-opensource1st-1",
+   "contesto": "opensource1st",
+   "tipo": "pubblicazione",
+   "rilevante": true,
+   "titolo": {
+    "it": "Pubblicata la pagina sulla copertura del catalogo UE del software open source",
+    "en": "Coverage page for the EU Open Source Software Catalogue published"
+   },
+   "sintesi": {
+    "it": "Completata la raccolta delle schede del catalogo UE del software open source (EU OSS Catalogue). Le fonti federate sono state ricostruite dal codice sorgente pubblico del portale. La nuova pagina /en/eu-oss/ mostra per ogni software se è coperto, coperto indirettamente o mancante, con il primo ostacolo. Riporta anche le quote per paese e per catalogo, le perdite di sincronizzazione, le schede ferme e i campi persi, con i dati scaricabili. Un piano di miglioramento (/en/eu-oss/plan/) fissa obiettivi che la pagina tiene sotto controllo.",
+    "en": "The harvest of listings from the EU Open Source Software Catalogue (EU OSS Catalogue) is complete. Its federated sources were reconstructed from the portal's public source code. The new /en/eu-oss/ page shows for each software whether it is covered, indirectly covered or missing, along with the first blocker. It also reports shares by country and by catalogue, sync losses, frozen entries and lost fields, with downloadable data. An improvement plan (/en/eu-oss/plan/) sets targets that the page tracks."
+   },
+   "commit": [
+    "hermescenter/opensource1st@f72e54a37f",
+    "hermescenter/opensource1st@5250b75d34",
+    "hermescenter/opensource1st@1dec75ff97",
+    "hermescenter/opensource1st@ae40f1bfb1",
+    "hermescenter/opensource1st@459e0cb86b",
+    "hermescenter/opensource1st@08a4390a72"
+   ],
+   "n_commit": 6,
+   "issue": [
+    "hermescenter/opensource1st#9",
+    "hermescenter/opensource1st#10"
+   ],
+   "link": [
+    "https://hermescenter.github.io/opensource1st/"
+   ]
+  },
+  {
+   "id": "2026-12-14-opensource1st-3",
+   "contesto": "opensource1st",
+   "tipo": "dati",
+   "rilevante": true,
+   "titolo": {
+    "it": "Nuove interrogazioni a ChatGPT e DeepSeek: 590 nuovi fatti verificati",
+    "en": "New ChatGPT and DeepSeek queries: 590 new verified facts"
+   },
+   "sintesi": {
+    "it": "ChatGPT e DeepSeek sono stati interrogati di nuovo per individuare norme e fonti. Ora ci sono tutte le risposte di ChatGPT (21 su 21), mentre DeepSeek è parziale (20 su 28): 8 interrogazioni non sono riuscite per una disconnessione dell'account. Dei 1.681 elementi candidati, 1.293 sono stati verificati sulle fonti, di cui 590 nuovi.",
+    "en": "ChatGPT and DeepSeek were queried again to identify rules and sources. All ChatGPT answers are now in (21 of 21), while DeepSeek is partial (20 of 28): 8 queries failed because the account was logged out. Of the 1,681 candidates, 1,293 were verified against sources, 590 of them new."
+   },
+   "commit": [
+    "hermescenter/opensource1st@cf557f5e12",
+    "hermescenter/opensource1st@64ca7aee80",
+    "hermescenter/opensource1st@0696472b46",
+    "hermescenter/opensource1st@d9ad604065"
+   ],
+   "n_commit": 4,
+   "issue": [],
+   "link": [
+    "https://hermescenter.github.io/opensource1st/"
+   ]
+  },
+  {
+   "id": "2026-12-14-opensource1st-2",
+   "contesto": "opensource1st",
+   "tipo": "metodo",
+   "rilevante": false,
+   "titolo": {
+    "it": "Schema delle capacità pre-acquisto e bozze di proposte per il catalogo UE",
+    "en": "Pre-market capabilities schema and draft proposals for the EU catalogue"
+   },
+   "sintesi": {
+    "it": "Definito uno schema delle informazioni utili a valutare il software prima dell'acquisto. Lo schema è confrontato con publiccode.yml, ADMS-AP e il catalogo UE, con la copertura misurata e una proposta di estensione. Preparate anche bozze di segnalazioni ai gestori del catalogo e una proposta di modifica per un'API di esportazione, un flusso delle modifiche e identificativi delle fonti. Nessuna di queste è ancora stata inviata.",
+    "en": "A schema was defined for the information needed to evaluate software before purchase. It is mapped to publiccode.yml, ADMS-AP and the EU catalogue, with measured coverage and an extension proposal. Draft reports to the catalogue maintainers were also prepared, along with a patch proposal for an export API, a change feed and source identifiers. None of these has been submitted yet."
+   },
+   "commit": [
+    "hermescenter/opensource1st@c5b53648e7",
+    "hermescenter/opensource1st@a05b3c3517",
+    "hermescenter/opensource1st@3062f425f5"
+   ],
+   "n_commit": 3,
+   "issue": [
+    "hermescenter/opensource1st#9",
+    "hermescenter/opensource1st#10",
+    "hermescenter/opensource1st#11",
+    "hermescenter/opensource1st#12"
+   ],
+   "link": []
+  },
+  {
+   "id": "2026-12-14-opensource1st-4",
+   "contesto": "opensource1st",
+   "tipo": "documentazione",
+   "rilevante": false,
+   "titolo": {
+    "it": "Spiegato il nome «Open Source First»",
+    "en": "The name “Open Source First” explained"
+   },
+   "sintesi": {
+    "it": "Aggiunta una spiegazione del nome del progetto. «Open Source First» indica l'analisi comparata di come, negli appalti pubblici dell'UE, il software viene valutato prima dell'acquisto.",
+    "en": "An explanation of the project's name was added. “Open Source First” refers to the comparative analysis of how software is evaluated before purchase in EU public procurement."
+   },
+   "commit": [
+    "hermescenter/opensource1st@93f82e271b"
+   ],
+   "n_commit": 1,
+   "issue": [],
+   "link": [
+    "https://hermescenter.github.io/opensource1st/"
+   ]
+  },
+  {
+   "id": "2026-12-14-opensource1st-5",
+   "contesto": "opensource1st",
+   "tipo": "infrastruttura",
+   "rilevante": false,
+   "titolo": {
+    "it": "Approfondimento giuridico settimanale a budget limitato e bot Telegram",
+    "en": "Weekly budget-capped legal deep-dive and Telegram bot"
+   },
+   "sintesi": {
+    "it": "Avviato un approfondimento giuridico settimanale, una giurisdizione alla volta, con un tetto di spesa e il consumo registrato. Configurato anche un bot Telegram con un messaggio di benvenuto fissato e modificabile; l'aggiornamento settimanale non viene inviato nelle settimane senza attività.",
+    "en": "A weekly legal deep-dive was set up, one jurisdiction at a time, with a spending cap and usage logged. A Telegram bot was also configured with a pinned, editable welcome post; the weekly update is not sent in weeks with no activity."
+   },
+   "commit": [
+    "hermescenter/opensource1st@609edbfea6",
+    "hermescenter/opensource1st@736cac6a2f"
    ],
    "n_commit": 2,
    "issue": [],

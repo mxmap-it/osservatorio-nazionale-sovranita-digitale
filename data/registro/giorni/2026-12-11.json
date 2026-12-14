@@ -3,7 +3,9 @@
  "settimana": "2026-W50",
  "fonte": {
   "spesa-ict": "c11121d955812fce",
-  "valutazione-comparativa": "8c25a42498c8eb8f"
+  "valutazione-comparativa": "8c25a42498c8eb8f",
+  "eu-reuse": "",
+  "opensource1st": "b5a404bd00b1fa67"
  },
  "voci": [
   {
@@ -128,6 +130,89 @@
    "link": [
     "https://valutazionecomparativa.it/"
    ]
+  },
+  {
+   "id": "2026-12-11-opensource1st-1",
+   "contesto": "opensource1st",
+   "tipo": "dati",
+   "rilevante": true,
+   "titolo": {
+    "it": "Mappatura open source: enti di Europa meridionale, nordica, baltica e centro-orientale",
+    "en": "Open-source mapping: entities in Southern, Nordic, Baltic and Central-Eastern Europe"
+   },
+   "sintesi": {
+    "it": "Sono stati aggiunti alla mappatura gli enti di due gruppi di paesi: il gruppo B (Italia, Spagna, Portogallo, Malta, Cipro, Grecia), con le piattaforme di sviluppo del codice (forge) verificate, e il gruppo C (paesi nordici e baltici, Irlanda, Europa centro-orientale), insieme agli script per costruire i dati. Per ogni gruppo è pubblicato il registro delle interrogazioni ai modelli linguistici usati nella raccolta, così il procedimento resta verificabile; la mappatura è ancora in corso.",
+    "en": "Entities from two groups of countries have been added to the mapping: group B (Italy, Spain, Portugal, Malta, Cyprus, Greece), with verified code-hosting platforms (forges), and group C (Nordic and Baltic countries, Ireland, Central-Eastern Europe), together with the scripts used to build the data. For each group, the log of queries to the language models used in the collection is published, so the process remains verifiable; the mapping is still in progress."
+   },
+   "commit": [
+    "hermescenter/opensource1st@a71668af81",
+    "hermescenter/opensource1st@704b696076"
+   ],
+   "n_commit": 2,
+   "issue": [],
+   "link": [
+    "https://hermescenter.github.io/opensource1st/"
+   ]
+  },
+  {
+   "id": "2026-12-11-opensource1st-2",
+   "contesto": "opensource1st",
+   "tipo": "metodo",
+   "rilevante": false,
+   "titolo": {
+    "it": "Metodo e prompt per mappare l'open source di città, regioni e società in-house",
+    "en": "Method and prompt for mapping open source in cities, regions and in-house companies"
+   },
+   "sintesi": {
+    "it": "È stata scritta la metodologia, con il relativo prompt, per censire come città, regioni e società in-house pubbliche producono e pubblicano software open source. Fissa criteri comuni prima della raccolta dei dati paese per paese.",
+    "en": "The methodology, with its prompt, has been written for surveying how cities, regions and public in-house companies produce and publish open-source software. It sets common criteria before the country-by-country data collection."
+   },
+   "commit": [
+    "hermescenter/opensource1st@f6b1cc1632"
+   ],
+   "n_commit": 1,
+   "issue": [],
+   "link": []
+  },
+  {
+   "id": "2026-12-11-opensource1st-3",
+   "contesto": "opensource1st",
+   "tipo": "metodo",
+   "rilevante": false,
+   "titolo": {
+    "it": "Controllo incrociato: tutti i dataset da passare in ogni modello linguistico",
+    "en": "Cross-check: all datasets to be run through every language model"
+   },
+   "sintesi": {
+    "it": "È stato aperto un compito per far elaborare tutti i dataset della mappatura a ciascuno dei modelli linguistici usati, così da confrontarne i risultati. Mancano ancora le elaborazioni con Gemini e Mistral.",
+    "en": "A task has been opened to have all mapping datasets processed by each of the language models used, so that their results can be compared. Runs with Gemini and Mistral are still missing."
+   },
+   "commit": [
+    "hermescenter/opensource1st@63c7de399a"
+   ],
+   "n_commit": 1,
+   "issue": [],
+   "link": []
+  },
+  {
+   "id": "2026-12-11-opensource1st-4",
+   "contesto": "opensource1st",
+   "tipo": "documentazione",
+   "rilevante": false,
+   "titolo": {
+    "it": "Obiettivo di lungo periodo: uno strumento di ricerca del riuso per i funzionari pubblici",
+    "en": "Long-term goal: a reuse finder for public officers"
+   },
+   "sintesi": {
+    "it": "Tra le attività future è stato registrato uno strumento che aiuti i funzionari pubblici a trovare software già esistente da riusare prima di acquistarne di nuovo. Per ora è un obiettivo di lungo periodo, non un lavoro avviato.",
+    "en": "A tool to help public officers find existing software to reuse before buying new software has been recorded among future activities. For now it is a long-term goal, not work in progress."
+   },
+   "commit": [
+    "hermescenter/opensource1st@d319b75181"
+   ],
+   "n_commit": 1,
+   "issue": [],
+   "link": []
   }
  ],
  "kpi": {

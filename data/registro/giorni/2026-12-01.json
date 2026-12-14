@@ -4,7 +4,9 @@
  "fonte": {
   "spesa-ict": "43ddcdad8f33b026",
   "pvl-at": "640588c874a0fe15",
-  "mxmap": "00157201a0b7b4c4"
+  "mxmap": "00157201a0b7b4c4",
+  "eu-reuse": "",
+  "opensource1st": "dc250aa1866a5049"
  },
  "voci": [
   {
@@ -293,6 +295,51 @@
    "n_commit": 10,
    "issue": [],
    "link": []
+  },
+  {
+   "id": "2026-12-01-opensource1st-1",
+   "contesto": "opensource1st",
+   "tipo": "pubblicazione",
+   "rilevante": true,
+   "titolo": {
+    "it": "Pubblicata la prima versione (v0.1.0) di Open Source First",
+    "en": "First version (v0.1.0) of Open Source First published"
+   },
+   "sintesi": {
+    "it": "È online la prima versione della ricerca comparata sulla valutazione del software prima dell'acquisto negli appalti pubblici dell'UE: copre i 27 Stati membri e le istituzioni dell'UE, in 24 lingue ufficiali. In attesa del dominio dedicato, il sito è servito da hermescenter.github.io/opensource1st.",
+    "en": "The first version of the comparative research on software evaluation before purchase in EU public procurement is online: it covers the 27 member states and the EU institutions, in 24 official languages. Until the dedicated domain is ready, the site is served from hermescenter.github.io/opensource1st."
+   },
+   "commit": [
+    "hermescenter/opensource1st@813df14733",
+    "hermescenter/opensource1st@328d787733"
+   ],
+   "n_commit": 2,
+   "issue": [],
+   "link": [
+    "https://hermescenter.github.io/opensource1st/"
+   ]
+  },
+  {
+   "id": "2026-12-01-opensource1st-2",
+   "contesto": "opensource1st",
+   "tipo": "sviluppo",
+   "rilevante": false,
+   "titolo": {
+    "it": "Anteprime social, sitemap multilingue, robots.txt e llms.txt per il sito",
+    "en": "Social previews, multilingual sitemap, robots.txt and llms.txt for the site"
+   },
+   "sintesi": {
+    "it": "Ogni pagina ha ora anteprime localizzate per i social e metadati strutturati che descrivono i dati come dataset scaricabile (data.json). Una sitemap con le versioni linguistiche, robots.txt e i file llms.txt rendono il contenuto più facile da trovare e riutilizzare per motori di ricerca e strumenti automatici.",
+    "en": "Every page now has localized social media previews and structured metadata describing the data as a downloadable dataset (data.json). A sitemap listing the language versions, robots.txt and llms.txt files make the content easier for search engines and automated tools to find and reuse."
+   },
+   "commit": [
+    "hermescenter/opensource1st@f06dcdffbd"
+   ],
+   "n_commit": 1,
+   "issue": [],
+   "link": [
+    "https://hermescenter.github.io/opensource1st/"
+   ]
   }
  ]
 }

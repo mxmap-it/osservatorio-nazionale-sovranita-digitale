@@ -3,7 +3,9 @@
  "settimana": "2026-W50",
  "fonte": {
   "spesa-ict": "1769bde1eb03bbef",
-  "valutazione-comparativa": "c0103dbbb977d2e8"
+  "valutazione-comparativa": "c0103dbbb977d2e8",
+  "eu-reuse": "",
+  "opensource1st": "d6741cdc0dfd6c2d"
  },
  "voci": [
   {
@@ -174,6 +176,28 @@
     "hermescenter/valutazionecomparativa#29"
    ],
    "link": []
+  },
+  {
+   "id": "2026-12-10-opensource1st-1",
+   "contesto": "opensource1st",
+   "tipo": "pubblicazione",
+   "rilevante": true,
+   "titolo": {
+    "it": "Pubblicata la mappa dei cataloghi di software open source riusabile nelle PA dell'UE",
+    "en": "Map of reusable open-source software catalogues in EU public administrations published"
+   },
+   "sintesi": {
+    "it": "È disponibile una mappa dei cataloghi di software open source riusabile gestiti dalle pubbliche amministrazioni dell'UE, pubblicata come dati, report, pagina del sito e API. Serve a capire dove le amministrazioni possono cercare software da riusare prima di acquistarlo.",
+    "en": "A map of reusable open-source software catalogues run by EU public administrations is now available, published as data, a report, a site page and an API. It helps show where administrations can look for software to reuse before buying it."
+   },
+   "commit": [
+    "hermescenter/opensource1st@35d58c6bf6"
+   ],
+   "n_commit": 1,
+   "issue": [],
+   "link": [
+    "https://hermescenter.github.io/opensource1st/"
+   ]
   }
  ]
 }
