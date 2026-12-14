@@ -95,6 +95,6 @@
     "sito": "https://preferiamosoftwarelibero.it/",
     "colore": "#007A52",
     "emoji": "🤝",
-    "escludi": ["^Registro attività: aggiornamento automatico", "^Merge (pull request|branch)"]
+    "escludi": ["^Gare aperte: aggiornamento quotidiano", "^Registro attività: aggiornamento automatico", "^Merge (pull request|branch)"]
   }
 ]
