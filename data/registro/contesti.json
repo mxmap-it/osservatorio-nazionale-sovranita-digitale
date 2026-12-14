@@ -71,5 +71,17 @@
     "colore": "#0FA38C",
     "emoji": "🔁",
     "escludi": ["^Registro attività: aggiornamento automatico", "^Activity log: automatic update", "^Merge (pull request|branch)"]
+  },
+  {
+    "id": "opensource1st",
+    "nome": {"it": "Open Source First — analisi comparata UE della valutazione pre-acquisto del software", "en": "Open Source First — EU comparative analysis of pre-market software evaluation"},
+    "breve": {"it": "Open Source First", "en": "Open Source First"},
+    "descrizione": "Analisi comparata delle regole che, negli stati, nelle regioni e nelle grandi città dell'UE, impongono di valutare il software (riuso, open source) prima di acquistarlo; cataloghi, tassonomia, enti e associazioni; ogni fatto con la fonte ufficiale aperta; pipeline aperta ai contributi di agenti AI.",
+    "repo": ["hermescenter/opensource1st"],
+    "pubblico": true,
+    "sito": "https://hermescenter.github.io/opensource1st/",
+    "colore": "#5B3FA0",
+    "emoji": "📜",
+    "escludi": ["^SNAPSHOTS: weekly snapshot", "^access index regenerated", "^Registro attività: aggiornamento automatico", "^Merge (pull request|branch)"]
   }
 ]
