@@ -64,7 +64,7 @@
     "id": "eu-reuse",
     "nome": {"it": "EU Reuse Software Catalogue — software pubblico riusabile in Europa", "en": "EU Reuse Software Catalogue — reusable public-sector software in Europe"},
     "breve": {"it": "EU Reuse", "en": "EU Reuse"},
-    "descrizione": "Progetto di Hermes Center (separato da Open Source First il 14/12/2026): indice unico del software pubblico riusabile e open source dei cataloghi europei, nazionali, regionali e locali; abbinamento dello stesso software tra cataloghi; enti, società in-house e associazioni; audit di salute dei cataloghi e studio dell'EU OSS Catalogue; regole prima dell'acquisto di software per paese (sintesi di Open Source First).",
+    "descrizione": "Progetto separato da Open Source First il 14/12/2026: indice unico del software pubblico riusabile e open source dei cataloghi europei, nazionali, regionali e locali; abbinamento dello stesso software tra cataloghi; enti, società in-house e associazioni; audit di salute dei cataloghi e studio dell'EU OSS Catalogue; regole prima dell'acquisto di software per paese (sintesi di Open Source First).",
     "repo": ["hermescenter/eu-reuse-software-catalogue"],
     "pubblico": true,
     "sito": "https://hermescenter.github.io/eu-reuse-software-catalogue/",
