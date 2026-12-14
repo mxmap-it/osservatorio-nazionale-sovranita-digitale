@@ -84,5 +84,17 @@
     "colore": "#5B3FA0",
     "emoji": "📜",
     "escludi": ["^SNAPSHOTS: weekly snapshot", "^access index regenerated", "^Registro attività: aggiornamento automatico", "^Merge (pull request|branch)"]
+  },
+  {
+    "id": "preferiamo-software-libero",
+    "nome": {"it": "Preferiamo Software Libero — richieste di equivalenti libere nelle gare di software", "en": "Preferiamo Software Libero — requests for free-software equivalents in public software tenders"},
+    "breve": {"it": "Preferiamo Software Libero", "en": "Prefer Free Software"},
+    "descrizione": "Progetto di Hermes Center: operatori economici del software libero, tramite un'associazione capofila, chiedono alle PA nelle gare di software di poter offrire soluzioni equivalenti libere e in riuso (art. 68 CAD); gare dall'Osservatorio, invii con Accesso Civico Online, cruscotto delle risposte, sito preferiamosoftwarelibero.it.",
+    "repo": ["hermescenter/preferiamosoftwarelibero"],
+    "pubblico": true,
+    "sito": "https://preferiamosoftwarelibero.it/",
+    "colore": "#007A52",
+    "emoji": "🤝",
+    "escludi": ["^Registro attività: aggiornamento automatico", "^Merge (pull request|branch)"]
   }
 ]

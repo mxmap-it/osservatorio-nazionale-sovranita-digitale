@@ -424,7 +424,7 @@ pagine. Lo stesso dato alimenta un **bot Telegram**.
 
 - **Contesti** in `data/registro/contesti.json` (oggi: MxMap.it, Spesa ICT,
   Osservatorio, PVL/IndicePA/Trasparenza, Valutazione Comparativa di Hermes Center, EU Reuse,
-  Open Source First). Per aggiungerne uno basta una voce con i suoi repo: nessuna modifica al codice.
+  Open Source First, Preferiamo Software Libero). Per aggiungerne uno basta una voce con i suoi repo: nessuna modifica al codice.
   Un repo nato **separandosi** da un altro ne eredita la storia: `"dal": "AAAA-MM-GG"` fa ignorare
   i commit precedenti, che sono già nel contesto d'origine (es. `eu-reuse` dal 14/12/2026).
 - **Strumento unico:** `tools/registro/registro.py` (raccogli · sintetizza ·
