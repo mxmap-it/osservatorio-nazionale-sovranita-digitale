@@ -1150,7 +1150,16 @@
   "hermescenter/opensource1st@736cac6a2f",
   "hermescenter/opensource1st@f427965cfc",
   "hermescenter/opensource1st@834305d7d3",
-  "hermescenter/opensource1st@0c894b8833"
+  "hermescenter/opensource1st@0c894b8833",
+  "mxmap-it/osservatorio-nazionale-sovranita-digitale@33ec284d05",
+  "mxmap-it/osservatorio-nazionale-sovranita-digitale@ef87b752a4",
+  "mxmap-it/osservatorio-nazionale-sovranita-digitale@ceb2462ec9",
+  "mxmap-it/osservatorio-nazionale-sovranita-digitale@2c5700d8b4",
+  "mxmap-it/osservatorio-nazionale-sovranita-digitale@fb9b162c70",
+  "mxmap-it/osservatorio-nazionale-sovranita-digitale@982edab1dd",
+  "hermescenter/preferiamosoftwarelibero@ae71d5bfa9",
+  "hermescenter/preferiamosoftwarelibero@e9400a0f2f",
+  "hermescenter/preferiamosoftwarelibero@9f6cc0cbf1"
  ],
  "voci_postate": [
   "2026-05-02-mxmap-1",
@@ -1579,7 +1588,9 @@
   "2026-12-14-opensource1st-1",
   "2026-12-14-opensource1st-3",
   "2026-12-14-eu-reuse-6",
-  "2026-12-14-opensource1st-4"
+  "2026-12-14-opensource1st-4",
+  "2026-12-14-osservatorio-1",
+  "2026-12-14-preferiamo-software-libero-1"
  ],
  "giornaliero": "2026-12-13",
  "settimanale": "2026-W50"
