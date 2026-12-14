@@ -1166,7 +1166,14 @@
   "hermescenter/preferiamosoftwarelibero@5f6b935e6c",
   "hermescenter/preferiamosoftwarelibero@6196709d43",
   "hermescenter/preferiamosoftwarelibero@01596cb608",
-  "hermescenter/preferiamosoftwarelibero@41e5a82057"
+  "hermescenter/preferiamosoftwarelibero@41e5a82057",
+  "hermescenter/valutazionecomparativa@3cd3e4264e",
+  "hermescenter/valutazionecomparativa@f4d472412a",
+  "hermescenter/valutazionecomparativa@8ad665a2b0",
+  "hermescenter/valutazionecomparativa@18d72eb449",
+  "hermescenter/valutazionecomparativa@de64aecec8",
+  "hermescenter/valutazionecomparativa@4c5d472181",
+  "hermescenter/valutazionecomparativa@6dcf8efec2"
  ],
  "voci_postate": [
   "2026-05-02-mxmap-1",
@@ -1601,7 +1608,8 @@
   "2026-12-14-spesa-ict-1",
   "2026-12-14-preferiamo-software-libero-2",
   "2026-12-14-preferiamo-software-libero-3",
-  "2026-12-14-preferiamo-software-libero-4"
+  "2026-12-14-preferiamo-software-libero-4",
+  "2026-12-14-valutazione-comparativa-1"
  ],
  "giornaliero": "2026-12-13",
  "settimanale": "2026-W50"
