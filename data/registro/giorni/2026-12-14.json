@@ -2,7 +2,8 @@
  "data": "2026-12-14",
  "settimana": "2026-W51",
  "fonte": {
-  "spesa-ict": "84acd01c774db98c"
+  "spesa-ict": "84acd01c774db98c",
+  "pvl-at": "eca322e055f52a4d"
  },
  "voci": [
   {
@@ -28,6 +29,42 @@
    "link": [
     "https://analisi-spesa-ict.mxmap.it/"
    ]
+  },
+  {
+   "id": "2026-12-14-pvl-at-1",
+   "contesto": "pvl-at",
+   "tipo": "pubblicazione",
+   "rilevante": true,
+   "titolo": {
+    "it": "Nuova pagina «Come funziona» con i diagrammi dei cinque flussi di lavoro",
+    "en": "New \"How it works\" page with diagrams of the five workflows"
+   },
+   "sintesi": {
+    "it": "Cinque diagrammi illustrano i flussi dell'Osservatorio: monitoraggio, Amministrazione trasparente, visibilità dei siti (PVL), richieste FOIA e pubblicazione. Sono raccolti nella nuova pagina «Come funziona» e ripresi nella home e nelle pagine metodo, PVL e Violazioni, così che chiunque possa capire come si arriva ai dati pubblicati.",
+    "en": "Five diagrams illustrate the Observatory's workflows: monitoring, Transparent Administration, website visibility (PVL), FOIA requests and publication. They are collected on the new \"How it works\" page and shown on the home page and on the method, PVL and Violations pages, so that anyone can understand how the published data are produced."
+   },
+   "commit": [],
+   "n_commit": 1,
+   "issue": [],
+   "link": []
+  },
+  {
+   "id": "2026-12-14-pvl-at-2",
+   "contesto": "pvl-at",
+   "tipo": "sviluppo",
+   "rilevante": false,
+   "titolo": {
+    "it": "«Lavori in corso» mostra lo stato reale di 34 attività",
+    "en": "\"Work in progress\" shows the actual status of 34 activities"
+   },
+   "sintesi": {
+    "it": "Un registro unico descrive 34 attività, automatiche o manuali, e la pagina «Lavori in corso» ne mostra lo stato effettivo: in corso, pronta, in attesa con il motivo, pianificata con la prossima esecuzione, ferma o conclusa con la data. Ci sono contatori per stato, filtri per pilastro e tipo e l'elenco delle prossime 24 ore. Con il nuovo calcolo la verifica di controllo di dicembre non risulta più conclusa.",
+    "en": "A single register describes 34 activities, automated or manual, and the \"Work in progress\" page shows their actual status: running, ready, waiting with the reason, scheduled with the next run, stopped or completed with the date. There are counters by status, filters by pillar and type, and a list of the next 24 hours. With the new calculation, the December cross-check no longer shows as completed."
+   },
+   "commit": [],
+   "n_commit": 1,
+   "issue": [],
+   "link": []
   }
  ]
 }

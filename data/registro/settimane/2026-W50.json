@@ -1,0 +1,81 @@
+{
+ "settimana": "2026-W50",
+ "dal": "2026-12-07",
+ "al": "2026-12-13",
+ "fonte": "a1b74ddb54427e4f",
+ "titolo": {
+  "it": "Dati replicabili e lavoro aperto: snapshot settimanali, code pubbliche e il progetto art. 68 CAD",
+  "en": "Replicable data and open work: weekly snapshots, public queues and the Art. 68 CAD project"
+ },
+ "sintesi": {
+  "it": "Questa settimana MxMap.it, Analisi della spesa ICT, Monitor della trasparenza e Osservatorio hanno pubblicato snapshot dei dati. Alcuni sono stati verificati con una replica da zero, per permettere a chiunque di riprodurre i risultati. Sono state aperte anche code pubbliche di compiti per contributori esterni, compresi gli agenti AI, ed è stata introdotta la regola di un ticket GitHub per ogni attività. Nel merito, l'analisi della spesa ICT ha ridotto l'incerto a 10,31 mld, con campagne di accesso civico che ne coprono il 90,2%. Nel Monitor le sezioni Amministrazione trasparente confermate sono salite da 732 a 3.711. È partito inoltre il progetto Valutazione Comparativa (art. 68 CAD), con 114 documenti già analizzati.",
+  "en": "This week MxMap.it, ICT Spending Analysis, the Transparency Monitor and the Observatory published data snapshots. Some were verified by a from-scratch replication, so that anyone can reproduce the results. Public task queues were also opened to external contributors, AI agents included, and the rule of one GitHub ticket per activity was introduced. On substance, the ICT spending analysis reduced the uncertain share to €10.31 bn, with civic access campaigns covering 90.2% of it. In the Monitor, confirmed Amministrazione trasparente (Transparent Administration) sections rose from 732 to 3,711. The Valutazione Comparativa project (Art. 68 CAD) also started, with 114 documents already analysed."
+ },
+ "punti": [
+  {
+   "contesto": "mxmap",
+   "testo": {
+    "it": "Il primo snapshot settimanale pubblico (2026-W50, 53 MB) è stato replicato da zero, con 1.149 file identici e 872 test superati. Un errore DNS temporaneo non fa più perdere la classificazione di un ente per un massimo di 7 giorni. Inoltre la scansione notturna prosegue anche quando IndicePA non risponde. È stata aperta una coda di 1.544 compiti per contributori, anche automatici. Gli indicatori sono stabili: extra-UE 43,5% su 22.937 enti, copertura 94,28%.",
+    "en": "The first public weekly snapshot (2026-W50, 53 MB) was replicated from scratch, with 1,149 identical files and 872 tests passed. A temporary DNS error no longer causes an entity to lose its classification, for up to 7 days. The nightly scan also continues when IndicePA does not respond. A queue of 1,544 tasks was opened to contributors, automated ones included. Indicators are stable: extra-EU 43.5% of 22,937 entities, coverage 94.28%."
+   },
+   "voci": [
+    "2026-12-13-mxmap-2",
+    "2026-12-13-mxmap-3",
+    "2026-12-13-mxmap-1",
+    "2026-12-13-mxmap-4"
+   ]
+  },
+  {
+   "contesto": "spesa-ict",
+   "testo": {
+    "it": "Con la versione 1.1 del risultato parziale l'incerto scende da 11,94 a 10,31 mld e le campagne di accesso civico ne coprono il 90,2%. Le campagne ricalcolate contano 13.089 richieste a 8.068 enti. Sono stati pubblicati i dati per 667.303 CIG, riprodotti identici (18 file su 18) da un clone pulito. Il codice è sotto licenza AGPL-3.0 ed è aperta una coda di 696 compiti per contributori.",
+    "en": "With version 1.1 of the partial result, the uncertain share falls from €11.94 bn to €10.31 bn and civic access campaigns cover 90.2% of it. The recalculated campaigns total 13,089 requests to 8,068 entities. Data for 667,303 CIGs were published and reproduced identically (18 files out of 18) from a clean clone. The code is licensed under AGPL-3.0 and a queue of 696 tasks is open to contributors."
+   },
+   "voci": [
+    "2026-12-07-spesa-ict-1",
+    "2026-12-07-spesa-ict-2",
+    "2026-12-07-spesa-ict-4",
+    "2026-12-13-spesa-ict-1"
+   ]
+  },
+  {
+   "contesto": "pvl-at",
+   "testo": {
+    "it": "Ci sono un imbuto di conferma prima di dichiarare un ente in violazione, ingressi alternativi al sito IndicePA e nuovi stati (senza struttura obbligatoria, certificato TLS non valido, solo a browser). Con questi strumenti le sezioni Amministrazione trasparente confermate sono passate da 732 a 3.711. Sono stati pubblicati il nuovo sito del Monitor e il primo snapshot settimanale dei dati, prove comprese (24,3 GB). È stata aperta anche una coda di ricerca sui 3.119 enti la cui sezione non è stata trovata.",
+    "en": "There is a confirmation funnel before an entity is declared in violation, alternative entry points beyond the IndicePA site and new statuses (missing mandatory structure, invalid TLS certificate, browser-only). With these tools, confirmed Amministrazione trasparente sections went from 732 to 3,711. The new Monitor website and the first weekly data snapshot, evidence included (24.3 GB), were published. A research queue was also opened on the 3,119 entities whose section was not found."
+   },
+   "voci": [
+    "2026-12-09-pvl-at-3",
+    "2026-12-08-pvl-at-2",
+    "2026-12-13-pvl-at-1",
+    "2026-12-13-pvl-at-2"
+   ]
+  },
+  {
+   "contesto": "valutazione-comparativa",
+   "testo": {
+    "it": "È partito il progetto di Hermes Center sull'art. 68 del CAD, con il sito valutazionecomparativa.it. Con i criteri 0.5, sui 114 documenti analizzati 35 risultano formalmente conformi, 34 non conformi e 45 non determinabili; il merito risulta alto in 7 casi, medio in 21 e basso in 41. È in preparazione per gennaio 2027 una campagna di accesso civico su 11.713 enti e 44.594 CIG. La ricerca web ha aggiunto 153 nuove fonti.",
+    "en": "Hermes Center's project on Art. 68 of the CAD started, with the website valutazionecomparativa.it. Under criteria 0.5, of the 114 documents analysed 35 are formally compliant, 34 non-compliant and 45 undeterminable; merit is high in 7 cases, medium in 21 and low in 41. A civic access campaign covering 11,713 entities and 44,594 CIGs is being prepared for January 2027. Web searches added 153 new sources."
+   },
+   "voci": [
+    "2026-12-10-valutazione-comparativa-1",
+    "2026-12-12-valutazione-comparativa-1",
+    "2026-12-11-valutazione-comparativa-3",
+    "2026-12-13-valutazione-comparativa-1"
+   ]
+  },
+  {
+   "contesto": "osservatorio",
+   "testo": {
+    "it": "L'Osservatorio ha introdotto uno snapshot pubblico settimanale con la storia del repository, il sito costruito e le cartelle dei dati, per consentire una replica indipendente. Da questa settimana ogni attività ha un ticket GitHub. Il registro include ora anche il progetto Valutazione Comparativa.",
+    "en": "The Observatory introduced a weekly public snapshot with the repository history, the built site and the data folders, to allow independent replication. From this week every activity has a GitHub ticket. The log now also includes the Valutazione Comparativa project."
+   },
+   "voci": [
+    "2026-12-13-osservatorio-1",
+    "2026-12-13-osservatorio-2",
+    "2026-12-12-osservatorio-1"
+   ]
+  }
+ ],
+ "n_voci": 59
+}
