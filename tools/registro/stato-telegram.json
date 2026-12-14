@@ -1143,7 +1143,14 @@
   "hermescenter/opensource1st@3f220abaee",
   "hermescenter/opensource1st@2fc87d4a51",
   "hermescenter/opensource1st@996e557289",
-  "hermescenter/opensource1st@aa4372f0db"
+  "hermescenter/opensource1st@aa4372f0db",
+  "hermescenter/eu-reuse-software-catalogue@e029700c78",
+  "hermescenter/eu-reuse-software-catalogue@9318834a24",
+  "hermescenter/eu-reuse-software-catalogue@1ff5c13327",
+  "hermescenter/opensource1st@736cac6a2f",
+  "hermescenter/opensource1st@f427965cfc",
+  "hermescenter/opensource1st@834305d7d3",
+  "hermescenter/opensource1st@0c894b8833"
  ],
  "voci_postate": [
   "2026-05-02-mxmap-1",
@@ -1570,7 +1577,9 @@
   "2026-12-14-eu-reuse-5",
   "2026-12-14-eu-reuse-7",
   "2026-12-14-opensource1st-1",
-  "2026-12-14-opensource1st-3"
+  "2026-12-14-opensource1st-3",
+  "2026-12-14-eu-reuse-6",
+  "2026-12-14-opensource1st-4"
  ],
  "giornaliero": "2026-12-13",
  "settimanale": "2026-W50"
