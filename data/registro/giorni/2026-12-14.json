@@ -4,12 +4,12 @@
  "fonte": {
   "spesa-ict": "2051ed429eda0a92",
   "pvl-at": "38855038471fc618",
-  "valutazione-comparativa": "dd49505bde53e36e",
+  "valutazione-comparativa": "66ea88d3322b41aa",
   "osservatorio": "f65f60ae4c39867f",
   "eu-reuse": "96095279c5aa4f49",
   "opensource1st": "e5d6e5a96d0ab21a",
   "mxmap": "588217e7dffbb015",
-  "preferiamo-software-libero": "b122d8685e29ea2b"
+  "preferiamo-software-libero": "abe402631eeba54d"
  },
  "voci": [
   {
@@ -214,18 +214,20 @@
    "tipo": "dati",
    "rilevante": true,
    "titolo": {
-    "it": "Corpo degli atti di acquisto di software: raccolti 583 acquisti con l'atto",
-    "en": "Corpus of software purchase records: 583 purchases collected with their records"
+    "it": "Corpo degli atti di acquisto di software: 583 acquisti con l'atto recuperato",
+    "en": "Corpus of software purchase records: 583 purchases with the record retrieved"
    },
    "sintesi": {
-    "it": "Partendo da un campione stratificato di CIG di acquisti di software, sono stati recuperati gli atti di 583 acquisti, con l'esportazione dei dati e una pagina dedicata ai numeri. Negli atti si cercano i riferimenti all'art. 68, alla valutazione comparativa, al riuso e all'open source: è la base per misurare quanto spesso la valutazione comparativa venga davvero documentata.",
-    "en": "Starting from a stratified sample of CIGs (tender identifiers) for software purchases, the records of 583 purchases were retrieved, along with a data export and a dedicated page for the figures. The records are searched for references to Article 68, comparative assessment, reuse and open source: this is the basis for measuring how often the comparative assessment is actually documented."
+    "it": "La prima raccolta del corpo degli atti si è chiusa con 583 acquisti di software di cui è stato recuperato l'atto. L'esportazione dei dati e i numeri sono stati pubblicati. I documenti raccolti sono poi entrati nella base dati e sono stati analizzati, per verificare se gli enti citano l'art. 68, la valutazione comparativa, il riuso e l'open source.",
+    "en": "The first collection of the corpus of records closed with 583 software purchases for which the record was retrieved. The data export and the figures have been published. The documents collected were then added to the database and analysed, to check whether administrations cite Art. 68, the comparative assessment, reuse and open source."
    },
    "commit": [
-    "hermescenter/valutazionecomparativa@6dcf8efec2"
+    "hermescenter/valutazionecomparativa@6dcf8efec2",
+    "hermescenter/valutazionecomparativa@57bb9b91fd"
    ],
-   "n_commit": 1,
+   "n_commit": 2,
    "issue": [
+    "hermescenter/valutazionecomparativa#47",
     "hermescenter/valutazionecomparativa#53"
    ],
    "link": [
@@ -239,11 +241,11 @@
    "rilevante": true,
    "titolo": {
     "it": "Requisiti e skill 0.6: il divieto di indicare marchi diventa obbligo formale",
-    "en": "Requirements and skills 0.6: the ban on specifying brands becomes a formal obligation"
+    "en": "Requirements and skills 0.6: the ban on naming brands becomes a formal obligation"
    },
    "sintesi": {
-    "it": "Il requisito B4 (niente marchi nei documenti di gara, salvo eccezione motivata con «o equivalente») diventa un OBBLIGO con fonte nel d.lgs. 36/2023 (art. 79 e allegato II.5) ed è requisito chiave della fase «esigenze». Test, cruscotto e metodologia sono allineati; la rianalisi delle valutazioni è in corso, quindi i numeri possono cambiare. La pagina sugli skill rimanda ora anche a uno skill complementare di ingegneri.ai sulle specifiche tecniche ICT negli appalti.",
-    "en": "Requirement B4 (no brands in tender documents, unless a justified exception with \"or equivalent\") becomes an OBLIGATION sourced in Legislative Decree 36/2023 (Art. 79 and Annex II.5) and a key requirement of the \"needs\" phase. Tests, dashboard and methodology have been aligned; the reanalysis of the assessments is in progress, so the figures may change. The skills page now also links to a complementary ingegneri.ai skill on ICT technical specifications in procurement."
+    "it": "Il requisito B4, che vieta di indicare marchi, diventa obbligatorio, con fonte il d.lgs. 36/2023 (art. 79 e allegato II.5), ed è requisito chiave della fase «esigenze». Sono ammesse solo eccezioni motivate con la formula «o equivalente». Test, cruscotto e metodologia sono stati allineati. La rianalisi dei documenti è in corso, quindi i numeri possono cambiare. La pagina sugli skill rimanda ora anche allo skill di ingegneri.ai sulle specifiche tecniche ICT negli appalti, da usare in sequenza per il capitolato.",
+    "en": "Requirement B4, which forbids naming brands, becomes mandatory, based on Legislative Decree 36/2023 (Art. 79 and Annex II.5), and is a key requirement of the \"needs\" phase. Only exceptions justified with the wording \"or equivalent\" are allowed. Tests, dashboard and methodology have been aligned. Re-analysis of the documents is under way, so the figures may change. The skills page now also links to the ingegneri.ai skill on ICT technical specifications in procurement, to be used in sequence for the tender specifications."
    },
    "commit": [
     "hermescenter/valutazionecomparativa@6dbfc47045",
@@ -265,18 +267,17 @@
    "tipo": "pubblicazione",
    "rilevante": true,
    "titolo": {
-    "it": "Nuova pagina Approfondimenti con 150 letture di terzi e piano dei contatti",
-    "en": "New Further Reading page with 150 third-party resources and outreach plan"
+    "it": "Nuova pagina «Approfondimenti» con 150 letture di terzi",
+    "en": "New \"Further reading\" page with 150 third-party resources"
    },
    "sintesi": {
-    "it": "Pubblicata la pagina approfondimenti, con 150 risorse di terzi (articoli, studi, slide, webinar, corsi, progetti, comunità), separata dalle fonti normative. È stato preparato anche un registro dei contatti con 152 destinatari in Italia (74 tra istituzioni e PA, 78 tra società civile, media, università e professionisti) e le bozze dei messaggi; i recapiti precisi restano fuori dal repository.",
-    "en": "The further reading page has been published, with 150 third-party resources (articles, studies, slides, webinars, courses, projects, communities), kept separate from the legal sources. An outreach register with 152 recipients in Italy (74 institutions and public bodies, 78 civil society, media, universities and professionals) and draft messages has also been prepared; the exact contact details remain outside the repository."
+    "it": "Il sito ha una nuova pagina che raccoglie 150 letture di terzi: articoli, studi, slide, webinar, corsi, progetti e comunità. È separata dalle fonti normative e si raggiunge dal piè di pagina e dalla pagina «Fonti e norme».",
+    "en": "The site has a new page collecting 150 third-party resources: articles, studies, slides, webinars, courses, projects and communities. It is separate from the legal sources and can be reached from the footer and from the \"Sources and rules\" page."
    },
    "commit": [
-    "hermescenter/valutazionecomparativa@b7cece2247",
-    "hermescenter/valutazionecomparativa@1e85ea3dfe"
+    "hermescenter/valutazionecomparativa@b7cece2247"
    ],
-   "n_commit": 2,
+   "n_commit": 1,
    "issue": [
     "hermescenter/valutazionecomparativa#57",
     "hermescenter/valutazionecomparativa#58"
@@ -291,21 +292,24 @@
    "tipo": "metodo",
    "rilevante": true,
    "titolo": {
-    "it": "Nuovo obiettivo 10: analisi economica ed econometrica del software nella PA",
-    "en": "New Objective 10: economic and econometric analysis of software in public administration"
+    "it": "Nuovo obiettivo: analisi economica ed econometrica del software nella PA",
+    "en": "New objective: economic and econometric analysis of software in public administration"
    },
    "sintesi": {
-    "it": "La roadmap si arricchisce di una Fase 6 dedicata all'analisi economica: base di conoscenza, lacune della ricerca, metodologia versionata per il costo totale di possesso (TCO), scenari, un rendiconto destinato alle Corti dei conti, una campagna informativa e un webinar. Home e roadmap del sito sono state aggiornate.",
-    "en": "The roadmap gains a Phase 6 devoted to economic analysis: knowledge base, research gaps, a versioned total cost of ownership (TCO) methodology, scenarios, a report intended for the Courts of Auditors, an information campaign and a webinar. The site's home page and roadmap have been updated."
+    "it": "La roadmap aggiunge una fase dedicata all'analisi economica. Comprende una base di conoscenza, le lacune della ricerca, una metodologia versionata per il costo totale di possesso (TCO), scenari, un rendiconto per le Corti dei conti, una campagna informativa e webinar. Prima delle comunicazioni agli enti e alle Corti dei conti servono due cose: valutazioni comparative già pronte a favore dell'open source e una stima del risparmio mancato.",
+    "en": "The roadmap adds a phase dedicated to economic analysis. It includes a knowledge base, the gaps in existing research, a versioned methodology for total cost of ownership (TCO), scenarios, a report for the Courts of Auditors, an information campaign and webinars. Before communicating with administrations and the Courts of Auditors, two things are needed: ready-made comparative assessments in favour of open source and an estimate of the missed savings."
    },
    "commit": [
-    "hermescenter/valutazionecomparativa@64a2a8bc72"
+    "hermescenter/valutazionecomparativa@64a2a8bc72",
+    "hermescenter/valutazionecomparativa@a05c4c2984"
    ],
-   "n_commit": 1,
+   "n_commit": 2,
    "issue": [
     "hermescenter/valutazionecomparativa#60",
     "hermescenter/valutazionecomparativa#61",
-    "hermescenter/valutazionecomparativa#68"
+    "hermescenter/valutazionecomparativa#68",
+    "hermescenter/valutazionecomparativa#69",
+    "hermescenter/valutazionecomparativa#70"
    ],
    "link": [
     "https://valutazionecomparativa.it/"
@@ -317,12 +321,12 @@
    "tipo": "sviluppo",
    "rilevante": false,
    "titolo": {
-    "it": "Pipeline riprendibile per recuperare gli atti dai portali degli enti",
-    "en": "Resumable pipeline to retrieve records from public bodies' portals"
+    "it": "Pipeline riprendibile per raccogliere gli atti di acquisto di software dai portali delle PA",
+    "en": "Resumable pipeline to collect software purchase records from public administration portals"
    },
    "sintesi": {
-    "it": "Lo strumento recupera gli atti dai principali portali di pubblicazione: ricerca per CIG nei moduli pubblici, pagine ASP.NET, siti con cifratura obsoleta, con ritmo di interrogazione cortese e uno stop dopo 3 rifiuti di fila. I file già scaricati passano direttamente alla base dati, perché alcuni link agli allegati scadono, e una pagina conta come citazione del CIG solo se non si limita a ripetere la ricerca.",
-    "en": "The tool retrieves records from the main publication portals: search by CIG in public forms, ASP.NET pages, sites with outdated encryption, with a polite request rate and a stop after 3 consecutive refusals. Files already downloaded go straight into the database, because some attachment links expire, and a page counts as citing the CIG only if it does more than echo the search."
+    "it": "È nato uno strumento che parte da un campione stratificato di CIG di software, recupera gli atti dai portali degli enti, ne estrae il testo e cerca i riferimenti all'art. 68, alla valutazione comparativa, al riuso, al comma 1-ter e all'open source. Gestisce le piattaforme più diffuse, i moduli di ricerca per CIG e i siti con configurazioni datate, interrogandoli a ritmo moderato. Una pagina pubblicherà i numeri a raccolta finita.",
+    "en": "A new tool starts from a stratified sample of software CIG codes, retrieves the records from administrations' portals, extracts their text and looks for references to Art. 68, comparative assessment, reuse, paragraph 1-ter and open source. It handles the most common platforms, CIG search forms and sites with outdated configurations, querying them at a moderate pace. A page will publish the figures once the collection is complete."
    },
    "commit": [
     "hermescenter/valutazionecomparativa@3cd3e4264e",
@@ -340,38 +344,59 @@
   {
    "id": "2026-12-14-valutazione-comparativa-6",
    "contesto": "valutazione-comparativa",
-   "tipo": "dati",
+   "tipo": "documentazione",
    "rilevante": false,
    "titolo": {
-    "it": "Base dati: scaricati e analizzati i nuovi documenti da ricerca web e corpo degli atti",
-    "en": "Database: new documents from web search and the records corpus downloaded and analysed"
+    "it": "Piano dei contatti: 152 destinatari in Italia tra istituzioni e società civile",
+    "en": "Outreach plan: 152 recipients in Italy across institutions and civil society"
    },
    "sintesi": {
-    "it": "Due aggiornamenti automatici hanno aggiunto alla base dati i documenti trovati con la ricerca web del 13 dicembre e quelli del corpo degli atti del 14 dicembre, con relativa analisi. I numeri sono riportati nel ticket di lavoro.",
-    "en": "Two automated updates added to the database the documents found through the 13 December web search and those from the 14 December records corpus, together with their analysis. The figures are reported in the work ticket."
+    "it": "È stato avviato un registro dei contatti per far conoscere il progetto. Comprende 152 destinatari: 74 tra istituzioni e PA e 78 tra società civile, media, università e professionisti. Per priorità sono 41 alta, 66 media e 45 bassa. Sono pronti i testi per i diversi tipi di destinatario. I recapiti precisi restano fuori dal repository pubblico.",
+    "en": "A contact register has been started to make the project known. It includes 152 recipients: 74 among institutions and public administrations and 78 among civil society, media, universities and professionals. By priority, 41 are high, 66 medium and 45 low. Texts for the different types of recipient are ready. Precise contact details are kept outside the public repository."
    },
    "commit": [
-    "hermescenter/valutazionecomparativa@e829cdd6f9",
-    "hermescenter/valutazionecomparativa@57bb9b91fd"
+    "hermescenter/valutazionecomparativa@1e85ea3dfe"
    ],
-   "n_commit": 2,
+   "n_commit": 1,
    "issue": [
-    "hermescenter/valutazionecomparativa#47"
+    "hermescenter/valutazionecomparativa#58"
    ],
    "link": []
   },
   {
    "id": "2026-12-14-valutazione-comparativa-7",
    "contesto": "valutazione-comparativa",
+   "tipo": "dati",
+   "rilevante": false,
+   "titolo": {
+    "it": "Base dati arricchita con nuovi documenti trovati con la ricerca web",
+    "en": "Database enriched with new documents found through web search"
+   },
+   "sintesi": {
+    "it": "I nuovi documenti trovati con la ricerca web del 13 dicembre sono stati scaricati e analizzati. I numeri sono riportati nel ticket di lavoro.",
+    "en": "The new documents found through the 13 December web search have been downloaded and analysed. The figures are reported in the work ticket."
+   },
+   "commit": [
+    "hermescenter/valutazionecomparativa@e829cdd6f9"
+   ],
+   "n_commit": 1,
+   "issue": [
+    "hermescenter/valutazionecomparativa#47"
+   ],
+   "link": []
+  },
+  {
+   "id": "2026-12-14-valutazione-comparativa-8",
+   "contesto": "valutazione-comparativa",
    "tipo": "infrastruttura",
    "rilevante": false,
    "titolo": {
-    "it": "Repository GitHub: anteprima social caricata e istruzioni di aggiornamento",
-    "en": "GitHub repository: social preview uploaded and update instructions"
+    "it": "Anteprima social del repository GitHub e istruzioni per tenerla aggiornata",
+    "en": "Social preview for the GitHub repository and instructions to keep it up to date"
    },
    "sintesi": {
-    "it": "È stata caricata l'immagine di anteprima del repository e le istruzioni interne ricordano di aggiornare descrizione, homepage e anteprima a ogni cambio di indirizzo o di logo.",
-    "en": "The repository preview image has been uploaded, and the internal instructions now note that description, homepage and preview must be updated whenever the address or logo changes."
+    "it": "È stata caricata l'anteprima social del repository su GitHub. Sono state documentate le istruzioni per aggiornare descrizione, homepage e anteprima quando cambiano l'indirizzo o il logo.",
+    "en": "The social preview of the repository has been uploaded to GitHub. Instructions have been documented for updating the description, homepage and preview when the address or logo changes."
    },
    "commit": [
     "hermescenter/valutazionecomparativa@5f425e766a",
@@ -706,12 +731,12 @@
    "tipo": "pubblicazione",
    "rilevante": true,
    "titolo": {
-    "it": "Avviato il progetto Preferiamo Software Libero: sito, dominio e gruppo Telegram",
-    "en": "Preferiamo Software Libero project launched: website, domain and Telegram group"
+    "it": "Avviato «Preferiamo Software Libero»: sito preferiamosoftwarelibero.it e gruppo Telegram",
+    "en": "«Preferiamo Software Libero» launched: preferiamosoftwarelibero.it website and Telegram group"
    },
    "sintesi": {
-    "it": "È online il sito preferiamosoftwarelibero.it, registrato per l'Associazione Hermes e servito solo in HTTPS, con le regole e le decisioni del progetto e un kit di identità. Sono attivi un bot e un gruppo Telegram, con link d'invito nel sito, che pubblicano le voci del registro dell'Osservatorio sul progetto anziché tenere un registro separato.",
-    "en": "The website preferiamosoftwarelibero.it is online, registered for the Hermes Association and served over HTTPS only, with the project's rules and decisions and an identity kit. A Telegram bot and group are active, with an invite link on the site, and they publish the Observatory's activity log entries on the project instead of keeping a separate log."
+    "it": "Nasce il progetto con cui gli operatori del software libero chiedono alle PA, nelle gare di software, di poter offrire soluzioni equivalenti libere e in riuso (art. 68 CAD). Sono online il sito sul dominio preferiamosoftwarelibero.it, con HTTPS, e un gruppo Telegram con bot che pubblica gli aggiornamenti tratti dal registro dell'Osservatorio, senza un registro separato.",
+    "en": "The project launches through which free software operators ask public administrations, in software tenders, to be allowed to offer equivalent free and reusable solutions (art. 68 of the Digital Administration Code, CAD). The website is online at preferiamosoftwarelibero.it, with HTTPS, together with a Telegram group whose bot posts updates taken from the Observatory's activity log, without a separate log."
    },
    "commit": [
     "hermescenter/preferiamosoftwarelibero@ae71d5bfa9",
@@ -738,28 +763,22 @@
    "tipo": "dati",
    "rilevante": true,
    "titolo": {
-    "it": "Rilevate le gare di software aperte: 122 lotti al 14/12/2026, con cruscotto pubblico",
-    "en": "Open software tenders collected: 122 lots as of 14/12/2026, with a public dashboard"
+    "it": "Elenco delle gare di software aperte: 122 lotti dalla PVL al 14/12/2026",
+    "en": "List of open software tenders: 122 lots from the PVL as of 14/12/2026"
    },
    "sintesi": {
-    "it": "Le gare aperte di software vengono ora raccolte dalla Pubblicità a valore legale tramite il progetto analisi-spesa-ict: 122 lotti al 14/12/2026. Per 100 gare sono stati cercati pagina del bando, piattaforma e documenti (51 con pagina e documenti), e per 96 un modello linguistico ha estratto termini e canali dei chiarimenti e prodotti indicati, con citazioni controllate (costo 13,05 USD). Il cruscotto si aggiorna ogni giorno; per decisione di metodo i nomi presenti negli atti di gara sono trattati come pubblici.",
-    "en": "Open software tenders are now collected from the legally binding public notices (PVL) through the analisi-spesa-ict project: 122 lots as of 14/12/2026. For 100 tenders the notice page, platform and documents were looked up (51 with page and documents), and for 96 a language model extracted clarification deadlines and channels and the products named, with checked quotations (cost 13.05 USD). The dashboard is updated daily; as a methodological decision, names appearing in tender documents are treated as public."
+    "it": "Le gare aperte di software vengono raccolte dalla PVL (Piattaforma pubblicità legale) tramite il progetto analisi-spesa-ict dell'Osservatorio: al 14/12/2026 risultano 122 lotti. Sono stati aperti anche i ticket nei progetti collegati per le richieste di chiarimenti tramite Accesso Civico Online e per la tavola delle categorie del catalogo EU Reuse.",
+    "en": "Open software tenders are collected from the PVL (legal publicity platform) through the Observatory's analisi-spesa-ict project: as of 14/12/2026 there are 122 lots. Tickets were also opened in the related projects for clarification requests via Accesso Civico Online and for the category table of the EU Reuse catalogue."
    },
    "commit": [
     "hermescenter/preferiamosoftwarelibero@059c24fa7a",
-    "hermescenter/preferiamosoftwarelibero@5f6b935e6c",
-    "hermescenter/preferiamosoftwarelibero@6196709d43",
-    "hermescenter/preferiamosoftwarelibero@01596cb608",
-    "hermescenter/preferiamosoftwarelibero@2b82fb4a93"
+    "hermescenter/preferiamosoftwarelibero@5f6b935e6c"
    ],
-   "n_commit": 5,
+   "n_commit": 2,
    "issue": [
     "hermescenter/preferiamosoftwarelibero#7",
     "hermescenter/preferiamosoftwarelibero#8",
-    "hermescenter/preferiamosoftwarelibero#9",
-    "hermescenter/preferiamosoftwarelibero#13",
-    "hermescenter/preferiamosoftwarelibero#16",
-    "hermescenter/preferiamosoftwarelibero#17"
+    "hermescenter/preferiamosoftwarelibero#9"
    ],
    "link": [
     "https://preferiamosoftwarelibero.it/"
@@ -768,26 +787,33 @@
   {
    "id": "2026-12-14-preferiamo-software-libero-3",
    "contesto": "preferiamo-software-libero",
-   "tipo": "analisi",
+   "tipo": "pubblicazione",
    "rilevante": true,
    "titolo": {
-    "it": "Simulazione sulle gare dal 1° gennaio 2026: 1.080 richieste a 544 enti",
-    "en": "Simulation on tenders since 1 January 2026: 1,080 requests to 544 bodies"
+    "it": "Cruscotto delle gare aperte e simulazione retrospettiva di 1.080 richieste a 544 enti",
+    "en": "Open tenders dashboard and retrospective simulation of 1,080 requests to 544 bodies"
    },
    "sintesi": {
-    "it": "Una simulazione a ritroso sulle gare dal 1° gennaio 2026 stima che il progetto avrebbe inviato 1.080 richieste a 544 enti, con scenari e problemi di analisi documentati. Serve a dimensionare gli invii prima di avviarli.",
-    "en": "A backtest on tenders since 1 January 2026 estimates that the project would have sent 1,080 requests to 544 bodies, with documented scenarios and analysis issues. It helps size the outreach before it starts."
+    "it": "Il sito pubblica un cruscotto delle gare aperte, arricchito con pagina del bando, piattaforma e documenti (51 gare su 100 con pagina e documenti) e con un'estrazione automatica tramite modello linguistico di termini e canali per i chiarimenti e prodotti indicati, con citazioni controllate (96 gare, costo 13,05 USD); i conteggi per segnale sono espressi in lotti. Una simulazione dal 1/1/2026 stima 1.080 richieste a 544 enti e documenta scenari e problemi di analisi; per decisione (D-08) i nomi presenti negli atti di gara sono trattati come pubblici e l'aggiornamento è previsto ogni giorno.",
+    "en": "The website publishes a dashboard of open tenders, enriched with the notice page, platform and documents (51 out of 100 tenders with page and documents) and with automatic extraction through a language model of clarification deadlines and channels and of named products, with checked quotations (96 tenders, cost 13.05 USD); counts per signal are expressed in lots. A simulation from 1/1/2026 estimates 1,080 requests to 544 bodies and documents scenarios and analysis issues; by decision (D-08) names appearing in tender documents are treated as public, and a daily update is planned."
    },
    "commit": [
+    "hermescenter/preferiamosoftwarelibero@6196709d43",
+    "hermescenter/preferiamosoftwarelibero@01596cb608",
     "hermescenter/preferiamosoftwarelibero@41e5a82057",
+    "hermescenter/preferiamosoftwarelibero@2b82fb4a93",
     "hermescenter/preferiamosoftwarelibero@796a94ff6f"
    ],
-   "n_commit": 2,
+   "n_commit": 5,
    "issue": [
+    "hermescenter/preferiamosoftwarelibero#13",
+    "hermescenter/preferiamosoftwarelibero#16",
     "hermescenter/preferiamosoftwarelibero#17",
     "hermescenter/preferiamosoftwarelibero#18"
    ],
-   "link": []
+   "link": [
+    "https://preferiamosoftwarelibero.it/"
+   ]
   },
   {
    "id": "2026-12-14-preferiamo-software-libero-4",
@@ -795,12 +821,12 @@
    "tipo": "sviluppo",
    "rilevante": true,
    "titolo": {
-    "it": "Cruscotto di misurazione con 17 indicatori, per ora con dati dimostrativi",
-    "en": "Measurement dashboard with 17 indicators, for now with demo data"
+    "it": "Cruscotto di misurazione con 17 indicatori, per ora su dati dimostrativi",
+    "en": "Measurement dashboard with 17 indicators, for now on demo data"
    },
    "sintesi": {
-    "it": "È pronto il cruscotto che misurerà le risposte delle PA con 17 indicatori di risultato, misurazione ed efficienza, calcolati con lo stesso motore di Accesso Civico Online. Al momento mostra una demo con 180 richieste fittizie; chiunque può suggerire nuovi indicatori via Telegram o GitHub.",
-    "en": "The dashboard that will measure public administrations' responses is ready, with 17 outcome, measurement and efficiency indicators computed with the same engine as Accesso Civico Online. It currently shows a demo with 180 fictitious requests; anyone can suggest new indicators via Telegram or GitHub."
+    "it": "Il cruscotto delle risposte definisce 17 indicatori di risultato, misurazione ed efficienza, calcolati con lo stesso motore di Accesso Civico Online. I valori mostrati sono una dimostrazione con 180 richieste fittizie, non dati reali; il pubblico può proporre nuovi indicatori via Telegram o GitHub.",
+    "en": "The responses dashboard defines 17 outcome, measurement and efficiency indicators, computed with the same engine as Accesso Civico Online. The values shown are a demonstration with 180 fictitious requests, not real data; the public can propose new indicators via Telegram or GitHub."
    },
    "commit": [
     "hermescenter/preferiamosoftwarelibero@9ca7eb09b2"
@@ -816,15 +842,67 @@
   {
    "id": "2026-12-14-preferiamo-software-libero-5",
    "contesto": "preferiamo-software-libero",
+   "tipo": "pubblicazione",
+   "rilevante": true,
+   "titolo": {
+    "it": "Pagine «Chi siamo» e «Aderisci»: ASSOLI capofila, regola di adesione per le imprese",
+    "en": "«About us» and «Join» pages: ASSOLI as lead, membership rule for companies"
+   },
+   "sintesi": {
+    "it": "Per decisione di Fabio, ASSOLI è l'associazione capofila, con Hermes Center e Copernicani come sostenitori; il sito spiega passo per passo come aderire, con moduli per imprese e associazioni. Può aderire l'impresa la cui attività è in prevalenza orientata al software libero; fra le imprese è indicata Continuity Srl, con lo stato della sua adesione.",
+    "en": "By Fabio's decision, ASSOLI is the lead association, with Hermes Center and Copernicani as supporters; the website explains step by step how to join, with forms for companies and associations. Any company whose activity is predominantly oriented to free software may join; Continuity Srl is listed among the companies, with the status of its membership."
+   },
+   "commit": [
+    "hermescenter/preferiamosoftwarelibero@d243734b4d",
+    "hermescenter/preferiamosoftwarelibero@8f18a8a51e",
+    "hermescenter/preferiamosoftwarelibero@fbf07a542e"
+   ],
+   "n_commit": 3,
+   "issue": [
+    "hermescenter/preferiamosoftwarelibero#2",
+    "hermescenter/preferiamosoftwarelibero#5",
+    "hermescenter/preferiamosoftwarelibero#6",
+    "hermescenter/preferiamosoftwarelibero#20"
+   ],
+   "link": [
+    "https://preferiamosoftwarelibero.it/"
+   ]
+  },
+  {
+   "id": "2026-12-14-preferiamo-software-libero-6",
+   "contesto": "preferiamo-software-libero",
+   "tipo": "metodo",
+   "rilevante": false,
+   "titolo": {
+    "it": "Versioni 0.2 e 0.3 subordinate a valutazioni e modelli econometrici",
+    "en": "Versions 0.2 and 0.3 conditional on assessments and econometric models"
+   },
+   "sintesi": {
+    "it": "Fabio ha deciso che le fasi successive arriveranno solo dopo valutazioni preliminari e modelli econometrici del progetto Valutazione Comparativa: stima con incertezza del risparmio mancato, comunicazioni estese agli enti tramite Accesso Civico Online con sua approvazione e segnalazione del potenziale di risparmio alle sezioni regionali della Corte dei conti.",
+    "en": "Fabio decided that the next phases will come only after preliminary assessments and econometric models from the Valutazione Comparativa project: an estimate, with uncertainty, of forgone savings, large-scale communications to public bodies via Accesso Civico Online subject to his approval, and reporting of the savings potential to the regional sections of the Court of Auditors."
+   },
+   "commit": [
+    "hermescenter/preferiamosoftwarelibero@7c80579635"
+   ],
+   "n_commit": 1,
+   "issue": [
+    "hermescenter/preferiamosoftwarelibero#14",
+    "hermescenter/preferiamosoftwarelibero#15"
+   ],
+   "link": []
+  },
+  {
+   "id": "2026-12-14-preferiamo-software-libero-7",
+   "contesto": "preferiamo-software-libero",
    "tipo": "infrastruttura",
    "rilevante": false,
    "titolo": {
-    "it": "Sito predisposto per motori di ricerca e sistemi di IA",
-    "en": "Website prepared for search engines and AI systems"
+    "it": "Sito predisposto per motori di ricerca e assistenti: dati strutturati, sitemap, llms-full.txt",
+    "en": "Website prepared for search engines and assistants: structured data, sitemap, llms-full.txt"
    },
    "sintesi": {
-    "it": "Aggiunti dati strutturati (Dataset e FAQ), sitemap con date, robots.txt, llms-full.txt e IndexNow; restano da completare le verifiche nelle console dei motori di ricerca.",
-    "en": "Added structured data (Dataset and FAQ), a dated sitemap, robots.txt, llms-full.txt and IndexNow; verification in the search engines' consoles is still to be completed."
+    "it": "Aggiunti dati strutturati (Dataset e FAQ), sitemap con date, robots.txt, llms-full.txt e notifica IndexNow; resta da completare la verifica del dominio nelle console dei motori di ricerca.",
+    "en": "Added structured data (Dataset and FAQ), a dated sitemap, robots.txt, llms-full.txt and IndexNow notification; domain verification in the search engines' consoles is still to be completed."
    },
    "commit": [
     "hermescenter/preferiamosoftwarelibero@969cc205b1"
