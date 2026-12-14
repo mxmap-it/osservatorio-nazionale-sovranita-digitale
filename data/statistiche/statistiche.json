@@ -1,10 +1,10 @@
 {
- "aggiornato": "2026-12-13T05:10",
+ "aggiornato": "2026-12-14T05:10",
  "dal": "2026-11-19",
- "al": "2026-12-12",
+ "al": "2026-12-13",
  "finestra": {
-  "dal": "2026-11-13",
-  "al": "2026-12-12",
+  "dal": "2026-11-14",
+  "al": "2026-12-13",
   "giorni": 30
  },
  "soglia": 5,
@@ -114,16 +114,20 @@
     [
      "2026-12-12",
      6
+    ],
+    [
+     "2026-12-13",
+     18
     ]
    ],
-   "ultimi_7": 79,
-   "precedenti_7": 76,
-   "ultimi_30": 228,
-   "totale": 231,
+   "ultimi_7": 95,
+   "precedenti_7": 73,
+   "ultimi_30": 246,
+   "totale": 246,
    "pagine": [
     {
      "path": "/",
-     "n": 95,
+     "n": 104,
      "titolo": "Osservatorio Nazionale Sovranità Digitale — Posta elettronica della PA italiana",
      "url": "https://mxmap.it/"
     },
@@ -135,19 +139,19 @@
     },
     {
      "path": "/templates/it_table_template.html",
-     "n": 16,
+     "n": 19,
      "titolo": "Osservatorio Nazionale Sovranità Digitale — PA Centrale (Sovranità email)",
      "url": "https://mxmap.it/templates/it_table_template.html"
     },
     {
      "path": "/templates/it_search_template.html",
-     "n": 14,
+     "n": 16,
      "titolo": "Osservatorio Nazionale Sovranità Digitale — Ricerca Ente",
      "url": "https://mxmap.it/templates/it_search_template.html"
     },
     {
      "path": "/statistiche.html",
-     "n": 9,
+     "n": 10,
      "titolo": "Statistiche — Osservatorio Nazionale Sovranità Digitale · Sovranità digitale della posta della PA italiana",
      "url": "https://mxmap.it/statistiche.html"
     },
@@ -162,9 +166,15 @@
      "n": 6,
      "titolo": "Osservatorio Nazionale Sovranità Digitale — Posta elettronica della PA italiana",
      "url": "https://mxmap.it/index.html"
+    },
+    {
+     "path": "/aree/veneto/pd/san-giorgio-delle-pertiche",
+     "n": 5,
+     "titolo": "San Giorgio delle Pertiche — Sovranità digitale della PA (PD)",
+     "url": "https://mxmap.it/aree/veneto/pd/san-giorgio-delle-pertiche"
     }
    ],
-   "pagine_altro": 40
+   "pagine_altro": 38
   },
   {
    "host": "osservatorio.mxmap.it",
@@ -271,22 +281,26 @@
     [
      "2026-12-12",
      7
+    ],
+    [
+     "2026-12-13",
+     12
     ]
    ],
-   "ultimi_7": 18,
-   "precedenti_7": 50,
-   "ultimi_30": 104,
-   "totale": 104,
+   "ultimi_7": 30,
+   "precedenti_7": 48,
+   "ultimi_30": 116,
+   "totale": 116,
    "pagine": [
     {
      "path": "/",
-     "n": 48,
+     "n": 51,
      "titolo": "Osservatorio Nazionale Sovranità Digitale",
      "url": "https://osservatorio.mxmap.it/"
     },
     {
      "path": "/registro",
-     "n": 10,
+     "n": 11,
      "titolo": "Registro attività | Osservatorio Nazionale Sovranità Digitale",
      "url": "https://osservatorio.mxmap.it/registro"
     },
@@ -295,9 +309,15 @@
      "n": 10,
      "titolo": "Statistiche di accesso | Osservatorio Nazionale Sovranità Digitale",
      "url": "https://osservatorio.mxmap.it/statistiche"
+    },
+    {
+     "path": "/decisori",
+     "n": 7,
+     "titolo": "Per i Decisori | Osservatorio Nazionale Sovranità Digitale",
+     "url": "https://osservatorio.mxmap.it/decisori"
     }
    ],
-   "pagine_altro": 36
+   "pagine_altro": 37
   },
   {
    "host": "analisi-spesa-ict.mxmap.it",
@@ -404,12 +424,16 @@
     [
      "2026-12-12",
      5
+    ],
+    [
+     "2026-12-13",
+     3
     ]
    ],
-   "ultimi_7": 21,
+   "ultimi_7": 24,
    "precedenti_7": 29,
-   "ultimi_30": 60,
-   "totale": 60,
+   "ultimi_30": 63,
+   "totale": 63,
    "pagine": [
     {
      "path": "/",
@@ -418,16 +442,16 @@
      "url": "https://analisi-spesa-ict.mxmap.it/"
     },
     {
-     "path": "/progetto/societa-quotate-obbligazioni",
-     "n": 7,
-     "titolo": "Società con obbligazioni quotate: chi è escluso dall'accesso civico e perché | Analisi della spesa ICT della PA",
-     "url": "https://analisi-spesa-ict.mxmap.it/progetto/societa-quotate-obbligazioni"
-    },
-    {
      "path": "/rendiconti/risultato-parziale",
-     "n": 7,
+     "n": 9,
      "titolo": "Risultato parziale: spesa ICT e cloud per giurisdizione prima dell'accesso civico | Analisi della spesa ICT della PA",
      "url": "https://analisi-spesa-ict.mxmap.it/rendiconti/risultato-parziale"
+    },
+    {
+     "path": "/progetto/societa-quotate-obbligazioni",
+     "n": 8,
+     "titolo": "Società con obbligazioni quotate: chi è escluso dall'accesso civico e perché | Analisi della spesa ICT della PA",
+     "url": "https://analisi-spesa-ict.mxmap.it/progetto/societa-quotate-obbligazioni"
     },
     {
      "path": "/rendiconti/societa-ict-pubbliche",
@@ -439,28 +463,32 @@
    "pagine_altro": 25
   }
  ],
- "altri_host_30": 193,
+ "altri_host_30": 207,
  "fonti": {
   "voci": [
    {
     "nome": "diretto",
-    "n": 361
+    "n": 387
    },
    {
     "nome": "mxmap.it",
-    "n": 57
+    "n": 62
    },
    {
     "nome": "osservatorio.mxmap.it",
-    "n": 45
+    "n": 48
    },
    {
     "nome": "valutazionecomparativa.it",
-    "n": 43
+    "n": 44
    },
    {
     "nome": "linkedin.com",
     "n": 23
+   },
+   {
+    "nome": "informapirata.it",
+    "n": 20
    },
    {
     "nome": "analisi-spesa-ict.mxmap.it",
@@ -471,27 +499,23 @@
     "n": 10
    },
    {
-    "nome": "informapirata.it",
-    "n": 9
-   },
-   {
     "nome": "eu-china-commons.eu",
     "n": 5
    }
   ],
-  "altro": 16,
-  "totale": 585
+  "altro": 17,
+  "totale": 632
  },
  "paesi": {
   "voci": [
    {
     "nome": "Italia",
-    "n": 355,
+    "n": 386,
     "nome_en": "Italy"
    },
    {
     "nome": "Stati Uniti",
-    "n": 114,
+    "n": 119,
     "nome_en": "United States"
    },
    {
@@ -510,6 +534,16 @@
     "nome_en": "Finland"
    },
    {
+    "nome": "Regno Unito",
+    "n": 8,
+    "nome_en": "United Kingdom"
+   },
+   {
+    "nome": "Canada",
+    "n": 7,
+    "nome_en": "Canada"
+   },
+   {
     "nome": "Germania",
     "n": 6,
     "nome_en": "Germany"
@@ -518,16 +552,6 @@
     "nome": "Australia",
     "n": 6,
     "nome_en": "Australia"
-   },
-   {
-    "nome": "Regno Unito",
-    "n": 6,
-    "nome_en": "United Kingdom"
-   },
-   {
-    "nome": "Canada",
-    "n": 6,
-    "nome_en": "Canada"
    },
    {
     "nome": "Singapore",
@@ -545,8 +569,8 @@
     "nome_en": "Norway"
    }
   ],
-  "altro": 40,
-  "totale": 587
+  "altro": 46,
+  "totale": 632
  },
  "regioni_visitatori": {
   "voci": [],
@@ -557,36 +581,36 @@
   "voci": [
    {
     "nome": "computer",
-    "n": 310,
+    "n": 328,
     "nome_en": "computer"
    },
    {
     "nome": "telefono",
-    "n": 215,
+    "n": 237,
     "nome_en": "phone"
    },
    {
     "nome": "tablet",
-    "n": 59,
+    "n": 63,
     "nome_en": "tablet"
    }
   ],
   "altro": 0,
-  "totale": 584
+  "totale": 628
  },
  "browser": {
   "voci": [
    {
     "nome": "Chrome",
-    "n": 370
+    "n": 402
    },
    {
     "nome": "Safari",
-    "n": 147
+    "n": 158
    },
    {
     "nome": "Firefox",
-    "n": 61
+    "n": 63
    },
    {
     "nome": "Edge",
@@ -594,43 +618,43 @@
    }
   ],
   "altro": 2,
-  "totale": 587
+  "totale": 632
  },
  "sistemi": {
   "voci": [
    {
     "nome": "Windows",
-    "n": 176
+    "n": 178
    },
    {
     "nome": "iOS",
-    "n": 136
+    "n": 147
    },
    {
     "nome": "Android",
-    "n": 107
+    "n": 120
    },
    {
     "nome": "Linux",
-    "n": 86
+    "n": 94
    },
    {
     "nome": "macOS",
-    "n": 82
+    "n": 93
    }
   ],
   "altro": 0,
-  "totale": 587
+  "totale": 632
  },
  "mxmap": {
   "tipi_pagina": {
-   "mappa": 101,
-   "altre": 94,
-   "aree": 16,
-   "ente": 17
+   "mappa": 110,
+   "altre": 100,
+   "aree": 18,
+   "ente": 18
   },
-  "visite_pagine_ente": 17,
-  "enti_distinti": 17,
+  "visite_pagine_ente": 18,
+  "enti_distinti": 18,
   "enti_totali": 22937,
   "per_regione": [
    {
@@ -644,17 +668,17 @@
     "enti": 2
    },
    {
+    "nome": "Puglia",
+    "n": 2,
+    "enti": 2
+   },
+   {
     "nome": "Lazio",
     "n": 2,
     "enti": 2
    },
    {
     "nome": "Campania",
-    "n": 1,
-    "enti": 1
-   },
-   {
-    "nome": "Puglia",
     "n": 1,
     "enti": 1
    },
@@ -691,8 +715,8 @@
      "n": 5
     }
    ],
-   "altro": 12,
-   "totale": 17
+   "altro": 13,
+   "totale": 18
   },
   "per_categoria": [
    {
@@ -702,16 +726,16 @@
     "n": 9
    },
    {
+    "chiave": "territorial",
+    "nome": "Enti territoriali (Comuni, Province, Città metrop., Regioni)",
+    "nome_en": "Local authorities (municipalities, provinces, regions)",
+    "n": 4
+   },
+   {
     "chiave": "orders",
     "nome": "Ordini professionali, Camere di commercio, ACI",
     "nome_en": "Professional orders, chambers of commerce, ACI",
     "n": 4
-   },
-   {
-    "chiave": "territorial",
-    "nome": "Enti territoriali (Comuni, Province, Città metrop., Regioni)",
-    "nome_en": "Local authorities (municipalities, provinces, regions)",
-    "n": 3
    },
    {
     "chiave": "consortia",
@@ -725,7 +749,7 @@
     "chiave": "it",
     "nome": "Italiano",
     "nome_en": "Italian",
-    "n": 7
+    "n": 8
    },
    {
     "chiave": "eu_non_it",
