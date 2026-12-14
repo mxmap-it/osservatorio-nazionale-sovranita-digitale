@@ -6,7 +6,8 @@
   "valutazione-comparativa": "6527b14d9721ad25",
   "mxmap": "3cf049c8be831f5e",
   "osservatorio": "7d087777bed1b424",
-  "pvl-at": "cdaa38e09d1b6d39"
+  "pvl-at": "cdaa38e09d1b6d39",
+  "eu-reuse": "a89695395424faad"
  },
  "voci": [
   {
@@ -374,6 +375,123 @@
     "hermescenter/valutazionecomparativa#34",
     "hermescenter/valutazionecomparativa#37"
    ],
+   "link": []
+  },
+  {
+   "id": "2026-12-13-eu-reuse-1",
+   "contesto": "eu-reuse",
+   "tipo": "dati",
+   "rilevante": true,
+   "titolo": {
+    "it": "Raccolte le schede complete di 49 cataloghi e forge di software pubblico europei",
+    "en": "Full listings collected from 49 European public-software catalogues and forges"
+   },
+   "sintesi": {
+    "it": "Sono state raccolte le schede di 49 cataloghi e forge, tra cui Developers Italia, SILL, Comptoir, openCoDE, code.europa.eu, OpenCatalogi, il registro OSS olandese e code.gouv.fr. Le schede sono state abbinate in record unici per software, con relazioni tipizzate, differenze tra cataloghi, licenze normalizzate e settori d'uso distinti dalle categorie funzionali. Nel corso della giornata è stato completato anche il controllo di salute dei repository.",
+    "en": "Listings were collected from 49 catalogues and forges, including Developers Italia, SILL, Comptoir, openCoDE, code.europa.eu, OpenCatalogi, the Dutch OSS register and code.gouv.fr. The listings were matched into single records per software, with typed relations, differences between catalogues, normalised licences and sectors of use kept separate from functional categories. The repository health check was also completed during the day."
+   },
+   "commit": [
+    "hermescenter/eu-reuse-software-catalogue@1ea71946c6",
+    "hermescenter/eu-reuse-software-catalogue@e784c47bd6",
+    "hermescenter/eu-reuse-software-catalogue@1c4ecadf1e",
+    "hermescenter/eu-reuse-software-catalogue@ab6471414f",
+    "hermescenter/eu-reuse-software-catalogue@a4e4b453d5",
+    "hermescenter/eu-reuse-software-catalogue@b7a3c52baf",
+    "hermescenter/eu-reuse-software-catalogue@0fb774b437"
+   ],
+   "n_commit": 7,
+   "issue": [],
+   "link": [
+    "https://hermescenter.github.io/eu-reuse-software-catalogue/"
+   ]
+  },
+  {
+   "id": "2026-12-13-eu-reuse-2",
+   "contesto": "eu-reuse",
+   "tipo": "pubblicazione",
+   "rilevante": true,
+   "titolo": {
+    "it": "Online le pagine per esplorare software, soggetti coinvolti e stato dei dati",
+    "en": "Pages published to explore software, stakeholders and data status"
+   },
+   "sintesi": {
+    "it": "Una nuova banca dati consultabile del software open source del settore pubblico permette di filtrare per paese, categoria, catalogo, licenza, manutentore e prodotto proprietario sostituito, e mostra fianco a fianco le schede dei diversi cataloghi. Una seconda pagina elenca enti pubblici, società informatiche in-house, aggregazioni e associazioni, con i contatti oscurati; una terza documenta lo stato delle operazioni e i problemi aperti. I dati sono scaricabili anche in JSON.",
+    "en": "A new searchable database of public-sector open-source software can be filtered by country, category, catalogue, licence, maintainer and substituted proprietary product, and shows the listings from different catalogues side by side. A second page lists public bodies, in-house IT companies, aggregations and associations, with contact details masked; a third documents the status of operations and open issues. The data can also be downloaded as JSON."
+   },
+   "commit": [
+    "hermescenter/eu-reuse-software-catalogue@8cccb57d7a"
+   ],
+   "n_commit": 1,
+   "issue": [],
+   "link": [
+    "https://hermescenter.github.io/eu-reuse-software-catalogue/"
+   ]
+  },
+  {
+   "id": "2026-12-13-eu-reuse-3",
+   "contesto": "eu-reuse",
+   "tipo": "analisi",
+   "rilevante": true,
+   "titolo": {
+    "it": "Audit di salute di 56 cataloghi: mediana 50/100 e 302 raccomandazioni",
+    "en": "Health audit of 56 catalogues: median 50/100 and 302 recommendations"
+   },
+   "sintesi": {
+    "it": "56 cataloghi, forge e organizzazioni GitHub pubbliche sono stati valutati su 18 criteri con prove datate; il punteggio mediano è 50/100 e sono state formulate 302 raccomandazioni in ordine di priorità. I risultati sono pubblicati in una nuova pagina con tabella di valutazione e mappa di calore. Sono state preparate bozze di comunicazione ai gestori, rivolte alle organizzazioni e non alle persone: le versioni nelle lingue nazionali sono generate automaticamente e da rivedere, e nulla è stato ancora inviato.",
+    "en": "56 catalogues, forges and public-sector GitHub organisations were scored on 18 criteria with dated evidence; the median score is 50/100 and 302 prioritised recommendations were drawn up. The results are published on a new page with a scorecard and heatmap. Outreach drafts for the operators were prepared, addressed to organisations rather than individuals: the native-language versions are machine-drafted and need review, and nothing has been sent yet."
+   },
+   "commit": [
+    "hermescenter/eu-reuse-software-catalogue@59492c6319"
+   ],
+   "n_commit": 1,
+   "issue": [],
+   "link": [
+    "https://hermescenter.github.io/eu-reuse-software-catalogue/"
+   ]
+  },
+  {
+   "id": "2026-12-13-eu-reuse-4",
+   "contesto": "eu-reuse",
+   "tipo": "pubblicazione",
+   "rilevante": true,
+   "titolo": {
+    "it": "Prima istantanea pubblica settimanale di dati, prove e sito (2026-W50)",
+    "en": "First weekly public snapshot of data, evidence and site (2026-W50)"
+   },
+   "sintesi": {
+    "it": "Per decisione di Fabio, ogni settimana viene pubblicata un'istantanea completa di tutti i dati, le prove, la cronologia del repository e il sito generato, con istruzioni e uno script per replicarla. La prima è quella della settimana 2026-W50.",
+    "en": "Following Fabio's decision, a complete snapshot of all data, evidence, repository history and the built site is published every week, with instructions and a script to replicate it. The first one covers week 2026-W50."
+   },
+   "commit": [
+    "hermescenter/eu-reuse-software-catalogue@591365c830",
+    "hermescenter/eu-reuse-software-catalogue@f90caf7a1f",
+    "hermescenter/eu-reuse-software-catalogue@5a2892e39b"
+   ],
+   "n_commit": 3,
+   "issue": [],
+   "link": [
+    "https://hermescenter.github.io/eu-reuse-software-catalogue/"
+   ]
+  },
+  {
+   "id": "2026-12-13-eu-reuse-5",
+   "contesto": "eu-reuse",
+   "tipo": "infrastruttura",
+   "rilevante": false,
+   "titolo": {
+    "it": "Pipeline riproducibile a fasi con metodologia tecnica documentata",
+    "en": "Reproducible staged pipeline with documented technical methodology"
+   },
+   "sintesi": {
+    "it": "Il processo di raccolta, abbinamento e verifica è stato organizzato in fasi eseguibili da un unico runner, collegate agli script effettivi e accompagnate da una metodologia tecnica, così che il lavoro possa essere rifatto da terzi.",
+    "en": "The collection, matching and verification process was organised into stages run by a single runner, linked to the actual scripts and accompanied by a technical methodology, so that third parties can redo the work."
+   },
+   "commit": [
+    "hermescenter/eu-reuse-software-catalogue@ecd48fa056",
+    "hermescenter/eu-reuse-software-catalogue@d291f3648c"
+   ],
+   "n_commit": 2,
+   "issue": [],
    "link": []
   }
  ],

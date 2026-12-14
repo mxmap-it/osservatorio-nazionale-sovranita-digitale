@@ -3,8 +3,10 @@
  "settimana": "2026-W51",
  "fonte": {
   "spesa-ict": "84acd01c774db98c",
-  "pvl-at": "8ba9e325ecfefb6c",
-  "valutazione-comparativa": "d22dc0220d354afa"
+  "pvl-at": "4f13b342f05c41ea",
+  "valutazione-comparativa": "ac0afc086fd6cd27",
+  "osservatorio": "9ce66879e136dae4",
+  "eu-reuse": "c5630a67d9eec105"
  },
  "voci": [
   {
@@ -32,17 +34,40 @@
    ]
   },
   {
+   "id": "2026-12-14-osservatorio-1",
+   "contesto": "osservatorio",
+   "tipo": "infrastruttura",
+   "rilevante": false,
+   "titolo": {
+    "it": "Il registro attività segue anche l'EU Reuse Software Catalogue",
+    "en": "The activity log now also covers the EU Reuse Software Catalogue"
+   },
+   "sintesi": {
+    "it": "Su richiesta di Fabio, il catalogo europeo del software in riuso è stato aggiunto ai contesti di lavoro del registro. Da ora i suoi avanzamenti compariranno anche nel registro dell'Osservatorio e su @osservatoriops. Non cambia il codice del sito: è stata aggiunta solo la nuova voce nell'elenco dei contesti, lasciando il resto del file com'era.",
+    "en": "At Fabio's request, the European catalogue of reusable software has been added to the log's work contexts. From now on its progress will also appear in the Observatory's activity log and on @osservatoriops. The site code is unchanged: only the new entry was added to the list of contexts, leaving the rest of the file as it was."
+   },
+   "commit": [
+    "mxmap-it/osservatorio-nazionale-sovranita-digitale@33ec284d05",
+    "mxmap-it/osservatorio-nazionale-sovranita-digitale@ef87b752a4"
+   ],
+   "n_commit": 2,
+   "issue": [],
+   "link": [
+    "https://osservatorio.mxmap.it/"
+   ]
+  },
+  {
    "id": "2026-12-14-pvl-at-1",
    "contesto": "pvl-at",
    "tipo": "pubblicazione",
    "rilevante": true,
    "titolo": {
-    "it": "Nuova pagina «Come funziona» e stato aggiornato dei «Lavori in corso»",
-    "en": "New \"How it works\" page and up-to-date \"Work in progress\" status"
+    "it": "Nuova pagina «Come funziona» con i flussi di lavoro e stato aggiornato dei lavori in corso",
+    "en": "New \"How it works\" page with workflow diagrams and up-to-date status of ongoing work"
    },
    "sintesi": {
-    "it": "Il sito ha ora una pagina «Come funziona» con cinque diagrammi dei flussi di lavoro (monitoraggio, Amministrazione trasparente, PVL, FOIA e pubblicazione), ripresi anche in home, nel metodo e nelle pagine PVL e Violazioni. La pagina «Lavori in corso» si basa su un registro unico di 34 attività e mostra lo stato reale di ciascuna (in corso, in attesa con il motivo, pianificata, ferma, conclusa con la data), con filtri e le attività delle prossime 24 ore; la verifica di controllo di dicembre non risulta più conclusa.",
-    "en": "The site now has a \"How it works\" page with five workflow diagrams (monitoring, Transparent Administration, PVL, FOIA and publication), also shown on the home page, in the methodology and on the PVL and Violations pages. The \"Work in progress\" page is based on a single register of 34 activities and shows the actual status of each one (running, waiting with the reason, scheduled, stopped, completed with the date), with filters and the activities due in the next 24 hours; the December cross-check is no longer shown as completed."
+    "it": "Cinque diagrammi illustrano i flussi dell'Osservatorio (monitoraggio, Amministrazione trasparente, PVL, FOIA, pubblicazione) e compaiono ora nella nuova pagina «Come funziona», in home e nelle pagine di metodo, PVL e Violazioni. La pagina «Lavori in corso» si basa su un registro unico di 34 lavori e ne mostra lo stato reale (in corso, in attesa con il motivo, pianificato, fermo, concluso con la data), con filtri per pilastro e tipo e le attività previste nelle 24 ore successive; la controprova di dicembre non risulta più erroneamente conclusa.",
+    "en": "Five diagrams illustrate the Observatory's workflows (monitoring, Transparent Administration, PVL, FOIA, publication) and now appear on the new \"How it works\" page, on the home page and on the method, PVL and Violations pages. The \"Ongoing work\" page is based on a single register of 34 jobs and shows their actual status (running, waiting with the reason, scheduled, stopped, completed with the date), with filters by pillar and type and the activities planned for the next 24 hours; the December cross-check no longer appears wrongly as completed."
    },
    "commit": [],
    "n_commit": 2,
@@ -52,18 +77,18 @@
   {
    "id": "2026-12-14-pvl-at-2",
    "contesto": "pvl-at",
-   "tipo": "bugfix",
+   "tipo": "metodo",
    "rilevante": true,
    "titolo": {
-    "it": "Cifre coerenti tra le pagine PVL, approfondimento e home",
-    "en": "Consistent figures across the PVL, in-depth and home pages"
+    "it": "Cifre coerenti tra le pagine e nuovi denominatori nelle statistiche PVL e AT",
+    "en": "Consistent figures across pages and new denominators in PVL and AT statistics"
    },
    "sintesi": {
-    "it": "Nella pagina PVL ogni passo della catena di verifica ora somma correttamente le sue classi: al passo «link raggiungibile» compaiono 103.391 candidati, prima indicati come 0. Le cifre pubbliche dell'approfondimento sono allineate a quelle della Panoramica, la home scompone il perimetro e indica il denominatore, e l'imbuto dell'Amministrazione trasparente nelle statistiche mostra i passaggi effettivi.",
-    "en": "On the PVL page each step of the verification chain now correctly adds up its classes: the \"reachable link\" step shows 103,391 candidates, previously reported as 0. The public figures on the in-depth page are aligned with those in the Overview, the home page breaks down the scope and states the denominator, and the Transparent Administration funnel in the statistics shows the actual steps."
+    "it": "Le cifre di pagina PVL, approfondimento e home sono state allineate: nella catena PVL ogni passaggio somma ora le proprie classi (il passaggio «link raggiungibile» conta 103.391 candidati, prima indicati a 0) e l'imbuto dell'Amministrazione trasparente riporta i gradini effettivi. Le violazioni PVL per regione sono ora calcolate ogni 1.000 CIG con link campionato, anziché su tutti i CIG, il che cambia i valori regionali; le note delle tabelle AT chiariscono che confermate e candidate sono sommate e che l'elenco degli enti è ordinato per numero di CIG, non per numero di casi.",
+    "en": "Figures on the PVL, in-depth and home pages have been aligned: in the PVL chain each step now adds up its own classes (the \"reachable link\" step counts 103,391 candidates, previously shown as 0) and the Transparent Administration funnel shows the actual steps. PVL violations by region are now calculated per 1,000 CIGs with a sampled link, instead of over all CIGs, which changes the regional values; the notes to the AT tables clarify that confirmed and candidate cases are added together and that the list of bodies is sorted by number of CIGs, not by number of cases."
    },
    "commit": [],
-   "n_commit": 2,
+   "n_commit": 4,
    "issue": [],
    "link": []
   },
@@ -71,14 +96,14 @@
    "id": "2026-12-14-pvl-at-3",
    "contesto": "pvl-at",
    "tipo": "metodo",
-   "rilevante": true,
+   "rilevante": false,
    "titolo": {
-    "it": "PVL per regione: violazioni calcolate ogni 1.000 CIG con link campionato",
-    "en": "PVL by region: violations calculated per 1,000 CIGs with a sampled link"
+    "it": "Avviata la contro-verifica con DeepSeek sui 2.892 negativi AT aperti",
+    "en": "Cross-check with DeepSeek launched on the 2,892 open AT negatives"
    },
    "sintesi": {
-    "it": "Le violazioni confermate PVL per regione sono ora rapportate ogni 1.000 CIG con link effettivamente campionato, non più su tutti i CIG: un denominatore più corretto che cambia i valori mostrati. Le note delle statistiche sull'Amministrazione trasparente chiariscono inoltre che i casi confermati e candidati sono sommati e che la tabella degli enti è ordinata per numero di CIG dell'ente, non per numero di casi.",
-    "en": "Confirmed PVL violations by region are now expressed per 1,000 CIGs with an actually sampled link, no longer over all CIGs: a more accurate denominator that changes the values shown. The notes to the Transparent Administration statistics also clarify that confirmed and candidate cases are added together and that the table of bodies is sorted by the body's number of CIGs, not by number of cases."
+    "it": "La contro-ricerca delle sezioni Amministrazione trasparente non trovate include ora anche il modello DeepSeek, con la conversazione cancellata subito dopo ogni risposta. È stato avviato un giro completo sui 2.892 enti risultati negativi in qualsiasi passaggio dell'imbuto e mai trovati altrove, esclusi i casi già esaminati nel pilota; i risultati non sono ancora disponibili.",
+    "en": "The cross-search for Transparent Administration sections that were not found now also includes the DeepSeek model, with the conversation deleted immediately after each answer. A full round has been launched on the 2,892 bodies that came out negative at any step of the funnel and were never found elsewhere, excluding cases already examined in the pilot; results are not yet available."
    },
    "commit": [],
    "n_commit": 2,
@@ -91,18 +116,19 @@
    "tipo": "sviluppo",
    "rilevante": false,
    "titolo": {
-    "it": "Avviata la raccolta degli atti di acquisto di software della PA, con pagina dei numeri",
-    "en": "Collection of public administration software procurement documents started, with a figures page"
+    "it": "Avviata la raccolta degli atti di acquisto di software della PA",
+    "en": "Collection of public administration software purchase records started"
    },
    "sintesi": {
-    "it": "È stata messa a punto una procedura che parte da un campione stratificato di CIG di software, recupera gli atti di gara dai portali pubblici e vi cerca i riferimenti all'art. 68, alla valutazione comparativa, al riuso, al comma 1-ter e all'open source, preparando i dati per l'analisi automatica. La pagina dei primi numeri è predisposta, ma i dati saranno pubblicati solo a raccolta conclusa.",
-    "en": "A procedure has been set up that starts from a stratified sample of software CIG codes, retrieves the tender documents from public portals and searches them for references to Article 68, comparative assessment, reuse, paragraph 1-ter and open source, preparing the data for automated analysis. The page for the first figures has been prepared, but the data will only be published once the collection is complete."
+    "it": "Una nuova procedura raccoglie un campione stratificato di gare di software (CIG), recupera gli atti pubblicati e vi cerca riferimenti all'art. 68, alla valutazione comparativa, al riuso e all'open source, per preparare l'analisi automatica con revisione umana. I file scaricati vengono archiviati subito, perché alcuni link non si riaprono in seguito. La raccolta è in corso: sui primi 257 CIG gli atti sono stati recuperati per l'11%; la pagina con i numeri sarà completata a raccolta finita.",
+    "en": "A new procedure collects a stratified sample of software tenders (CIG codes), retrieves the published records and searches them for references to art. 68, comparative assessment, reuse and open source, in preparation for automated analysis with human review. Downloaded files are archived immediately, because some links cannot be reopened later. Collection is in progress: for the first 257 CIGs, records were retrieved in 11% of cases; the numbers page will be completed once collection ends."
    },
    "commit": [
     "hermescenter/valutazionecomparativa@3cd3e4264e",
-    "hermescenter/valutazionecomparativa@f4d472412a"
+    "hermescenter/valutazionecomparativa@f4d472412a",
+    "hermescenter/valutazionecomparativa@4c5d472181"
    ],
-   "n_commit": 2,
+   "n_commit": 3,
    "issue": [
     "hermescenter/valutazionecomparativa#53"
    ],
@@ -116,21 +142,204 @@
    "tipo": "sviluppo",
    "rilevante": false,
    "titolo": {
-    "it": "Recupero degli atti esteso ai portali con ricerca per CIG e a siti con configurazioni datate",
-    "en": "Document retrieval extended to portals with CIG search and to sites with outdated configurations"
+    "it": "Recupero degli atti esteso a più tipi di portali delle amministrazioni",
+    "en": "Record retrieval extended to more types of administration portals"
    },
    "sintesi": {
-    "it": "La raccolta ora riesce a interrogare i moduli pubblici di ricerca per CIG, ad aprire le pagine di dettaglio delle gare su portali come dgegovpa e a collegarsi a siti con cifratura obsoleta. Dopo tre rifiuti consecutivi un sito non viene più interrogato, per non sovraccaricare i portali delle amministrazioni.",
-    "en": "The collection can now query public search forms by CIG, open tender detail pages on portals such as dgegovpa and connect to sites with outdated encryption. After three consecutive refusals a site is no longer queried, so as not to overload the administrations' portals."
+    "it": "La raccolta ora interroga i moduli di ricerca pubblici per CIG, apre le pagine di dettaglio dei portali ASP.NET e i siti con configurazioni di sicurezza datate, e smette di interrogare un sito dopo tre rifiuti consecutivi. Una pagina che ripete il CIG solo nel campo di ricerca non viene più contata come atto che lo cita, evitando falsi riscontri.",
+    "en": "Collection now queries public search forms by CIG, opens detail pages on ASP.NET portals and sites with outdated security configurations, and stops querying a site after three consecutive refusals. A page that repeats the CIG only in the search field is no longer counted as a record citing it, avoiding false matches."
    },
    "commit": [
     "hermescenter/valutazionecomparativa@8ad665a2b0",
-    "hermescenter/valutazionecomparativa@18d72eb449"
+    "hermescenter/valutazionecomparativa@18d72eb449",
+    "hermescenter/valutazionecomparativa@de64aecec8"
    ],
-   "n_commit": 2,
+   "n_commit": 3,
    "issue": [
     "hermescenter/valutazionecomparativa#53"
    ],
+   "link": []
+  },
+  {
+   "id": "2026-12-14-valutazione-comparativa-3",
+   "contesto": "valutazione-comparativa",
+   "tipo": "documentazione",
+   "rilevante": false,
+   "titolo": {
+    "it": "Collegamento allo skill sulle specifiche tecniche ICT negli appalti di ingegneri.ai",
+    "en": "Link to the ingegneri.ai skill on ICT technical specifications in procurement"
+   },
+   "sintesi": {
+    "it": "La pagina sugli skill ha una nuova sezione dedicata agli skill di altri progetti: descrive lo skill di ingegneri.ai sulle specifiche tecniche ICT negli appalti, dove si sovrappone, dove è complementare e come usarli in sequenza.",
+    "en": "The skills page has a new section on skills from other projects: it describes the ingegneri.ai skill on ICT technical specifications in procurement, where it overlaps, where it is complementary and how to use them in sequence."
+   },
+   "commit": [
+    "hermescenter/valutazionecomparativa@6dbfc47045"
+   ],
+   "n_commit": 1,
+   "issue": [
+    "hermescenter/valutazionecomparativa#54"
+   ],
+   "link": [
+    "https://valutazionecomparativa.it/"
+   ]
+  },
+  {
+   "id": "2026-12-14-eu-reuse-1",
+   "contesto": "eu-reuse",
+   "tipo": "pubblicazione",
+   "rilevante": true,
+   "titolo": {
+    "it": "Studio dell'EU OSS Catalogue: pagina di copertura e piano di miglioramento",
+    "en": "EU OSS Catalogue study: coverage page and improvement plan"
+   },
+   "sintesi": {
+    "it": "È completata la raccolta delle schede dell'EU OSS Catalogue, con lo stato di salute dei relativi repository e una ricostruzione delle fonti federate a partire dal codice pubblico del portale. La nuova pagina /en/eu-oss/ indica per ogni software se è presente, presente solo indirettamente o assente, con il primo ostacolo rilevato, e riporta le quote per paese e catalogo, le perdite nella sincronizzazione, le schede ferme e i campi persi. Il piano di miglioramento (/en/eu-oss/plan/) fissa obiettivi che vengono seguiti sulla pagina.",
+    "en": "Harvesting of the EU OSS Catalogue listings is complete, with repository health for its repositories and a reconstruction of the federated sources from the portal's public source code. The new /en/eu-oss/ page shows for each software whether it is covered, covered only indirectly or missing, with the first blocker found, and reports shares by country and catalogue, synchronisation loss, frozen entries and lost fields. The improvement plan (/en/eu-oss/plan/) sets targets that are tracked on the page."
+   },
+   "commit": [
+    "hermescenter/eu-reuse-software-catalogue@bb91b09cbe",
+    "hermescenter/eu-reuse-software-catalogue@ce1628843c",
+    "hermescenter/eu-reuse-software-catalogue@4c6f5f4159",
+    "hermescenter/eu-reuse-software-catalogue@8c946a4809",
+    "hermescenter/eu-reuse-software-catalogue@41addafbcb",
+    "hermescenter/eu-reuse-software-catalogue@c67edf4cb9"
+   ],
+   "n_commit": 6,
+   "issue": [],
+   "link": [
+    "https://hermescenter.github.io/eu-reuse-software-catalogue/"
+   ]
+  },
+  {
+   "id": "2026-12-14-eu-reuse-3",
+   "contesto": "eu-reuse",
+   "tipo": "pubblicazione",
+   "rilevante": true,
+   "titolo": {
+    "it": "EU Reuse Software Catalogue diventa un progetto autonomo con sito proprio",
+    "en": "EU Reuse Software Catalogue becomes a standalone project with its own site"
+   },
+   "sintesi": {
+    "it": "Il catalogo è stato separato da Open Source First e trasferito in un repository dedicato insieme alla sua storia, con build propria, reindirizzamenti dal vecchio sito e trasferimento dei ticket aperti. Il nuovo sito ha una home con i numeri principali, un'identità visiva propria e la documentazione del progetto. Il codice è rilasciato con licenza AGPL-3.0, mentre dati e contenuti restano CC BY 4.0.",
+    "en": "The catalogue was separated from Open Source First and moved, with its history, to a dedicated repository, with its own build, redirects from the old site and transfer of the open issues. The new site has a home page with headline numbers, its own visual identity and project documentation. The code is released under the AGPL-3.0 licence, while data and content remain CC BY 4.0."
+   },
+   "commit": [
+    "hermescenter/eu-reuse-software-catalogue@472e7c6225",
+    "hermescenter/eu-reuse-software-catalogue@e467c911f5",
+    "hermescenter/eu-reuse-software-catalogue@411e5ef6c1",
+    "hermescenter/eu-reuse-software-catalogue@87e8c4dcd2",
+    "hermescenter/eu-reuse-software-catalogue@ab64059fc1",
+    "hermescenter/eu-reuse-software-catalogue@8ba8ce9114",
+    "hermescenter/eu-reuse-software-catalogue@bd3e0c8854",
+    "hermescenter/eu-reuse-software-catalogue@44a779659d",
+    "hermescenter/eu-reuse-software-catalogue@863236863e"
+   ],
+   "n_commit": 9,
+   "issue": [
+    "hermescenter/eu-reuse-software-catalogue#1",
+    "hermescenter/eu-reuse-software-catalogue#2",
+    "hermescenter/eu-reuse-software-catalogue#6",
+    "hermescenter/eu-reuse-software-catalogue#12",
+    "hermescenter/eu-reuse-software-catalogue#16",
+    "hermescenter/eu-reuse-software-catalogue#18"
+   ],
+   "link": [
+    "https://hermescenter.github.io/eu-reuse-software-catalogue/"
+   ]
+  },
+  {
+   "id": "2026-12-14-eu-reuse-4",
+   "contesto": "eu-reuse",
+   "tipo": "pubblicazione",
+   "rilevante": true,
+   "titolo": {
+    "it": "Nuova sezione sulle regole per paese prima dell'acquisto di software",
+    "en": "New section on per-country rules before buying software"
+   },
+   "sintesi": {
+    "it": "La sezione /en/legal/ riporta la sintesi per paese ripresa da Open Source First, sincronizzata automaticamente, con la verifica del riuso collegata ai cataloghi.",
+    "en": "The /en/legal/ section presents the per-country summary taken from Open Source First, synchronised automatically, with the reuse check linked to the catalogues."
+   },
+   "commit": [
+    "hermescenter/eu-reuse-software-catalogue@e029700c78"
+   ],
+   "n_commit": 1,
+   "issue": [
+    "hermescenter/eu-reuse-software-catalogue#3"
+   ],
+   "link": [
+    "https://hermescenter.github.io/eu-reuse-software-catalogue/"
+   ]
+  },
+  {
+   "id": "2026-12-14-eu-reuse-2",
+   "contesto": "eu-reuse",
+   "tipo": "metodo",
+   "rilevante": false,
+   "titolo": {
+    "it": "Proposte per l'EU OSS Catalogue: campi pre-acquisto, API di esportazione, ticket in bozza",
+    "en": "Proposals for the EU OSS Catalogue: pre-market fields, export API, draft tickets"
+   },
+   "sintesi": {
+    "it": "È stato definito uno schema di informazioni utili prima dell'acquisto, confrontato con publiccode.yml, ADMS-AP e l'EU OSS Catalogue, con la copertura misurata e una proposta di estensione. Sono pronte in bozza, non ancora inviate, una proposta di modifica per un'API di esportazione, un flusso delle modifiche e identificativi delle fonti, oltre ai ticket da aprire presso i gestori del catalogo.",
+    "en": "A schema of pre-market information was defined and compared with publiccode.yml, ADMS-AP and the EU OSS Catalogue, with measured coverage and an extension proposal. A patch proposal for an export API, a change feed and source IDs, together with the tickets to be filed with the catalogue's maintainers, are ready in draft and have not yet been submitted."
+   },
+   "commit": [
+    "hermescenter/eu-reuse-software-catalogue@830e80740a",
+    "hermescenter/eu-reuse-software-catalogue@e94719a204",
+    "hermescenter/eu-reuse-software-catalogue@fa2b352c40"
+   ],
+   "n_commit": 3,
+   "issue": [],
+   "link": []
+  },
+  {
+   "id": "2026-12-14-eu-reuse-5",
+   "contesto": "eu-reuse",
+   "tipo": "sviluppo",
+   "rilevante": false,
+   "titolo": {
+    "it": "Canali per la community: pagina di adesione, gruppo Telegram, registro attività",
+    "en": "Community channels: join page, Telegram group, activity log"
+   },
+   "sintesi": {
+    "it": "Sono online una pagina per partecipare con moduli di segnalazione e badge di collaborazione, una pagina su statistiche e privacy con conteggio delle visite senza cookie, un bot e un gruppo Telegram e la pagina /en/log/ del registro attività, che pubblica aggiornamenti in inglese. La storia importata da Open Source First non viene annunciata di nuovo.",
+    "en": "Now online: a join page with issue forms and collaboration badges, a statistics and privacy page with cookieless visit counting, a Telegram bot and group, and the /en/log/ activity log page, which posts updates in English. The history imported from Open Source First is not re-announced."
+   },
+   "commit": [
+    "hermescenter/eu-reuse-software-catalogue@88aca83821",
+    "hermescenter/eu-reuse-software-catalogue@0cbc146369",
+    "hermescenter/eu-reuse-software-catalogue@e6447bccf0"
+   ],
+   "n_commit": 3,
+   "issue": [
+    "hermescenter/eu-reuse-software-catalogue#4",
+    "hermescenter/eu-reuse-software-catalogue#5"
+   ],
+   "link": [
+    "https://hermescenter.github.io/eu-reuse-software-catalogue/"
+   ]
+  },
+  {
+   "id": "2026-12-14-eu-reuse-6",
+   "contesto": "eu-reuse",
+   "tipo": "dati",
+   "rilevante": false,
+   "titolo": {
+    "it": "Interrogazioni ripetute a ChatGPT e DeepSeek: prime risposte grezze",
+    "en": "Repeated queries to ChatGPT and DeepSeek: first raw answers"
+   },
+   "sintesi": {
+    "it": "Dopo una fase di attesa per un nuovo accesso, sono state raccolte le prime risposte grezze di ChatGPT e DeepSeek previste dalla rilevazione sui modelli linguistici; la raccolta è ancora in corso ed è stato corretto un problema con le risposte bloccate.",
+    "en": "After a pause pending a new login, the first raw answers from ChatGPT and DeepSeek planned in the language-model survey were collected; collection is still in progress and an issue with stalled answers was fixed."
+   },
+   "commit": [
+    "hermescenter/eu-reuse-software-catalogue@895c8f602f",
+    "hermescenter/eu-reuse-software-catalogue@e7d57729b6"
+   ],
+   "n_commit": 2,
+   "issue": [],
    "link": []
   }
  ]
