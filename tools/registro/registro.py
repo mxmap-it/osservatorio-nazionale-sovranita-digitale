@@ -310,6 +310,8 @@ def commit_del_giorno(c, giorno):
         for rec in leggi_json(cache_repo(repo), {}).values():
             if rec["giorno"] != giorno or rec["bot"] or any(r.search(rec["titolo"]) for r in esc):
                 continue
+            if c.get("dal") and giorno < c["dal"]:  # storia ereditata da un altro repo (es. un progetto separato)
+                continue
             out.append(rec)
     return sorted(out, key=lambda r: r["data"])
 

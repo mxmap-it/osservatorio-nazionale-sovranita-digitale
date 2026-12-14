@@ -66,6 +66,7 @@
     "breve": {"it": "EU Reuse", "en": "EU Reuse"},
     "descrizione": "Progetto separato da Open Source First il 14/12/2026: indice unico del software pubblico riusabile e open source dei cataloghi europei, nazionali, regionali e locali; abbinamento dello stesso software tra cataloghi; enti, società in-house e associazioni; audit di salute dei cataloghi e studio dell'EU OSS Catalogue; regole prima dell'acquisto di software per paese (sintesi di Open Source First).",
     "repo": ["hermescenter/eu-reuse-software-catalogue"],
+    "dal": "2026-12-14",
     "pubblico": true,
     "sito": "https://hermescenter.github.io/eu-reuse-software-catalogue/",
     "colore": "#0FA38C",
