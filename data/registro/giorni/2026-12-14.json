@@ -3,7 +3,8 @@
  "settimana": "2026-W51",
  "fonte": {
   "spesa-ict": "84acd01c774db98c",
-  "pvl-at": "eca322e055f52a4d"
+  "pvl-at": "8ba9e325ecfefb6c",
+  "valutazione-comparativa": "d22dc0220d354afa"
  },
  "voci": [
   {
@@ -36,34 +37,100 @@
    "tipo": "pubblicazione",
    "rilevante": true,
    "titolo": {
-    "it": "Nuova pagina «Come funziona» con i diagrammi dei cinque flussi di lavoro",
-    "en": "New \"How it works\" page with diagrams of the five workflows"
+    "it": "Nuova pagina «Come funziona» e stato aggiornato dei «Lavori in corso»",
+    "en": "New \"How it works\" page and up-to-date \"Work in progress\" status"
    },
    "sintesi": {
-    "it": "Cinque diagrammi illustrano i flussi dell'Osservatorio: monitoraggio, Amministrazione trasparente, visibilità dei siti (PVL), richieste FOIA e pubblicazione. Sono raccolti nella nuova pagina «Come funziona» e ripresi nella home e nelle pagine metodo, PVL e Violazioni, così che chiunque possa capire come si arriva ai dati pubblicati.",
-    "en": "Five diagrams illustrate the Observatory's workflows: monitoring, Transparent Administration, website visibility (PVL), FOIA requests and publication. They are collected on the new \"How it works\" page and shown on the home page and on the method, PVL and Violations pages, so that anyone can understand how the published data are produced."
+    "it": "Il sito ha ora una pagina «Come funziona» con cinque diagrammi dei flussi di lavoro (monitoraggio, Amministrazione trasparente, PVL, FOIA e pubblicazione), ripresi anche in home, nel metodo e nelle pagine PVL e Violazioni. La pagina «Lavori in corso» si basa su un registro unico di 34 attività e mostra lo stato reale di ciascuna (in corso, in attesa con il motivo, pianificata, ferma, conclusa con la data), con filtri e le attività delle prossime 24 ore; la verifica di controllo di dicembre non risulta più conclusa.",
+    "en": "The site now has a \"How it works\" page with five workflow diagrams (monitoring, Transparent Administration, PVL, FOIA and publication), also shown on the home page, in the methodology and on the PVL and Violations pages. The \"Work in progress\" page is based on a single register of 34 activities and shows the actual status of each one (running, waiting with the reason, scheduled, stopped, completed with the date), with filters and the activities due in the next 24 hours; the December cross-check is no longer shown as completed."
    },
    "commit": [],
-   "n_commit": 1,
+   "n_commit": 2,
    "issue": [],
    "link": []
   },
   {
    "id": "2026-12-14-pvl-at-2",
    "contesto": "pvl-at",
+   "tipo": "bugfix",
+   "rilevante": true,
+   "titolo": {
+    "it": "Cifre coerenti tra le pagine PVL, approfondimento e home",
+    "en": "Consistent figures across the PVL, in-depth and home pages"
+   },
+   "sintesi": {
+    "it": "Nella pagina PVL ogni passo della catena di verifica ora somma correttamente le sue classi: al passo «link raggiungibile» compaiono 103.391 candidati, prima indicati come 0. Le cifre pubbliche dell'approfondimento sono allineate a quelle della Panoramica, la home scompone il perimetro e indica il denominatore, e l'imbuto dell'Amministrazione trasparente nelle statistiche mostra i passaggi effettivi.",
+    "en": "On the PVL page each step of the verification chain now correctly adds up its classes: the \"reachable link\" step shows 103,391 candidates, previously reported as 0. The public figures on the in-depth page are aligned with those in the Overview, the home page breaks down the scope and states the denominator, and the Transparent Administration funnel in the statistics shows the actual steps."
+   },
+   "commit": [],
+   "n_commit": 2,
+   "issue": [],
+   "link": []
+  },
+  {
+   "id": "2026-12-14-pvl-at-3",
+   "contesto": "pvl-at",
+   "tipo": "metodo",
+   "rilevante": true,
+   "titolo": {
+    "it": "PVL per regione: violazioni calcolate ogni 1.000 CIG con link campionato",
+    "en": "PVL by region: violations calculated per 1,000 CIGs with a sampled link"
+   },
+   "sintesi": {
+    "it": "Le violazioni confermate PVL per regione sono ora rapportate ogni 1.000 CIG con link effettivamente campionato, non più su tutti i CIG: un denominatore più corretto che cambia i valori mostrati. Le note delle statistiche sull'Amministrazione trasparente chiariscono inoltre che i casi confermati e candidati sono sommati e che la tabella degli enti è ordinata per numero di CIG dell'ente, non per numero di casi.",
+    "en": "Confirmed PVL violations by region are now expressed per 1,000 CIGs with an actually sampled link, no longer over all CIGs: a more accurate denominator that changes the values shown. The notes to the Transparent Administration statistics also clarify that confirmed and candidate cases are added together and that the table of bodies is sorted by the body's number of CIGs, not by number of cases."
+   },
+   "commit": [],
+   "n_commit": 2,
+   "issue": [],
+   "link": []
+  },
+  {
+   "id": "2026-12-14-valutazione-comparativa-1",
+   "contesto": "valutazione-comparativa",
    "tipo": "sviluppo",
    "rilevante": false,
    "titolo": {
-    "it": "«Lavori in corso» mostra lo stato reale di 34 attività",
-    "en": "\"Work in progress\" shows the actual status of 34 activities"
+    "it": "Avviata la raccolta degli atti di acquisto di software della PA, con pagina dei numeri",
+    "en": "Collection of public administration software procurement documents started, with a figures page"
    },
    "sintesi": {
-    "it": "Un registro unico descrive 34 attività, automatiche o manuali, e la pagina «Lavori in corso» ne mostra lo stato effettivo: in corso, pronta, in attesa con il motivo, pianificata con la prossima esecuzione, ferma o conclusa con la data. Ci sono contatori per stato, filtri per pilastro e tipo e l'elenco delle prossime 24 ore. Con il nuovo calcolo la verifica di controllo di dicembre non risulta più conclusa.",
-    "en": "A single register describes 34 activities, automated or manual, and the \"Work in progress\" page shows their actual status: running, ready, waiting with the reason, scheduled with the next run, stopped or completed with the date. There are counters by status, filters by pillar and type, and a list of the next 24 hours. With the new calculation, the December cross-check no longer shows as completed."
+    "it": "È stata messa a punto una procedura che parte da un campione stratificato di CIG di software, recupera gli atti di gara dai portali pubblici e vi cerca i riferimenti all'art. 68, alla valutazione comparativa, al riuso, al comma 1-ter e all'open source, preparando i dati per l'analisi automatica. La pagina dei primi numeri è predisposta, ma i dati saranno pubblicati solo a raccolta conclusa.",
+    "en": "A procedure has been set up that starts from a stratified sample of software CIG codes, retrieves the tender documents from public portals and searches them for references to Article 68, comparative assessment, reuse, paragraph 1-ter and open source, preparing the data for automated analysis. The page for the first figures has been prepared, but the data will only be published once the collection is complete."
    },
-   "commit": [],
-   "n_commit": 1,
-   "issue": [],
+   "commit": [
+    "hermescenter/valutazionecomparativa@3cd3e4264e",
+    "hermescenter/valutazionecomparativa@f4d472412a"
+   ],
+   "n_commit": 2,
+   "issue": [
+    "hermescenter/valutazionecomparativa#53"
+   ],
+   "link": [
+    "https://valutazionecomparativa.it/"
+   ]
+  },
+  {
+   "id": "2026-12-14-valutazione-comparativa-2",
+   "contesto": "valutazione-comparativa",
+   "tipo": "sviluppo",
+   "rilevante": false,
+   "titolo": {
+    "it": "Recupero degli atti esteso ai portali con ricerca per CIG e a siti con configurazioni datate",
+    "en": "Document retrieval extended to portals with CIG search and to sites with outdated configurations"
+   },
+   "sintesi": {
+    "it": "La raccolta ora riesce a interrogare i moduli pubblici di ricerca per CIG, ad aprire le pagine di dettaglio delle gare su portali come dgegovpa e a collegarsi a siti con cifratura obsoleta. Dopo tre rifiuti consecutivi un sito non viene più interrogato, per non sovraccaricare i portali delle amministrazioni.",
+    "en": "The collection can now query public search forms by CIG, open tender detail pages on portals such as dgegovpa and connect to sites with outdated encryption. After three consecutive refusals a site is no longer queried, so as not to overload the administrations' portals."
+   },
+   "commit": [
+    "hermescenter/valutazionecomparativa@8ad665a2b0",
+    "hermescenter/valutazionecomparativa@18d72eb449"
+   ],
+   "n_commit": 2,
+   "issue": [
+    "hermescenter/valutazionecomparativa#53"
+   ],
    "link": []
   }
  ]
