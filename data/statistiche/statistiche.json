@@ -1,10 +1,10 @@
 {
- "aggiornato": "2026-12-14T08:31",
+ "aggiornato": "2026-12-15T05:10",
  "dal": "2026-11-19",
- "al": "2026-12-13",
+ "al": "2026-12-14",
  "finestra": {
-  "dal": "2026-11-14",
-  "al": "2026-12-13",
+  "dal": "2026-11-15",
+  "al": "2026-12-14",
   "giorni": 30
  },
  "soglia": 5,
@@ -118,22 +118,26 @@
     [
      "2026-12-13",
      18
+    ],
+    [
+     "2026-12-14",
+     8
     ]
    ],
-   "ultimi_7": 95,
-   "precedenti_7": 73,
-   "ultimi_30": 246,
-   "totale": 248,
+   "ultimi_7": 90,
+   "precedenti_7": 77,
+   "ultimi_30": 254,
+   "totale": 254,
    "pagine": [
     {
      "path": "/",
-     "n": 104,
+     "n": 107,
      "titolo": "Osservatorio Nazionale Sovranità Digitale — Posta elettronica della PA italiana",
      "url": "https://mxmap.it/"
     },
     {
      "path": "/eu-security",
-     "n": 41,
+     "n": 43,
      "titolo": "EU Security Mail Map",
      "url": "https://mxmap.it/eu-security"
     },
@@ -157,7 +161,7 @@
     },
     {
      "path": "/report.html",
-     "n": 7,
+     "n": 8,
      "titolo": "Report — Stato della sovranità digitale della posta elettronica della PA italiana",
      "url": "https://mxmap.it/report.html"
     },
@@ -169,12 +173,12 @@
     },
     {
      "path": "/aree/veneto/pd/san-giorgio-delle-pertiche",
-     "n": 5,
+     "n": 6,
      "titolo": "San Giorgio delle Pertiche — Sovranità digitale della PA (PD)",
      "url": "https://mxmap.it/aree/veneto/pd/san-giorgio-delle-pertiche"
     }
    ],
-   "pagine_altro": 38
+   "pagine_altro": 39
   },
   {
    "host": "osservatorio.mxmap.it",
@@ -285,16 +289,20 @@
     [
      "2026-12-13",
      12
+    ],
+    [
+     "2026-12-14",
+     3
     ]
    ],
    "ultimi_7": 30,
-   "precedenti_7": 48,
-   "ultimi_30": 116,
-   "totale": 116,
+   "precedenti_7": 24,
+   "ultimi_30": 119,
+   "totale": 119,
    "pagine": [
     {
      "path": "/",
-     "n": 51,
+     "n": 52,
      "titolo": "Osservatorio Nazionale Sovranità Digitale",
      "url": "https://osservatorio.mxmap.it/"
     },
@@ -312,12 +320,18 @@
     },
     {
      "path": "/decisori",
-     "n": 7,
+     "n": 8,
      "titolo": "Per i Decisori | Osservatorio Nazionale Sovranità Digitale",
      "url": "https://osservatorio.mxmap.it/decisori"
+    },
+    {
+     "path": "/report/2026-11-stato-sovranita-digitale-pa",
+     "n": 5,
+     "titolo": "Stato della Sovranità Digitale nella PA - Novembre 2026 (BOZZA) | Osservatorio Nazionale Sovranità Digitale",
+     "url": "https://osservatorio.mxmap.it/report/2026-11-stato-sovranita-digitale-pa"
     }
    ],
-   "pagine_altro": 37
+   "pagine_altro": 33
   },
   {
    "host": "analisi-spesa-ict.mxmap.it",
@@ -428,10 +442,14 @@
     [
      "2026-12-13",
      3
+    ],
+    [
+     "2026-12-14",
+     0
     ]
    ],
-   "ultimi_7": 24,
-   "precedenti_7": 29,
+   "ultimi_7": 13,
+   "precedenti_7": 24,
    "ultimi_30": 63,
    "totale": 63,
    "pagine": [
@@ -463,24 +481,24 @@
    "pagine_altro": 25
   }
  ],
- "altri_host_30": 207,
+ "altri_host_30": 247,
  "fonti": {
   "voci": [
    {
     "nome": "diretto",
-    "n": 387
+    "n": 409
    },
    {
     "nome": "mxmap.it",
-    "n": 62
-   },
-   {
-    "nome": "osservatorio.mxmap.it",
-    "n": 48
+    "n": 63
    },
    {
     "nome": "valutazionecomparativa.it",
-    "n": 44
+    "n": 61
+   },
+   {
+    "nome": "osservatorio.mxmap.it",
+    "n": 50
    },
    {
     "nome": "linkedin.com",
@@ -499,33 +517,37 @@
     "n": 10
    },
    {
+    "nome": "hermescenter.github.io",
+    "n": 7
+   },
+   {
     "nome": "eu-china-commons.eu",
     "n": 5
    }
   ],
-  "altro": 17,
-  "totale": 632
+  "altro": 19,
+  "totale": 683
  },
  "paesi": {
   "voci": [
    {
     "nome": "Italia",
-    "n": 386,
+    "n": 428,
     "nome_en": "Italy"
    },
    {
     "nome": "Stati Uniti",
-    "n": 119,
+    "n": 123,
     "nome_en": "United States"
    },
    {
     "nome": "Cina",
-    "n": 18,
+    "n": 19,
     "nome_en": "China"
    },
    {
     "nome": "The Netherlands",
-    "n": 12,
+    "n": 13,
     "nome_en": "The Netherlands"
    },
    {
@@ -539,19 +561,24 @@
     "nome_en": "United Kingdom"
    },
    {
+    "nome": "Germania",
+    "n": 7,
+    "nome_en": "Germany"
+   },
+   {
     "nome": "Canada",
     "n": 7,
     "nome_en": "Canada"
    },
    {
-    "nome": "Germania",
-    "n": 6,
-    "nome_en": "Germany"
-   },
-   {
     "nome": "Australia",
     "n": 6,
     "nome_en": "Australia"
+   },
+   {
+    "nome": "Francia",
+    "n": 5,
+    "nome_en": "France"
    },
    {
     "nome": "Singapore",
@@ -564,13 +591,18 @@
     "nome_en": "Hungary"
    },
    {
+    "nome": "Brasile",
+    "n": 5,
+    "nome_en": "Brazil"
+   },
+   {
     "nome": "Norvegia",
     "n": 5,
     "nome_en": "Norway"
    }
   ],
-  "altro": 46,
-  "totale": 632
+  "altro": 38,
+  "totale": 683
  },
  "regioni_visitatori": {
   "voci": [],
@@ -581,76 +613,76 @@
   "voci": [
    {
     "nome": "computer",
-    "n": 328,
+    "n": 364,
     "nome_en": "computer"
    },
    {
     "nome": "telefono",
-    "n": 237,
+    "n": 244,
     "nome_en": "phone"
    },
    {
     "nome": "tablet",
-    "n": 63,
+    "n": 71,
     "nome_en": "tablet"
    }
   ],
   "altro": 0,
-  "totale": 628
+  "totale": 679
  },
  "browser": {
   "voci": [
    {
     "nome": "Chrome",
-    "n": 402
+    "n": 434
    },
    {
     "nome": "Safari",
-    "n": 158
+    "n": 167
    },
    {
     "nome": "Firefox",
-    "n": 63
+    "n": 72
    },
    {
     "nome": "Edge",
-    "n": 7
+    "n": 8
    }
   ],
   "altro": 2,
-  "totale": 632
+  "totale": 683
  },
  "sistemi": {
   "voci": [
    {
     "nome": "Windows",
-    "n": 178
+    "n": 212
    },
    {
     "nome": "iOS",
-    "n": 147
+    "n": 154
    },
    {
     "nome": "Android",
-    "n": 120
+    "n": 121
    },
    {
     "nome": "Linux",
-    "n": 94
+    "n": 99
    },
    {
     "nome": "macOS",
-    "n": 93
+    "n": 97
    }
   ],
   "altro": 0,
-  "totale": 632
+  "totale": 683
  },
  "mxmap": {
   "tipi_pagina": {
-   "mappa": 110,
-   "altre": 100,
-   "aree": 18,
+   "mappa": 113,
+   "altre": 103,
+   "aree": 20,
    "ente": 18
   },
   "visite_pagine_ente": 18,
