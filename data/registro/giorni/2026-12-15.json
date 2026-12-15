@@ -5,12 +5,12 @@
   "spesa-ict": "417bdb827b4232ab",
   "preferiamo-software-libero": "53692b4490db5c95",
   "pvl-at": "0ac22a336907488c",
-  "osservatorio": "039f4acfaa22bb8d",
+  "osservatorio": "20cb03275db7491f",
   "accesso-civico-online": "4c50a36cf1968562",
   "opensource1st": "77a7b139e5e405f4",
-  "eu-reuse": "a08ec5cfde42dcf4",
+  "eu-reuse": "f7a61c4381186281",
   "mxmap": "ad8ab88e7d503f1b",
-  "valutazione-comparativa": "06dc8a2464cdc583"
+  "valutazione-comparativa": "81386c3b3f4dd452"
  },
  "voci": [
   {
@@ -88,35 +88,15 @@
   {
    "id": "2026-12-15-osservatorio-1",
    "contesto": "osservatorio",
-   "tipo": "infrastruttura",
-   "rilevante": false,
-   "titolo": {
-    "it": "Il registro attività include ora la piattaforma Accesso Civico Online",
-    "en": "The activity log now includes the Accesso Civico Online platform"
-   },
-   "sintesi": {
-    "it": "Gli aggiornamenti della piattaforma di Hermes Center per le richieste di accesso civico via PEC entrano nel registro e nel canale @osservatoriops, come gli altri contesti di lavoro. Restano esclusi i commit automatici (snapshot settimanali e configurazione di GitHub Pages). La modifica risponde a una richiesta di Fabio del 15/12/2026.",
-    "en": "Updates to Hermes Center's platform for civic access requests via certified email (PEC) now feed into the log and the @osservatoriops channel, like the other work contexts. Automatic commits (weekly snapshots and GitHub Pages configuration) remain excluded. The change follows a request by Fabio on 15/12/2026."
-   },
-   "commit": [
-    "mxmap-it/osservatorio-nazionale-sovranita-digitale@ea0cc2ae0f"
-   ],
-   "n_commit": 1,
-   "issue": [],
-   "link": []
-  },
-  {
-   "id": "2026-12-15-osservatorio-2",
-   "contesto": "osservatorio",
    "tipo": "pubblicazione",
-   "rilevante": false,
+   "rilevante": true,
    "titolo": {
-    "it": "Anteprime social in italiano e inglese con i dati reali, testi rivisti con la comunità",
-    "en": "Italian and English social previews with real data, texts revised with the community"
+    "it": "Anteprime social in italiano e inglese con i dati reali sulla posta elettronica della PA",
+    "en": "Italian and English social previews with real data on public-sector email"
    },
    "sintesi": {
-    "it": "Quando il sito viene condiviso, l'anteprima mostra ora una scheda per lingua con un quadrato 10x10 sulla giurisdizione dei provider email della PA, con i numeri presi dai dati dell'Osservatorio e un testo alternativo descrittivo. Titolo e testi sono stati rivisti su proposta di un membro del gruppo Telegram: «Sovranità digitale della PA: la posta elettronica», e la frase sotto il 44% parla di giurisdizione extra-UE anziché di Stati Uniti e CLOUD Act.",
-    "en": "When the site is shared, the preview now shows one card per language with a 10x10 square on the jurisdiction of public-sector email providers, with figures taken from the Observatory's data and a descriptive alt text. Title and texts were revised following a proposal by a member of the Telegram group: «Digital sovereignty in Italy's public sector: email», and the sentence under the 44% refers to non-EU jurisdiction instead of the United States and the CLOUD Act."
+    "it": "Quando si condivide il sito sui social compare ora una scheda per lingua con un quadrato 10x10 che mostra la giurisdizione dei provider email della PA, con i numeri presi direttamente dai dati dell'Osservatorio. I testi sono stati rivisti con la comunità: il titolo è «Sovranità digitale della PA: la posta elettronica» e la frase sotto il 44% parla di giurisdizione extra-UE invece che di Stati Uniti e CLOUD Act.",
+    "en": "When the site is shared on social media, a card per language now appears with a 10x10 square showing the jurisdiction of public-sector email providers, with figures taken directly from the Observatory's data. The texts were revised with the community: the title is «Digital sovereignty in Italy's public sector: email» and the sentence under the 44% refers to non-EU jurisdiction rather than to the United States and the CLOUD Act."
    },
    "commit": [
     "mxmap-it/osservatorio-nazionale-sovranita-digitale@c929a5f2c6",
@@ -130,6 +110,48 @@
    "link": [
     "https://osservatorio.mxmap.it/"
    ]
+  },
+  {
+   "id": "2026-12-15-osservatorio-2",
+   "contesto": "osservatorio",
+   "tipo": "sviluppo",
+   "rilevante": false,
+   "titolo": {
+    "it": "Il registro attività include anche la piattaforma Accesso Civico Online",
+    "en": "The activity log now also covers the Accesso Civico Online platform"
+   },
+   "sintesi": {
+    "it": "Gli aggiornamenti della piattaforma di Hermes Center per le richieste di accesso civico via PEC entrano nel registro e nel canale @osservatoriops, come gli altri contesti di lavoro, esclusi i commit automatici. Richiesta di Fabio del 15/12/2026.",
+    "en": "Updates to Hermes Center's platform for civic access requests via certified email (PEC) now feed into the log and the @osservatoriops channel, like the other work contexts, excluding automated commits. Requested by Fabio on 15/12/2026."
+   },
+   "commit": [
+    "mxmap-it/osservatorio-nazionale-sovranita-digitale@ea0cc2ae0f"
+   ],
+   "n_commit": 1,
+   "issue": [],
+   "link": []
+  },
+  {
+   "id": "2026-12-15-osservatorio-3",
+   "contesto": "osservatorio",
+   "tipo": "infrastruttura",
+   "rilevante": false,
+   "titolo": {
+    "it": "Ridotto il consumo di memoria della procedura che redige il registro",
+    "en": "Reduced memory use of the procedure that drafts the log"
+   },
+   "sintesi": {
+    "it": "La procedura automatica che redige il registro ora lavora in una cartella vuota dedicata invece che nella cartella temporanea del server, che contiene 1,8 milioni di voci. Il picco di memoria passa da 6,6 GB a 254 MB; il consumo precedente aveva contribuito all'esaurimento della memoria del server il 14/12.",
+    "en": "The automated procedure that drafts the log now runs in a dedicated empty folder instead of the server's temporary folder, which contains 1.8 million entries. Peak memory drops from 6.6 GB to 254 MB; the previous usage had contributed to the server running out of memory on 14/12."
+   },
+   "commit": [
+    "mxmap-it/osservatorio-nazionale-sovranita-digitale@8e0300dbeb"
+   ],
+   "n_commit": 1,
+   "issue": [
+    "mxmap-it/osservatorio-nazionale-sovranita-digitale#17"
+   ],
+   "link": []
   },
   {
    "id": "2026-12-15-pvl-at-1",
@@ -224,15 +246,43 @@
   {
    "id": "2026-12-15-valutazione-comparativa-1",
    "contesto": "valutazione-comparativa",
-   "tipo": "sviluppo",
-   "rilevante": false,
+   "tipo": "metodo",
+   "rilevante": true,
    "titolo": {
-    "it": "Nuova anteprima social del sito: le cinque domande sul documento, scelta nel gruppo Telegram",
-    "en": "New social preview for the site: the five questions about the document, chosen in the Telegram group"
+    "it": "Programma e roadmap: primi obiettivi Microsoft 365 e Google Workspace",
+    "en": "Programme and roadmap: Microsoft 365 and Google Workspace as first targets"
    },
    "sintesi": {
-    "it": "L'immagine che compare quando il sito viene condiviso sui social e su GitHub è stata rifatta. Una prima versione in stile rivista riportava il titolo, l'art. 68 del CAD e i 23 requisiti divisi per fase. Dopo i commenti nel gruppo Telegram del progetto, i codici dei requisiti sono stati sostituiti da nomi brevi. Alla fine il gruppo ha scelto una versione con le cinque domande sul documento, con una modifica proposta da un partecipante. L'immagine ha anche un testo alternativo per l'accessibilità.",
-    "en": "The image shown when the site is shared on social media and GitHub has been redone. A first magazine-style version showed the title, Article 68 of the CAD and the 23 requirements grouped by phase. After comments in the project's Telegram group, the requirement codes were replaced with short names. In the end the group chose a version with the five questions about the document, including a change proposed by a participant. The image also has alternative text for accessibility."
+    "it": "Sono stati aggiunti ai documenti di riferimento il programma e una roadmap dedicata. In una prima versione si proponeva di scegliere 20 soluzioni proprietarie in base a una classifica per spesa ricavata dai CIG ANAC dal 2024. Più tardi nella stessa giornata la classifica è stata ritirata e come obiettivi iniziali sono stati fissati Microsoft 365 e Google Workspace.",
+    "en": "The programme and a dedicated roadmap were added to the reference documents. A first version proposed choosing 20 proprietary solutions based on a spending ranking derived from ANAC CIG codes since 2024. Later the same day the ranking was withdrawn and Microsoft 365 and Google Workspace were set as the initial targets."
+   },
+   "commit": [
+    "hermescenter/valutazionecomparativa@2c4bab94ff",
+    "hermescenter/valutazionecomparativa@da5bf6a233"
+   ],
+   "n_commit": 2,
+   "issue": [
+    "hermescenter/valutazionecomparativa#73",
+    "hermescenter/valutazionecomparativa#74",
+    "hermescenter/valutazionecomparativa#77",
+    "hermescenter/valutazionecomparativa#78"
+   ],
+   "link": [
+    "https://valutazionecomparativa.it/"
+   ]
+  },
+  {
+   "id": "2026-12-15-valutazione-comparativa-2",
+   "contesto": "valutazione-comparativa",
+   "tipo": "pubblicazione",
+   "rilevante": false,
+   "titolo": {
+    "it": "Nuova anteprima social del sito con le cinque domande sul documento",
+    "en": "New social preview for the site with the five questions on the document"
+   },
+   "sintesi": {
+    "it": "L'immagine che compare quando il sito viene condiviso sui social e su GitHub è stata ridisegnata in stile rivista, con un testo alternativo per l'accessibilità. Dopo i commenti nel gruppo Telegram del progetto, i codici dei requisiti sono stati sostituiti da nomi brevi. La versione finale, scelta nel gruppo con una modifica proposta da un partecipante, presenta le cinque domande sul documento.",
+    "en": "The image shown when the site is shared on social media and GitHub was redesigned in a magazine style, with alternative text for accessibility. After comments in the project's Telegram group, the requirement codes were replaced with short names. The final version, chosen in the group with a change proposed by a participant, presents the five questions on the document."
    },
    "commit": [
     "hermescenter/valutazionecomparativa@94392ade0d",
@@ -248,51 +298,168 @@
    ]
   },
   {
-   "id": "2026-12-15-valutazione-comparativa-2",
+   "id": "2026-12-15-valutazione-comparativa-3",
    "contesto": "valutazione-comparativa",
    "tipo": "infrastruttura",
    "rilevante": false,
    "titolo": {
-    "it": "Il bot Telegram del progetto ora riceve i messaggi del gruppo",
-    "en": "The project's Telegram bot now receives messages from the group"
+    "it": "Correzioni al bot Telegram e al processo del registro attività",
+    "en": "Fixes to the Telegram bot and the activity log process"
    },
    "sintesi": {
-    "it": "È stata corretta un'impostazione del bot Telegram che limitava gli aggiornamenti che riceveva. Ora il bot riceve i messaggi del gruppo di discussione del progetto.",
-    "en": "A setting of the Telegram bot that limited the updates it received has been fixed. The bot now receives messages from the project's discussion group."
+    "it": "Il bot Telegram ora riceve di nuovo i messaggi del gruppo, perché un'impostazione non limita più gli aggiornamenti che gli arrivano. La generazione del registro attività ora gira in una cartella vuota dedicata invece che in /tmp, dove arrivava a usare 6,6 GB di RAM.",
+    "en": "The Telegram bot receives the group's messages again, because a setting no longer restricts the updates it gets. The activity log generation now runs in a dedicated empty folder instead of /tmp, where it reached 6.6 GB of RAM usage."
    },
    "commit": [
-    "hermescenter/valutazionecomparativa@32ee2213e7"
+    "hermescenter/valutazionecomparativa@32ee2213e7",
+    "hermescenter/valutazionecomparativa@ee0f7288f8"
+   ],
+   "n_commit": 2,
+   "issue": [
+    "hermescenter/valutazionecomparativa#72",
+    "hermescenter/valutazionecomparativa#79"
+   ],
+   "link": []
+  },
+  {
+   "id": "2026-12-15-valutazione-comparativa-4",
+   "contesto": "valutazione-comparativa",
+   "tipo": "documentazione",
+   "rilevante": false,
+   "titolo": {
+    "it": "Categorie del corpus: annotata la dipendenza dal catalogo europeo del software riusabile",
+    "en": "Corpus categories: dependency on the EU reusable software catalogue noted"
+   },
+   "sintesi": {
+    "it": "Nella documentazione è stato annotato che le categorie del corpus dipendono dalla tavola di corrispondenza dell'EU Reuse Software Catalogue.",
+    "en": "The documentation now notes that the corpus categories depend on the mapping table of the EU Reuse Software Catalogue."
+   },
+   "commit": [
+    "hermescenter/valutazionecomparativa@65a1ef02dd"
    ],
    "n_commit": 1,
    "issue": [
-    "hermescenter/valutazionecomparativa#72"
+    "hermescenter/valutazionecomparativa#53"
    ],
    "link": []
   },
   {
    "id": "2026-12-15-eu-reuse-1",
    "contesto": "eu-reuse",
-   "tipo": "infrastruttura",
-   "rilevante": false,
+   "tipo": "pubblicazione",
+   "rilevante": true,
    "titolo": {
-    "it": "Il catalogo si prepara al dominio proprio eureuse.eu",
-    "en": "The catalogue prepares to move to its own domain, eureuse.eu"
+    "it": "Il catalogo ha un dominio proprio: eureuse.eu",
+    "en": "The catalogue gets its own domain: eureuse.eu"
    },
    "sintesi": {
-    "it": "Il 15/12/2026 è stato registrato per l'Associazione Hermes il dominio eureuse.eu, collegato via DNS a GitHub Pages; la configurazione del sito ora usa questo indirizzo. Si è aggiunta anche la chiave IndexNow, per segnalare più rapidamente le pagine ai motori di ricerca: la segnalazione partirà quando il sito sarà attivo in HTTPS.",
-    "en": "On 15/12/2026 the domain eureuse.eu was registered for Associazione Hermes and connected via DNS to GitHub Pages; the site configuration now uses this address. An IndexNow key was also added so that pages can be reported to search engines more quickly: reporting will begin once the site is live over HTTPS."
+    "it": "Il dominio eureuse.eu è stato registrato il 15/12/2026 per l'Associazione Hermes e collegato al sito del catalogo. Copertine, immagine di anteprima per i social e testi di presentazione su GitHub e sui canali del progetto sono stati aggiornati con il nuovo indirizzo. È stata predisposta la chiave IndexNow, così i motori di ricerca potranno essere avvisati degli aggiornamenti una volta attivo l'HTTPS.",
+    "en": "The domain eureuse.eu was registered on 15/12/2026 for Associazione Hermes and linked to the catalogue website. Covers, the social preview image and the presentation texts on GitHub and on the project's channels were updated with the new address. An IndexNow key was set up so that search engines can be notified of updates once HTTPS is live."
    },
    "commit": [
     "hermescenter/eu-reuse-software-catalogue@d6634febd1",
-    "hermescenter/eu-reuse-software-catalogue@9a4f08c1bc"
+    "hermescenter/eu-reuse-software-catalogue@9a4f08c1bc",
+    "hermescenter/eu-reuse-software-catalogue@b793009079"
    ],
-   "n_commit": 2,
+   "n_commit": 3,
    "issue": [
     "hermescenter/eu-reuse-software-catalogue#17"
    ],
    "link": [
     "https://hermescenter.github.io/eu-reuse-software-catalogue/"
    ]
+  },
+  {
+   "id": "2026-12-15-eu-reuse-2",
+   "contesto": "eu-reuse",
+   "tipo": "pubblicazione",
+   "rilevante": true,
+   "titolo": {
+    "it": "Pagina iniziale in 24 lingue dell'UE e anteprime social per lingua",
+    "en": "Home page in 24 EU languages and social previews per language"
+   },
+   "sintesi": {
+    "it": "La pagina iniziale è ora disponibile nelle 24 lingue ufficiali dell'UE, con traduzione automatica dichiarata come tale. Per ogni lingua c'è un'immagine di anteprima con i numeri reali, una mappa del software per paese e i paesi di quella lingua evidenziati; sono stati aggiunti anche mappa del sito multilingue, pagina 404, file di citazione e controlli automatici di indicizzazione.",
+    "en": "The home page is now available in the 24 official EU languages, with machine translation marked as such. Each language has a preview image with the real numbers, a map of software per country and that language's countries highlighted; a multilingual sitemap, a 404 page, a citation file and automated indexing checks were also added."
+   },
+   "commit": [
+    "hermescenter/eu-reuse-software-catalogue@a15f4f1e35"
+   ],
+   "n_commit": 1,
+   "issue": [
+    "hermescenter/eu-reuse-software-catalogue#23"
+   ],
+   "link": [
+    "https://hermescenter.github.io/eu-reuse-software-catalogue/"
+   ]
+  },
+  {
+   "id": "2026-12-15-eu-reuse-3",
+   "contesto": "eu-reuse",
+   "tipo": "metodo",
+   "rilevante": true,
+   "titolo": {
+    "it": "Abbinamenti tra cataloghi e classificazione decisi in modo automatico e motivato",
+    "en": "Cross-catalogue matches and classification decided automatically, with reasons"
+   },
+   "sintesi": {
+    "it": "I possibili abbinamenti dello stesso software tra cataloghi diversi vengono ora confermati o respinti in automatico: prima in base a commit in comune o al progetto da cui deriva un fork, altrimenti con il giudizio di un modello linguistico che ne riporta il motivo. Lo stesso modello assegna una categoria ai software che ne sono privi, con verifica nel codice che le categorie esistano nella tassonomia; quando un catalogo indica già una categoria, prevale sempre quella del catalogo.",
+    "en": "Possible matches of the same software across different catalogues are now confirmed or rejected automatically: first on the basis of shared commits or the project a fork derives from, otherwise through the judgement of a language model that records its reason. The same model assigns a category to software that has none, with a check in code that the categories exist in the taxonomy; when a catalogue already gives a category, the catalogue's category always prevails."
+   },
+   "commit": [
+    "hermescenter/eu-reuse-software-catalogue@43067104f1"
+   ],
+   "n_commit": 1,
+   "issue": [
+    "hermescenter/eu-reuse-software-catalogue#23",
+    "hermescenter/eu-reuse-software-catalogue#24",
+    "hermescenter/eu-reuse-software-catalogue#25"
+   ],
+   "link": []
+  },
+  {
+   "id": "2026-12-15-eu-reuse-4",
+   "contesto": "eu-reuse",
+   "tipo": "dati",
+   "rilevante": false,
+   "titolo": {
+    "it": "Corrispondenza tra le categorie di Valutazione Comparativa e la tassonomia",
+    "en": "Crosswalk between Valutazione Comparativa categories and the taxonomy"
+   },
+   "sintesi": {
+    "it": "Le categorie usate da Valutazione Comparativa sono state collegate alla tassonomia del catalogo: le categorie funzionali sono mappate, i tipi di acquisto sono segnalati e i prefissi CPV sono usati solo dove li usa la fonte. La corrispondenza è validata automaticamente e pubblicata nel file della tassonomia.",
+    "en": "The categories used by Valutazione Comparativa were linked to the catalogue taxonomy: functional categories are mapped, purchase types are flagged and CPV prefixes are used only where the source uses them. The crosswalk is automatically validated and published in the taxonomy file."
+   },
+   "commit": [
+    "hermescenter/eu-reuse-software-catalogue@57a11e8df8"
+   ],
+   "n_commit": 1,
+   "issue": [
+    "hermescenter/eu-reuse-software-catalogue#20"
+   ],
+   "link": []
+  },
+  {
+   "id": "2026-12-15-eu-reuse-5",
+   "contesto": "eu-reuse",
+   "tipo": "bugfix",
+   "rilevante": false,
+   "titolo": {
+    "it": "Risolto l'esaurimento di memoria del server del 14/12",
+    "en": "Fixed the server out-of-memory event of 14/12"
+   },
+   "sintesi": {
+    "it": "Le chiamate automatiche al modello linguistico venivano eseguite in una cartella con 1,8 milioni di file: una sola chiamata occupava 6,6 GB di RAM e ha causato l'esaurimento di memoria del 14/12. Ora girano in una cartella vuota, dove usano 245 MB; la correzione riguarda la revisione degli URL e il registro attività.",
+    "en": "Automated calls to the language model were run in a folder with 1.8 million files: a single call used 6.6 GB of RAM and caused the out-of-memory event of 14/12. They now run in an empty folder, where they use 245 MB; the fix covers the URL review and the activity log."
+   },
+   "commit": [
+    "hermescenter/eu-reuse-software-catalogue@7fefe89860"
+   ],
+   "n_commit": 1,
+   "issue": [
+    "hermescenter/eu-reuse-software-catalogue#21"
+   ],
+   "link": []
   },
   {
    "id": "2026-12-15-opensource1st-1",
