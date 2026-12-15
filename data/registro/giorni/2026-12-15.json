@@ -10,7 +10,7 @@
   "opensource1st": "77a7b139e5e405f4",
   "eu-reuse": "a08ec5cfde42dcf4",
   "mxmap": "ad8ab88e7d503f1b",
-  "valutazione-comparativa": "f10cf9ba131774c2"
+  "valutazione-comparativa": "06dc8a2464cdc583"
  },
  "voci": [
   {
@@ -224,21 +224,22 @@
   {
    "id": "2026-12-15-valutazione-comparativa-1",
    "contesto": "valutazione-comparativa",
-   "tipo": "pubblicazione",
+   "tipo": "sviluppo",
    "rilevante": false,
    "titolo": {
-    "it": "Nuova anteprima social del sito con l'art. 68 CAD e i 23 requisiti per fase",
-    "en": "New social preview for the site showing Art. 68 CAD and the 23 requirements by phase"
+    "it": "Nuova anteprima social del sito: le cinque domande sul documento, scelta nel gruppo Telegram",
+    "en": "New social preview for the site: the five questions about the document, chosen in the Telegram group"
    },
    "sintesi": {
-    "it": "Quando il sito valutazionecomparativa.it viene condiviso sui social o su GitHub, ora compare un'anteprima in stile rivista con il titolo, il riferimento all'art. 68 del CAD e i 23 requisiti suddivisi per fase, accompagnata da un testo alternativo per l'accessibilità. Dopo un commento ricevuto nel gruppo Telegram, i codici dei requisiti sono stati sostituiti da nomi brevi, più leggibili.",
-    "en": "When valutazionecomparativa.it is shared on social media or GitHub, a magazine-style preview now appears with the title, the reference to Art. 68 of the CAD and the 23 requirements grouped by phase, with alternative text for accessibility. Following a comment in the Telegram group, the requirement codes were replaced with short names that are easier to read."
+    "it": "L'immagine che compare quando il sito viene condiviso sui social e su GitHub è stata rifatta. Una prima versione in stile rivista riportava il titolo, l'art. 68 del CAD e i 23 requisiti divisi per fase. Dopo i commenti nel gruppo Telegram del progetto, i codici dei requisiti sono stati sostituiti da nomi brevi. Alla fine il gruppo ha scelto una versione con le cinque domande sul documento, con una modifica proposta da un partecipante. L'immagine ha anche un testo alternativo per l'accessibilità.",
+    "en": "The image shown when the site is shared on social media and GitHub has been redone. A first magazine-style version showed the title, Article 68 of the CAD and the 23 requirements grouped by phase. After comments in the project's Telegram group, the requirement codes were replaced with short names. In the end the group chose a version with the five questions about the document, including a change proposed by a participant. The image also has alternative text for accessibility."
    },
    "commit": [
     "hermescenter/valutazionecomparativa@94392ade0d",
-    "hermescenter/valutazionecomparativa@eba506450d"
+    "hermescenter/valutazionecomparativa@eba506450d",
+    "hermescenter/valutazionecomparativa@1400ea29d3"
    ],
-   "n_commit": 2,
+   "n_commit": 3,
    "issue": [
     "hermescenter/valutazionecomparativa#72"
    ],
@@ -249,15 +250,15 @@
   {
    "id": "2026-12-15-valutazione-comparativa-2",
    "contesto": "valutazione-comparativa",
-   "tipo": "bugfix",
+   "tipo": "infrastruttura",
    "rilevante": false,
    "titolo": {
-    "it": "Il bot Telegram torna a ricevere i messaggi del gruppo",
-    "en": "The Telegram bot receives group messages again"
+    "it": "Il bot Telegram del progetto ora riceve i messaggi del gruppo",
+    "en": "The project's Telegram bot now receives messages from the group"
    },
    "sintesi": {
-    "it": "È stata corretta un'impostazione che limitava gli aggiornamenti ricevuti dal bot Telegram del progetto: ora il bot riceve di nuovo i messaggi del gruppo.",
-    "en": "A setting that restricted the updates received by the project's Telegram bot was fixed: the bot now receives the group's messages again."
+    "it": "È stata corretta un'impostazione del bot Telegram che limitava gli aggiornamenti che riceveva. Ora il bot riceve i messaggi del gruppo di discussione del progetto.",
+    "en": "A setting of the Telegram bot that limited the updates it received has been fixed. The bot now receives messages from the project's discussion group."
    },
    "commit": [
     "hermescenter/valutazionecomparativa@32ee2213e7"
