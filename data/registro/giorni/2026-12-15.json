@@ -4,7 +4,7 @@
  "fonte": {
   "spesa-ict": "dd0337372100ddea",
   "preferiamo-software-libero": "463c57409dd8e5e1",
-  "pvl-at": "b67c9f7cbafba75c",
+  "pvl-at": "101766826c7ed9b5",
   "osservatorio": "985da72c92efa5e0",
   "accesso-civico-online": "1bdcb61423e67c8b",
   "opensource1st": "dcbea281ecce5915"
@@ -63,11 +63,11 @@
    "rilevante": true,
    "titolo": {
     "it": "Il giro PVL di dicembre e la sua controprova entrano nel Monitor",
-    "en": "The December PVL round and its countercheck enter the Monitor"
+    "en": "The December PVL round and its cross-check enter the Monitor"
    },
    "sintesi": {
-    "it": "Il Monitor usa ora la rilevazione PVL di dicembre e la relativa controprova, conclusa il 15 dicembre: 89.581 CIG confermati e 251.422 candidati, Amministrazione trasparente invariata. Il mese di riferimento ora viene ricavato dai dati e non è più fisso a novembre. I dati sull'accesso civico sono indicati in modo uniforme come sperimentali.",
-    "en": "The Monitor now uses the December PVL survey and its countercheck, completed on 15 December: 89,581 confirmed CIGs and 251,422 candidates, with Transparent Administration unchanged. The reference month is now derived from the data and is no longer fixed to November. Civic access data are uniformly labelled as experimental."
+    "it": "Il Monitor ora usa la rilevazione PVL di dicembre e la relativa controprova, conclusa il 15 dicembre; con le regole in vigore fino a quel momento risultavano 89.581 CIG confermati e 251.422 candidati, mentre i dati sull'Amministrazione trasparente restano invariati. Il mese di riferimento ora si ricava dai dati e non è più fisso. I dati sull'accesso civico vengono pubblicati con un solo stato, «Sperimentale», in tutte le pagine.",
+    "en": "The Monitor now uses the December PVL survey and its cross-check, completed on 15 December; under the rules in force up to that point there were 89,581 confirmed CIGs and 251,422 candidates, while the Transparent Administration data are unchanged. The reference month is now derived from the data and is no longer fixed. Civic access data are published with a single status, «Experimental», across all pages."
    },
    "commit": [],
    "n_commit": 4,
@@ -80,12 +80,12 @@
    "tipo": "metodo",
    "rilevante": true,
    "titolo": {
-    "it": "Link PVL con host non accessibile contati come violazioni confermate",
-    "en": "PVL links with an unreachable host counted as confirmed violations"
+    "it": "Link PVL verso host non accessibili contati come violazioni confermate",
+    "en": "PVL links to unreachable hosts counted as confirmed violations"
    },
    "sintesi": {
-    "it": "Per decisione di Fabio, se l'host di un link PVL non è accessibile (link scritto male, host interno, refuso, dominio .gov.it scaduto), il controllo automatizzato della trasparenza non si può fare e quindi la violazione è considerata confermata. Prima questi casi erano mostrati come candidati. Resta indicato il motivo di ciascun caso. I CIG PVL confermati passano da 89.581 a 114.598. La decisione è documentata nella metodologia.",
-    "en": "By Fabio's decision, if the host of a PVL link is not reachable (malformed link, internal host, typo, expired .gov.it domain), an automated transparency check is impossible, so the violation is treated as confirmed. Before, these cases were shown as candidates. The reason for each case is still shown. Confirmed PVL CIGs rise from 89,581 to 114,598. The decision is documented in the methodology."
+    "it": "Per decisione di Fabio, se l'host di un link PVL non è accessibile (link scritto male, host interno, refuso, dominio .gov.it scaduto) il controllo automatico della trasparenza non è possibile, e il caso diventa una violazione confermata anziché un candidato. Per ogni caso resta indicato il motivo. I CIG PVL confermati passano da 89.581 a 114.598; la decisione è documentata nel Metodo e la nota sulle «due cifre» spiega il criterio.",
+    "en": "By decision of Fabio, if the host of a PVL link is not reachable (malformed link, internal host, typo, expired .gov.it domain), automated transparency checking is not possible, so the case becomes a confirmed violation instead of a candidate. The reason is still shown for each case. Confirmed PVL CIGs rise from 89,581 to 114,598; the decision is documented in the Method page and the «two figures» note explains the criterion."
    },
    "commit": [],
    "n_commit": 4,
@@ -99,11 +99,11 @@
    "rilevante": true,
    "titolo": {
     "it": "Prime cifre per gli enti senza sezione Amministrazione trasparente raggiungibile dalla home",
-    "en": "First figures for bodies with no Transparent Administration section reachable from the home page"
+    "en": "First figures for bodies whose Transparent Administration section cannot be reached from the home page"
    },
    "sintesi": {
-    "it": "Prima questa classe era indicata come «non misurata». Ora ha i suoi numeri: comprende gli enti di cui la ricerca automatica non trova la sezione partendo dalla home e per cui non risulta da altre fonti. Sono 1.034 candidati. Non ci sono ancora confermati, perché i casi devono prima passare la fase di conferma.",
-    "en": "This class was previously labelled «not measured». It now has its own figures: it covers bodies whose section the automated search cannot find starting from the home page and for which no other source shows one. There are 1,034 candidates. None are confirmed yet, because the cases must first pass the confirmation stage."
+    "it": "La classe degli enti la cui sezione Amministrazione trasparente non si trova partendo dalla home, né per altre vie, prima risultava «non misurata» e non aveva cifre. Ora conta 1.034 candidati. Per il momento non ci sono casi confermati: lo diventeranno solo dopo la fase di conferma prevista.",
+    "en": "The class of bodies whose Transparent Administration section cannot be found from the home page, nor by other routes, was previously «not measured» and had no figures. It now counts 1,034 candidates. For now there are no confirmed cases: they will only become confirmed after the planned confirmation phase."
    },
    "commit": [],
    "n_commit": 2,
@@ -113,18 +113,36 @@
   {
    "id": "2026-12-15-pvl-at-4",
    "contesto": "pvl-at",
-   "tipo": "sviluppo",
+   "tipo": "pubblicazione",
    "rilevante": true,
    "titolo": {
-    "it": "Monitor ridisegnato: home, Statistiche, Violazioni, PVL, schede ente e Piattaforme",
-    "en": "Monitor redesigned: home, Statistics, Violations, PVL, body profiles and Platforms"
+    "it": "Nuova grafica del Monitor: si parte dai risultati principali per arrivare al dettaglio",
+    "en": "Redesigned Monitor: from the main results down to the detail"
    },
    "sintesi": {
-    "it": "Il Monitor ha una nuova home e nuove pagine basate sul design kit della PA (Bootstrap Italia), che partono dai risultati principali e scendono nel dettaglio. Confermati e candidati compaiono sempre affiancati e mai sommati, sempre insieme al denominatore. Il dettaglio è diviso per tipo, regione e categoria, con colori verificati anche per chi non distingue bene i colori. Le schede ente riassumono i due pilastri. La pagina Piattaforme ordina i gestori in una classifica che indica da dove partire.",
-    "en": "The Monitor has a new home page and new pages built on the public administration design kit (Bootstrap Italia), which start from the main results and go down into the detail. Confirmed and candidate figures always appear side by side and are never added together, always shown with the denominator. The detail is split by type, region and category, with colours checked for colour-blind users. Body profiles summarise the two pillars. The Platforms page ranks providers to show where to start."
+    "it": "Home, Statistiche, Violazioni, PVL, scheda ente, Piattaforme e ricerca usano ora gli stessi componenti grafici, basati sul kit di design della PA. In evidenza ci sono le due cifre, confermato e candidato, sempre mostrate separate e accanto al denominatore, con colori leggibili anche da chi ha difficoltà a distinguerli. Le pagine includono anche le classifiche per regione e per gestore.",
+    "en": "Home, Statistics, Violations, PVL, entity profile, Platforms and search now use the same graphic components, based on the public administration design kit. The two figures, confirmed and candidate, are highlighted, always shown separately and next to the denominator, with colours that remain readable for people who have trouble telling colours apart. The pages also include rankings by region and by operator."
    },
    "commit": [],
    "n_commit": 10,
+   "issue": [],
+   "link": []
+  },
+  {
+   "id": "2026-12-15-pvl-at-5",
+   "contesto": "pvl-at",
+   "tipo": "bugfix",
+   "rilevante": false,
+   "titolo": {
+    "it": "Correzioni di accessibilità nelle pagine del Monitor",
+    "en": "Accessibility fixes across the Monitor pages"
+   },
+   "sintesi": {
+    "it": "Corretti gli identificativi duplicati nei grafici e la struttura dei titoli nelle pagine Violazioni, PVL, scheda ente, Metodo e Roadmap. Il controllo automatico su 7 pagine ora dà 0 rilievi.",
+    "en": "Fixed the duplicate identifiers in charts and the heading structure on the Violations, PVL, entity profile, Method and Roadmap pages. The automated check on 7 pages now reports 0 issues."
+   },
+   "commit": [],
+   "n_commit": 4,
    "issue": [],
    "link": []
   },
