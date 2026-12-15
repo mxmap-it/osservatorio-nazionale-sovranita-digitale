@@ -3,14 +3,14 @@
  "settimana": "2026-W51",
  "fonte": {
   "spesa-ict": "417bdb827b4232ab",
-  "preferiamo-software-libero": "a82e31dface3a039",
+  "preferiamo-software-libero": "53692b4490db5c95",
   "pvl-at": "0ac22a336907488c",
-  "osservatorio": "acb23069476235af",
-  "accesso-civico-online": "9a8c5367fffac371",
+  "osservatorio": "039f4acfaa22bb8d",
+  "accesso-civico-online": "4c50a36cf1968562",
   "opensource1st": "77a7b139e5e405f4",
   "eu-reuse": "a08ec5cfde42dcf4",
   "mxmap": "ad8ab88e7d503f1b",
-  "valutazione-comparativa": "40f6439914b86a42"
+  "valutazione-comparativa": "f10cf9ba131774c2"
  },
  "voci": [
   {
@@ -95,8 +95,8 @@
     "en": "The activity log now includes the Accesso Civico Online platform"
    },
    "sintesi": {
-    "it": "Gli aggiornamenti della piattaforma di Hermes Center per le richieste di accesso civico via PEC entrano nel registro attività e nel canale @osservatoriops, come gli altri contesti di lavoro. Restano esclusi i commit automatici, come gli snapshot settimanali. La richiesta è di Fabio.",
-    "en": "Updates to Hermes Center's platform for civic access requests via PEC (certified email) now appear in the activity log and on the @osservatoriops channel, like the other work contexts. Automated commits, such as weekly snapshots, remain excluded. The request came from Fabio."
+    "it": "Gli aggiornamenti della piattaforma di Hermes Center per le richieste di accesso civico via PEC entrano nel registro e nel canale @osservatoriops, come gli altri contesti di lavoro. Restano esclusi i commit automatici (snapshot settimanali e configurazione di GitHub Pages). La modifica risponde a una richiesta di Fabio del 15/12/2026.",
+    "en": "Updates to Hermes Center's platform for civic access requests via certified email (PEC) now feed into the log and the @osservatoriops channel, like the other work contexts. Automatic commits (weekly snapshots and GitHub Pages configuration) remain excluded. The change follows a request by Fabio on 15/12/2026."
    },
    "commit": [
     "mxmap-it/osservatorio-nazionale-sovranita-digitale@ea0cc2ae0f"
@@ -108,22 +108,24 @@
   {
    "id": "2026-12-15-osservatorio-2",
    "contesto": "osservatorio",
-   "tipo": "sviluppo",
+   "tipo": "pubblicazione",
    "rilevante": false,
    "titolo": {
-    "it": "Anteprime social in italiano e inglese con i dati reali dell'Osservatorio",
-    "en": "Italian and English social previews with the Observatory's real data"
+    "it": "Anteprime social in italiano e inglese con i dati reali, testi rivisti con la comunità",
+    "en": "Italian and English social previews with real data, texts revised with the community"
    },
    "sintesi": {
-    "it": "Quando si condivide il sito sui social, l'anteprima mostra ora una scheda nella lingua della pagina, con un quadrato 10x10 che rappresenta la giurisdizione dei provider email della PA. I numeri provengono direttamente dagli indicatori pubblicati dall'Osservatorio, e ogni immagine ha un testo alternativo descrittivo.",
-    "en": "When the site is shared on social media, the preview now shows a card in the page's language, with a 10x10 square representing the jurisdiction of the public administration's email providers. The figures come directly from the indicators published by the Observatory, and each image has a descriptive alternative text."
+    "it": "Quando il sito viene condiviso, l'anteprima mostra ora una scheda per lingua con un quadrato 10x10 sulla giurisdizione dei provider email della PA, con i numeri presi dai dati dell'Osservatorio e un testo alternativo descrittivo. Titolo e testi sono stati rivisti su proposta di un membro del gruppo Telegram: «Sovranità digitale della PA: la posta elettronica», e la frase sotto il 44% parla di giurisdizione extra-UE anziché di Stati Uniti e CLOUD Act.",
+    "en": "When the site is shared, the preview now shows one card per language with a 10x10 square on the jurisdiction of public-sector email providers, with figures taken from the Observatory's data and a descriptive alt text. Title and texts were revised following a proposal by a member of the Telegram group: «Digital sovereignty in Italy's public sector: email», and the sentence under the 44% refers to non-EU jurisdiction instead of the United States and the CLOUD Act."
    },
    "commit": [
-    "mxmap-it/osservatorio-nazionale-sovranita-digitale@c929a5f2c6"
+    "mxmap-it/osservatorio-nazionale-sovranita-digitale@c929a5f2c6",
+    "mxmap-it/osservatorio-nazionale-sovranita-digitale@3321d77f88"
    ],
-   "n_commit": 1,
+   "n_commit": 2,
    "issue": [
-    "mxmap-it/osservatorio-nazionale-sovranita-digitale#15"
+    "mxmap-it/osservatorio-nazionale-sovranita-digitale#15",
+    "mxmap-it/osservatorio-nazionale-sovranita-digitale#16"
    ],
    "link": [
     "https://osservatorio.mxmap.it/"
@@ -222,26 +224,49 @@
   {
    "id": "2026-12-15-valutazione-comparativa-1",
    "contesto": "valutazione-comparativa",
-   "tipo": "sviluppo",
+   "tipo": "pubblicazione",
    "rilevante": false,
    "titolo": {
-    "it": "Nuova anteprima per la condivisione sui social e su GitHub, con i 23 requisiti per fase",
-    "en": "New preview image for sharing on social media and GitHub, with the 23 requirements by phase"
+    "it": "Nuova anteprima social del sito con l'art. 68 CAD e i 23 requisiti per fase",
+    "en": "New social preview for the site showing Art. 68 CAD and the 23 requirements by phase"
    },
    "sintesi": {
-    "it": "Quando il sito valutazionecomparativa.it viene condiviso sui social o su GitHub, ora compare un'immagine di anteprima in stile rivista. L'immagine mostra il titolo, il riferimento all'art. 68 del CAD e i 23 requisiti suddivisi per fase. È stato aggiunto anche un testo alternativo all'immagine, per renderla accessibile.",
-    "en": "When the valutazionecomparativa.it site is shared on social media or GitHub, a magazine-style preview image now appears. The image shows the title, the reference to Article 68 of the CAD and the 23 requirements grouped by phase. Alternative text has also been added to the image to make it accessible."
+    "it": "Quando il sito valutazionecomparativa.it viene condiviso sui social o su GitHub, ora compare un'anteprima in stile rivista con il titolo, il riferimento all'art. 68 del CAD e i 23 requisiti suddivisi per fase, accompagnata da un testo alternativo per l'accessibilità. Dopo un commento ricevuto nel gruppo Telegram, i codici dei requisiti sono stati sostituiti da nomi brevi, più leggibili.",
+    "en": "When valutazionecomparativa.it is shared on social media or GitHub, a magazine-style preview now appears with the title, the reference to Art. 68 of the CAD and the 23 requirements grouped by phase, with alternative text for accessibility. Following a comment in the Telegram group, the requirement codes were replaced with short names that are easier to read."
    },
    "commit": [
-    "hermescenter/valutazionecomparativa@94392ade0d"
+    "hermescenter/valutazionecomparativa@94392ade0d",
+    "hermescenter/valutazionecomparativa@eba506450d"
    ],
-   "n_commit": 1,
+   "n_commit": 2,
    "issue": [
     "hermescenter/valutazionecomparativa#72"
    ],
    "link": [
     "https://valutazionecomparativa.it/"
    ]
+  },
+  {
+   "id": "2026-12-15-valutazione-comparativa-2",
+   "contesto": "valutazione-comparativa",
+   "tipo": "bugfix",
+   "rilevante": false,
+   "titolo": {
+    "it": "Il bot Telegram torna a ricevere i messaggi del gruppo",
+    "en": "The Telegram bot receives group messages again"
+   },
+   "sintesi": {
+    "it": "È stata corretta un'impostazione che limitava gli aggiornamenti ricevuti dal bot Telegram del progetto: ora il bot riceve di nuovo i messaggi del gruppo.",
+    "en": "A setting that restricted the updates received by the project's Telegram bot was fixed: the bot now receives the group's messages again."
+   },
+   "commit": [
+    "hermescenter/valutazionecomparativa@32ee2213e7"
+   ],
+   "n_commit": 1,
+   "issue": [
+    "hermescenter/valutazionecomparativa#72"
+   ],
+   "link": []
   },
   {
    "id": "2026-12-15-eu-reuse-1",
@@ -394,29 +419,6 @@
   {
    "id": "2026-12-15-preferiamo-software-libero-1",
    "contesto": "preferiamo-software-libero",
-   "tipo": "metodo",
-   "rilevante": true,
-   "titolo": {
-    "it": "Decisione D-15: richiesta via PEC anche quando il disciplinare la esclude",
-    "en": "Decision D-15: request sent by PEC even when the tender rules exclude it"
-   },
-   "sintesi": {
-    "it": "È stata presa la decisione D-15: la richiesta di poter offrire soluzioni equivalenti libere si invia via PEC anche quando il disciplinare di gara esclude questo canale. I dati su piattaforme e PEC sono stati rigenerati di conseguenza.",
-    "en": "Decision D-15 was adopted: the request to be allowed to offer equivalent free software solutions is sent by PEC (certified email) even when the tender rules exclude that channel. The data on platforms and PEC were regenerated accordingly."
-   },
-   "commit": [
-    "hermescenter/preferiamosoftwarelibero@fe5a824a99",
-    "hermescenter/preferiamosoftwarelibero@b6fade8ed4"
-   ],
-   "n_commit": 2,
-   "issue": [
-    "hermescenter/preferiamosoftwarelibero#22"
-   ],
-   "link": []
-  },
-  {
-   "id": "2026-12-15-preferiamo-software-libero-2",
-   "contesto": "preferiamo-software-libero",
    "tipo": "dati",
    "rilevante": true,
    "titolo": {
@@ -424,8 +426,8 @@
     "en": "Database of the e-procurement software used in 2026 tenders"
    },
    "sintesi": {
-    "it": "Creata una base dati di circa 4.000 domini di piattaforme di gara, con il software riconosciuto tramite impronte su indirizzo e pagina, a partire da 37.607 avvisi PVL 2026; 1.068 domini hanno almeno 5 avvisi aperti in lettura. I dieci software più diffusi per numero di avvisi sono PortaleAppalti, TuttoGare, Sintel, MEPA, DigitalPA, Aflink, Traspare, Jaggaer, SATER e START.",
-    "en": "A database of about 4,000 tender platform domains was created, with the software identified through fingerprints on address and page, based on 37,607 PVL 2026 notices; 1,068 domains have at least 5 notices open for reading. The ten most widespread software products by number of notices are PortaleAppalti, TuttoGare, Sintel, MEPA, DigitalPA, Aflink, Traspare, Jaggaer, SATER and START."
+    "it": "Censiti circa 4.000 domini a partire da 37.607 avvisi 2026 della Piattaforma pubblicità legale; per 1.068 domini con almeno 5 avvisi il software è stato riconosciuto con una prova verificabile sull'indirizzo e sulla pagina. Le dieci piattaforme più usate per numero di avvisi sono PortaleAppalti, TuttoGare, Sintel, MEPA, DigitalPA, Aflink, Traspare, Jaggaer, SATER e START.",
+    "en": "About 4,000 domains were catalogued from 37,607 2026 notices of the legal publicity platform; for 1,068 domains with at least 5 notices the software was identified with verifiable evidence from the address and the page. The ten most used platforms by number of notices are PortaleAppalti, TuttoGare, Sintel, MEPA, DigitalPA, Aflink, Traspare, Jaggaer, SATER and START."
    },
    "commit": [
     "hermescenter/preferiamosoftwarelibero@f926b7ccac"
@@ -434,20 +436,22 @@
    "issue": [
     "hermescenter/preferiamosoftwarelibero#23"
    ],
-   "link": []
+   "link": [
+    "https://preferiamosoftwarelibero.it/"
+   ]
   },
   {
-   "id": "2026-12-15-preferiamo-software-libero-3",
+   "id": "2026-12-15-preferiamo-software-libero-2",
    "contesto": "preferiamo-software-libero",
    "tipo": "analisi",
    "rilevante": true,
    "titolo": {
-    "it": "Requisiti delle dieci principali piattaforme di gara e possibilità di automatizzare i quesiti",
-    "en": "Requirements of the ten main tender platforms and feasibility of automating queries"
+    "it": "Requisiti delle dieci principali piattaforme di gara e passi automatizzabili",
+    "en": "Requirements of the ten main tender platforms and automatable steps"
    },
    "sintesi": {
-    "it": "Per le dieci piattaforme più usate sono state redatte schede, solo da fonti pubbliche e senza iscrizioni, su requisiti giuridici, tecnici e operativi, firma, SPID/CIE/CNS, condizioni d'uso e passi di iscrizione e di quesito. L'invio del quesito risulta automatizzabile su TuttoGare, Aflink e SATER (19% degli avvisi 2026), semi-automatico su Sintel, DigitalPA, Traspare e Jaggaer (22%) e difficile su PortaleAppalti, MEPA e START (23%); corretti anche due riferimenti normativi delle schede precedenti.",
-    "en": "For the ten most used platforms, profiles were drafted, from public sources only and without any registration, covering legal, technical and operational requirements, signature, SPID/CIE/CNS, terms of use and the registration and query steps. Sending the query appears automatable on TuttoGare, Aflink and SATER (19% of 2026 notices), semi-automatic on Sintel, DigitalPA, Traspare and Jaggaer (22%) and difficult on PortaleAppalti, MEPA and START (23%); two regulatory references in the earlier profiles were also corrected."
+    "it": "Per ciascuna piattaforma sono stati analizzati, solo da fonti pubbliche e senza iscrizioni, chi può registrarsi, deleghe, firma, SPID/CIE/CNS, condizioni d'uso e passi per inviare un quesito. L'invio automatico risulta fattibile su TuttoGare, Aflink e SATER (19% degli avvisi 2026), semi-automatico su Sintel, DigitalPA, Traspare e Jaggaer (22%), difficile su PortaleAppalti, MEPA e START (23%); corretti anche due riferimenti normativi della prima versione.",
+    "en": "For each platform the analysis covered, using only public sources and without registering, who may sign up, delegations, signature, SPID/CIE/CNS, terms of use and the steps to submit a query. Automated submission appears feasible on TuttoGare, Aflink and SATER (19% of 2026 notices), semi-automated on Sintel, DigitalPA, Traspare and Jaggaer (22%), and difficult on PortaleAppalti, MEPA and START (23%); two legal references in the first version were also corrected."
    },
    "commit": [
     "hermescenter/preferiamosoftwarelibero@a620f765d7",
@@ -461,17 +465,17 @@
    "link": []
   },
   {
-   "id": "2026-12-15-preferiamo-software-libero-4",
+   "id": "2026-12-15-preferiamo-software-libero-3",
    "contesto": "preferiamo-software-libero",
    "tipo": "analisi",
    "rilevante": true,
    "titolo": {
-    "it": "Scenario ASSOLI: accesso alle piattaforme come associazione con procura di più imprese",
-    "en": "ASSOLI scenario: platform access as an association holding powers of attorney for several companies"
+    "it": "Scenario ASSOLI: un'associazione che opera sulle piattaforme per conto di più imprese",
+    "en": "ASSOLI scenario: an association operating on platforms on behalf of several companies"
    },
    "sintesi": {
-    "it": "Analizzato, per i dieci software di gara e solo da fonti pubbliche, se un'associazione capofila può operare per conto di più imprese tramite procura: chi invia il quesito, quali passi spettano a impresa, associazione e gestore, carico per le imprese e ostacoli. L'esito è «con limiti» su tutte e dieci le piattaforme, con START, MEPA, DigitalPA e SATER più vicine allo scenario; restano aperte domande per i legali.",
-    "en": "For the ten tender software products, and from public sources only, the analysis examined whether a lead association can act on behalf of several companies through a power of attorney: who sends the query, which steps fall to the company, the association and the platform operator, the burden on companies and the obstacles. The outcome is «with limits» on all ten platforms, with START, MEPA, DigitalPA and SATER closest to the scenario; questions for the lawyers remain open."
+    "it": "Valutato, per i dieci software di gara, se un'associazione con procura di più imprese possa inviare i quesiti al loro posto: l'esito è «possibile con limiti» su tutte e dieci, con START, MEPA, DigitalPA e SATER più vicine. La regola comune è quella AgID sul profilo «legale rappresentante o suo delegato»; restano domande aperte per i legali.",
+    "en": "For the ten tender software products, the analysis assessed whether an association holding powers of attorney from several companies could submit queries on their behalf: the outcome is «possible with limits» on all ten, with START, MEPA, DigitalPA and SATER closest. The common rule is AgID's «legal representative or their delegate» profile; open questions remain for the lawyers."
    },
    "commit": [
     "hermescenter/preferiamosoftwarelibero@2d51e9ed13"
@@ -483,22 +487,46 @@
    "link": []
   },
   {
-   "id": "2026-12-15-preferiamo-software-libero-5",
+   "id": "2026-12-15-preferiamo-software-libero-4",
    "contesto": "preferiamo-software-libero",
-   "tipo": "sviluppo",
+   "tipo": "metodo",
    "rilevante": false,
    "titolo": {
-    "it": "Nuova anteprima social del sito preferiamosoftwarelibero.it",
-    "en": "New social preview for the preferiamosoftwarelibero.it website"
+    "it": "Decisione D-15: richieste via PEC anche quando il disciplinare la esclude",
+    "en": "Decision D-15: requests by PEC even when the tender rules exclude it"
    },
    "sintesi": {
-    "it": "L'immagine di anteprima per i social è stata ridisegnata con il messaggio «Nelle gare pubbliche chiediamo di poter offrire software libero.», un simbolo grande e uno sfondo sfumato; lo stesso disegno è usato per l'anteprima su GitHub.",
-    "en": "The social media preview image was redesigned with the message «In public tenders we ask to be allowed to offer free software.», a large symbol and a gradient background; the same design is used for the GitHub preview."
+    "it": "È stato deciso di inviare le richieste anche tramite PEC nei casi in cui il disciplinare di gara non la prevede. I dati su piattaforme e PEC sono stati rigenerati di conseguenza.",
+    "en": "It was decided to send requests by certified email (PEC) also where the tender rules do not provide for it. The data on platforms and PEC were regenerated accordingly."
    },
    "commit": [
-    "hermescenter/preferiamosoftwarelibero@0e3f7b4dd0"
+    "hermescenter/preferiamosoftwarelibero@fe5a824a99",
+    "hermescenter/preferiamosoftwarelibero@b6fade8ed4"
    ],
-   "n_commit": 1,
+   "n_commit": 2,
+   "issue": [
+    "hermescenter/preferiamosoftwarelibero#22"
+   ],
+   "link": []
+  },
+  {
+   "id": "2026-12-15-preferiamo-software-libero-5",
+   "contesto": "preferiamo-software-libero",
+   "tipo": "pubblicazione",
+   "rilevante": false,
+   "titolo": {
+    "it": "Nuova anteprima social e locandina con i tre passi dell'iniziativa",
+    "en": "New social preview and poster with the initiative's three steps"
+   },
+   "sintesi": {
+    "it": "Ridisegnata l'anteprima per i social e per GitHub; la locandina scelta dai promotori riassume l'iniziativa: troviamo le gare che chiedono un prodotto preciso, chiediamo all'ente di ammettere l'equivalente libero, pubblichiamo risposte e risultati.",
+    "en": "The social media and GitHub preview was redesigned; the poster chosen by the promoters summarises the initiative: we find tenders requiring a specific product, ask the body to admit the free equivalent, and publish the replies and results."
+   },
+   "commit": [
+    "hermescenter/preferiamosoftwarelibero@0e3f7b4dd0",
+    "hermescenter/preferiamosoftwarelibero@c955652924"
+   ],
+   "n_commit": 2,
    "issue": [
     "hermescenter/preferiamosoftwarelibero#25"
    ],
@@ -512,12 +540,12 @@
    "tipo": "sviluppo",
    "rilevante": true,
    "titolo": {
-    "it": "Interfaccia web rifatta sul design kit di Bootstrap Italia 2.18",
-    "en": "Web interface rebuilt on the Bootstrap Italia 2.18 design kit"
+    "it": "Interfaccia web della piattaforma rifatta su Bootstrap Italia 2.18",
+    "en": "Platform web interface rebuilt on Bootstrap Italia 2.18"
    },
    "sintesi": {
-    "it": "L'interfaccia della piattaforma ora usa Bootstrap Italia, servito direttamente dalla piattaforma senza CDN esterne. Ci sono un nuovo cruscotto con numeri chiave, scadenze e avanzamento delle campagne, stati ed esiti mostrati in forma leggibile anziché come codici interni, e una migliore resa su telefono. Le verifiche di accessibilità automatiche (axe-core) non rilevano violazioni serie, né su computer né su telefono; 572 test superati.",
-    "en": "The platform's interface now uses Bootstrap Italia, served directly by the platform with no external CDNs. There is a new dashboard with key figures, deadlines and campaign progress, statuses and outcomes are shown in readable form rather than as internal codes, and the layout works better on phones. Automated accessibility checks (axe-core) find no serious violations on either desktop or phone; 572 tests pass."
+    "it": "La piattaforma ora usa il design kit Bootstrap Italia, servito direttamente e senza CDN esterni. Ci sono un cruscotto con numeri chiave, scadenze e campagne e schede pratica con termini e cronologia. Stati ed esiti compaiono come etichette leggibili invece che come codici interni. La verifica di accessibilità con axe-core non segnala violazioni serie, né su computer né su telefono.",
+    "en": "The platform now uses the Bootstrap Italia design kit, served directly with no external CDN. There is a dashboard with key figures, deadlines and campaigns, and case pages with legal terms and history. Statuses and outcomes appear as readable labels instead of internal codes. The axe-core accessibility check reports no serious violations, on either desktop or mobile."
    },
    "commit": [
     "hermescenter/accessociviconline@5e73fefa89",
@@ -534,48 +562,48 @@
   {
    "id": "2026-12-15-accesso-civico-online-2",
    "contesto": "accesso-civico-online",
-   "tipo": "sviluppo",
+   "tipo": "metodo",
    "rilevante": true,
    "titolo": {
-    "it": "Piattaforma demo: si entra con un pulsante, senza utente e password",
-    "en": "Demo platform: one-button access, no username or password"
+    "it": "Modello di richiesta v7: perché la richiesta non è massiva, onerosa o da elaborare",
+    "en": "Request template v7: why the request is not bulk, burdensome or requiring processing"
    },
    "sintesi": {
-    "it": "Nella pagina di accesso della piattaforma dimostrativa c'è ora il pulsante «Entra nella demo»: chiunque può provare il servizio senza registrarsi. L'accesso avviene come utente demo senza privilegi di amministrazione ed è attivo solo sull'istanza dimostrativa.",
-    "en": "The login page of the demo platform now has an «Enter the demo» button, so anyone can try the service without registering. Access is granted as a demo user without administrator privileges and is enabled only on the demo instance."
+    "it": "Il nuovo modello di richiesta (0.6) e l'analisi legale (0.7) spiegano voce per voce perché la richiesta non è massiva, non è onerosa e non richiede elaborazione. Questi sono i motivi più comuni per cui una richiesta di accesso civico viene respinta. Le tre verifiche producono avvisi non bloccanti durante la compilazione e la revisione, anche via API e MCP. Chiedere più di 5 tipi di documento resta un errore.",
+    "en": "The new request template (0.6) and legal analysis (0.7) explain, item by item, why the request is not bulk, not burdensome and does not require processing. These are the most common reasons for rejecting a civic access request. The three checks produce non-blocking warnings during drafting and review, including via API and MCP. Asking for more than 5 document types remains an error."
    },
    "commit": [
-    "hermescenter/accessociviconline@722167bc5e"
+    "hermescenter/accessociviconline@6d2b135232"
    ],
    "n_commit": 1,
    "issue": [
-    "hermescenter/accessociviconline#27"
+    "hermescenter/accessociviconline#33"
    ],
-   "link": [
-    "https://accessociviconline.it/"
-   ]
+   "link": []
   },
   {
    "id": "2026-12-15-accesso-civico-online-3",
    "contesto": "accesso-civico-online",
-   "tipo": "sviluppo",
+   "tipo": "pubblicazione",
    "rilevante": true,
    "titolo": {
-    "it": "Pagine pubbliche di ente e documento, anteprime social e indicizzazione",
-    "en": "Public authority and document pages, social previews and indexing"
+    "it": "Pagine pubbliche per enti e documenti e nuove anteprime social del sito",
+    "en": "Public pages for bodies and documents and new social previews for the site"
    },
    "sintesi": {
-    "it": "La piattaforma pubblica ora pagine dedicate a ciascun ente e a ciascun documento, con meta tag, dati strutturati JSON-LD, sitemap, robots e llms.txt per renderle reperibili; i dati della demo restano fuori dagli indici. Anche il sito ha una nuova anteprima per i social, dedicata al diritto di sapere tramite PEC.",
-    "en": "The platform now publishes dedicated pages for each public authority and each document, with meta tags, JSON-LD structured data, a sitemap, robots and llms.txt to make them discoverable; demo data is kept out of the indexes. The website also has a new social media preview focused on the right to know via certified email (PEC)."
+    "it": "La piattaforma pubblica pagine consultabili per ogni ente e per ogni documento. Ha anche metadati per motori di ricerca e social: sitemap, robots, JSON-LD e llms.txt. I dati della demo restano fuori dagli indici. L'anteprima social del sito ora riporta la frase «per legge devono rispondere entro 30 giorni», scelta nel gruppo Telegram del progetto, e ha un testo alternativo per l'accessibilità.",
+    "en": "The platform publishes browsable pages for each public body and each document. It also has metadata for search engines and social media: sitemap, robots, JSON-LD and llms.txt. Demo data stays out of the indexes. The site's social preview now carries the line \"by law they must reply within 30 days\", chosen in the project's Telegram group, and has alternative text for accessibility."
    },
    "commit": [
     "hermescenter/accessociviconline@119d92ba73",
-    "hermescenter/accessociviconline@7c4a2c0e93"
+    "hermescenter/accessociviconline@7c4a2c0e93",
+    "hermescenter/accessociviconline@d3f17eb93a"
    ],
-   "n_commit": 2,
+   "n_commit": 3,
    "issue": [
     "hermescenter/accessociviconline#30",
-    "hermescenter/accessociviconline#31"
+    "hermescenter/accessociviconline#31",
+    "hermescenter/accessociviconline#32"
    ],
    "link": [
     "https://accessociviconline.it/"
@@ -584,15 +612,37 @@
   {
    "id": "2026-12-15-accesso-civico-online-4",
    "contesto": "accesso-civico-online",
+   "tipo": "sviluppo",
+   "rilevante": false,
+   "titolo": {
+    "it": "Piattaforma dimostrativa: accesso con un clic senza credenziali",
+    "en": "Demo platform: one-click access without credentials"
+   },
+   "sintesi": {
+    "it": "Nella pagina di accesso della piattaforma dimostrativa c'è ora il pulsante «Entra nella demo»: si entra senza utente né password. L'accesso avviene come utente demo senza privilegi di amministrazione ed è attivo solo nell'istanza dimostrativa.",
+    "en": "The demo platform's login page now has an \"Enter the demo\" button: you can enter without a username or password. Access is as a demo user without administrator privileges and is active only on the demo instance."
+   },
+   "commit": [
+    "hermescenter/accessociviconline@722167bc5e"
+   ],
+   "n_commit": 1,
+   "issue": [
+    "hermescenter/accessociviconline#27"
+   ],
+   "link": []
+  },
+  {
+   "id": "2026-12-15-accesso-civico-online-5",
+   "contesto": "accesso-civico-online",
    "tipo": "bugfix",
    "rilevante": false,
    "titolo": {
-    "it": "Test degli snapshot di nuovo funzionanti anche su Windows",
+    "it": "Test di confronto (snapshot) di nuovo funzionanti anche su Windows",
     "en": "Snapshot tests working again on Windows too"
    },
    "sintesi": {
-    "it": "I test automatici su Windows fallivano dal 14 dicembre: i percorsi dei file sono stati resi portabili come nello strumento comune, e i test tornano a girare su tutte le piattaforme.",
-    "en": "Automated tests on Windows had been failing since 14 December: file paths were made portable as in the shared tool, and the tests run again on all platforms."
+    "it": "Dal 14 dicembre i test automatici su Windows fallivano. I percorsi dei test di confronto (snapshot) ora funzionano su tutti i sistemi, come nello strumento condiviso, e i test girano di nuovo anche su Windows.",
+    "en": "Since 14 December the automated tests on Windows had been failing. The paths in the snapshot tests now work on every system, as in the shared tool, and the tests run on Windows again."
    },
    "commit": [
     "hermescenter/accessociviconline@b91f8e76b2",
@@ -601,28 +651,6 @@
    "n_commit": 2,
    "issue": [
     "hermescenter/accessociviconline#24"
-   ],
-   "link": []
-  },
-  {
-   "id": "2026-12-15-accesso-civico-online-5",
-   "contesto": "accesso-civico-online",
-   "tipo": "documentazione",
-   "rilevante": false,
-   "titolo": {
-    "it": "README: gli avanzamenti confluiscono nel registro dell'Osservatorio",
-    "en": "README: progress updates feed into the Observatory's log"
-   },
-   "sintesi": {
-    "it": "Il README del progetto ora indica che gli avanzamenti sono riportati nel registro attività dell'Osservatorio e sull'account @osservatoriops.",
-    "en": "The project README now states that progress updates are reported in the Observatory's activity log and on the @osservatoriops account."
-   },
-   "commit": [
-    "hermescenter/accessociviconline@78bd51c3ae"
-   ],
-   "n_commit": 1,
-   "issue": [
-    "hermescenter/accessociviconline#28"
    ],
    "link": []
   }
