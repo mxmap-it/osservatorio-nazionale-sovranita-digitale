@@ -345,13 +345,19 @@ def costruisci_input(c, giorno, commits):
     return testo, urls
 
 
+# claude -p scandisce la cartella di lavoro: in /tmp (1,8 milioni di voci) arrivava a 6,6 GB di RAM.
+# Una cartella vuota e dedicata lo tiene intorno ai 250 MB.
+CWD_LLM = os.path.expanduser("~/.cache/osservatorio-registro-claude-cwd")
+
+
 def chiama_modello(sistema, testo, schema, motore, max_tokens=16000):
     if motore == "cli":
+        os.makedirs(CWD_LLM, exist_ok=True)
         prompt = sistema + "\n\n────────\n\n" + testo
         cmd = ["claude", "-p", "--output-format", "json", "--json-schema", json.dumps(schema),
                "--model", MODELLO, "--tools", ""]
         for tentativo in range(3):
-            r = subprocess.run(cmd, input=prompt, capture_output=True, text=True, timeout=900, cwd="/tmp")
+            r = subprocess.run(cmd, input=prompt, capture_output=True, text=True, timeout=900, cwd=CWD_LLM)
             try:
                 d = json.loads(r.stdout)
                 if not d.get("is_error") and d.get("structured_output") is not None:
