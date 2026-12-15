@@ -1178,7 +1178,8 @@
   "hermescenter/preferiamosoftwarelibero@8f18a8a51e",
   "hermescenter/preferiamosoftwarelibero@fbf07a542e",
   "hermescenter/preferiamosoftwarelibero@f926b7ccac",
-  "hermescenter/preferiamosoftwarelibero@a620f765d7"
+  "hermescenter/preferiamosoftwarelibero@a620f765d7",
+  "2026-12-15-pvl-at-1"
  ],
  "voci_postate": [
   "2026-05-02-mxmap-1",
@@ -1617,8 +1618,9 @@
   "2026-12-14-valutazione-comparativa-1",
   "2026-12-14-preferiamo-software-libero-5",
   "2026-12-15-preferiamo-software-libero-2",
-  "2026-12-15-preferiamo-software-libero-3"
+  "2026-12-15-preferiamo-software-libero-3",
+  "2026-12-15-pvl-at-1"
  ],
- "giornaliero": "2026-12-13",
+ "giornaliero": "2026-12-14",
  "settimanale": "2026-W50"
 }

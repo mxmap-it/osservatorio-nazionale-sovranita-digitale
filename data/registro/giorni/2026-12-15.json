@@ -3,7 +3,8 @@
  "settimana": "2026-W51",
  "fonte": {
   "spesa-ict": "dd0337372100ddea",
-  "preferiamo-software-libero": "463c57409dd8e5e1"
+  "preferiamo-software-libero": "463c57409dd8e5e1",
+  "pvl-at": "253fbe6031eda836"
  },
  "voci": [
   {
@@ -29,6 +30,24 @@
    "link": [
     "https://analisi-spesa-ict.mxmap.it/"
    ]
+  },
+  {
+   "id": "2026-12-15-pvl-at-1",
+   "contesto": "pvl-at",
+   "tipo": "dati",
+   "rilevante": true,
+   "titolo": {
+    "it": "Monitor aggiornato con la rilevazione PVL di dicembre e la relativa controprova",
+    "en": "Monitor updated with the December PVL survey and its countercheck"
+   },
+   "sintesi": {
+    "it": "Il Monitor ora mostra la rilevazione PVL di dicembre 2026 e la controprova indipendente, che si è conclusa il 15 dicembre. I CIG PVL confermati sono 89.581 su 251.422 candidati. I criteri di classificazione restano quelli già in uso, quindi i risultati sono confrontabili con le rilevazioni precedenti. I dati sull'Amministrazione trasparente non cambiano.",
+    "en": "The Monitor now shows the December 2026 PVL survey and the independent countercheck, which was completed on 15 December. There are 89,581 confirmed PVL CIGs out of 251,422 candidates. The classification criteria remain those already in use, so the results are comparable with previous surveys. The Transparent Administration data are unchanged."
+   },
+   "commit": [],
+   "n_commit": 2,
+   "issue": [],
+   "link": []
   },
   {
    "id": "2026-12-15-preferiamo-software-libero-2",
