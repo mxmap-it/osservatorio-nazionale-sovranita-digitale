@@ -4,9 +4,10 @@
  "fonte": {
   "spesa-ict": "dd0337372100ddea",
   "preferiamo-software-libero": "463c57409dd8e5e1",
-  "pvl-at": "e99d88df69deb629",
+  "pvl-at": "ed78a1f14dd0017e",
   "osservatorio": "985da72c92efa5e0",
-  "accesso-civico-online": "adcabe103b74e357"
+  "accesso-civico-online": "f4bd0f6cab446d57",
+  "opensource1st": "dcbea281ecce5915"
  },
  "voci": [
   {
@@ -61,12 +62,12 @@
    "tipo": "dati",
    "rilevante": true,
    "titolo": {
-    "it": "Monitor aggiornato con il giro PVL di dicembre e la relativa controprova",
-    "en": "Monitor updated with the December PVL round and its cross-check"
+    "it": "Il Monitor integra il giro PVL di dicembre e la relativa controprova",
+    "en": "The Monitor includes the December PVL round and its countercheck"
    },
    "sintesi": {
-    "it": "Il Monitor ora riporta i dati del giro PVL di dicembre, insieme alla controprova indipendente conclusa il 15 dicembre. I CIG con PVL confermato sono 89.581, quelli ancora candidati 251.422. I criteri di classificazione restano gli stessi e i dati sull'Amministrazione trasparente non cambiano.",
-    "en": "The Monitor now reports the data from the December PVL round, together with the independent cross-check completed on 15 December. CIGs with a confirmed PVL number 89,581, while 251,422 are still candidates. The classification criteria are unchanged, and the Transparent Administration data stay the same."
+    "it": "Il Monitor ora usa i dati del giro PVL di dicembre e della controprova, conclusa il 15 dicembre. Risultano 89.581 CIG confermati e 251.422 candidati. La classificazione non cambia rispetto alla versione di metodo già in uso e i dati sull'Amministrazione trasparente restano invariati.",
+    "en": "The Monitor now uses data from the December PVL round and its countercheck, completed on 15 December. The result is 89,581 confirmed CIGs and 251,422 candidates. The classification is unchanged from the method version already in use, and the Transparent Administration data remain unchanged."
    },
    "commit": [],
    "n_commit": 2,
@@ -77,19 +78,138 @@
    "id": "2026-12-15-pvl-at-2",
    "contesto": "pvl-at",
    "tipo": "metodo",
-   "rilevante": false,
+   "rilevante": true,
    "titolo": {
-    "it": "Periodo dai dati e statistiche sull'accesso civico indicate come sperimentali",
-    "en": "Reporting period from the data, and civic access statistics flagged as experimental"
+    "it": "Primi numeri per gli enti senza sezione Amministrazione trasparente raggiungibile dalla home",
+    "en": "First figures for bodies with no Transparent Administration section reachable from the home page"
    },
    "sintesi": {
-    "it": "Il giro di riferimento e i mesi coperti non sono più fissati a novembre: ora si ricavano dai dati (oggi dicembre 2026). I giri di accesso civico, con date ed esiti complessivi, hanno una fonte unica citata nella pagina Metodo. Sia nelle statistiche sia nella sezione Violazioni l'accesso civico è indicato in modo coerente come «Sperimentale».",
-    "en": "The reference round and the months covered are no longer fixed to November: they now come from the data (currently December 2026). The civic access request rounds, with dates and overall outcomes, now have a single source cited on the Method page. In both the statistics and the Violations section, civic access is now consistently labelled «Experimental»."
+    "it": "Prima questa classe risultava «non misurata» e non aveva cifre. Ora comprende gli enti per cui la ricerca non trova la sezione Amministrazione trasparente partendo dalla home page e non la conosce da altre fonti: sono 1.034 candidati. Per ora nessuno è confermato: lo saranno solo dopo la verifica della fase di conferma. La scelta è annotata nel registro di metodo.",
+    "en": "Previously this class was reported as “not measured” and had no figures. It now covers bodies for which the search does not find the Transparent Administration section starting from the home page and does not know it from other sources: there are 1,034 candidates. None are confirmed yet: they will be only after checking in the confirmation stage. The choice is recorded in the method log."
    },
    "commit": [],
    "n_commit": 2,
    "issue": [],
    "link": []
+  },
+  {
+   "id": "2026-12-15-pvl-at-3",
+   "contesto": "pvl-at",
+   "tipo": "sviluppo",
+   "rilevante": false,
+   "titolo": {
+    "it": "Periodo di rilevazione ricavato dai dati e accesso civico indicato come sperimentale",
+    "en": "Survey period taken from the data and civic access marked as experimental"
+   },
+   "sintesi": {
+    "it": "Il Monitor non ha più novembre fissato come periodo di rilevazione: lo ricava dal giro PVL più recente, oggi quello di dicembre 2026. I dati sulle richieste di accesso civico (giri, date, esiti complessivi) hanno ora un'unica fonte, citata nella pagina Metodo. Sul portale compaiono come «Sperimentale», sia nelle statistiche sia nella sezione Violazioni.",
+    "en": "The Monitor no longer has November fixed as the survey period: it takes it from the most recent PVL round, currently December 2026. Data on civic access requests (rounds, dates, overall outcomes) now come from a single source, cited on the Method page. On the portal they appear as “Experimental”, both in the statistics and in the Violations section."
+   },
+   "commit": [],
+   "n_commit": 2,
+   "issue": [],
+   "link": []
+  },
+  {
+   "id": "2026-12-15-opensource1st-3",
+   "contesto": "opensource1st",
+   "tipo": "analisi",
+   "rilevante": true,
+   "titolo": {
+    "it": "Proposte di policy per ogni Stato membro e per l'UE, in 13 elementi costitutivi",
+    "en": "Policy advice for each Member State and the EU, in 13 building blocks"
+   },
+   "sintesi": {
+    "it": "Per ciascuno Stato membro e per l'UE l'analisi formula proposte di miglioramento delle regole sulla valutazione pre-acquisto, articolate in 13 elementi costitutivi. Le proposte si basano su meccanismi già in vigore in altri Paesi, così da restare verificabili e concretamente applicabili.",
+    "en": "For each Member State and for the EU, the analysis sets out proposals to improve the rules on pre-purchase evaluation, structured into 13 building blocks. The proposals are based on mechanisms already in force in other countries, so that they remain verifiable and practically applicable."
+   },
+   "commit": [
+    "hermescenter/opensource1st@b4b03b6725"
+   ],
+   "n_commit": 1,
+   "issue": [
+    "hermescenter/opensource1st#14",
+    "hermescenter/opensource1st#15"
+   ],
+   "link": [
+    "https://hermescenter.github.io/opensource1st/"
+   ]
+  },
+  {
+   "id": "2026-12-15-opensource1st-4",
+   "contesto": "opensource1st",
+   "tipo": "analisi",
+   "rilevante": true,
+   "titolo": {
+    "it": "Analisi della proposta di legge UE sugli appalti pubblici COM(2026) 590",
+    "en": "Analysis of the proposed EU Public Procurement Act COM(2026) 590"
+   },
+   "sintesi": {
+    "it": "È stata pubblicata un'analisi della proposta COM(2026) 590 con la sua cronologia, confrontata con le proposte di policy a livello UE; un agente automatico ne seguirà l'iter ogni settimana. Contestualmente, la citazione dell'art. 4(6) dell'Interoperable Europe Act riporta ora il testo inglese ufficiale «shall prioritise», riletto sulla fonte dell'Ufficio delle pubblicazioni.",
+    "en": "An analysis of proposal COM(2026) 590 was published with its timeline, cross-checked against the EU-level policy advice; an automated agent will follow its progress every week. At the same time, the quotation of art. 4(6) of the Interoperable Europe Act now gives the official English wording 'shall prioritise', re-read from the Publications Office source."
+   },
+   "commit": [
+    "hermescenter/opensource1st@52647ca0de",
+    "hermescenter/opensource1st@335bf185e7"
+   ],
+   "n_commit": 2,
+   "issue": [
+    "hermescenter/opensource1st#15",
+    "hermescenter/opensource1st#16"
+   ],
+   "link": [
+    "https://hermescenter.github.io/opensource1st/"
+   ]
+  },
+  {
+   "id": "2026-12-15-opensource1st-1",
+   "contesto": "opensource1st",
+   "tipo": "metodo",
+   "rilevante": false,
+   "titolo": {
+    "it": "Piano di diffusione editoriale: 193 testate in 27 Stati membri e UE, con regole vincolanti",
+    "en": "Editorial outreach plan: 193 venues in 27 Member States and the EU, with binding rules"
+   },
+   "sintesi": {
+    "it": "È stato preparato il piano per proporre articoli d'opinione sull'analisi: un elenco di 193 testate nei 27 Stati membri e a livello UE, con una selezione ristretta, e regole editoriali vincolanti (firma, dichiarazione dell'uso dell'IA, revisione con più modelli linguistici, cadenza delle uscite). La revisione stilistica è affidata a un modello diverso da quello che scrive e la dichiarazione sull'IA resta obbligatoria.",
+    "en": "A plan was prepared for pitching opinion pieces on the analysis: a list of 193 venues across the 27 Member States and at EU level, with a shortlist, and binding editorial rules (byline, AI-use disclosure, review by multiple language models, publication cadence). The style pass is assigned to a different model from the one that drafts, and the AI disclosure remains mandatory."
+   },
+   "commit": [
+    "hermescenter/opensource1st@2712dacaa6",
+    "hermescenter/opensource1st@9ffed27cf0"
+   ],
+   "n_commit": 2,
+   "issue": [
+    "hermescenter/opensource1st#14"
+   ],
+   "link": [
+    "https://hermescenter.github.io/opensource1st/"
+   ]
+  },
+  {
+   "id": "2026-12-15-opensource1st-2",
+   "contesto": "opensource1st",
+   "tipo": "sviluppo",
+   "rilevante": false,
+   "titolo": {
+    "it": "Grafici editoriali: mappa UE delle regole di valutazione pre-acquisto",
+    "en": "Editorial figures: EU map of pre-purchase evaluation rules"
+   },
+   "sintesi": {
+    "it": "Una mappa a tessere dell'UE mostra quali Stati prevedono regole di valutazione del software prima dell'acquisto, con il Paese della testata evidenziato. I grafici seguono ora uno stile grafico uniforme da rivista, documentato in un'apposita guida di stile.",
+    "en": "A tile map of the EU shows which States have rules for evaluating software before purchase, with the venue's country highlighted. The figures now follow a uniform journal-style design, documented in a dedicated style guide."
+   },
+   "commit": [
+    "hermescenter/opensource1st@c31d6d71e4",
+    "hermescenter/opensource1st@c87e3ee9a3"
+   ],
+   "n_commit": 2,
+   "issue": [
+    "hermescenter/opensource1st#14"
+   ],
+   "link": [
+    "https://hermescenter.github.io/opensource1st/"
+   ]
   },
   {
    "id": "2026-12-15-preferiamo-software-libero-2",
@@ -170,12 +290,37 @@
    "tipo": "sviluppo",
    "rilevante": true,
    "titolo": {
-    "it": "Piattaforma dimostrativa: si entra nella demo con un pulsante, senza utente e password",
-    "en": "Demo platform: one button to enter the demo, no username or password needed"
+    "it": "Interfaccia web della piattaforma rifatta con il design kit di Bootstrap Italia 2.18",
+    "en": "Platform web interface rebuilt on the Bootstrap Italia 2.18 design kit"
    },
    "sintesi": {
-    "it": "Nella pagina di accesso della piattaforma dimostrativa c'è ora il pulsante «Entra nella demo». Chiunque può provare il funzionamento delle richieste di accesso civico senza registrarsi. L'ingresso è attivo solo sulle installazioni configurate come demo, è protetto contro le richieste contraffatte (CSRF) e apre sempre una sessione come utente demo senza privilegi di amministrazione. Sono stati aggiornati anche i test, le specifiche e la pagina Demo.",
-    "en": "The login page of the demo platform now has an «Enter the demo» button. Anyone can try out how civic access requests work without registering. The entry is enabled only on installations configured as a demo, is protected against forged requests (CSRF) and always opens a session as a demo user without administrator privileges. Tests, specifications and the Demo page were updated as well."
+    "it": "L'interfaccia di Accesso Civico Online adotta il design kit della PA italiana, servito direttamente dalla piattaforma senza CDN esterne. Ci sono un nuovo cruscotto con numeri chiave, scadenze e campagne, schede delle pratiche più complete e stati ed esiti mostrati come etichette leggibili invece di codici interni. Funziona anche su telefono. I controlli di accessibilità automatici (axe-core) non trovano violazioni gravi e i test superati sono 572.",
+    "en": "The Accesso Civico Online interface adopts the Italian public administration's design kit, served directly by the platform without external CDNs. There is a new dashboard with key figures, deadlines and campaigns, request pages are more complete, and statuses and outcomes are shown as readable labels instead of internal codes. It also works on phones. Automated accessibility checks (axe-core) find no serious violations, and 572 tests pass."
+   },
+   "commit": [
+    "hermescenter/accessociviconline@5e73fefa89",
+    "hermescenter/accessociviconline@6385208826"
+   ],
+   "n_commit": 2,
+   "issue": [
+    "hermescenter/accessociviconline#29"
+   ],
+   "link": [
+    "https://accessociviconline.it/"
+   ]
+  },
+  {
+   "id": "2026-12-15-accesso-civico-online-2",
+   "contesto": "accesso-civico-online",
+   "tipo": "sviluppo",
+   "rilevante": true,
+   "titolo": {
+    "it": "Piattaforma dimostrativa: si entra con un pulsante, senza utente e password",
+    "en": "Demo platform: one-click access, no username or password"
+   },
+   "sintesi": {
+    "it": "Sulla piattaforma dimostrativa la pagina di accesso ha ora un pulsante «Entra nella demo». Con un clic si entra come utente demo, senza permessi di amministrazione. La funzione è attiva solo sull'istanza dimostrativa, così chiunque può provare lo strumento senza registrarsi.",
+    "en": "On the demo platform, the login page now has an \"Enter the demo\" button. One click logs you in as a demo user without administrator rights. The feature is active only on the demo instance, so anyone can try the tool without signing up."
    },
    "commit": [
     "hermescenter/accessociviconline@722167bc5e"
@@ -189,17 +334,39 @@
    ]
   },
   {
-   "id": "2026-12-15-accesso-civico-online-2",
+   "id": "2026-12-15-accesso-civico-online-3",
+   "contesto": "accesso-civico-online",
+   "tipo": "bugfix",
+   "rilevante": false,
+   "titolo": {
+    "it": "Test degli snapshot limitati a Linux per risolvere i controlli automatici falliti su Windows",
+    "en": "Snapshot tests limited to Linux to fix failing automated checks on Windows"
+   },
+   "sintesi": {
+    "it": "Dal 14 dicembre i controlli automatici su Windows fallivano. I test degli snapshot ora girano solo su Linux, dove è disponibile lo strumento comune che li esegue.",
+    "en": "Since 14 December the automated checks on Windows had been failing. Snapshot tests now run only on Linux, where the shared tool that runs them is available."
+   },
+   "commit": [
+    "hermescenter/accessociviconline@b91f8e76b2"
+   ],
+   "n_commit": 1,
+   "issue": [
+    "hermescenter/accessociviconline#24"
+   ],
+   "link": []
+  },
+  {
+   "id": "2026-12-15-accesso-civico-online-4",
    "contesto": "accesso-civico-online",
    "tipo": "documentazione",
    "rilevante": false,
    "titolo": {
-    "it": "README: gli avanzamenti del progetto confluiscono nel registro dell'Osservatorio",
-    "en": "README: project progress now feeds into the Observatory's activity log"
+    "it": "Il README indica dove vengono pubblicati gli avanzamenti del progetto",
+    "en": "The README states where project progress is published"
    },
    "sintesi": {
-    "it": "Il README ora spiega che gli avanzamenti di Accesso Civico Online vengono riportati nel registro attività dell'Osservatorio e sull'account @osservatoriops.",
-    "en": "The README now explains that Accesso Civico Online progress is reported in the Observatory's activity log and on the @osservatoriops account."
+    "it": "La documentazione ora spiega che gli avanzamenti della piattaforma entrano nel registro attività dell'Osservatorio e vengono pubblicati su @osservatoriops.",
+    "en": "The documentation now explains that platform progress goes into the Observatory's activity log and is published on @osservatoriops."
    },
    "commit": [
     "hermescenter/accessociviconline@78bd51c3ae"
