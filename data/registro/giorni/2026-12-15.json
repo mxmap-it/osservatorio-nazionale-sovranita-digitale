@@ -4,7 +4,7 @@
  "fonte": {
   "spesa-ict": "417bdb827b4232ab",
   "preferiamo-software-libero": "a82e31dface3a039",
-  "pvl-at": "1f77e65b8683bf3f",
+  "pvl-at": "0ac22a336907488c",
   "osservatorio": "acb23069476235af",
   "accesso-civico-online": "9a8c5367fffac371",
   "opensource1st": "77a7b139e5e405f4",
@@ -135,12 +135,12 @@
    "tipo": "dati",
    "rilevante": true,
    "titolo": {
-    "it": "Il Monitor integra il giro PVL di dicembre e la sua controprova",
-    "en": "The Monitor incorporates the December PVL round and its cross-check"
+    "it": "Il giro PVL di dicembre entra nel Monitor: 89.581 CIG confermati e 251.422 candidati",
+    "en": "December PVL round added to the Monitor: 89,581 confirmed CIGs and 251,422 candidates"
    },
    "sintesi": {
-    "it": "Il Monitor ora legge i dati del giro di dicembre sulla visibilità dei siti della PA e la controprova, conclusa il 15 dicembre: 89.581 CIG confermati e 251.422 candidati, con il dato sull'Amministrazione trasparente invariato. Il periodo di riferimento ora si ricava dai dati, non è più fisso a novembre, e le statistiche sull'accesso civico sono indicate in modo uniforme come sperimentali.",
-    "en": "The Monitor now reads the data from the December round on the visibility of public administration websites and its cross-check, completed on 15 December: 89,581 confirmed CIGs and 251,422 candidates, with the Transparent Administration figure unchanged. The reference period is now derived from the data rather than fixed to November, and statistics on civic access requests are consistently labelled as experimental."
+    "it": "Il Monitor ora usa i dati del giro PVL di dicembre e della relativa controprova, conclusa il 15 dicembre: 89.581 CIG confermati e 251.422 candidati, mentre i dati sull'Amministrazione trasparente restano invariati. Il giro e i mesi di riferimento si ricavano ora direttamente dai dati. Le statistiche sull'accesso civico sono indicate ovunque come sperimentali.",
+    "en": "The Monitor now uses data from the December PVL round and its cross-check, completed on 15 December: 89,581 confirmed CIGs and 251,422 candidates, while Transparent Administration data are unchanged. The round and reference months are now derived directly from the data. Civic access statistics are labelled as experimental throughout."
    },
    "commit": [],
    "n_commit": 4,
@@ -153,12 +153,12 @@
    "tipo": "metodo",
    "rilevante": true,
    "titolo": {
-    "it": "Link PVL verso host non accessibili contati come violazioni confermate",
-    "en": "PVL links to inaccessible hosts counted as confirmed violations"
+    "it": "Link PVL verso host non accessibili contati come violazioni confermate: da 89.581 a 114.598 CIG",
+    "en": "PVL links to unreachable hosts counted as confirmed violations: from 89,581 to 114,598 CIGs"
    },
    "sintesi": {
-    "it": "Per decisione di Fabio, se l'host indicato non è accessibile non è possibile un controllo automatizzato della trasparenza, e quindi il caso è una violazione: link scritti male, host interni, refusi nell'indirizzo e domini .gov.it scaduti passano da candidati a confermati, con la motivazione indicata. I CIG con PVL confermati salgono da 89.581 a 114.598; la decisione è documentata nella pagina Metodo.",
-    "en": "By Fabio's decision, if the indicated host is not accessible, an automated transparency check is impossible, so the case is a violation: mistyped links, internal hosts, typos in the address and expired .gov.it domains move from candidate to confirmed, with the reason shown. CIGs with confirmed PVL rise from 89,581 to 114,598; the decision is documented on the Method page."
+    "it": "Per decisione di Fabio, se l'host indicato nel link non è accessibile la trasparenza non si può verificare in modo automatico, e il caso conta quindi come violazione. Link scritti male, host interni, refusi nel nome dell'host e domini .gov.it scaduti passano così da candidati a confermati. Il motivo resta indicato caso per caso. I CIG PVL confermati salgono da 89.581 a 114.598. La decisione è documentata nella pagina Metodo e nella nota sulle due cifre.",
+    "en": "Following a decision by Fabio, if the host in a link is not reachable, transparency cannot be checked automatically, so the case counts as a violation. Mistyped links, internal hosts, typos in the host name and expired .gov.it domains therefore move from candidates to confirmed. The reason is still shown case by case. Confirmed PVL CIGs rise from 89,581 to 114,598. The decision is documented on the Method page and in the note on the two figures."
    },
    "commit": [],
    "n_commit": 4,
@@ -171,12 +171,12 @@
    "tipo": "analisi",
    "rilevante": true,
    "titolo": {
-    "it": "Prime cifre sugli enti senza sezione Amministrazione trasparente raggiungibile dalla home",
-    "en": "First figures on bodies with no Transparent Administration section reachable from the home page"
+    "it": "Prime cifre per gli enti senza sezione Amministrazione trasparente raggiungibile dalla home",
+    "en": "First figures for bodies with no Transparent Administration section reachable from the home page"
    },
    "sintesi": {
-    "it": "La classe degli enti per cui la sezione Amministrazione trasparente non si trova partendo dalla home, né è nota da altre fonti, prima indicata come «non misurata», ora ha i suoi numeri: 1.034 candidati. Nessuno è ancora confermato, in attesa della successiva verifica di conferma.",
-    "en": "The class of bodies whose Transparent Administration section cannot be found starting from the home page, nor is known from other sources, previously shown as “not measured”, now has its figures: 1,034 candidates. None is confirmed yet, pending the subsequent confirmation check."
+    "it": "La classe degli enti per cui la sezione Amministrazione trasparente non si trova dalla home, né per altre vie, prima era indicata come «non misurata» e senza cifre. Ora ha i suoi numeri: 1.034 candidati e nessun confermato, finché la fase di conferma non li avrà verificati. La scelta è registrata nel Metodo.",
+    "en": "The class of bodies whose Transparent Administration section cannot be found from the home page, or by other means, was previously labelled «not measured», with no figures. It now has its own numbers: 1,034 candidates and none confirmed until the confirmation step has verified them. The choice is recorded in the Method."
    },
    "commit": [],
    "n_commit": 2,
@@ -186,15 +186,15 @@
   {
    "id": "2026-12-15-pvl-at-4",
    "contesto": "pvl-at",
-   "tipo": "pubblicazione",
+   "tipo": "sviluppo",
    "rilevante": true,
    "titolo": {
-    "it": "Nuova veste del Monitor: dai risultati principali al dettaglio, con confermati e candidati distinti",
-    "en": "New Monitor layout: from headline results to detail, with confirmed and candidate cases kept apart"
+    "it": "Nuova veste del Monitor: dai risultati principali al dettaglio, con due cifre sempre distinte",
+    "en": "Monitor redesigned: from headline results to detail, with the two figures always kept separate"
    },
    "sintesi": {
-    "it": "Home, Statistiche, Violazioni, PVL, scheda ente, Piattaforme e Cambiamenti sono state ridisegnate con i componenti grafici di Bootstrap Italia: ogni cifra mostra confermati e candidati separati (mai sommati) e il denominatore, con classifiche per regione e per gestore e colori verificati per il daltonismo. Un controllo automatico di accessibilità su 7 pagine non rileva più alcun problema (prima ne segnalava diversi).",
-    "en": "The Home, Statistics, Violations, PVL, body profile, Platforms and Changes pages have been redesigned with Bootstrap Italia graphic components: every figure shows confirmed and candidate cases separately (never added together) together with the denominator, with rankings by region and by platform operator and colour-blind-checked colours. An automated accessibility check on 7 pages no longer reports any issue (it previously flagged several)."
+    "it": "Home, Statistiche, Violazioni, PVL, scheda ente, Piattaforme e Cambiamenti sono stati ridisegnati con i componenti di Bootstrap Italia. Ogni pagina mostra prima i risultati principali e poi il dettaglio. Confermati e candidati compaiono sempre affiancati e mai sommati, con il denominatore e colori verificati per il daltonismo. Si aggiungono la classifica delle regioni e dei gestori e una sintesi delle cause dei cambiamenti. Un controllo automatico di accessibilità su 7 pagine non trova più rilievi, contro i 9 id duplicati e i salti di titolo trovati in precedenza.",
+    "en": "The Home, Statistics, Violations, PVL, body profile, Platforms and Changes pages were redesigned with Bootstrap Italia components. Each page shows the headline results first and then the detail. Confirmed and candidate figures always appear side by side and are never added together, with the denominator and colours checked for colour blindness. Rankings of regions and providers and a summary of the causes of changes have been added. An automated accessibility check on 7 pages now reports no issues, compared with the 9 duplicate ids and heading-level skips found before."
    },
    "commit": [],
    "n_commit": 16,
@@ -207,15 +207,15 @@
    "tipo": "sviluppo",
    "rilevante": false,
    "titolo": {
-    "it": "Anteprima per i social generata con le cifre reali del giro",
-    "en": "Social media preview generated from the round's actual figures"
+    "it": "Anteprima social con i dati reali del giro e raccolta anonima dei commenti della community",
+    "en": "Social preview with real round data and anonymous collection of community comments"
    },
    "sintesi": {
-    "it": "Quando una pagina del Monitor viene condivisa, l'anteprima mostra ora una scheda grafica con le cifre aggiornate del giro, e ogni pagina ha i metadati completi per la condivisione sui social.",
-    "en": "When a Monitor page is shared, the preview now shows a graphic card with the round's updated figures, and every page carries complete metadata for social media sharing."
+    "it": "Ogni pagina del Monitor ha ora un'immagine di anteprima per i social, generata dalle cifre reali del giro, con i metadati di condivisione completi. L'anteprima è stata condivisa nel gruppo della community. I commenti ricevuti vengono raccolti senza registrarne l'autore.",
+    "en": "Each Monitor page now has a social preview image generated from the real round figures, with complete sharing metadata. The preview was shared in the community group. Comments received are collected without recording their author."
    },
    "commit": [],
-   "n_commit": 2,
+   "n_commit": 4,
    "issue": [],
    "link": []
   },
