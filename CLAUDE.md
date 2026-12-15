@@ -316,6 +316,9 @@ I PDF mantengono i **placeholder** finché il report definitivo non è pronto.
   (o aspetta le 05:20 UTC). In locale, per testare il rendering con dati reali,
   scarica il `kpi.json` in `data/kpi.json` e ricontrolla, poi ripristina il seed.
 - **Rigenerare un PDF:** `python docs/genera_<doc>.py` poi copia in `static/pdf/`.
+- **Anteprime social** (`static/brand/og-it.png`, `og-en.png`, una per lingua, con i numeri di
+  `data/kpi.json`): `python3 tools/genera-og.py` (serve Chrome). Rigenerale quando le percentuali
+  intere cambiano; `head.html` sceglie l'immagine in base alla lingua (ticket #15).
 - **Verifica:** controlla le pagine con fetch + DOMParser; per i PDF, `HEAD` →
   `200 application/pdf`. Niente screenshot.
 

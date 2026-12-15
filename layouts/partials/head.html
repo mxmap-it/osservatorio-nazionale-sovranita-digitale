@@ -32,20 +32,23 @@
 <meta property="og:title" content="{{ if not .IsHome }}{{ .Title }} | {{ end }}{{ site.Title }}">
 <meta property="og:description" content="{{ $desc }}">
 <meta property="og:url" content="{{ .Permalink }}">
-{{ $ogImage := "brand/og-image.png" }}
-{{ with .Params.ogImage }}{{ $ogImage = . }}{{ end }}
+{{- /* Anteprima social per lingua, con i dati reali (tools/genera-og.py, ticket #15) */ -}}
+{{ $ogImage := cond $isEN "brand/og-en.png" "brand/og-it.png" }}
+{{ $ogAlt := cond $isEN "Whose law governs Italy's public-sector email? Share of Italian public bodies by email provider jurisdiction: non-EU, EU, Italian, undetermined." "Sotto quale legge sta la posta della PA italiana? Quota di enti pubblici per giurisdizione del provider email: extra-UE, UE, italiani, non determinabile." }}
+{{ with .Params.ogImage }}{{ $ogImage = . }}{{ $ogAlt = "" }}{{ end }}
 {{ $ogImageURL := $ogImage | absURL }}
+<meta property="og:locale:alternate" content="{{ if $isEN }}it_IT{{ else }}en_GB{{ end }}">
 <meta property="og:image" content="{{ $ogImageURL }}">
 <meta property="og:image:secure_url" content="{{ $ogImageURL }}">
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="{{ if not .IsHome }}{{ .Title }} | {{ end }}{{ site.Title }}">
+<meta property="og:image:alt" content="{{ with $ogAlt }}{{ . }}{{ else }}{{ if not $.IsHome }}{{ $.Title }} | {{ end }}{{ site.Title }}{{ end }}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{{ if not .IsHome }}{{ .Title }} | {{ end }}{{ site.Title }}">
 <meta name="twitter:description" content="{{ $desc }}">
 <meta name="twitter:image" content="{{ $ogImageURL }}">
-<meta name="twitter:image:alt" content="{{ if not .IsHome }}{{ .Title }} | {{ end }}{{ site.Title }}">
+<meta name="twitter:image:alt" content="{{ with $ogAlt }}{{ . }}{{ else }}{{ if not $.IsHome }}{{ $.Title }} | {{ end }}{{ site.Title }}{{ end }}">
 
 <link rel="stylesheet" href="{{ "vendor/bootstrap-italia/css/bootstrap-italia.min.css" | relURL }}">
 <link rel="stylesheet" href="{{ "fonts/titillium-web.css" | relURL }}">
