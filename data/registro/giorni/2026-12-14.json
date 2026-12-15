@@ -9,7 +9,8 @@
   "eu-reuse": "96095279c5aa4f49",
   "opensource1st": "e5d6e5a96d0ab21a",
   "mxmap": "588217e7dffbb015",
-  "preferiamo-software-libero": "0cb31e2638cb966e"
+  "preferiamo-software-libero": "0cb31e2638cb966e",
+  "accesso-civico-online": "a24b97e31cd97094"
  },
  "voci": [
   {
@@ -897,6 +898,98 @@
    "issue": [
     "hermescenter/preferiamosoftwarelibero#14",
     "hermescenter/preferiamosoftwarelibero#15"
+   ],
+   "link": []
+  },
+  {
+   "id": "2026-12-14-accesso-civico-online-1",
+   "contesto": "accesso-civico-online",
+   "tipo": "pubblicazione",
+   "rilevante": true,
+   "titolo": {
+    "it": "Il sito del progetto è online su accessociviconline.it",
+    "en": "The project website is online at accessociviconline.it"
+   },
+   "sintesi": {
+    "it": "Registrato il dominio definitivo e pubblicato il sito su accessociviconline.it, con l'indirizzo aggiornato anche nel testo delle richieste, nelle immagini e nei documenti. La pagina del progetto su GitHub ora mostra logotipo, licenza e collegamento al sito.",
+    "en": "The permanent domain has been registered and the website published at accessociviconline.it, with the address also updated in the text of requests, in images and in documents. The project's GitHub page now shows the logo, licence and a link to the website."
+   },
+   "commit": [
+    "hermescenter/accessociviconline@c1deb016b7",
+    "hermescenter/accessociviconline@f7bdf01def",
+    "hermescenter/accessociviconline@e8343f2e06"
+   ],
+   "n_commit": 3,
+   "issue": [],
+   "link": [
+    "https://accessociviconline.it/"
+   ]
+  },
+  {
+   "id": "2026-12-14-accesso-civico-online-2",
+   "contesto": "accesso-civico-online",
+   "tipo": "pubblicazione",
+   "rilevante": true,
+   "titolo": {
+    "it": "Piattaforma dimostrativa pubblica su piattaforma.accessociviconline.it",
+    "en": "Public demo platform at piattaforma.accessociviconline.it"
+   },
+   "sintesi": {
+    "it": "Chiunque può provare la piattaforma con le credenziali demo; l'iscrizione è disattivata, non vengono inviate PEC e i dati vengono ripristinati ogni notte. Sul sito sono stati aggiunti i pulsanti «Accedi» e «Iscriviti».",
+    "en": "Anyone can try the platform with the demo credentials; sign-up is disabled, no certified emails (PEC) are sent and the data are reset every night. \"Log in\" and \"Sign up\" buttons have been added to the website."
+   },
+   "commit": [
+    "hermescenter/accessociviconline@a270c62da4"
+   ],
+   "n_commit": 1,
+   "issue": [],
+   "link": [
+    "https://accessociviconline.it/"
+   ]
+  },
+  {
+   "id": "2026-12-14-accesso-civico-online-3",
+   "contesto": "accesso-civico-online",
+   "tipo": "metodo",
+   "rilevante": true,
+   "titolo": {
+    "it": "Nuovo modello di richiesta: spiega da sé perché non è una richiesta massiva",
+    "en": "New request template: it explains by itself why it is not a mass request"
+   },
+   "sintesi": {
+    "it": "L'analisi legale (versione 0.5) integra la sentenza 10/2020 dell'Adunanza Plenaria e le sentenze 9470/2024 e 7973/2025 del Consiglio di Stato, con le conseguenze per le campagne: oggetto determinato, solo documenti già detenuti, nessuna elaborazione; le fonti sono secondarie e i testi integrali devono ancora essere letti. Su decisione di Fabio del 14/12/2026, il modello di richiesta (v6) contiene ora un paragrafo che indica il numero massimo di documenti, l'assenza di onerosità, la loro frequente pubblicazione già prevista dalla legge e un intervallo minimo tra richieste allo stesso ente; le pratiche già create restano con i modelli precedenti.",
+    "en": "The legal analysis (version 0.5) incorporates ruling 10/2020 of the Plenary Assembly of the Council of State and Council of State rulings 9470/2024 and 7973/2025, with the consequences for campaigns: a specific subject, only documents already held, no processing of data; the sources are secondary and the full texts have yet to be read. Following Fabio's decision of 14/12/2026, the request template (v6) now contains a paragraph stating the maximum number of documents, the absence of undue burden, the fact that they are often already published as required by law, and a minimum interval between requests to the same body; requests already created keep the previous templates."
+   },
+   "commit": [
+    "hermescenter/accessociviconline@3636ffa9d9",
+    "hermescenter/accessociviconline@2870709eab"
+   ],
+   "n_commit": 2,
+   "issue": [
+    "hermescenter/accessociviconline#1"
+   ],
+   "link": []
+  },
+  {
+   "id": "2026-12-14-accesso-civico-online-4",
+   "contesto": "accesso-civico-online",
+   "tipo": "sviluppo",
+   "rilevante": false,
+   "titolo": {
+    "it": "Istantanea pubblica settimanale dei dati, limitata alle campagne pubbliche",
+    "en": "Weekly public data snapshot, limited to public campaigns"
+   },
+   "sintesi": {
+    "it": "Una nuova funzione esporta ogni settimana una copia pubblica dei dati che comprende solo le campagne pubbliche. Un controllo blocca la pubblicazione se trova file non ammessi, documenti non oscurati o informazioni riservate. Lo strumento è comune ad altri progetti dell'Osservatorio, secondo le decisioni di Fabio del 13 e 14/12/2026.",
+    "en": "A new feature exports each week a public copy of the data that includes only public campaigns. A check blocks publication if it finds files that are not allowed, unredacted documents or confidential information. The tool is shared with other Observatory projects, following Fabio's decisions of 13 and 14/12/2026."
+   },
+   "commit": [
+    "hermescenter/accessociviconline@d30b995716",
+    "hermescenter/accessociviconline@a2d310ba56"
+   ],
+   "n_commit": 2,
+   "issue": [
+    "hermescenter/accessociviconline#24"
    ],
    "link": []
   }

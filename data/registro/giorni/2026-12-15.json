@@ -4,7 +4,9 @@
  "fonte": {
   "spesa-ict": "dd0337372100ddea",
   "preferiamo-software-libero": "463c57409dd8e5e1",
-  "pvl-at": "253fbe6031eda836"
+  "pvl-at": "e99d88df69deb629",
+  "osservatorio": "985da72c92efa5e0",
+  "accesso-civico-online": "adcabe103b74e357"
  },
  "voci": [
   {
@@ -32,17 +34,57 @@
    ]
   },
   {
+   "id": "2026-12-15-osservatorio-1",
+   "contesto": "osservatorio",
+   "tipo": "infrastruttura",
+   "rilevante": false,
+   "titolo": {
+    "it": "Il registro attività include ora gli aggiornamenti di Accesso Civico Online",
+    "en": "The activity log now includes updates from Accesso Civico Online"
+   },
+   "sintesi": {
+    "it": "Su richiesta di Fabio, gli aggiornamenti della piattaforma di Hermes Center per le richieste di accesso civico via PEC entrano nel registro attività e nel canale @osservatoriops, come gli altri contesti di lavoro. Sono esclusi i commit automatici, cioè le istantanee settimanali e le modifiche CNAME di GitHub Pages.",
+    "en": "At Fabio's request, updates to Hermes Center's platform for civic access requests via certified email (PEC) now appear in the activity log and on the @osservatoriops channel, like the other work contexts. Automatic commits, namely weekly snapshots and GitHub Pages CNAME changes, are excluded."
+   },
+   "commit": [
+    "mxmap-it/osservatorio-nazionale-sovranita-digitale@ea0cc2ae0f"
+   ],
+   "n_commit": 1,
+   "issue": [],
+   "link": [
+    "https://osservatorio.mxmap.it/"
+   ]
+  },
+  {
    "id": "2026-12-15-pvl-at-1",
    "contesto": "pvl-at",
    "tipo": "dati",
    "rilevante": true,
    "titolo": {
-    "it": "Monitor aggiornato con la rilevazione PVL di dicembre e la relativa controprova",
-    "en": "Monitor updated with the December PVL survey and its countercheck"
+    "it": "Monitor aggiornato con il giro PVL di dicembre e la relativa controprova",
+    "en": "Monitor updated with the December PVL round and its cross-check"
    },
    "sintesi": {
-    "it": "Il Monitor ora mostra la rilevazione PVL di dicembre 2026 e la controprova indipendente, che si è conclusa il 15 dicembre. I CIG PVL confermati sono 89.581 su 251.422 candidati. I criteri di classificazione restano quelli già in uso, quindi i risultati sono confrontabili con le rilevazioni precedenti. I dati sull'Amministrazione trasparente non cambiano.",
-    "en": "The Monitor now shows the December 2026 PVL survey and the independent countercheck, which was completed on 15 December. There are 89,581 confirmed PVL CIGs out of 251,422 candidates. The classification criteria remain those already in use, so the results are comparable with previous surveys. The Transparent Administration data are unchanged."
+    "it": "Il Monitor ora riporta i dati del giro PVL di dicembre, insieme alla controprova indipendente conclusa il 15 dicembre. I CIG con PVL confermato sono 89.581, quelli ancora candidati 251.422. I criteri di classificazione restano gli stessi e i dati sull'Amministrazione trasparente non cambiano.",
+    "en": "The Monitor now reports the data from the December PVL round, together with the independent cross-check completed on 15 December. CIGs with a confirmed PVL number 89,581, while 251,422 are still candidates. The classification criteria are unchanged, and the Transparent Administration data stay the same."
+   },
+   "commit": [],
+   "n_commit": 2,
+   "issue": [],
+   "link": []
+  },
+  {
+   "id": "2026-12-15-pvl-at-2",
+   "contesto": "pvl-at",
+   "tipo": "metodo",
+   "rilevante": false,
+   "titolo": {
+    "it": "Periodo dai dati e statistiche sull'accesso civico indicate come sperimentali",
+    "en": "Reporting period from the data, and civic access statistics flagged as experimental"
+   },
+   "sintesi": {
+    "it": "Il giro di riferimento e i mesi coperti non sono più fissati a novembre: ora si ricavano dai dati (oggi dicembre 2026). I giri di accesso civico, con date ed esiti complessivi, hanno una fonte unica citata nella pagina Metodo. Sia nelle statistiche sia nella sezione Violazioni l'accesso civico è indicato in modo coerente come «Sperimentale».",
+    "en": "The reference round and the months covered are no longer fixed to November: they now come from the data (currently December 2026). The civic access request rounds, with dates and overall outcomes, now have a single source cited on the Method page. In both the statistics and the Violations section, civic access is now consistently labelled «Experimental»."
    },
    "commit": [],
    "n_commit": 2,
@@ -121,6 +163,52 @@
    "link": [
     "https://preferiamosoftwarelibero.it/"
    ]
+  },
+  {
+   "id": "2026-12-15-accesso-civico-online-1",
+   "contesto": "accesso-civico-online",
+   "tipo": "sviluppo",
+   "rilevante": true,
+   "titolo": {
+    "it": "Piattaforma dimostrativa: si entra nella demo con un pulsante, senza utente e password",
+    "en": "Demo platform: one button to enter the demo, no username or password needed"
+   },
+   "sintesi": {
+    "it": "Nella pagina di accesso della piattaforma dimostrativa c'è ora il pulsante «Entra nella demo». Chiunque può provare il funzionamento delle richieste di accesso civico senza registrarsi. L'ingresso è attivo solo sulle installazioni configurate come demo, è protetto contro le richieste contraffatte (CSRF) e apre sempre una sessione come utente demo senza privilegi di amministrazione. Sono stati aggiornati anche i test, le specifiche e la pagina Demo.",
+    "en": "The login page of the demo platform now has an «Enter the demo» button. Anyone can try out how civic access requests work without registering. The entry is enabled only on installations configured as a demo, is protected against forged requests (CSRF) and always opens a session as a demo user without administrator privileges. Tests, specifications and the Demo page were updated as well."
+   },
+   "commit": [
+    "hermescenter/accessociviconline@722167bc5e"
+   ],
+   "n_commit": 1,
+   "issue": [
+    "hermescenter/accessociviconline#27"
+   ],
+   "link": [
+    "https://accessociviconline.it/"
+   ]
+  },
+  {
+   "id": "2026-12-15-accesso-civico-online-2",
+   "contesto": "accesso-civico-online",
+   "tipo": "documentazione",
+   "rilevante": false,
+   "titolo": {
+    "it": "README: gli avanzamenti del progetto confluiscono nel registro dell'Osservatorio",
+    "en": "README: project progress now feeds into the Observatory's activity log"
+   },
+   "sintesi": {
+    "it": "Il README ora spiega che gli avanzamenti di Accesso Civico Online vengono riportati nel registro attività dell'Osservatorio e sull'account @osservatoriops.",
+    "en": "The README now explains that Accesso Civico Online progress is reported in the Observatory's activity log and on the @osservatoriops account."
+   },
+   "commit": [
+    "hermescenter/accessociviconline@78bd51c3ae"
+   ],
+   "n_commit": 1,
+   "issue": [
+    "hermescenter/accessociviconline#28"
+   ],
+   "link": []
   }
  ]
 }
