@@ -24,8 +24,8 @@ ORDINE = ["extra_eu", "eu_non_it", "it", "unknown"]
 TESTI = {
     "it": {
         "kicker": "Osservatorio Nazionale Sovranità Digitale",
-        "titolo": "Sotto quale legge sta la posta della PA italiana?",
-        "big": "degli enti pubblici affida la posta a un provider extra-UE, soggetto al CLOUD Act",
+        "titolo": "Sovranità digitale della PA: la posta elettronica",
+        "big": "degli enti pubblici affida la posta elettronica a fornitori sotto giurisdizione extra-UE",
         "etichette": {"extra_eu": "extra-UE", "eu_non_it": "UE non italiani", "it": "italiani",
                       "unknown": "non determinabile"},
         "griglia": "ogni quadrato = 1% di {n} enti",
@@ -35,8 +35,8 @@ TESTI = {
     },
     "en": {
         "kicker": "National Digital Sovereignty Observatory",
-        "titolo": "Whose law governs Italy’s public-sector email?",
-        "big": "of Italian public bodies run their email on a non-EU provider, subject to the US CLOUD Act",
+        "titolo": "Digital sovereignty in Italy’s public sector: email",
+        "big": "of Italian public bodies entrust their email to providers under non-EU jurisdiction",
         "etichette": {"extra_eu": "non-EU", "eu_non_it": "EU, non-Italian", "it": "Italian",
                       "unknown": "undetermined"},
         "griglia": "each square = 1% of {n} bodies",
@@ -66,7 +66,7 @@ def celle(sov: dict) -> list[str]:
 
 def intero(s: str) -> str:
     """I termini col trattino non vanno a capo a metà."""
-    for w in ("non-EU", "extra-UE", "CLOUD Act"):
+    for w in ("non-EU", "extra-UE"):
         s = s.replace(w, f'<span style="white-space:nowrap">{w}</span>')
     return s
 
@@ -123,7 +123,14 @@ def chrome() -> str:
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--tieni-html", action="store_true")
+    ap.add_argument("--titolo-it", help="prova un titolo alternativo (non tocca TESTI)")
+    ap.add_argument("--titolo-en")
+    ap.add_argument("--dest", type=Path, default=OUT, help="cartella di uscita (default static/brand)")
     a = ap.parse_args()
+    if a.titolo_it:
+        TESTI["it"]["titolo"] = a.titolo_it
+    if a.titolo_en:
+        TESTI["en"]["titolo"] = a.titolo_en
     kpi = json.loads((ROOT / "data" / "kpi.json").read_text("utf-8"))
     if kpi.get("placeholder"):
         sys.exit("data/kpi.json è il seed con placeholder: scarica prima il kpi.json reale")
@@ -136,10 +143,10 @@ def main() -> None:
                             "--force-device-scale-factor=1", "--window-size=1200,630",
                             "--virtual-time-budget=8000", f"--screenshot={png}", src.as_uri()],
                            check=True, capture_output=True)
-            dest = OUT / f"og-{lang}.png"
+            dest = a.dest / f"og-{lang}.png"
             # palette a 256 colori: tiene il file sotto i 300 KB senza sbavature sul testo
             subprocess.run(["convert", str(png), "-strip", "-colors", "256", f"PNG8:{dest}"], check=True)
-            print(f"{dest.relative_to(ROOT)}  {dest.stat().st_size // 1024} KB")
+            print(f"{dest}  {dest.stat().st_size // 1024} KB")
             if a.tieni_html:
                 shutil.copy(src, OUT.parent.parent / f"og-{lang}.html")
 

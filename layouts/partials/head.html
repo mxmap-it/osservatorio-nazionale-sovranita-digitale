@@ -34,7 +34,8 @@
 <meta property="og:url" content="{{ .Permalink }}">
 {{- /* Anteprima social per lingua, con i dati reali (tools/genera-og.py, ticket #15) */ -}}
 {{ $ogImage := cond $isEN "brand/og-en.png" "brand/og-it.png" }}
-{{ $ogAlt := cond $isEN "Whose law governs Italy's public-sector email? Share of Italian public bodies by email provider jurisdiction: non-EU, EU, Italian, undetermined." "Sotto quale legge sta la posta della PA italiana? Quota di enti pubblici per giurisdizione del provider email: extra-UE, UE, italiani, non determinabile." }}
+{{ $ogPct := cond (and site.Data.kpi (not site.Data.kpi.placeholder)) (printf "%.0f%%" (site.Data.kpi.sovereignty.extra_eu.pct | default 0)) "—%" }}
+{{ $ogAlt := cond $isEN (printf "Digital sovereignty in Italy's public sector, email: %s of public bodies entrust their email to providers under non-EU jurisdiction. Share of bodies by provider jurisdiction: non-EU, EU, Italian, undetermined." $ogPct) (printf "Sovranità digitale della PA, la posta elettronica: il %s degli enti pubblici affida la posta a fornitori sotto giurisdizione extra-UE. Quota di enti per giurisdizione del fornitore: extra-UE, UE, italiani, non determinabile." $ogPct) }}
 {{ with .Params.ogImage }}{{ $ogImage = . }}{{ $ogAlt = "" }}{{ end }}
 {{ $ogImageURL := $ogImage | absURL }}
 <meta property="og:locale:alternate" content="{{ if $isEN }}it_IT{{ else }}en_GB{{ end }}">
