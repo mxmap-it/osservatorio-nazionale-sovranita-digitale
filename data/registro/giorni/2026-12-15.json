@@ -2,27 +2,77 @@
  "data": "2026-12-15",
  "settimana": "2026-W51",
  "fonte": {
-  "spesa-ict": "dd0337372100ddea",
-  "preferiamo-software-libero": "463c57409dd8e5e1",
-  "pvl-at": "f9d5dd354c3f833b",
-  "osservatorio": "985da72c92efa5e0",
-  "accesso-civico-online": "1bdcb61423e67c8b",
-  "opensource1st": "4ccd0f77afb5ac3c",
-  "eu-reuse": "b2c111dcf7c22363"
+  "spesa-ict": "417bdb827b4232ab",
+  "preferiamo-software-libero": "a82e31dface3a039",
+  "pvl-at": "1f77e65b8683bf3f",
+  "osservatorio": "acb23069476235af",
+  "accesso-civico-online": "9a8c5367fffac371",
+  "opensource1st": "77a7b139e5e405f4",
+  "eu-reuse": "a08ec5cfde42dcf4",
+  "mxmap": "ad8ab88e7d503f1b",
+  "valutazione-comparativa": "40f6439914b86a42"
  },
  "voci": [
   {
+   "id": "2026-12-15-mxmap-1",
+   "contesto": "mxmap",
+   "tipo": "sviluppo",
+   "rilevante": false,
+   "titolo": {
+    "it": "Anteprime social di mxmap.it leggibili e complete in ogni lingua",
+    "en": "Readable, complete social previews for mxmap.it in every language"
+   },
+   "sintesi": {
+    "it": "Le immagini di anteprima condivise sui social non contengono più testo troppo piccolo per essere letto in miniatura, e il titolo della EU Security Map ora compare nell'immagine. Le pagine interne e quelle dei singoli enti usano la scheda con i dati della home al posto di quella generica con il vecchio nome. In più i metadati per i social sono stati completati per ogni lingua e la loro correttezza è verificata da test automatici.",
+    "en": "Preview images shared on social media no longer contain text too small to read at thumbnail size, and the EU Security Map title now appears in the image. Internal pages and pages for individual bodies use the home page data card instead of the generic one bearing the old name. In addition, the social media metadata has been completed for each language, and automated tests check that it is correct."
+   },
+   "commit": [
+    "mxmap-it/mxmap.it@8fa419b83f"
+   ],
+   "n_commit": 1,
+   "issue": [
+    "mxmap-it/mxmap.it#44"
+   ],
+   "link": [
+    "https://mxmap.it/"
+   ]
+  },
+  {
    "id": "2026-12-15-spesa-ict-1",
+   "contesto": "spesa-ict",
+   "tipo": "sviluppo",
+   "rilevante": false,
+   "titolo": {
+    "it": "Anteprima social del sito con le cifre chiave del risultato parziale",
+    "en": "Site social preview showing the key figures of the partial result"
+   },
+   "sintesi": {
+    "it": "Quando il sito dell'analisi viene condiviso sui social, ora compare un'anteprima propria con le cifre chiave del risultato. I numeri mostrati sono quelli del risultato parziale, quindi ancora provvisori.",
+    "en": "When the analysis site is shared on social media, it now shows its own preview with the key figures of the result. The figures shown are those of the partial result and are therefore still provisional."
+   },
+   "commit": [
+    "mxmap-it/analisi-spesa-ict@c41c7be068"
+   ],
+   "n_commit": 1,
+   "issue": [
+    "mxmap-it/analisi-spesa-ict#98"
+   ],
+   "link": [
+    "https://analisi-spesa-ict.mxmap.it/"
+   ]
+  },
+  {
+   "id": "2026-12-15-spesa-ict-2",
    "contesto": "spesa-ict",
    "tipo": "dati",
    "rilevante": false,
    "titolo": {
-    "it": "Cruscotto ANAC: nuova misura del 15 dicembre 2026",
-    "en": "ANAC dashboard: new measurement of 15 December 2026"
+    "it": "Cruscotto ANAC: misura del 15 dicembre 2026",
+    "en": "ANAC dashboard: measurement of 15 December 2026"
    },
    "sintesi": {
-    "it": "Il cruscotto basato sui dati dei contratti pubblici ANAC è stato aggiornato con la misura del 15 dicembre 2026. È un aggiornamento periodico che permette di seguire nel tempo l'andamento della spesa ICT della PA.",
-    "en": "The dashboard based on ANAC public contract data was updated with the measurement of 15 December 2026. This is a periodic update that makes it possible to track the public administration's ICT spending over time."
+    "it": "Il cruscotto sui dati ANAC è stato aggiornato con la misura periodica del 15 dicembre 2026, così l'andamento della rilevazione resta seguito giorno per giorno.",
+    "en": "The ANAC data dashboard was updated with the periodic measurement of 15 December 2026, so the progress of the survey continues to be tracked day by day."
    },
    "commit": [
     "mxmap-it/analisi-spesa-ict@c71859425d"
@@ -41,18 +91,40 @@
    "tipo": "infrastruttura",
    "rilevante": false,
    "titolo": {
-    "it": "Il registro attività include ora gli aggiornamenti di Accesso Civico Online",
-    "en": "The activity log now includes updates from Accesso Civico Online"
+    "it": "Il registro attività include ora la piattaforma Accesso Civico Online",
+    "en": "The activity log now includes the Accesso Civico Online platform"
    },
    "sintesi": {
-    "it": "Su richiesta di Fabio, gli aggiornamenti della piattaforma di Hermes Center per le richieste di accesso civico via PEC entrano nel registro attività e nel canale @osservatoriops, come gli altri contesti di lavoro. Sono esclusi i commit automatici, cioè le istantanee settimanali e le modifiche CNAME di GitHub Pages.",
-    "en": "At Fabio's request, updates to Hermes Center's platform for civic access requests via certified email (PEC) now appear in the activity log and on the @osservatoriops channel, like the other work contexts. Automatic commits, namely weekly snapshots and GitHub Pages CNAME changes, are excluded."
+    "it": "Gli aggiornamenti della piattaforma di Hermes Center per le richieste di accesso civico via PEC entrano nel registro attività e nel canale @osservatoriops, come gli altri contesti di lavoro. Restano esclusi i commit automatici, come gli snapshot settimanali. La richiesta è di Fabio.",
+    "en": "Updates to Hermes Center's platform for civic access requests via PEC (certified email) now appear in the activity log and on the @osservatoriops channel, like the other work contexts. Automated commits, such as weekly snapshots, remain excluded. The request came from Fabio."
    },
    "commit": [
     "mxmap-it/osservatorio-nazionale-sovranita-digitale@ea0cc2ae0f"
    ],
    "n_commit": 1,
    "issue": [],
+   "link": []
+  },
+  {
+   "id": "2026-12-15-osservatorio-2",
+   "contesto": "osservatorio",
+   "tipo": "sviluppo",
+   "rilevante": false,
+   "titolo": {
+    "it": "Anteprime social in italiano e inglese con i dati reali dell'Osservatorio",
+    "en": "Italian and English social previews with the Observatory's real data"
+   },
+   "sintesi": {
+    "it": "Quando si condivide il sito sui social, l'anteprima mostra ora una scheda nella lingua della pagina, con un quadrato 10x10 che rappresenta la giurisdizione dei provider email della PA. I numeri provengono direttamente dagli indicatori pubblicati dall'Osservatorio, e ogni immagine ha un testo alternativo descrittivo.",
+    "en": "When the site is shared on social media, the preview now shows a card in the page's language, with a 10x10 square representing the jurisdiction of the public administration's email providers. The figures come directly from the indicators published by the Observatory, and each image has a descriptive alternative text."
+   },
+   "commit": [
+    "mxmap-it/osservatorio-nazionale-sovranita-digitale@c929a5f2c6"
+   ],
+   "n_commit": 1,
+   "issue": [
+    "mxmap-it/osservatorio-nazionale-sovranita-digitale#15"
+   ],
    "link": [
     "https://osservatorio.mxmap.it/"
    ]
@@ -63,12 +135,12 @@
    "tipo": "dati",
    "rilevante": true,
    "titolo": {
-    "it": "Nel Monitor il giro PVL di dicembre: 89.581 CIG confermati e 251.422 candidati",
-    "en": "December PVL round in the Monitor: 89,581 confirmed CIGs and 251,422 candidates"
+    "it": "Il Monitor integra il giro PVL di dicembre e la sua controprova",
+    "en": "The Monitor incorporates the December PVL round and its cross-check"
    },
    "sintesi": {
-    "it": "Il Monitor riporta ora la rilevazione PVL di dicembre e la relativa controprova, terminata il 15 dicembre: 89.581 CIG confermati e 251.422 candidati. I dati sull'Amministrazione trasparente restano invariati. Il periodo di riferimento non è più fisso a novembre ma si ricava dai dati. I dati sull'accesso civico hanno ora un'unica fonte e sono indicati ovunque come sperimentali.",
-    "en": "The Monitor now shows the December PVL survey and its countercheck, completed on 15 December: 89,581 confirmed CIGs and 251,422 candidates. The data on Transparent Administration are unchanged. The reference period is no longer fixed to November but is derived from the data. The data on civic access requests now come from a single source and are marked as experimental throughout."
+    "it": "Il Monitor ora legge i dati del giro di dicembre sulla visibilità dei siti della PA e la controprova, conclusa il 15 dicembre: 89.581 CIG confermati e 251.422 candidati, con il dato sull'Amministrazione trasparente invariato. Il periodo di riferimento ora si ricava dai dati, non è più fisso a novembre, e le statistiche sull'accesso civico sono indicate in modo uniforme come sperimentali.",
+    "en": "The Monitor now reads the data from the December round on the visibility of public administration websites and its cross-check, completed on 15 December: 89,581 confirmed CIGs and 251,422 candidates, with the Transparent Administration figure unchanged. The reference period is now derived from the data rather than fixed to November, and statistics on civic access requests are consistently labelled as experimental."
    },
    "commit": [],
    "n_commit": 4,
@@ -81,12 +153,12 @@
    "tipo": "metodo",
    "rilevante": true,
    "titolo": {
-    "it": "Link PVL con host non raggiungibile contati come violazioni confermate: da 89.581 a 114.598 CIG",
-    "en": "PVL links with an unreachable host counted as confirmed violations: from 89,581 to 114,598 CIGs"
+    "it": "Link PVL verso host non accessibili contati come violazioni confermate",
+    "en": "PVL links to inaccessible hosts counted as confirmed violations"
    },
    "sintesi": {
-    "it": "Con una decisione del fondatore del 15 dicembre, i link PVL il cui host non è raggiungibile (link scritto male, host interno, refuso nel nome, dominio .gov.it scaduto) passano da candidati a violazioni confermate, perché impediscono qualsiasi verifica automatica della trasparenza. Per ogni caso resta indicato il motivo. I CIG PVL confermati salgono da 89.581 a 114.598. La decisione è registrata nel Metodo e la nota sulle «due cifre» è stata aggiornata di conseguenza.",
-    "en": "Following a decision by the founder on 15 December, PVL links whose host is unreachable (malformed link, internal host, typo in the host name, expired .gov.it domain) move from candidates to confirmed violations, because they make any automated transparency check impossible. The reason remains recorded for each case. Confirmed PVL CIGs rise from 89,581 to 114,598. The decision is recorded in the Method, and the note on the «two figures» has been updated accordingly."
+    "it": "Per decisione di Fabio, se l'host indicato non è accessibile non è possibile un controllo automatizzato della trasparenza, e quindi il caso è una violazione: link scritti male, host interni, refusi nell'indirizzo e domini .gov.it scaduti passano da candidati a confermati, con la motivazione indicata. I CIG con PVL confermati salgono da 89.581 a 114.598; la decisione è documentata nella pagina Metodo.",
+    "en": "By Fabio's decision, if the indicated host is not accessible, an automated transparency check is impossible, so the case is a violation: mistyped links, internal hosts, typos in the address and expired .gov.it domains move from candidate to confirmed, with the reason shown. CIGs with confirmed PVL rise from 89,581 to 114,598; the decision is documented on the Method page."
    },
    "commit": [],
    "n_commit": 4,
@@ -99,12 +171,12 @@
    "tipo": "analisi",
    "rilevante": true,
    "titolo": {
-    "it": "Sezione Amministrazione trasparente non trovata dalla home: 1.034 enti candidati",
-    "en": "Transparent Administration section not found from the home page: 1,034 candidate bodies"
+    "it": "Prime cifre sugli enti senza sezione Amministrazione trasparente raggiungibile dalla home",
+    "en": "First figures on bodies with no Transparent Administration section reachable from the home page"
    },
    "sintesi": {
-    "it": "La classe degli enti per cui la sezione Amministrazione trasparente non si trova partendo dalla home page, né risulta nota da altre fonti, ora ha i suoi numeri: 1.034 candidati. Finora era indicata come «non misurata». Non ci sono ancora casi confermati: lo saranno solo dopo la fase di conferma.",
-    "en": "The class of bodies whose Transparent Administration section cannot be found starting from the home page, and is not known from other sources, now has its own figures: 1,034 candidates. Until now it was shown as «not measured». There are no confirmed cases yet: cases will be confirmed only after the confirmation stage."
+    "it": "La classe degli enti per cui la sezione Amministrazione trasparente non si trova partendo dalla home, né è nota da altre fonti, prima indicata come «non misurata», ora ha i suoi numeri: 1.034 candidati. Nessuno è ancora confermato, in attesa della successiva verifica di conferma.",
+    "en": "The class of bodies whose Transparent Administration section cannot be found starting from the home page, nor is known from other sources, previously shown as “not measured”, now has its figures: 1,034 candidates. None is confirmed yet, pending the subsequent confirmation check."
    },
    "commit": [],
    "n_commit": 2,
@@ -117,12 +189,12 @@
    "tipo": "pubblicazione",
    "rilevante": true,
    "titolo": {
-    "it": "Nuova veste del Monitor: dai risultati principali al dettaglio, con verifica di accessibilità",
-    "en": "Redesigned Monitor: from the main results down to the detail, with an accessibility check"
+    "it": "Nuova veste del Monitor: dai risultati principali al dettaglio, con confermati e candidati distinti",
+    "en": "New Monitor layout: from headline results to detail, with confirmed and candidate cases kept apart"
    },
    "sintesi": {
-    "it": "Il Monitor è stato riorganizzato con componenti grafici comuni basati sul design kit della PA. Le pagine principali (home, Statistiche, Violazioni, PVL, schede degli enti, Piattaforme, Cambiamenti) mostrano in evidenza le due cifre, confermato e candidato, sempre separate e con il denominatore. I colori sono stati verificati per chi non distingue alcuni colori. Un controllo automatico di accessibilità su 7 pagine non rileva più alcun problema, contro i 9 identificativi duplicati e i salti nei livelli dei titoli trovati prima.",
-    "en": "The Monitor has been reorganised with shared graphic components based on the Italian public administration design kit. The main pages (home, Statistics, Violations, PVL, body profiles, Platforms, Changes) highlight the two figures, confirmed and candidate, always kept separate and shown with the denominator. The colours have been checked for people with colour vision deficiency. An automated accessibility check on 7 pages now finds no issues, compared with the 9 duplicate identifiers and the skipped heading levels found earlier."
+    "it": "Home, Statistiche, Violazioni, PVL, scheda ente, Piattaforme e Cambiamenti sono state ridisegnate con i componenti grafici di Bootstrap Italia: ogni cifra mostra confermati e candidati separati (mai sommati) e il denominatore, con classifiche per regione e per gestore e colori verificati per il daltonismo. Un controllo automatico di accessibilità su 7 pagine non rileva più alcun problema (prima ne segnalava diversi).",
+    "en": "The Home, Statistics, Violations, PVL, body profile, Platforms and Changes pages have been redesigned with Bootstrap Italia graphic components: every figure shows confirmed and candidate cases separately (never added together) together with the denominator, with rankings by region and by platform operator and colour-blind-checked colours. An automated accessibility check on 7 pages no longer reports any issue (it previously flagged several)."
    },
    "commit": [],
    "n_commit": 16,
@@ -130,22 +202,65 @@
    "link": []
   },
   {
+   "id": "2026-12-15-pvl-at-5",
+   "contesto": "pvl-at",
+   "tipo": "sviluppo",
+   "rilevante": false,
+   "titolo": {
+    "it": "Anteprima per i social generata con le cifre reali del giro",
+    "en": "Social media preview generated from the round's actual figures"
+   },
+   "sintesi": {
+    "it": "Quando una pagina del Monitor viene condivisa, l'anteprima mostra ora una scheda grafica con le cifre aggiornate del giro, e ogni pagina ha i metadati completi per la condivisione sui social.",
+    "en": "When a Monitor page is shared, the preview now shows a graphic card with the round's updated figures, and every page carries complete metadata for social media sharing."
+   },
+   "commit": [],
+   "n_commit": 2,
+   "issue": [],
+   "link": []
+  },
+  {
+   "id": "2026-12-15-valutazione-comparativa-1",
+   "contesto": "valutazione-comparativa",
+   "tipo": "sviluppo",
+   "rilevante": false,
+   "titolo": {
+    "it": "Nuova anteprima per la condivisione sui social e su GitHub, con i 23 requisiti per fase",
+    "en": "New preview image for sharing on social media and GitHub, with the 23 requirements by phase"
+   },
+   "sintesi": {
+    "it": "Quando il sito valutazionecomparativa.it viene condiviso sui social o su GitHub, ora compare un'immagine di anteprima in stile rivista. L'immagine mostra il titolo, il riferimento all'art. 68 del CAD e i 23 requisiti suddivisi per fase. È stato aggiunto anche un testo alternativo all'immagine, per renderla accessibile.",
+    "en": "When the valutazionecomparativa.it site is shared on social media or GitHub, a magazine-style preview image now appears. The image shows the title, the reference to Article 68 of the CAD and the 23 requirements grouped by phase. Alternative text has also been added to the image to make it accessible."
+   },
+   "commit": [
+    "hermescenter/valutazionecomparativa@94392ade0d"
+   ],
+   "n_commit": 1,
+   "issue": [
+    "hermescenter/valutazionecomparativa#72"
+   ],
+   "link": [
+    "https://valutazionecomparativa.it/"
+   ]
+  },
+  {
    "id": "2026-12-15-eu-reuse-1",
    "contesto": "eu-reuse",
    "tipo": "infrastruttura",
    "rilevante": false,
    "titolo": {
-    "it": "Il catalogo ha un dominio proprio: eureuse.eu",
-    "en": "The catalogue gets its own domain: eureuse.eu"
+    "it": "Il catalogo si prepara al dominio proprio eureuse.eu",
+    "en": "The catalogue prepares to move to its own domain, eureuse.eu"
    },
    "sintesi": {
-    "it": "Il 15/12/2026 è stato registrato il dominio eureuse.eu per conto dell'Associazione Hermes. Il DNS punta al sito ospitato su GitHub Pages e la configurazione del sito ora usa il nuovo indirizzo, così il catalogo ha un indirizzo stabile e distinto da Open Source First.",
-    "en": "On 15/12/2026 the domain eureuse.eu was registered on behalf of Associazione Hermes. Its DNS points to the site hosted on GitHub Pages, and the site configuration now uses the new address, giving the catalogue a stable address separate from Open Source First."
+    "it": "Il 15/12/2026 è stato registrato per l'Associazione Hermes il dominio eureuse.eu, collegato via DNS a GitHub Pages; la configurazione del sito ora usa questo indirizzo. Si è aggiunta anche la chiave IndexNow, per segnalare più rapidamente le pagine ai motori di ricerca: la segnalazione partirà quando il sito sarà attivo in HTTPS.",
+    "en": "On 15/12/2026 the domain eureuse.eu was registered for Associazione Hermes and connected via DNS to GitHub Pages; the site configuration now uses this address. An IndexNow key was also added so that pages can be reported to search engines more quickly: reporting will begin once the site is live over HTTPS."
    },
    "commit": [
-    "hermescenter/eu-reuse-software-catalogue@d6634febd1"
+    "hermescenter/eu-reuse-software-catalogue@d6634febd1",
+    "hermescenter/eu-reuse-software-catalogue@9a4f08c1bc"
    ],
-   "n_commit": 1,
+   "n_commit": 2,
    "issue": [
     "hermescenter/eu-reuse-software-catalogue#17"
    ],
@@ -163,8 +278,8 @@
     "en": "Policy advice for each Member State and the EU: 13 building blocks"
    },
    "sintesi": {
-    "it": "Per ogni Stato membro e per l'UE è stata redatta una proposta di policy sulla valutazione del software prima dell'acquisto, basata su 13 elementi costitutivi. I miglioramenti proposti si ispirano a meccanismi già in vigore in altri Paesi, così da offrire ai decisori esempi concreti e già sperimentati.",
-    "en": "For each Member State and for the EU, a policy proposal on evaluating software before purchase has been drafted, built on 13 building blocks. The suggested improvements draw on mechanisms already in force in other countries, giving decision-makers concrete examples that have already been tried in practice."
+    "it": "Per ogni Stato membro e per l'UE è stata redatta una proposta di policy basata su 13 elementi costitutivi della valutazione del software prima dell'acquisto. I miglioramenti proposti si ispirano a meccanismi già in vigore in altri Paesi, così che ogni suggerimento rimandi a una pratica esistente e verificabile.",
+    "en": "A policy proposal based on 13 building blocks of pre-purchase software evaluation has been drafted for each Member State and for the EU. The proposed improvements draw on mechanisms already in force in other countries, so that each suggestion refers to an existing, verifiable practice."
    },
    "commit": [
     "hermescenter/opensource1st@b4b03b6725"
@@ -184,12 +299,12 @@
    "tipo": "analisi",
    "rilevante": true,
    "titolo": {
-    "it": "Analisi della proposta di EU Public Procurement Act COM(2026) 590 e monitoraggio settimanale",
-    "en": "Analysis of the proposed EU Public Procurement Act COM(2026) 590 and weekly monitoring"
+    "it": "Analisi della proposta di EU Public Procurement Act COM(2026) 590",
+    "en": "Analysis of the proposed EU Public Procurement Act COM(2026) 590"
    },
    "sintesi": {
-    "it": "È stata pubblicata un'analisi della proposta di regolamento UE sugli appalti pubblici COM(2026) 590, con la cronologia dell'iter e un confronto con le proposte di policy per l'UE; un agente automatico ne seguirà gli sviluppi ogni settimana. La citazione dell'art. 4(6) dell'Interoperable Europe Act ora riporta la formulazione inglese ufficiale «shall prioritise», riverificata sul sito dell'Ufficio delle pubblicazioni.",
-    "en": "An analysis of the proposed EU public procurement regulation COM(2026) 590 has been published, with a timeline of the legislative process and a cross-check against the EU policy proposals; an automated agent will track developments every week. The quotation of Article 4(6) of the Interoperable Europe Act now gives the official English wording 'shall prioritise', re-checked on the Publications Office website."
+    "it": "Pubblicate un'analisi e una cronologia della proposta di regolamento europeo sugli appalti pubblici COM(2026) 590, con un controllo incrociato rispetto alle proposte di policy per l'UE e un monitoraggio settimanale automatico dell'iter. Il riferimento all'art. 4(6) dell'Interoperable Europe Act ora cita il testo inglese ufficiale «shall prioritise», riletto sull'Ufficio delle pubblicazioni.",
+    "en": "An analysis and timeline of the proposed EU public procurement regulation COM(2026) 590 have been published, cross-checked against the EU policy proposals, together with an automated weekly watch of the legislative process. The reference to Article 4(6) of the Interoperable Europe Act now quotes the official English wording 'shall prioritise', re-read via the Publications Office."
    },
    "commit": [
     "hermescenter/opensource1st@52647ca0de",
@@ -207,47 +322,95 @@
   {
    "id": "2026-12-15-opensource1st-3",
    "contesto": "opensource1st",
+   "tipo": "pubblicazione",
+   "rilevante": true,
+   "titolo": {
+    "it": "Il catalogo ha un proprio dominio: eureuse.eu",
+    "en": "The catalogue has its own domain: eureuse.eu"
+   },
+   "sintesi": {
+    "it": "Il catalogo è ora raggiungibile all'indirizzo dedicato eureuse.eu, con reindirizzamenti, navigazione e file llms.txt aggiornati. Un indirizzo stabile ne facilita la citazione e la consultazione.",
+    "en": "The catalogue is now reachable at its dedicated address eureuse.eu, with updated redirects, navigation and llms.txt file. A stable address makes it easier to cite and consult."
+   },
+   "commit": [
+    "hermescenter/opensource1st@df472950f6"
+   ],
+   "n_commit": 1,
+   "issue": [
+    "hermescenter/opensource1st#14"
+   ],
+   "link": [
+    "https://eureuse.eu"
+   ]
+  },
+  {
+   "id": "2026-12-15-opensource1st-4",
+   "contesto": "opensource1st",
    "tipo": "metodo",
    "rilevante": false,
    "titolo": {
-    "it": "Piano di diffusione editoriale: 193 testate in 27 Stati membri e UE, con regole vincolanti",
-    "en": "Editorial outreach plan: 193 outlets in 27 Member States and the EU, with binding rules"
+    "it": "Divulgazione editoriale: 193 testate in 27 Stati membri e UE, regole e figure",
+    "en": "Editorial outreach: 193 venues in 27 Member States and the EU, rules and figures"
    },
    "sintesi": {
-    "it": "È stato preparato un elenco di 193 testate e sedi editoriali nei 27 Stati membri e a livello UE, con una selezione prioritaria, per proporre articoli sui risultati dell'analisi. Le regole editoriali vincolanti prevedono la firma dell'autore, la dichiarazione dell'uso di strumenti di IA, la revisione incrociata con più modelli linguistici e una cadenza di pubblicazione.",
-    "en": "A list of 193 outlets and editorial venues across the 27 Member States and at EU level has been prepared, with a priority shortlist, to pitch articles on the analysis findings. The binding editorial rules require an author byline, disclosure of the use of AI tools, cross-review with several language models and a publication schedule."
+    "it": "Preparato il piano di divulgazione: un elenco di 193 testate nei 27 Stati membri e a livello UE, con una selezione prioritaria, e regole editoriali vincolanti (firma, dichiarazione dell'uso dell'IA, revisione incrociata con più modelli linguistici, revisione di stile su un modello separato, cadenza). Realizzate anche figure in uno stile grafico uniforme, tra cui una mappa UE delle regole di valutazione pre-acquisto che evidenzia il Paese di ciascuna testata.",
+    "en": "The outreach plan has been prepared: a list of 193 venues across the 27 Member States and at EU level, with a priority shortlist, and binding editorial rules (byline, disclosure of AI use, cross-review with several language models, style pass on a separate model, cadence). Figures in a uniform graphic style were also produced, including an EU map of pre-purchase evaluation rules highlighting each venue's country."
    },
    "commit": [
     "hermescenter/opensource1st@2712dacaa6",
-    "hermescenter/opensource1st@9ffed27cf0"
+    "hermescenter/opensource1st@9ffed27cf0",
+    "hermescenter/opensource1st@c31d6d71e4",
+    "hermescenter/opensource1st@c87e3ee9a3",
+    "hermescenter/opensource1st@eaa2c578d4"
    ],
-   "n_commit": 2,
+   "n_commit": 5,
    "issue": [
     "hermescenter/opensource1st#14"
    ],
    "link": []
   },
   {
-   "id": "2026-12-15-opensource1st-4",
+   "id": "2026-12-15-opensource1st-5",
    "contesto": "opensource1st",
    "tipo": "sviluppo",
    "rilevante": false,
    "titolo": {
-    "it": "Grafici editoriali con stile uniforme e strumenti di revisione dei testi",
-    "en": "Editorial charts in a consistent style and text review tools"
+    "it": "Anteprime social per ognuna delle 24 lingue e per ogni pagina Paese",
+    "en": "Social previews for each of the 24 languages and each country page"
    },
    "sintesi": {
-    "it": "È stata realizzata una mappa a tasselli dell'UE sulle regole di valutazione pre-acquisto, con evidenza del Paese di ciascuna testata, in uno stile grafico documentato e uniforme. Sono stati aggiunti strumenti per la revisione incrociata dei testi e per una revisione stilistica affidata a un modello separato, eseguito su un endpoint Hugging Face creato e cancellato a ogni utilizzo; la dichiarazione sull'uso dell'IA resta nei testi.",
-    "en": "A tile map of the EU showing pre-purchase evaluation rules has been produced, highlighting the country of each outlet, in a documented and consistent graphic style. Tools have been added for cross-reviewing texts and for a style pass delegated to a separate model, run on a Hugging Face endpoint created and deleted at each use; the AI-use disclosure is kept in the texts."
+    "it": "Ogni pagina ha ora un'immagine di anteprima propria per la condivisione sui social, per lingua (24) e per Paese, con metadati e sitemap aggiornati. Un controllo automatico verifica che l'anteprima corrisponda alla lingua della pagina.",
+    "en": "Each page now has its own preview image for social sharing, per language (24) and per country, with updated metadata and sitemap. An automated check verifies that the preview matches the page language."
    },
    "commit": [
-    "hermescenter/opensource1st@c31d6d71e4",
-    "hermescenter/opensource1st@c87e3ee9a3",
-    "hermescenter/opensource1st@eaa2c578d4"
+    "hermescenter/opensource1st@0c17c2d907"
    ],
-   "n_commit": 3,
+   "n_commit": 1,
    "issue": [
-    "hermescenter/opensource1st#14"
+    "hermescenter/opensource1st#18"
+   ],
+   "link": []
+  },
+  {
+   "id": "2026-12-15-preferiamo-software-libero-1",
+   "contesto": "preferiamo-software-libero",
+   "tipo": "metodo",
+   "rilevante": true,
+   "titolo": {
+    "it": "Decisione D-15: richiesta via PEC anche quando il disciplinare la esclude",
+    "en": "Decision D-15: request sent by PEC even when the tender rules exclude it"
+   },
+   "sintesi": {
+    "it": "È stata presa la decisione D-15: la richiesta di poter offrire soluzioni equivalenti libere si invia via PEC anche quando il disciplinare di gara esclude questo canale. I dati su piattaforme e PEC sono stati rigenerati di conseguenza.",
+    "en": "Decision D-15 was adopted: the request to be allowed to offer equivalent free software solutions is sent by PEC (certified email) even when the tender rules exclude that channel. The data on platforms and PEC were regenerated accordingly."
+   },
+   "commit": [
+    "hermescenter/preferiamosoftwarelibero@fe5a824a99",
+    "hermescenter/preferiamosoftwarelibero@b6fade8ed4"
+   ],
+   "n_commit": 2,
+   "issue": [
+    "hermescenter/preferiamosoftwarelibero#22"
    ],
    "link": []
   },
@@ -257,12 +420,12 @@
    "tipo": "dati",
    "rilevante": true,
    "titolo": {
-    "it": "Base dati dei software di e-procurement usati nelle gare 2026: 4.000 domini",
-    "en": "Database of e-procurement software used in 2026 tenders: 4,000 domains"
+    "it": "Base dati dei software di e-procurement usati nelle gare 2026",
+    "en": "Database of the e-procurement software used in 2026 tenders"
    },
    "sintesi": {
-    "it": "A partire da 37.607 avvisi di gara 2026 pubblicati sulla piattaforma di pubblicità a valore legale (PVL), è stata costruita una base dati di circa 4.000 domini, ciascuno con il software di e-procurement riconosciuto e la relativa prova; 1.068 domini hanno almeno 5 avvisi. I dieci software più presenti per numero di avvisi sono PortaleAppalti, TuttoGare, Sintel, MEPA, DigitalPA, Aflink, Traspare, Jaggaer, SATER e START.",
-    "en": "Starting from 37,607 2026 tender notices published on the legal-value publication platform (PVL), a database of about 4,000 domains was built, each with the recognised e-procurement software and the supporting evidence; 1,068 domains have at least 5 notices. The ten most common software platforms by number of notices are PortaleAppalti, TuttoGare, Sintel, MEPA, DigitalPA, Aflink, Traspare, Jaggaer, SATER and START."
+    "it": "Creata una base dati di circa 4.000 domini di piattaforme di gara, con il software riconosciuto tramite impronte su indirizzo e pagina, a partire da 37.607 avvisi PVL 2026; 1.068 domini hanno almeno 5 avvisi aperti in lettura. I dieci software più diffusi per numero di avvisi sono PortaleAppalti, TuttoGare, Sintel, MEPA, DigitalPA, Aflink, Traspare, Jaggaer, SATER e START.",
+    "en": "A database of about 4,000 tender platform domains was created, with the software identified through fingerprints on address and page, based on 37,607 PVL 2026 notices; 1,068 domains have at least 5 notices open for reading. The ten most widespread software products by number of notices are PortaleAppalti, TuttoGare, Sintel, MEPA, DigitalPA, Aflink, Traspare, Jaggaer, SATER and START."
    },
    "commit": [
     "hermescenter/preferiamosoftwarelibero@f926b7ccac"
@@ -271,9 +434,7 @@
    "issue": [
     "hermescenter/preferiamosoftwarelibero#23"
    ],
-   "link": [
-    "https://preferiamosoftwarelibero.it/"
-   ]
+   "link": []
   },
   {
    "id": "2026-12-15-preferiamo-software-libero-3",
@@ -281,44 +442,65 @@
    "tipo": "analisi",
    "rilevante": true,
    "titolo": {
-    "it": "Piattaforme di gara: registrazione e invio dei quesiti, quanto si può automatizzare",
-    "en": "Tender platforms: registration and question submission, how much can be automated"
+    "it": "Requisiti delle dieci principali piattaforme di gara e possibilità di automatizzare i quesiti",
+    "en": "Requirements of the ten main tender platforms and feasibility of automating queries"
    },
    "sintesi": {
-    "it": "Per i dieci software più diffusi sono state redatte schede di registrazione basate solo su fonti pubbliche, senza creare account. L'invio automatico del quesito risulta fattibile su TuttoGare, Aflink e SATER (19% degli avvisi 2026), semi-automatico su Sintel, DigitalPA, Traspare e Jaggaer (22%) e difficile su PortaleAppalti, MEPA e START (23%); l'accesso con SPID/CIE è in arrivo su tutte le piattaforme. Ne derivano un nuovo punto di analisi legale e una proposta operativa.",
-    "en": "For the ten most widespread software platforms, registration sheets were drawn up using only public sources, without creating accounts. Automatic submission of the question proves feasible on TuttoGare, Aflink and SATER (19% of 2026 notices), semi-automatic on Sintel, DigitalPA, Traspare and Jaggaer (22%) and difficult on PortaleAppalti, MEPA and START (23%); SPID/CIE access is being introduced on all platforms. A new legal analysis point and an operational proposal follow from this."
+    "it": "Per le dieci piattaforme più usate sono state redatte schede, solo da fonti pubbliche e senza iscrizioni, su requisiti giuridici, tecnici e operativi, firma, SPID/CIE/CNS, condizioni d'uso e passi di iscrizione e di quesito. L'invio del quesito risulta automatizzabile su TuttoGare, Aflink e SATER (19% degli avvisi 2026), semi-automatico su Sintel, DigitalPA, Traspare e Jaggaer (22%) e difficile su PortaleAppalti, MEPA e START (23%); corretti anche due riferimenti normativi delle schede precedenti.",
+    "en": "For the ten most used platforms, profiles were drafted, from public sources only and without any registration, covering legal, technical and operational requirements, signature, SPID/CIE/CNS, terms of use and the registration and query steps. Sending the query appears automatable on TuttoGare, Aflink and SATER (19% of 2026 notices), semi-automatic on Sintel, DigitalPA, Traspare and Jaggaer (22%) and difficult on PortaleAppalti, MEPA and START (23%); two regulatory references in the earlier profiles were also corrected."
    },
    "commit": [
-    "hermescenter/preferiamosoftwarelibero@a620f765d7"
-   ],
-   "n_commit": 1,
-   "issue": [
-    "hermescenter/preferiamosoftwarelibero#23"
-   ],
-   "link": [
-    "https://preferiamosoftwarelibero.it/"
-   ]
-  },
-  {
-   "id": "2026-12-15-preferiamo-software-libero-1",
-   "contesto": "preferiamo-software-libero",
-   "tipo": "metodo",
-   "rilevante": false,
-   "titolo": {
-    "it": "Decisione D-15: richiesta via PEC anche quando il disciplinare la esclude",
-    "en": "Decision D-15: request sent by PEC even when the tender rules exclude it"
-   },
-   "sintesi": {
-    "it": "È stato deciso che la richiesta di poter offrire soluzioni libere equivalenti venga inviata per PEC anche quando il disciplinare di gara esclude questo canale. I dati su piattaforme e PEC sono stati rigenerati secondo la nuova regola.",
-    "en": "It was decided that the request to be allowed to offer equivalent free software solutions will be sent by PEC (certified email) even when the tender rules exclude this channel. The data on platforms and PEC were regenerated according to the new rule."
-   },
-   "commit": [
-    "hermescenter/preferiamosoftwarelibero@fe5a824a99",
-    "hermescenter/preferiamosoftwarelibero@b6fade8ed4"
+    "hermescenter/preferiamosoftwarelibero@a620f765d7",
+    "hermescenter/preferiamosoftwarelibero@c76c6ea295"
    ],
    "n_commit": 2,
    "issue": [
-    "hermescenter/preferiamosoftwarelibero#22"
+    "hermescenter/preferiamosoftwarelibero#23",
+    "hermescenter/preferiamosoftwarelibero#24"
+   ],
+   "link": []
+  },
+  {
+   "id": "2026-12-15-preferiamo-software-libero-4",
+   "contesto": "preferiamo-software-libero",
+   "tipo": "analisi",
+   "rilevante": true,
+   "titolo": {
+    "it": "Scenario ASSOLI: accesso alle piattaforme come associazione con procura di più imprese",
+    "en": "ASSOLI scenario: platform access as an association holding powers of attorney for several companies"
+   },
+   "sintesi": {
+    "it": "Analizzato, per i dieci software di gara e solo da fonti pubbliche, se un'associazione capofila può operare per conto di più imprese tramite procura: chi invia il quesito, quali passi spettano a impresa, associazione e gestore, carico per le imprese e ostacoli. L'esito è «con limiti» su tutte e dieci le piattaforme, con START, MEPA, DigitalPA e SATER più vicine allo scenario; restano aperte domande per i legali.",
+    "en": "For the ten tender software products, and from public sources only, the analysis examined whether a lead association can act on behalf of several companies through a power of attorney: who sends the query, which steps fall to the company, the association and the platform operator, the burden on companies and the obstacles. The outcome is «with limits» on all ten platforms, with START, MEPA, DigitalPA and SATER closest to the scenario; questions for the lawyers remain open."
+   },
+   "commit": [
+    "hermescenter/preferiamosoftwarelibero@2d51e9ed13"
+   ],
+   "n_commit": 1,
+   "issue": [
+    "hermescenter/preferiamosoftwarelibero#26"
+   ],
+   "link": []
+  },
+  {
+   "id": "2026-12-15-preferiamo-software-libero-5",
+   "contesto": "preferiamo-software-libero",
+   "tipo": "sviluppo",
+   "rilevante": false,
+   "titolo": {
+    "it": "Nuova anteprima social del sito preferiamosoftwarelibero.it",
+    "en": "New social preview for the preferiamosoftwarelibero.it website"
+   },
+   "sintesi": {
+    "it": "L'immagine di anteprima per i social è stata ridisegnata con il messaggio «Nelle gare pubbliche chiediamo di poter offrire software libero.», un simbolo grande e uno sfondo sfumato; lo stesso disegno è usato per l'anteprima su GitHub.",
+    "en": "The social media preview image was redesigned with the message «In public tenders we ask to be allowed to offer free software.», a large symbol and a gradient background; the same design is used for the GitHub preview."
+   },
+   "commit": [
+    "hermescenter/preferiamosoftwarelibero@0e3f7b4dd0"
+   ],
+   "n_commit": 1,
+   "issue": [
+    "hermescenter/preferiamosoftwarelibero#25"
    ],
    "link": [
     "https://preferiamosoftwarelibero.it/"
@@ -330,12 +512,12 @@
    "tipo": "sviluppo",
    "rilevante": true,
    "titolo": {
-    "it": "Interfaccia web della piattaforma rifatta sul design kit Bootstrap Italia 2.18",
-    "en": "Platform web interface rebuilt on the Bootstrap Italia 2.18 design kit"
+    "it": "Interfaccia web rifatta sul design kit di Bootstrap Italia 2.18",
+    "en": "Web interface rebuilt on the Bootstrap Italia 2.18 design kit"
    },
    "sintesi": {
-    "it": "L'interfaccia della piattaforma adotta ora il design kit Bootstrap Italia 2.18, servito direttamente dalla piattaforma senza dipendere da CDN esterni. Stati ed esiti delle richieste compaiono come etichette leggibili invece di codici interni; cruscotto, campagne e singole pratiche mostrano avanzamento, termini e scadenze, e la navigazione funziona anche su telefono. La verifica di accessibilità con axe-core non rileva violazioni serie su computer e telefono; 572 test superati.",
-    "en": "The platform interface now uses the Bootstrap Italia 2.18 design kit, served directly by the platform without relying on external CDNs. Request statuses and outcomes appear as readable labels instead of internal codes; the dashboard, campaigns and individual requests show progress, legal deadlines and due dates, and navigation also works on phones. The axe-core accessibility check finds no serious violations on desktop or mobile; 572 tests pass."
+    "it": "L'interfaccia della piattaforma ora usa Bootstrap Italia, servito direttamente dalla piattaforma senza CDN esterne. Ci sono un nuovo cruscotto con numeri chiave, scadenze e avanzamento delle campagne, stati ed esiti mostrati in forma leggibile anziché come codici interni, e una migliore resa su telefono. Le verifiche di accessibilità automatiche (axe-core) non rilevano violazioni serie, né su computer né su telefono; 572 test superati.",
+    "en": "The platform's interface now uses Bootstrap Italia, served directly by the platform with no external CDNs. There is a new dashboard with key figures, deadlines and campaign progress, statuses and outcomes are shown in readable form rather than as internal codes, and the layout works better on phones. Automated accessibility checks (axe-core) find no serious violations on either desktop or phone; 572 tests pass."
    },
    "commit": [
     "hermescenter/accessociviconline@5e73fefa89",
@@ -355,12 +537,12 @@
    "tipo": "sviluppo",
    "rilevante": true,
    "titolo": {
-    "it": "Piattaforma dimostrativa: accesso con un clic, senza utente e password",
-    "en": "Demo platform: one-click access, no username or password"
+    "it": "Piattaforma demo: si entra con un pulsante, senza utente e password",
+    "en": "Demo platform: one-button access, no username or password"
    },
    "sintesi": {
-    "it": "Nella pagina di accesso della piattaforma dimostrativa c'è ora il pulsante «Entra nella demo», che permette di provarla senza credenziali. L'accesso avviene solo come utente demo senza privilegi di amministrazione ed è attivo solo nell'istanza dimostrativa.",
-    "en": "The login page of the demo platform now has an «Enter the demo» button, allowing people to try it without credentials. Access is granted only as a demo user without administrator privileges and is enabled only on the demo instance."
+    "it": "Nella pagina di accesso della piattaforma dimostrativa c'è ora il pulsante «Entra nella demo»: chiunque può provare il servizio senza registrarsi. L'accesso avviene come utente demo senza privilegi di amministrazione ed è attivo solo sull'istanza dimostrativa.",
+    "en": "The login page of the demo platform now has an «Enter the demo» button, so anyone can try the service without registering. Access is granted as a demo user without administrator privileges and is enabled only on the demo instance."
    },
    "commit": [
     "hermescenter/accessociviconline@722167bc5e"
@@ -376,15 +558,41 @@
   {
    "id": "2026-12-15-accesso-civico-online-3",
    "contesto": "accesso-civico-online",
+   "tipo": "sviluppo",
+   "rilevante": true,
+   "titolo": {
+    "it": "Pagine pubbliche di ente e documento, anteprime social e indicizzazione",
+    "en": "Public authority and document pages, social previews and indexing"
+   },
+   "sintesi": {
+    "it": "La piattaforma pubblica ora pagine dedicate a ciascun ente e a ciascun documento, con meta tag, dati strutturati JSON-LD, sitemap, robots e llms.txt per renderle reperibili; i dati della demo restano fuori dagli indici. Anche il sito ha una nuova anteprima per i social, dedicata al diritto di sapere tramite PEC.",
+    "en": "The platform now publishes dedicated pages for each public authority and each document, with meta tags, JSON-LD structured data, a sitemap, robots and llms.txt to make them discoverable; demo data is kept out of the indexes. The website also has a new social media preview focused on the right to know via certified email (PEC)."
+   },
+   "commit": [
+    "hermescenter/accessociviconline@119d92ba73",
+    "hermescenter/accessociviconline@7c4a2c0e93"
+   ],
+   "n_commit": 2,
+   "issue": [
+    "hermescenter/accessociviconline#30",
+    "hermescenter/accessociviconline#31"
+   ],
+   "link": [
+    "https://accessociviconline.it/"
+   ]
+  },
+  {
+   "id": "2026-12-15-accesso-civico-online-4",
+   "contesto": "accesso-civico-online",
    "tipo": "bugfix",
    "rilevante": false,
    "titolo": {
     "it": "Test degli snapshot di nuovo funzionanti anche su Windows",
-    "en": "Snapshot tests working again on Windows"
+    "en": "Snapshot tests working again on Windows too"
    },
    "sintesi": {
-    "it": "I test automatici degli snapshot, che fallivano su Windows dal 14 dicembre, sono stati prima limitati a Linux e poi corretti adottando percorsi portabili come nello strumento comune condiviso con altri progetti. Ora girano di nuovo su entrambi i sistemi.",
-    "en": "The automated snapshot tests, which had been failing on Windows since 14 December, were first restricted to Linux and then fixed by adopting portable paths as in the common tool shared with other projects. They now run again on both systems."
+    "it": "I test automatici su Windows fallivano dal 14 dicembre: i percorsi dei file sono stati resi portabili come nello strumento comune, e i test tornano a girare su tutte le piattaforme.",
+    "en": "Automated tests on Windows had been failing since 14 December: file paths were made portable as in the shared tool, and the tests run again on all platforms."
    },
    "commit": [
     "hermescenter/accessociviconline@b91f8e76b2",
@@ -393,6 +601,28 @@
    "n_commit": 2,
    "issue": [
     "hermescenter/accessociviconline#24"
+   ],
+   "link": []
+  },
+  {
+   "id": "2026-12-15-accesso-civico-online-5",
+   "contesto": "accesso-civico-online",
+   "tipo": "documentazione",
+   "rilevante": false,
+   "titolo": {
+    "it": "README: gli avanzamenti confluiscono nel registro dell'Osservatorio",
+    "en": "README: progress updates feed into the Observatory's log"
+   },
+   "sintesi": {
+    "it": "Il README del progetto ora indica che gli avanzamenti sono riportati nel registro attività dell'Osservatorio e sull'account @osservatoriops.",
+    "en": "The project README now states that progress updates are reported in the Observatory's activity log and on the @osservatoriops account."
+   },
+   "commit": [
+    "hermescenter/accessociviconline@78bd51c3ae"
+   ],
+   "n_commit": 1,
+   "issue": [
+    "hermescenter/accessociviconline#28"
    ],
    "link": []
   }
