@@ -4,9 +4,9 @@
  "fonte": {
   "spesa-ict": "dd0337372100ddea",
   "preferiamo-software-libero": "463c57409dd8e5e1",
-  "pvl-at": "ed78a1f14dd0017e",
+  "pvl-at": "37319195002c4914",
   "osservatorio": "985da72c92efa5e0",
-  "accesso-civico-online": "f4bd0f6cab446d57",
+  "accesso-civico-online": "1bdcb61423e67c8b",
   "opensource1st": "dcbea281ecce5915"
  },
  "voci": [
@@ -62,15 +62,15 @@
    "tipo": "dati",
    "rilevante": true,
    "titolo": {
-    "it": "Il Monitor integra il giro PVL di dicembre e la relativa controprova",
-    "en": "The Monitor includes the December PVL round and its countercheck"
+    "it": "Giro PVL di dicembre nel Monitor: 89.581 CIG confermati e 251.422 candidati",
+    "en": "December PVL round in the Monitor: 89,581 confirmed CIGs and 251,422 candidates"
    },
    "sintesi": {
-    "it": "Il Monitor ora usa i dati del giro PVL di dicembre e della controprova, conclusa il 15 dicembre. Risultano 89.581 CIG confermati e 251.422 candidati. La classificazione non cambia rispetto alla versione di metodo già in uso e i dati sull'Amministrazione trasparente restano invariati.",
-    "en": "The Monitor now uses data from the December PVL round and its countercheck, completed on 15 December. The result is 89,581 confirmed CIGs and 251,422 candidates. The classification is unchanged from the method version already in use, and the Transparent Administration data remain unchanged."
+    "it": "Il Monitor ora usa la rilevazione PVL di dicembre e la sua controprova, conclusa il 15 dicembre: 89.581 CIG confermati e 251.422 candidati, mentre i dati sull'Amministrazione trasparente restano invariati. Il periodo di riferimento ora si ricava dai dati e non è più fisso a novembre. I dati sull'accesso civico sono indicati come sperimentali, in modo coerente in tutte le pagine.",
+    "en": "The Monitor now uses the December PVL survey and its countercheck, completed on 15 December: 89,581 confirmed CIGs and 251,422 candidates, while the Transparent Administration data are unchanged. The reference period is now derived from the data and is no longer fixed to November. Civic access (FOIA) data are labelled as experimental, consistently across all pages."
    },
    "commit": [],
-   "n_commit": 2,
+   "n_commit": 4,
    "issue": [],
    "link": []
   },
@@ -80,12 +80,30 @@
    "tipo": "metodo",
    "rilevante": true,
    "titolo": {
-    "it": "Primi numeri per gli enti senza sezione Amministrazione trasparente raggiungibile dalla home",
-    "en": "First figures for bodies with no Transparent Administration section reachable from the home page"
+    "it": "Link PVL con host non accessibile contati come violazioni confermate: da 89.581 a 114.598 CIG",
+    "en": "PVL links with an unreachable host counted as confirmed violations: from 89,581 to 114,598 CIGs"
    },
    "sintesi": {
-    "it": "Prima questa classe risultava «non misurata» e non aveva cifre. Ora comprende gli enti per cui la ricerca non trova la sezione Amministrazione trasparente partendo dalla home page e non la conosce da altre fonti: sono 1.034 candidati. Per ora nessuno è confermato: lo saranno solo dopo la verifica della fase di conferma. La scelta è annotata nel registro di metodo.",
-    "en": "Previously this class was reported as “not measured” and had no figures. It now covers bodies for which the search does not find the Transparent Administration section starting from the home page and does not know it from other sources: there are 1,034 candidates. None are confirmed yet: they will be only after checking in the confirmation stage. The choice is recorded in the method log."
+    "it": "Per decisione di Fabio, un link PVL il cui host non è accessibile (link scritto male, host interno, refuso nel nome, dominio .gov.it scaduto) è ora una violazione confermata e non più solo candidata, perché impedisce qualsiasi controllo automatizzato della trasparenza. Il tipo di problema resta indicato come motivazione. I CIG PVL confermati passano da 89.581 a 114.598. La decisione è documentata nel metodo, dove la nota sulle «due cifre» ora spiega anche questo caso.",
+    "en": "By Fabio's decision, a PVL link whose host is unreachable (malformed link, internal host, typo in the host name, expired .gov.it domain) is now a confirmed violation and no longer just a candidate, because it prevents any automated transparency check. The type of problem is still shown as the reason. Confirmed PVL CIGs rise from 89,581 to 114,598. The decision is documented in the methodology, where the note on the «two figures» now also explains this case."
+   },
+   "commit": [],
+   "n_commit": 4,
+   "issue": [],
+   "link": []
+  },
+  {
+   "id": "2026-12-15-pvl-at-3",
+   "contesto": "pvl-at",
+   "tipo": "analisi",
+   "rilevante": true,
+   "titolo": {
+    "it": "Amministrazione trasparente: 1.034 enti candidati con sezione non trovata dalla home",
+    "en": "Transparent Administration: 1,034 candidate bodies whose section is not found from the home page"
+   },
+   "sintesi": {
+    "it": "La classe degli enti la cui sezione Amministrazione trasparente non si raggiunge dalla home, e non risulta da altre fonti, prima era indicata come «non misurata» e ora ha dei numeri: 1.034 candidati. Per ora nessuno è confermato: lo saranno solo dopo la fase di verifica.",
+    "en": "The class of bodies whose Transparent Administration section cannot be reached from the home page, and is not known from other sources, was previously labelled «not measured» and now has figures: 1,034 candidates. None is confirmed for now: they will be only after the verification stage."
    },
    "commit": [],
    "n_commit": 2,
@@ -93,20 +111,20 @@
    "link": []
   },
   {
-   "id": "2026-12-15-pvl-at-3",
+   "id": "2026-12-15-pvl-at-4",
    "contesto": "pvl-at",
-   "tipo": "sviluppo",
-   "rilevante": false,
+   "tipo": "pubblicazione",
+   "rilevante": true,
    "titolo": {
-    "it": "Periodo di rilevazione ricavato dai dati e accesso civico indicato come sperimentale",
-    "en": "Survey period taken from the data and civic access marked as experimental"
+    "it": "Nuova home e nuova pagina Statistiche del Monitor",
+    "en": "New home page and Statistics page for the Monitor"
    },
    "sintesi": {
-    "it": "Il Monitor non ha più novembre fissato come periodo di rilevazione: lo ricava dal giro PVL più recente, oggi quello di dicembre 2026. I dati sulle richieste di accesso civico (giri, date, esiti complessivi) hanno ora un'unica fonte, citata nella pagina Metodo. Sul portale compaiono come «Sperimentale», sia nelle statistiche sia nella sezione Violazioni.",
-    "en": "The Monitor no longer has November fixed as the survey period: it takes it from the most recent PVL round, currently December 2026. Data on civic access requests (rounds, dates, overall outcomes) now come from a single source, cited on the Method page. On the portal they appear as “Experimental”, both in the statistics and in the Violations section."
+    "it": "La home del Monitor è stata ridisegnata con i componenti di Bootstrap Italia: si parte dai risultati principali e si arriva al dettaglio. Ogni pilastro mostra le due cifre (confermati e candidati, mai sommati) insieme al denominatore, con colori verificati per il daltonismo, e c'è una classifica delle regioni. La pagina Statistiche usa gli stessi componenti e riporta Amministrazione trasparente, PVL per tipo e per regione, quote per regione e per categoria, gestori e accesso civico.",
+    "en": "The Monitor home page has been redesigned with Bootstrap Italia components: it starts from the main results and leads to the detail. Each pillar shows the two figures (confirmed and candidates, never added together) along with the denominator, in colours checked for colour blindness, and there is a ranking of regions. The Statistics page uses the same components and covers Transparent Administration, PVL by type and by region, shares by region and by category, operators and civic access."
    },
    "commit": [],
-   "n_commit": 2,
+   "n_commit": 4,
    "issue": [],
    "link": []
   },
@@ -290,12 +308,12 @@
    "tipo": "sviluppo",
    "rilevante": true,
    "titolo": {
-    "it": "Interfaccia web della piattaforma rifatta con il design kit di Bootstrap Italia 2.18",
+    "it": "Interfaccia web della piattaforma rifatta sul design kit Bootstrap Italia 2.18",
     "en": "Platform web interface rebuilt on the Bootstrap Italia 2.18 design kit"
    },
    "sintesi": {
-    "it": "L'interfaccia di Accesso Civico Online adotta il design kit della PA italiana, servito direttamente dalla piattaforma senza CDN esterne. Ci sono un nuovo cruscotto con numeri chiave, scadenze e campagne, schede delle pratiche più complete e stati ed esiti mostrati come etichette leggibili invece di codici interni. Funziona anche su telefono. I controlli di accessibilità automatici (axe-core) non trovano violazioni gravi e i test superati sono 572.",
-    "en": "The Accesso Civico Online interface adopts the Italian public administration's design kit, served directly by the platform without external CDNs. There is a new dashboard with key figures, deadlines and campaigns, request pages are more complete, and statuses and outcomes are shown as readable labels instead of internal codes. It also works on phones. Automated accessibility checks (axe-core) find no serious violations, and 572 tests pass."
+    "it": "L'interfaccia della piattaforma adotta ora il design kit Bootstrap Italia 2.18, servito direttamente dalla piattaforma senza dipendere da CDN esterni. Stati ed esiti delle richieste compaiono come etichette leggibili invece di codici interni; cruscotto, campagne e singole pratiche mostrano avanzamento, termini e scadenze, e la navigazione funziona anche su telefono. La verifica di accessibilità con axe-core non rileva violazioni serie su computer e telefono; 572 test superati.",
+    "en": "The platform interface now uses the Bootstrap Italia 2.18 design kit, served directly by the platform without relying on external CDNs. Request statuses and outcomes appear as readable labels instead of internal codes; the dashboard, campaigns and individual requests show progress, legal deadlines and due dates, and navigation also works on phones. The axe-core accessibility check finds no serious violations on desktop or mobile; 572 tests pass."
    },
    "commit": [
     "hermescenter/accessociviconline@5e73fefa89",
@@ -315,12 +333,12 @@
    "tipo": "sviluppo",
    "rilevante": true,
    "titolo": {
-    "it": "Piattaforma dimostrativa: si entra con un pulsante, senza utente e password",
+    "it": "Piattaforma dimostrativa: accesso con un clic, senza utente e password",
     "en": "Demo platform: one-click access, no username or password"
    },
    "sintesi": {
-    "it": "Sulla piattaforma dimostrativa la pagina di accesso ha ora un pulsante «Entra nella demo». Con un clic si entra come utente demo, senza permessi di amministrazione. La funzione è attiva solo sull'istanza dimostrativa, così chiunque può provare lo strumento senza registrarsi.",
-    "en": "On the demo platform, the login page now has an \"Enter the demo\" button. One click logs you in as a demo user without administrator rights. The feature is active only on the demo instance, so anyone can try the tool without signing up."
+    "it": "Nella pagina di accesso della piattaforma dimostrativa c'è ora il pulsante «Entra nella demo», che permette di provarla senza credenziali. L'accesso avviene solo come utente demo senza privilegi di amministrazione ed è attivo solo nell'istanza dimostrativa.",
+    "en": "The login page of the demo platform now has an «Enter the demo» button, allowing people to try it without credentials. Access is granted only as a demo user without administrator privileges and is enabled only on the demo instance."
    },
    "commit": [
     "hermescenter/accessociviconline@722167bc5e"
@@ -339,41 +357,20 @@
    "tipo": "bugfix",
    "rilevante": false,
    "titolo": {
-    "it": "Test degli snapshot limitati a Linux per risolvere i controlli automatici falliti su Windows",
-    "en": "Snapshot tests limited to Linux to fix failing automated checks on Windows"
+    "it": "Test degli snapshot di nuovo funzionanti anche su Windows",
+    "en": "Snapshot tests working again on Windows"
    },
    "sintesi": {
-    "it": "Dal 14 dicembre i controlli automatici su Windows fallivano. I test degli snapshot ora girano solo su Linux, dove è disponibile lo strumento comune che li esegue.",
-    "en": "Since 14 December the automated checks on Windows had been failing. Snapshot tests now run only on Linux, where the shared tool that runs them is available."
+    "it": "I test automatici degli snapshot, che fallivano su Windows dal 14 dicembre, sono stati prima limitati a Linux e poi corretti adottando percorsi portabili come nello strumento comune condiviso con altri progetti. Ora girano di nuovo su entrambi i sistemi.",
+    "en": "The automated snapshot tests, which had been failing on Windows since 14 December, were first restricted to Linux and then fixed by adopting portable paths as in the common tool shared with other projects. They now run again on both systems."
    },
    "commit": [
-    "hermescenter/accessociviconline@b91f8e76b2"
+    "hermescenter/accessociviconline@b91f8e76b2",
+    "hermescenter/accessociviconline@b643eb7e87"
    ],
-   "n_commit": 1,
+   "n_commit": 2,
    "issue": [
     "hermescenter/accessociviconline#24"
-   ],
-   "link": []
-  },
-  {
-   "id": "2026-12-15-accesso-civico-online-4",
-   "contesto": "accesso-civico-online",
-   "tipo": "documentazione",
-   "rilevante": false,
-   "titolo": {
-    "it": "Il README indica dove vengono pubblicati gli avanzamenti del progetto",
-    "en": "The README states where project progress is published"
-   },
-   "sintesi": {
-    "it": "La documentazione ora spiega che gli avanzamenti della piattaforma entrano nel registro attività dell'Osservatorio e vengono pubblicati su @osservatoriops.",
-    "en": "The documentation now explains that platform progress goes into the Observatory's activity log and is published on @osservatoriops."
-   },
-   "commit": [
-    "hermescenter/accessociviconline@78bd51c3ae"
-   ],
-   "n_commit": 1,
-   "issue": [
-    "hermescenter/accessociviconline#28"
    ],
    "link": []
   }
