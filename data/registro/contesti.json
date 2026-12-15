@@ -96,5 +96,17 @@
     "colore": "#007A52",
     "emoji": "🤝",
     "escludi": ["^Gare aperte: aggiornamento quotidiano", "^Registro attività: aggiornamento automatico", "^Merge (pull request|branch)"]
+  },
+  {
+    "id": "accesso-civico-online",
+    "nome": {"it": "Accesso Civico Online — richieste FOIA via PEC", "en": "Accesso Civico Online — FOIA requests via certified email (PEC)"},
+    "breve": {"it": "Accesso Civico Online", "en": "Civic Access Online"},
+    "descrizione": "Piattaforma libera di Hermes Center per le richieste di accesso civico generalizzato (FOIA italiano) via PEC, singole o in campagne su migliaia di enti: termini di legge, solleciti, riesame, analisi delle risposte con LLM, API REST e MCP, open data; usata dalle campagne di accesso civico dell'Osservatorio, di Valutazione Comparativa e di Preferiamo Software Libero. Sito accessociviconline.it, piattaforma dimostrativa piattaforma.accessociviconline.it.",
+    "repo": ["hermescenter/accessociviconline"],
+    "pubblico": true,
+    "sito": "https://accessociviconline.it/",
+    "colore": "#0066CC",
+    "emoji": "✉️",
+    "escludi": ["^SNAPSHOTS: snapshot settimanale", "^(Create|Delete) CNAME$", "^Merge (pull request|branch)"]
   }
 ]
