@@ -2,7 +2,8 @@
  "data": "2026-12-15",
  "settimana": "2026-W51",
  "fonte": {
-  "spesa-ict": "dd0337372100ddea"
+  "spesa-ict": "dd0337372100ddea",
+  "preferiamo-software-libero": "463c57409dd8e5e1"
  },
  "voci": [
   {
@@ -27,6 +28,79 @@
    ],
    "link": [
     "https://analisi-spesa-ict.mxmap.it/"
+   ]
+  },
+  {
+   "id": "2026-12-15-preferiamo-software-libero-2",
+   "contesto": "preferiamo-software-libero",
+   "tipo": "dati",
+   "rilevante": true,
+   "titolo": {
+    "it": "Base dati dei software di e-procurement usati nelle gare 2026: 4.000 domini",
+    "en": "Database of e-procurement software used in 2026 tenders: 4,000 domains"
+   },
+   "sintesi": {
+    "it": "A partire da 37.607 avvisi di gara 2026 pubblicati sulla piattaforma di pubblicità a valore legale (PVL), è stata costruita una base dati di circa 4.000 domini, ciascuno con il software di e-procurement riconosciuto e la relativa prova; 1.068 domini hanno almeno 5 avvisi. I dieci software più presenti per numero di avvisi sono PortaleAppalti, TuttoGare, Sintel, MEPA, DigitalPA, Aflink, Traspare, Jaggaer, SATER e START.",
+    "en": "Starting from 37,607 2026 tender notices published on the legal-value publication platform (PVL), a database of about 4,000 domains was built, each with the recognised e-procurement software and the supporting evidence; 1,068 domains have at least 5 notices. The ten most common software platforms by number of notices are PortaleAppalti, TuttoGare, Sintel, MEPA, DigitalPA, Aflink, Traspare, Jaggaer, SATER and START."
+   },
+   "commit": [
+    "hermescenter/preferiamosoftwarelibero@f926b7ccac"
+   ],
+   "n_commit": 1,
+   "issue": [
+    "hermescenter/preferiamosoftwarelibero#23"
+   ],
+   "link": [
+    "https://preferiamosoftwarelibero.it/"
+   ]
+  },
+  {
+   "id": "2026-12-15-preferiamo-software-libero-3",
+   "contesto": "preferiamo-software-libero",
+   "tipo": "analisi",
+   "rilevante": true,
+   "titolo": {
+    "it": "Piattaforme di gara: registrazione e invio dei quesiti, quanto si può automatizzare",
+    "en": "Tender platforms: registration and question submission, how much can be automated"
+   },
+   "sintesi": {
+    "it": "Per i dieci software più diffusi sono state redatte schede di registrazione basate solo su fonti pubbliche, senza creare account. L'invio automatico del quesito risulta fattibile su TuttoGare, Aflink e SATER (19% degli avvisi 2026), semi-automatico su Sintel, DigitalPA, Traspare e Jaggaer (22%) e difficile su PortaleAppalti, MEPA e START (23%); l'accesso con SPID/CIE è in arrivo su tutte le piattaforme. Ne derivano un nuovo punto di analisi legale e una proposta operativa.",
+    "en": "For the ten most widespread software platforms, registration sheets were drawn up using only public sources, without creating accounts. Automatic submission of the question proves feasible on TuttoGare, Aflink and SATER (19% of 2026 notices), semi-automatic on Sintel, DigitalPA, Traspare and Jaggaer (22%) and difficult on PortaleAppalti, MEPA and START (23%); SPID/CIE access is being introduced on all platforms. A new legal analysis point and an operational proposal follow from this."
+   },
+   "commit": [
+    "hermescenter/preferiamosoftwarelibero@a620f765d7"
+   ],
+   "n_commit": 1,
+   "issue": [
+    "hermescenter/preferiamosoftwarelibero#23"
+   ],
+   "link": [
+    "https://preferiamosoftwarelibero.it/"
+   ]
+  },
+  {
+   "id": "2026-12-15-preferiamo-software-libero-1",
+   "contesto": "preferiamo-software-libero",
+   "tipo": "metodo",
+   "rilevante": false,
+   "titolo": {
+    "it": "Decisione D-15: richiesta via PEC anche quando il disciplinare la esclude",
+    "en": "Decision D-15: request sent by PEC even when the tender rules exclude it"
+   },
+   "sintesi": {
+    "it": "È stato deciso che la richiesta di poter offrire soluzioni libere equivalenti venga inviata per PEC anche quando il disciplinare di gara esclude questo canale. I dati su piattaforme e PEC sono stati rigenerati secondo la nuova regola.",
+    "en": "It was decided that the request to be allowed to offer equivalent free software solutions will be sent by PEC (certified email) even when the tender rules exclude this channel. The data on platforms and PEC were regenerated according to the new rule."
+   },
+   "commit": [
+    "hermescenter/preferiamosoftwarelibero@fe5a824a99",
+    "hermescenter/preferiamosoftwarelibero@b6fade8ed4"
+   ],
+   "n_commit": 2,
+   "issue": [
+    "hermescenter/preferiamosoftwarelibero#22"
+   ],
+   "link": [
+    "https://preferiamosoftwarelibero.it/"
    ]
   }
  ]
