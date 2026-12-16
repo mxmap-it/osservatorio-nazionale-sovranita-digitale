@@ -6,7 +6,8 @@
   "opensource1st": "f95c3451c36a9dc8",
   "spesa-ict": "d105b51181649ab4",
   "preferiamo-software-libero": "cb056141a6cdb947",
-  "pvl-at": "7b24f64516506c0b"
+  "pvl-at": "7b24f64516506c0b",
+  "valutazione-comparativa": "a2062dfce90bf938"
  },
  "voci": [
   {
@@ -49,6 +50,55 @@
    "commit": [],
    "n_commit": 2,
    "issue": [],
+   "link": []
+  },
+  {
+   "id": "2026-12-16-valutazione-comparativa-1",
+   "contesto": "valutazione-comparativa",
+   "tipo": "pubblicazione",
+   "rilevante": true,
+   "titolo": {
+    "it": "Documenti di riferimento su Microsoft 365 e Google Workspace: 57 fonti da 13 paesi",
+    "en": "Reference documents on Microsoft 365 and Google Workspace: 57 sources from 13 countries"
+   },
+   "sintesi": {
+    "it": "Raccolte 57 fonti da 13 paesi su Microsoft 365 e Google Workspace, scelte tra le più autorevoli e verificate sul documento originale. Una nuova pagina indica, per ogni parte del metodo di valutazione comparativa, quale fonte è la migliore da riusare. Le fonti sono anche la base di conoscenza per lo skill di analisi automatica.",
+    "en": "57 sources from 13 countries on Microsoft 365 and Google Workspace have been collected, selected among the most authoritative and checked against the original document. A new page shows, for each part of the comparative assessment method, which source is best to reuse. The sources also form the knowledge base for the automated analysis skill."
+   },
+   "commit": [
+    "hermescenter/valutazionecomparativa@65a7357f45"
+   ],
+   "n_commit": 1,
+   "issue": [
+    "hermescenter/valutazionecomparativa#73",
+    "hermescenter/valutazionecomparativa#75",
+    "hermescenter/valutazionecomparativa#76",
+    "hermescenter/valutazionecomparativa#80"
+   ],
+   "link": [
+    "https://valutazionecomparativa.it/"
+   ]
+  },
+  {
+   "id": "2026-12-16-valutazione-comparativa-2",
+   "contesto": "valutazione-comparativa",
+   "tipo": "metodo",
+   "rilevante": false,
+   "titolo": {
+    "it": "Livello di autorevolezza A-D obbligatorio per ogni fonte di riferimento",
+    "en": "Mandatory A-D authority level for every reference source"
+   },
+   "sintesi": {
+    "it": "Ogni fonte dei documenti di riferimento deve ora avere un livello di autorevolezza da A a D, controllato automaticamente. Solo le fonti di livello A e B possono sostenere le affermazioni, così che le conclusioni poggino su documenti solidi e verificabili.",
+    "en": "Every source in the reference documents must now carry an authority level from A to D, checked automatically. Only level A and B sources can support claims, so that conclusions rest on solid, verifiable documents."
+   },
+   "commit": [
+    "hermescenter/valutazionecomparativa@7197ea6418"
+   ],
+   "n_commit": 1,
+   "issue": [
+    "hermescenter/valutazionecomparativa#81"
+   ],
    "link": []
   },
   {
