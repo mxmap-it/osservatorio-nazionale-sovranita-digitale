@@ -2,7 +2,7 @@
  "data": "2026-12-16",
  "settimana": "2026-W51",
  "fonte": {
-  "eu-reuse": "8e6cc6a0a0525f6f"
+  "eu-reuse": "14f7ad57c691936a"
  },
  "voci": [
   {
@@ -11,17 +11,18 @@
    "tipo": "dati",
    "rilevante": true,
    "titolo": {
-    "it": "Revisione automatica degli URL: 1.483 software open source non presenti in alcun catalogo",
-    "en": "Automated URL review: 1,483 open-source software items not in any catalogue"
+    "it": "Revisione automatica di 1.786 URL: 1.483 software open source non presenti in alcun catalogo",
+    "en": "Automated review of 1,786 URLs: 1,483 open-source software items not in any catalogue"
    },
    "sintesi": {
-    "it": "Si è conclusa la revisione automatica di 1.786 URL, di cui 1.736 letti: ha individuato 2.395 software open source con evidenze verificate, 1.483 dei quali non presenti in alcun catalogo e ora aggiunti come nuovi record classificati, oltre a 417 collegamenti di riuso e 202 possibili nuovi cataloghi. Il sito riporta ora 36.303 software da 27 paesi; la revisione degli URL non è conteggiata come catalogo.",
-    "en": "The automated review of 1,786 URLs, 1,736 of which were read, has been completed: it identified 2,395 open-source software items with checked evidence, 1,483 of which were not in any catalogue and have now been added as new classified records, as well as 417 reuse links and 202 candidate new catalogues. The site now reports 36,303 software items from 27 countries; the URL review is not counted as a catalogue."
+    "it": "Conclusa la revisione automatica di 1.786 URL (1.736 lette): emergono 2.395 software open source con evidenza verificata, di cui 1.483 assenti da tutti i cataloghi e aggiunti come nuovi record, oltre a 417 link di riuso e 202 possibili nuovi cataloghi. L'indice sale a 36.303 software da 27 paesi; i record trovati con la revisione non vengono contati come un catalogo. Un controllo incrociato con un secondo modello su 60 URL conferma il 79% dei software trovati dal primo e concorda sul giudizio della pagina in 52 casi su 60.",
+    "en": "The automated review of 1,786 URLs (1,736 read) is complete: it found 2,395 open-source software items with checked evidence, of which 1,483 are absent from every catalogue and were added as new records, plus 417 reuse links and 202 possible new catalogues. The index rises to 36,303 software items from 27 countries; records found through the review are not counted as a catalogue. A cross-check with a second model on 60 URLs confirms 79% of the software found by the first and agrees on the page verdict in 52 of 60 cases."
    },
    "commit": [
-    "hermescenter/eu-reuse-software-catalogue@9b00e0a93e"
+    "hermescenter/eu-reuse-software-catalogue@9b00e0a93e",
+    "hermescenter/eu-reuse-software-catalogue@8b01924e4c"
    ],
-   "n_commit": 1,
+   "n_commit": 2,
    "issue": [
     "hermescenter/eu-reuse-software-catalogue#21",
     "hermescenter/eu-reuse-software-catalogue#23",
@@ -34,24 +35,60 @@
   {
    "id": "2026-12-16-eu-reuse-2",
    "contesto": "eu-reuse",
-   "tipo": "metodo",
-   "rilevante": false,
+   "tipo": "dati",
+   "rilevante": true,
    "titolo": {
-    "it": "Verifica incrociata della revisione degli URL con un secondo modello su 60 URL",
-    "en": "Cross-check of the URL review with a second model on 60 URLs"
+    "it": "Raccolte 115 organizzazioni pubbliche su GitHub e GitLab: l'indice arriva a 42.566 software",
+    "en": "115 public-sector organisations on GitHub and GitLab harvested: index reaches 42,566 software items"
    },
    "sintesi": {
-    "it": "Per controllare la qualità della revisione automatica, un secondo modello ha riesaminato un campione di 60 URL sullo stesso materiale: ha confermato il 79% dei software individuati dal primo modello e ha dato lo stesso giudizio sulla pagina in 52 casi su 60.",
-    "en": "To check the quality of the automated review, a second model re-examined a sample of 60 URLs on the same material: it confirmed 79% of the software found by the first model and gave the same page verdict in 52 of 60 cases."
+    "it": "Sono stati raccolti i repository di 106 organizzazioni GitHub di enti pubblici individuate dalla revisione degli URL (8.434 repository) e i gruppi gitlab.com di Bordeaux Métropole e openMairie, con 6.197 nuovi record classificati; l'indice sale a 42.566 software. Delle 45 organizzazioni inizialmente escluse perché non era dimostrata la natura pubblica, una verifica automatica basata su citazioni dal profilo e dal sito ne ha confermate 9 (tra cui ITZBund, Città di Parigi, Rennes Métropole, DIGG e NASK), con altri 390 record; le restanti 36 restano fuori.",
+    "en": "The repositories of 106 GitHub organisations of public bodies identified by the URL review (8,434 repositories) and the gitlab.com groups of Bordeaux Métropole and openMairie were harvested, with 6,197 new records classified; the index rises to 42,566 software items. Of the 45 organisations initially skipped because their public nature was not shown, an automated check based on quotes from their profile and website confirmed 9 (including ITZBund, City of Paris, Rennes Métropole, DIGG and NASK), adding 390 records; the remaining 36 stay out."
    },
    "commit": [
-    "hermescenter/eu-reuse-software-catalogue@8b01924e4c"
+    "hermescenter/eu-reuse-software-catalogue@6f3b08aed8",
+    "hermescenter/eu-reuse-software-catalogue@cf4a035ded"
+   ],
+   "n_commit": 2,
+   "issue": [
+    "hermescenter/eu-reuse-software-catalogue#25",
+    "hermescenter/eu-reuse-software-catalogue#26"
+   ],
+   "link": [
+    "https://hermescenter.github.io/eu-reuse-software-catalogue/"
+   ]
+  },
+  {
+   "id": "2026-12-16-eu-reuse-3",
+   "contesto": "eu-reuse",
+   "tipo": "bugfix",
+   "rilevante": false,
+   "titolo": {
+    "it": "Lo strumento di revisione degli URL segue i reindirizzamenti delle pagine",
+    "en": "The URL review tool now follows page redirects"
+   },
+   "sintesi": {
+    "it": "Lo strumento che legge le pagine ora segue i reindirizzamenti tramite meta-refresh o script (fino a due passaggi), così i link relativi vengono risolti sulla pagina reale; ad esempio dev.egov.bg ora viene letto correttamente.",
+    "en": "The tool that reads pages now follows meta-refresh or script redirects (up to two hops), so relative links are resolved against the real page; for example, dev.egov.bg is now read correctly."
+   },
+   "commit": [
+    "hermescenter/eu-reuse-software-catalogue@77786a7440"
    ],
    "n_commit": 1,
    "issue": [
-    "hermescenter/eu-reuse-software-catalogue#21"
+    "hermescenter/eu-reuse-software-catalogue#21",
+    "hermescenter/eu-reuse-software-catalogue#26"
    ],
    "link": []
   }
- ]
+ ],
+ "kpi": {
+  "n_enti": 22936,
+  "copertura": 94.29,
+  "extra_eu": 43.5,
+  "eu_non_it": 0.5,
+  "it": 50.2,
+  "unknown": 5.7,
+  "delta_extra_eu": 0.0
+ }
 }
