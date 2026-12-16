@@ -1,10 +1,10 @@
 {
- "aggiornato": "2026-12-15T05:10",
+ "aggiornato": "2026-12-16T05:10",
  "dal": "2026-11-19",
- "al": "2026-12-14",
+ "al": "2026-12-15",
  "finestra": {
-  "dal": "2026-11-15",
-  "al": "2026-12-14",
+  "dal": "2026-11-16",
+  "al": "2026-12-15",
   "giorni": 30
  },
  "soglia": 5,
@@ -122,16 +122,20 @@
     [
      "2026-12-14",
      8
+    ],
+    [
+     "2026-12-15",
+     7
     ]
    ],
-   "ultimi_7": 90,
-   "precedenti_7": 77,
-   "ultimi_30": 254,
-   "totale": 254,
+   "ultimi_7": 92,
+   "precedenti_7": 72,
+   "ultimi_30": 261,
+   "totale": 261,
    "pagine": [
     {
      "path": "/",
-     "n": 107,
+     "n": 110,
      "titolo": "Osservatorio Nazionale Sovranità Digitale — Posta elettronica della PA italiana",
      "url": "https://mxmap.it/"
     },
@@ -178,7 +182,7 @@
      "url": "https://mxmap.it/aree/veneto/pd/san-giorgio-delle-pertiche"
     }
    ],
-   "pagine_altro": 39
+   "pagine_altro": 43
   },
   {
    "host": "osservatorio.mxmap.it",
@@ -293,16 +297,20 @@
     [
      "2026-12-14",
      3
+    ],
+    [
+     "2026-12-15",
+     4
     ]
    ],
-   "ultimi_7": 30,
-   "precedenti_7": 24,
-   "ultimi_30": 119,
-   "totale": 119,
+   "ultimi_7": 33,
+   "precedenti_7": 21,
+   "ultimi_30": 123,
+   "totale": 123,
    "pagine": [
     {
      "path": "/",
-     "n": 52,
+     "n": 54,
      "titolo": "Osservatorio Nazionale Sovranità Digitale",
      "url": "https://osservatorio.mxmap.it/"
     },
@@ -320,7 +328,7 @@
     },
     {
      "path": "/decisori",
-     "n": 8,
+     "n": 9,
      "titolo": "Per i Decisori | Osservatorio Nazionale Sovranità Digitale",
      "url": "https://osservatorio.mxmap.it/decisori"
     },
@@ -329,9 +337,15 @@
      "n": 5,
      "titolo": "Stato della Sovranità Digitale nella PA - Novembre 2026 (BOZZA) | Osservatorio Nazionale Sovranità Digitale",
      "url": "https://osservatorio.mxmap.it/report/2026-11-stato-sovranita-digitale-pa"
+    },
+    {
+     "path": "/psn",
+     "n": 5,
+     "titolo": "Perché il PSN non garantisce la sovranità digitale | Osservatorio Nazionale Sovranità Digitale",
+     "url": "https://osservatorio.mxmap.it/psn"
     }
    ],
-   "pagine_altro": 33
+   "pagine_altro": 29
   },
   {
    "host": "analisi-spesa-ict.mxmap.it",
@@ -446,6 +460,10 @@
     [
      "2026-12-14",
      0
+    ],
+    [
+     "2026-12-15",
+     0
     ]
    ],
    "ultimi_7": 13,
@@ -481,16 +499,16 @@
    "pagine_altro": 25
   }
  ],
- "altri_host_30": 247,
+ "altri_host_30": 270,
  "fonti": {
   "voci": [
    {
     "nome": "diretto",
-    "n": 409
+    "n": 433
    },
    {
     "nome": "mxmap.it",
-    "n": 63
+    "n": 65
    },
    {
     "nome": "valutazionecomparativa.it",
@@ -498,15 +516,15 @@
    },
    {
     "nome": "osservatorio.mxmap.it",
-    "n": 50
+    "n": 53
+   },
+   {
+    "nome": "informapirata.it",
+    "n": 24
    },
    {
     "nome": "linkedin.com",
     "n": 23
-   },
-   {
-    "nome": "informapirata.it",
-    "n": 20
    },
    {
     "nome": "analisi-spesa-ict.mxmap.it",
@@ -525,19 +543,19 @@
     "n": 5
    }
   ],
-  "altro": 19,
-  "totale": 683
+  "altro": 20,
+  "totale": 717
  },
  "paesi": {
   "voci": [
    {
     "nome": "Italia",
-    "n": 428,
+    "n": 444,
     "nome_en": "Italy"
    },
    {
     "nome": "Stati Uniti",
-    "n": 123,
+    "n": 139,
     "nome_en": "United States"
    },
    {
@@ -547,7 +565,7 @@
    },
    {
     "nome": "The Netherlands",
-    "n": 13,
+    "n": 14,
     "nome_en": "The Netherlands"
    },
    {
@@ -561,14 +579,14 @@
     "nome_en": "United Kingdom"
    },
    {
+    "nome": "Canada",
+    "n": 8,
+    "nome_en": "Canada"
+   },
+   {
     "nome": "Germania",
     "n": 7,
     "nome_en": "Germany"
-   },
-   {
-    "nome": "Canada",
-    "n": 7,
-    "nome_en": "Canada"
    },
    {
     "nome": "Australia",
@@ -601,8 +619,8 @@
     "nome_en": "Norway"
    }
   ],
-  "altro": 38,
-  "totale": 683
+  "altro": 39,
+  "totale": 718
  },
  "regioni_visitatori": {
   "voci": [],
@@ -613,36 +631,36 @@
   "voci": [
    {
     "nome": "computer",
-    "n": 364,
+    "n": 383,
     "nome_en": "computer"
    },
    {
     "nome": "telefono",
-    "n": 244,
+    "n": 255,
     "nome_en": "phone"
    },
    {
     "nome": "tablet",
-    "n": 71,
+    "n": 76,
     "nome_en": "tablet"
    }
   ],
   "altro": 0,
-  "totale": 679
+  "totale": 714
  },
  "browser": {
   "voci": [
    {
     "nome": "Chrome",
-    "n": 434
+    "n": 455
    },
    {
     "nome": "Safari",
-    "n": 167
+    "n": 177
    },
    {
     "nome": "Firefox",
-    "n": 72
+    "n": 76
    },
    {
     "nome": "Edge",
@@ -650,44 +668,44 @@
    }
   ],
   "altro": 2,
-  "totale": 683
+  "totale": 718
  },
  "sistemi": {
   "voci": [
    {
     "nome": "Windows",
-    "n": 212
+    "n": 222
    },
    {
     "nome": "iOS",
-    "n": 154
+    "n": 164
    },
    {
     "nome": "Android",
-    "n": 121
+    "n": 128
    },
    {
     "nome": "Linux",
-    "n": 99
+    "n": 105
    },
    {
     "nome": "macOS",
-    "n": 97
+    "n": 99
    }
   ],
   "altro": 0,
-  "totale": 683
+  "totale": 718
  },
  "mxmap": {
   "tipi_pagina": {
-   "mappa": 113,
+   "mappa": 116,
    "altre": 103,
-   "aree": 20,
+   "aree": 24,
    "ente": 18
   },
   "visite_pagine_ente": 18,
   "enti_distinti": 18,
-  "enti_totali": 22937,
+  "enti_totali": 22936,
   "per_regione": [
    {
     "nome": "Veneto",
