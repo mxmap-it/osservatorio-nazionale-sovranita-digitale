@@ -7,7 +7,7 @@
   "spesa-ict": "d105b51181649ab4",
   "preferiamo-software-libero": "cb056141a6cdb947",
   "pvl-at": "7b24f64516506c0b",
-  "valutazione-comparativa": "1f58dfe3c429e1a7"
+  "valutazione-comparativa": "1119defab311367e"
  },
  "voci": [
   {
@@ -58,12 +58,12 @@
    "tipo": "dati",
    "rilevante": true,
    "titolo": {
-    "it": "Base delle fonti su Microsoft 365 e Google Workspace: da 57 a 121 fonti verificate",
-    "en": "Source base on Microsoft 365 and Google Workspace: from 57 to 121 verified sources"
+    "it": "Base delle fonti su Microsoft 365 e Google Workspace: da 57 a 194 fonti verificate",
+    "en": "Source base on Microsoft 365 and Google Workspace: from 57 to 194 verified sources"
    },
    "sintesi": {
-    "it": "È stata raccolta una base di fonti sulle suite per l'ufficio di Microsoft e Google, verificate sull'originale: prima 57 fonti da 13 paesi, poi 121 nella versione 0.2, con cifre di costo strutturate e citazioni dall'originale. Comprende casi di migrazione con cifre (tra cui Solothurn, Ministero della Giustizia finlandese, Monaco, Auswärtiges Amt, Cabinet Office, GSA, Emilia-Romagna, TCU Brasile) e metodi di calcolo dei costi come la circolare AgID 63/2013 e WiBe 5.0. Ogni fonte ha ora un livello di autorevolezza da A a D, obbligatorio e controllato: solo le fonti A e B possono sostenere le affermazioni.",
-    "en": "A base of sources on the Microsoft and Google office suites, verified against the originals, has been compiled: first 57 sources from 13 countries, then 121 in version 0.2, with structured cost figures and quotations from the originals. It includes migration cases with figures (among them Solothurn, the Finnish Ministry of Justice, Munich, Auswärtiges Amt, Cabinet Office, GSA, Emilia-Romagna, TCU Brazil) and cost methods such as AgID circular 63/2013 and WiBe 5.0. Each source now carries a mandatory, checked authority level from A to D: only A and B sources may support claims."
+    "it": "Raccolte le fonti più autorevoli su Microsoft 365 e Google Workspace, verificate sull'originale: prima 57 da 13 paesi, poi 121 con cifre di costo strutturate e citazioni, infine 194. Ogni fonte ha un grado di autorevolezza da A a D, obbligatorio e controllato, e solo le fonti A e B possono reggere le affermazioni. La base comprende casi di migrazione con cifre (tra cui Solothurn, Ministero della Giustizia finlandese, Monaco, Emilia-Romagna) e metodi di costo come la circolare AgID 63/2013 e WiBe 5.0.",
+    "en": "The most authoritative sources on Microsoft 365 and Google Workspace were collected and checked against the original: first 57 from 13 countries, then 121 with structured cost figures and quotations, and finally 194. Each source carries a mandatory, checked authority grade from A to D, and only A and B sources may support claims. The base includes migration cases with figures (including Solothurn, the Finnish Ministry of Justice, Munich and Emilia-Romagna) and costing methods such as AgID circular 63/2013 and WiBe 5.0."
    },
    "commit": [
     "hermescenter/valutazionecomparativa@65a7357f45",
@@ -89,20 +89,21 @@
    "tipo": "pubblicazione",
    "rilevante": true,
    "titolo": {
-    "it": "Documento di riferimento su Microsoft 365, bozza 0.2: 177 requisiti e dieci alternative",
-    "en": "Microsoft 365 reference document, draft 0.2: 177 requirements and ten alternatives"
+    "it": "Documento di riferimento Microsoft 365, bozza 0.2: 177 requisiti e dieci alternative open source",
+    "en": "Microsoft 365 reference document, draft 0.2: 177 requirements and ten open source alternatives"
    },
    "sintesi": {
-    "it": "La bozza del documento di riferimento su Microsoft 365 confronta 177 requisiti con dieci alternative open source, tra cui Nextcloud, openDesk, Zextras Carbonio, La Suite numérique, Zimbra, Open-Xchange, ONLYOFFICE, Twake Workplace e BlueMind, e include un dossier sui prezzi pagati dalle PA italiane. I requisiti sono classificati in 63 di nucleo (requisiti minimi Consip, obblighi di legge, scenari di prova), 99 ancillari e 15 fuori perimetro; i costi sono stimati per 50, 500 e 5.000 utenti, con un piano di uscita prudente in 17 fasi. Il documento è una bozza in revisione.",
-    "en": "The draft Microsoft 365 reference document compares 177 requirements against ten open source alternatives, including Nextcloud, openDesk, Zextras Carbonio, La Suite numérique, Zimbra, Open-Xchange, ONLYOFFICE, Twake Workplace and BlueMind, and includes a dossier on the prices paid by Italian public administrations. Requirements are classified as 63 core (Consip minimum requirements, legal obligations, test scenarios), 99 ancillary and 15 out of scope; costs are estimated for 50, 500 and 5,000 users, with a prudent 17-phase exit plan. The document is a draft under review."
+    "it": "La bozza confronta 177 requisiti di Microsoft 365 con dieci alternative open source, requisito per requisito, con costi totali e costo di uscita per 50, 500 e 5.000 utenti. I requisiti sono classificati in 63 di nucleo (requisiti minimi Consip, obblighi di legge, scenari di prova), 99 ancillari e 15 fuori perimetro; il nucleo è stato verificato per tutte le alternative. Il documento è una bozza e porta un avviso di revisione.",
+    "en": "The draft compares 177 Microsoft 365 requirements with ten open source alternatives, requirement by requirement, with total costs and exit costs for 50, 500 and 5,000 users. Requirements are classified as 63 core (Consip minimum requirements, legal obligations, test scenarios), 99 ancillary and 15 out of scope; the core has been verified for all alternatives. The document is a draft and carries a review notice."
    },
    "commit": [
     "hermescenter/valutazionecomparativa@8b98e86b40",
     "hermescenter/valutazionecomparativa@106e5b1e26",
     "hermescenter/valutazionecomparativa@3e0965e078",
-    "hermescenter/valutazionecomparativa@a32418e107"
+    "hermescenter/valutazionecomparativa@a32418e107",
+    "hermescenter/valutazionecomparativa@82022d685f"
    ],
-   "n_commit": 4,
+   "n_commit": 5,
    "issue": [
     "hermescenter/valutazionecomparativa#77",
     "hermescenter/valutazionecomparativa#81",
@@ -119,19 +120,20 @@
    "tipo": "metodo",
    "rilevante": true,
    "titolo": {
-    "it": "Modello di costo: tre modalità di esercizio, rincari su 10 anni e profili dei 27 paesi UE",
-    "en": "Cost model: three operating modes, 10-year price increases and profiles of the 27 EU countries"
+    "it": "Modello di costo v2: tre modalità di esercizio, rincari su 10 anni e profili dei 27 paesi UE",
+    "en": "Cost model v2: three operating modes, 10-year price increases and profiles of the 27 EU countries"
    },
    "sintesi": {
-    "it": "Due decisioni di metodo (D-41 e D-42) fissano il confronto: dieci alternative a Microsoft 365, un nucleo europeo con estensione italiana e tre modalità di esercizio dell'open source (in casa, IaaS, SaaS). Il costo totale è calcolato in tre viste (lock-in, prudente, senza uscita) su orizzonti di 5, 7 e 10 anni, tenendo conto dei rincari Microsoft, e adattato ai 27 paesi UE con i dati Eurostat sul costo del lavoro.",
-    "en": "Two method decisions (D-41 and D-42) set the comparison: ten alternatives to Microsoft 365, a European core with an Italian extension, and three operating modes for open source (in-house, IaaS, SaaS). Total cost is calculated in three views (lock-in, prudent, no exit) over 5, 7 and 10-year horizons, accounting for Microsoft price increases, and adapted to the 27 EU countries using Eurostat labour cost data."
+    "it": "Il modello dei costi distingue tre modalità di esercizio dell'open source (in casa, IaaS, SaaS), tiene conto dei rincari di Microsoft su 10 anni e presenta tre viste (lock-in, prudente, senza uscita) su orizzonti di 5, 7 e 10 anni, con un piano di uscita prudente in 17 fasi. Un modello per paese usa i dati Eurostat sul costo del lavoro dei 27 paesi UE. Dopo una revisione indipendente sono stati corretti doppi conteggi e altri errori; alcune correzioni restano da fare.",
+    "en": "The cost model distinguishes three ways of operating open source (in-house, IaaS, SaaS), accounts for Microsoft price increases over 10 years and offers three views (lock-in, prudent, no exit) over 5, 7 and 10-year horizons, with a prudent 17-phase exit plan. A per-country model uses Eurostat labour cost data for the 27 EU countries. After an independent review, double counting and other errors were corrected; some corrections are still pending."
    },
    "commit": [
     "hermescenter/valutazionecomparativa@f24fd226e9",
     "hermescenter/valutazionecomparativa@bc5461da81",
-    "hermescenter/valutazionecomparativa@39ae63088d"
+    "hermescenter/valutazionecomparativa@39ae63088d",
+    "hermescenter/valutazionecomparativa@524406bd0d"
    ],
-   "n_commit": 3,
+   "n_commit": 4,
    "issue": [
     "hermescenter/valutazionecomparativa#77",
     "hermescenter/valutazionecomparativa#82",
@@ -143,22 +145,22 @@
   {
    "id": "2026-12-16-valutazione-comparativa-4",
    "contesto": "valutazione-comparativa",
-   "tipo": "bugfix",
+   "tipo": "metodo",
    "rilevante": false,
    "titolo": {
-    "it": "Modello di costo corretto dopo una revisione indipendente",
-    "en": "Cost model corrected after an independent review"
+    "it": "Proposta di metodo per selezionare le alternative open source: 46 candidati, nove superano i cancelli",
+    "en": "Proposed method for selecting open source alternatives: 46 candidates, nine pass the gates"
    },
    "sintesi": {
-    "it": "Una revisione indipendente del modello di costo ha individuato errori, ora corretti: doppi conteggi dei costi di migrazione, giornate di progetto di La Suite, perimetro di Microsoft 365, rincari e tariffe esterne. Restano da completare i costi fissi condivisi tra le modalità di esercizio e un unico costo di passaggio per le tre viste.",
-    "en": "An independent review of the cost model identified errors, now corrected: double counting of migration costs, La Suite project days, the scope of Microsoft 365, price increases and external rates. Shared fixed costs across operating modes and a single transition cost for the three views remain to be completed."
+    "it": "Proposto un metodo di selezione basato su AgID, QSOS, OpenBRR, OSMM, CHAOSS e OpenSSF, con cancelli e misure riproducibili applicati a un registro di 46 candidati. Nove suite superano i cancelli, Carbonio e BlueMind no, ed entra EGroupware. La proposta è ancora da rivedere.",
+    "en": "A selection method was proposed based on AgID, QSOS, OpenBRR, OSMM, CHAOSS and OpenSSF, with gates and reproducible measures applied to a register of 46 candidates. Nine suites pass the gates, Carbonio and BlueMind do not, and EGroupware is added. The proposal is still to be reviewed."
    },
    "commit": [
-    "hermescenter/valutazionecomparativa@524406bd0d"
+    "hermescenter/valutazionecomparativa@334ee0f753"
    ],
    "n_commit": 1,
    "issue": [
-    "hermescenter/valutazionecomparativa#77"
+    "hermescenter/valutazionecomparativa#85"
    ],
    "link": []
   },
