@@ -7,7 +7,7 @@
   "spesa-ict": "d105b51181649ab4",
   "preferiamo-software-libero": "cb056141a6cdb947",
   "pvl-at": "7b24f64516506c0b",
-  "valutazione-comparativa": "a2062dfce90bf938"
+  "valutazione-comparativa": "e17009e90e6aae91"
  },
  "voci": [
   {
@@ -55,25 +55,53 @@
   {
    "id": "2026-12-16-valutazione-comparativa-1",
    "contesto": "valutazione-comparativa",
-   "tipo": "pubblicazione",
+   "tipo": "dati",
    "rilevante": true,
    "titolo": {
-    "it": "Documenti di riferimento su Microsoft 365 e Google Workspace: 57 fonti da 13 paesi",
-    "en": "Reference documents on Microsoft 365 and Google Workspace: 57 sources from 13 countries"
+    "it": "Base delle fonti su Microsoft 365 e Google Workspace: da 57 a 121 fonti verificate",
+    "en": "Source base on Microsoft 365 and Google Workspace: from 57 to 121 verified sources"
    },
    "sintesi": {
-    "it": "Raccolte 57 fonti da 13 paesi su Microsoft 365 e Google Workspace, scelte tra le più autorevoli e verificate sul documento originale. Una nuova pagina indica, per ogni parte del metodo di valutazione comparativa, quale fonte è la migliore da riusare. Le fonti sono anche la base di conoscenza per lo skill di analisi automatica.",
-    "en": "57 sources from 13 countries on Microsoft 365 and Google Workspace have been collected, selected among the most authoritative and checked against the original document. A new page shows, for each part of the comparative assessment method, which source is best to reuse. The sources also form the knowledge base for the automated analysis skill."
+    "it": "Raccolte le fonti più autorevoli su Microsoft 365 e Google Workspace, verificate sull'originale: prima 57 fonti da 13 paesi, poi la versione 0.2 con 121 fonti, cifre di costo strutturate e citazioni dall'originale. Comprendono casi di migrazione con cifre (tra cui Solothurn, Ministero della Giustizia finlandese, Monaco, Auswärtiges Amt, Cabinet Office, GSA, Emilia-Romagna, TCU Brasile) e metodi di calcolo dei costi (circolare AgID 63/2013, WiBe 5.0, UNU-MERIT, CENATIC, Data Act); una pagina pubblica indica per ogni parte del metodo la fonte migliore e riporta la tabella delle cifre.",
+    "en": "The most authoritative sources on Microsoft 365 and Google Workspace were collected and checked against the originals: first 57 sources from 13 countries, then version 0.2 with 121 sources, structured cost figures and quotations from the originals. They include migration cases with figures (among them Solothurn, the Finnish Ministry of Justice, Munich, Auswärtiges Amt, Cabinet Office, GSA, Emilia-Romagna, TCU Brazil) and cost-calculation methods (AgID circular 63/2013, WiBe 5.0, UNU-MERIT, CENATIC, Data Act); a public page maps each part of the method to its best source and shows the table of figures."
    },
    "commit": [
-    "hermescenter/valutazionecomparativa@65a7357f45"
+    "hermescenter/valutazionecomparativa@65a7357f45",
+    "hermescenter/valutazionecomparativa@18f731905e"
    ],
-   "n_commit": 1,
+   "n_commit": 2,
    "issue": [
     "hermescenter/valutazionecomparativa#73",
     "hermescenter/valutazionecomparativa#75",
     "hermescenter/valutazionecomparativa#76",
-    "hermescenter/valutazionecomparativa#80"
+    "hermescenter/valutazionecomparativa#77",
+    "hermescenter/valutazionecomparativa#80",
+    "hermescenter/valutazionecomparativa#81"
+   ],
+   "link": [
+    "https://valutazionecomparativa.it/"
+   ]
+  },
+  {
+   "id": "2026-12-16-valutazione-comparativa-3",
+   "contesto": "valutazione-comparativa",
+   "tipo": "pubblicazione",
+   "rilevante": true,
+   "titolo": {
+    "it": "Documento di riferimento su Microsoft 365, bozza 0.1: 177 requisiti e 5 alternative open source",
+    "en": "Microsoft 365 reference document, draft 0.1: 177 requirements and 5 open source alternatives"
+   },
+   "sintesi": {
+    "it": "Prima bozza del documento di riferimento su Microsoft 365: 177 requisiti confrontati uno per uno con 5 alternative open source (Nextcloud, stack Schleswig-Holstein, openDesk, Zextras Carbonio, La Suite numérique), con stima del costo totale di possesso e del costo di uscita per 50, 500 e 5.000 utenti. Include un dossier economico sui prezzi di Microsoft 365 pagati dalle PA italiane e costi di transizione armonizzati sullo stesso perimetro (linee guida AgID); la base delle fonti sale a 194. Si tratta di una bozza.",
+    "en": "First draft of the Microsoft 365 reference document: 177 requirements compared one by one with 5 open source alternatives (Nextcloud, the Schleswig-Holstein stack, openDesk, Zextras Carbonio, La Suite numérique), with total cost of ownership and exit cost estimates for 50, 500 and 5,000 users. It includes an economic dossier on the Microsoft 365 prices paid by Italian public administrations and transition costs harmonised on the same scope (AgID guidelines); the source base rises to 194. This is a draft."
+   },
+   "commit": [
+    "hermescenter/valutazionecomparativa@8b98e86b40"
+   ],
+   "n_commit": 1,
+   "issue": [
+    "hermescenter/valutazionecomparativa#77",
+    "hermescenter/valutazionecomparativa#81"
    ],
    "link": [
     "https://valutazionecomparativa.it/"
@@ -85,12 +113,12 @@
    "tipo": "metodo",
    "rilevante": false,
    "titolo": {
-    "it": "Livello di autorevolezza A-D obbligatorio per ogni fonte di riferimento",
-    "en": "Mandatory A-D authority level for every reference source"
+    "it": "Fonti classificate per autorevolezza A-D: solo A e B possono sostenere un'affermazione",
+    "en": "Sources graded by authority A-D: only A and B can support a claim"
    },
    "sintesi": {
-    "it": "Ogni fonte dei documenti di riferimento deve ora avere un livello di autorevolezza da A a D, controllato automaticamente. Solo le fonti di livello A e B possono sostenere le affermazioni, così che le conclusioni poggino su documenti solidi e verificabili.",
-    "en": "Every source in the reference documents must now carry an authority level from A to D, checked automatically. Only level A and B sources can support claims, so that conclusions rest on solid, verifiable documents."
+    "it": "Ogni fonte dei documenti di riferimento deve ora avere un livello di autorevolezza da A a D, assegnato obbligatoriamente e controllato in automatico. Solo le fonti di livello A e B possono reggere le affermazioni dei documenti, così da rendere le conclusioni più verificabili.",
+    "en": "Every source in the reference documents must now carry an authority level from A to D, which is mandatory and checked automatically. Only level A and B sources can support the claims made in the documents, making the conclusions more verifiable."
    },
    "commit": [
     "hermescenter/valutazionecomparativa@7197ea6418"
