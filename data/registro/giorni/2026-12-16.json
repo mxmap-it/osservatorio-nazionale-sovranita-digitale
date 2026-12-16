@@ -2,10 +2,11 @@
  "data": "2026-12-16",
  "settimana": "2026-W51",
  "fonte": {
-  "eu-reuse": "14f7ad57c691936a",
+  "eu-reuse": "ea104244bdfa2947",
   "opensource1st": "f95c3451c36a9dc8",
   "spesa-ict": "d105b51181649ab4",
-  "preferiamo-software-libero": "c8b451e99fd9d8ae"
+  "preferiamo-software-libero": "cb056141a6cdb947",
+  "pvl-at": "7b24f64516506c0b"
  },
  "voci": [
   {
@@ -33,27 +34,47 @@
    ]
   },
   {
+   "id": "2026-12-16-pvl-at-1",
+   "contesto": "pvl-at",
+   "tipo": "infrastruttura",
+   "rilevante": false,
+   "titolo": {
+    "it": "Più robusta la verifica automatica con modelli linguistici sulla trasparenza",
+    "en": "More robust automated language-model check on transparency sections"
+   },
+   "sintesi": {
+    "it": "La procedura che usa modelli linguistici per esaminare le sezioni Amministrazione trasparente ora riprova automaticamente dopo un errore di rete passeggero, invece di interrompersi. Per ora il riesame dei casi negativi procede con un solo modello, in attesa di riattivare gli altri.",
+    "en": "The procedure that uses language models to examine the Transparent Administration sections now retries automatically after a transient network error instead of stopping. For now the re-examination of negative cases is proceeding with a single model, pending the reactivation of the others."
+   },
+   "commit": [],
+   "n_commit": 2,
+   "issue": [],
+   "link": []
+  },
+  {
    "id": "2026-12-16-eu-reuse-1",
    "contesto": "eu-reuse",
    "tipo": "dati",
    "rilevante": true,
    "titolo": {
-    "it": "Revisione automatica di 1.786 URL: 1.483 software open source non presenti in alcun catalogo",
-    "en": "Automated review of 1,786 URLs: 1,483 open-source software items not in any catalogue"
+    "it": "Revisione automatica degli URL dei cataloghi: 1.483 software open source non presenti in alcun catalogo",
+    "en": "Automated review of catalogue URLs: 1,483 open-source software items not in any catalogue"
    },
    "sintesi": {
-    "it": "Conclusa la revisione automatica di 1.786 URL (1.736 lette): emergono 2.395 software open source con evidenza verificata, di cui 1.483 assenti da tutti i cataloghi e aggiunti come nuovi record, oltre a 417 link di riuso e 202 possibili nuovi cataloghi. L'indice sale a 36.303 software da 27 paesi; i record trovati con la revisione non vengono contati come un catalogo. Un controllo incrociato con un secondo modello su 60 URL conferma il 79% dei software trovati dal primo e concorda sul giudizio della pagina in 52 casi su 60.",
-    "en": "The automated review of 1,786 URLs (1,736 read) is complete: it found 2,395 open-source software items with checked evidence, of which 1,483 are absent from every catalogue and were added as new records, plus 417 reuse links and 202 possible new catalogues. The index rises to 36,303 software items from 27 countries; records found through the review are not counted as a catalogue. A cross-check with a second model on 60 URLs confirms 79% of the software found by the first and agrees on the page verdict in 52 of 60 cases."
+    "it": "Sono stati esaminati 1.786 URL (1.736 letti): emergono 2.395 software open source con evidenza verificata, di cui 1.483 assenti da ogni catalogo e ora aggiunti come nuovi record, oltre a 417 link di riuso e 202 possibili nuovi cataloghi. Il sito sale a 36.303 software in 27 paesi; la fonte «url-review» non è conteggiata come catalogo. Un controllo incrociato con un secondo modello linguistico su 60 URL conferma il 79% dei software trovati dal primo e concorda sul giudizio della pagina in 52 casi su 60; il lettore delle pagine ora segue anche i reindirizzamenti (fino a 2 passaggi).",
+    "en": "1,786 URLs were examined (1,736 read): they yield 2,395 open-source software items with checked evidence, of which 1,483 are not in any catalogue and have now been added as new records, plus 417 reuse links and 202 possible new catalogues. The site rises to 36,303 software items in 27 countries; the «url-review» source is not counted as a catalogue. A cross-check with a second language model on 60 URLs confirms 79% of the software found by the first and agrees on the page verdict in 52 of 60 cases; the page reader now also follows redirects (up to 2 hops)."
    },
    "commit": [
     "hermescenter/eu-reuse-software-catalogue@9b00e0a93e",
-    "hermescenter/eu-reuse-software-catalogue@8b01924e4c"
+    "hermescenter/eu-reuse-software-catalogue@8b01924e4c",
+    "hermescenter/eu-reuse-software-catalogue@77786a7440"
    ],
-   "n_commit": 2,
+   "n_commit": 3,
    "issue": [
     "hermescenter/eu-reuse-software-catalogue#21",
     "hermescenter/eu-reuse-software-catalogue#23",
-    "hermescenter/eu-reuse-software-catalogue#25"
+    "hermescenter/eu-reuse-software-catalogue#25",
+    "hermescenter/eu-reuse-software-catalogue#26"
    ],
    "link": [
     "https://hermescenter.github.io/eu-reuse-software-catalogue/"
@@ -65,12 +86,12 @@
    "tipo": "dati",
    "rilevante": true,
    "titolo": {
-    "it": "Raccolte 115 organizzazioni pubbliche su GitHub e GitLab: l'indice arriva a 42.566 software",
-    "en": "115 public-sector organisations on GitHub and GitLab harvested: index reaches 42,566 software items"
+    "it": "Raccolti i repository di 115 organizzazioni pubbliche su GitHub: il sito arriva a 42.566 software",
+    "en": "Repositories of 115 public-body organisations on GitHub harvested: the site reaches 42,566 software items"
    },
    "sintesi": {
-    "it": "Sono stati raccolti i repository di 106 organizzazioni GitHub di enti pubblici individuate dalla revisione degli URL (8.434 repository) e i gruppi gitlab.com di Bordeaux Métropole e openMairie, con 6.197 nuovi record classificati; l'indice sale a 42.566 software. Delle 45 organizzazioni inizialmente escluse perché non era dimostrata la natura pubblica, una verifica automatica basata su citazioni dal profilo e dal sito ne ha confermate 9 (tra cui ITZBund, Città di Parigi, Rennes Métropole, DIGG e NASK), con altri 390 record; le restanti 36 restano fuori.",
-    "en": "The repositories of 106 GitHub organisations of public bodies identified by the URL review (8,434 repositories) and the gitlab.com groups of Bordeaux Métropole and openMairie were harvested, with 6,197 new records classified; the index rises to 42,566 software items. Of the 45 organisations initially skipped because their public nature was not shown, an automated check based on quotes from their profile and website confirmed 9 (including ITZBund, City of Paris, Rennes Métropole, DIGG and NASK), adding 390 records; the remaining 36 stay out."
+    "it": "Dalle organizzazioni individuate con la revisione degli URL sono stati raccolti 106 account GitHub di enti pubblici (8.434 repository) e i gruppi gitlab.com di Bordeaux Métropole e openMairie: 6.197 nuovi record classificati, per un totale di 42.566 software sul sito. Delle 45 organizzazioni inizialmente escluse perché non era dimostrata la natura pubblica del gestore, una verifica automatica basata su citazioni dal materiale ne ha confermate 9 (tra cui ITZBund, Città di Parigi, Rennes Métropole, DIGG e NASK), aggiungendo 390 record; le altre 36 restano fuori.",
+    "en": "From the organisations identified by the URL review, 106 GitHub accounts of public bodies (8,434 repositories) and the gitlab.com groups of Bordeaux Métropole and openMairie were harvested: 6,197 new records classified, for a total of 42,566 software items on the site. Of the 45 organisations initially skipped because the operator was not shown to be public, an automated check based on quotes from the material confirmed 9 (including ITZBund, City of Paris, Rennes Métropole, DIGG and NASK), adding 390 records; the other 36 stay out."
    },
    "commit": [
     "hermescenter/eu-reuse-software-catalogue@6f3b08aed8",
@@ -88,23 +109,45 @@
   {
    "id": "2026-12-16-eu-reuse-3",
    "contesto": "eu-reuse",
-   "tipo": "bugfix",
+   "tipo": "metodo",
    "rilevante": false,
    "titolo": {
-    "it": "Lo strumento di revisione degli URL segue i reindirizzamenti delle pagine",
-    "en": "The URL review tool now follows page redirects"
+    "it": "Definita la tabella di marcia: dataset replicabile, portale europeo e contatti con le fonti",
+    "en": "Roadmap defined: replicable dataset, European portal and outreach to sources"
    },
    "sintesi": {
-    "it": "Lo strumento che legge le pagine ora segue i reindirizzamenti tramite meta-refresh o script (fino a due passaggi), così i link relativi vengono risolti sulla pagina reale; ad esempio dev.egov.bg ora viene letto correttamente.",
-    "en": "The tool that reads pages now follows meta-refresh or script redirects (up to two hops), so relative links are resolved against the real page; for example, dev.egov.bg is now read correctly."
+    "it": "La tabella di marcia del progetto prevede, dopo analisi e importazione, un dataset replicabile, una linea di lavoro per il portale europeo e contatti con ciascuna fonte per proporre le modifiche minime necessarie alla federazione dei cataloghi.",
+    "en": "The project roadmap foresees, after analysis and import, a replicable dataset, a line of work for the European portal and outreach to each source to propose the minimum changes needed to federate the catalogues."
    },
    "commit": [
-    "hermescenter/eu-reuse-software-catalogue@77786a7440"
+    "hermescenter/eu-reuse-software-catalogue@36db62eff8"
    ],
    "n_commit": 1,
    "issue": [
-    "hermescenter/eu-reuse-software-catalogue#21",
-    "hermescenter/eu-reuse-software-catalogue#26"
+    "hermescenter/eu-reuse-software-catalogue#27",
+    "hermescenter/eu-reuse-software-catalogue#28"
+   ],
+   "link": []
+  },
+  {
+   "id": "2026-12-16-eu-reuse-4",
+   "contesto": "eu-reuse",
+   "tipo": "infrastruttura",
+   "rilevante": false,
+   "titolo": {
+    "it": "Numeri principali in un unico file, con storico e aggiornamento automatico di card e Telegram",
+    "en": "Headline numbers in a single file, with history and automatic updates of cards and Telegram"
+   },
+   "sintesi": {
+    "it": "I numeri principali del progetto sono ora raccolti in un unico file con storico e definizioni; da questo vengono rigenerate le immagini per i social e aggiornato il messaggio fissato del canale Telegram, al massimo una volta al giorno, insieme a una presentazione del progetto pubblicata una sola volta.",
+    "en": "The project's headline numbers are now kept in a single file with history and definitions; from it the social media images are regenerated and the pinned post of the Telegram channel is updated, at most once a day, together with a one-time project explainer."
+   },
+   "commit": [
+    "hermescenter/eu-reuse-software-catalogue@f5d7e1aaa6"
+   ],
+   "n_commit": 1,
+   "issue": [
+    "hermescenter/eu-reuse-software-catalogue#29"
    ],
    "link": []
   },
@@ -138,19 +181,21 @@
    "tipo": "pubblicazione",
    "rilevante": false,
    "titolo": {
-    "it": "Telegram: nuovo messaggio fissato con locandina, i tre passi e come contribuire",
-    "en": "Telegram: new pinned message with poster, the three steps and how to contribute"
+    "it": "Telegram: nuovo messaggio fissato con locandina, tre passi e modi per contribuire",
+    "en": "Telegram: new pinned message with poster, three steps and ways to contribute"
    },
    "sintesi": {
-    "it": "Nel canale Telegram del progetto è stato fissato un nuovo messaggio con la locandina dell'iniziativa, i tre passi in cui si articola e le indicazioni su come contribuire. Così chi arriva nel canale trova subito le informazioni essenziali per partecipare.",
-    "en": "A new message has been pinned in the project's Telegram channel with the initiative's poster, the three steps it consists of and directions on how to contribute. This way, newcomers to the channel immediately find the essential information to take part."
+    "it": "Nel canale Telegram dell'iniziativa è stato fissato un nuovo messaggio che riassume la campagna con la locandina, i tre passi previsti e le indicazioni su come contribuire. Il messaggio si rivolge anche all'Associazione Italiana Software Libero, agli sviluppatori e ai giornalisti, così da offrire a chi arriva un punto di ingresso unico.",
+    "en": "A new message has been pinned in the initiative's Telegram channel, summarising the campaign with the poster, the three planned steps and guidance on how to contribute. The message is also addressed to the Italian Free Software Association, developers and journalists, giving newcomers a single entry point."
    },
    "commit": [
-    "hermescenter/preferiamosoftwarelibero@88106db2ab"
+    "hermescenter/preferiamosoftwarelibero@88106db2ab",
+    "hermescenter/preferiamosoftwarelibero@a9247312a2"
    ],
-   "n_commit": 1,
+   "n_commit": 2,
    "issue": [
-    "hermescenter/preferiamosoftwarelibero#27"
+    "hermescenter/preferiamosoftwarelibero#27",
+    "hermescenter/preferiamosoftwarelibero#28"
    ],
    "link": [
     "https://preferiamosoftwarelibero.it/"
