@@ -3,9 +3,34 @@
  "settimana": "2026-W51",
  "fonte": {
   "eu-reuse": "14f7ad57c691936a",
-  "opensource1st": "f95c3451c36a9dc8"
+  "opensource1st": "f95c3451c36a9dc8",
+  "spesa-ict": "d105b51181649ab4"
  },
  "voci": [
+  {
+   "id": "2026-12-16-spesa-ict-1",
+   "contesto": "spesa-ict",
+   "tipo": "dati",
+   "rilevante": false,
+   "titolo": {
+    "it": "Cruscotto ANAC: nuova misura del 16 dicembre 2026",
+    "en": "ANAC dashboard: new measurement of 16 December 2026"
+   },
+   "sintesi": {
+    "it": "Il cruscotto sui dati ANAC è stato aggiornato con la misura del 16 dicembre 2026. È un aggiornamento periodico che tiene allineato il monitoraggio dei contratti pubblici ICT con i dati più recenti.",
+    "en": "The ANAC data dashboard has been updated with the measurement of 16 December 2026. This is a periodic update that keeps the monitoring of public ICT contracts aligned with the latest data."
+   },
+   "commit": [
+    "mxmap-it/analisi-spesa-ict@4523b9dd1f"
+   ],
+   "n_commit": 1,
+   "issue": [
+    "mxmap-it/analisi-spesa-ict#23"
+   ],
+   "link": [
+    "https://analisi-spesa-ict.mxmap.it/"
+   ]
+  },
   {
    "id": "2026-12-16-eu-reuse-1",
    "contesto": "eu-reuse",
