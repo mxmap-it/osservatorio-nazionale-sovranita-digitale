@@ -4,7 +4,8 @@
  "fonte": {
   "eu-reuse": "14f7ad57c691936a",
   "opensource1st": "f95c3451c36a9dc8",
-  "spesa-ict": "d105b51181649ab4"
+  "spesa-ict": "d105b51181649ab4",
+  "preferiamo-software-libero": "c8b451e99fd9d8ae"
  },
  "voci": [
   {
@@ -129,6 +130,30 @@
    ],
    "link": [
     "https://hermescenter.github.io/opensource1st/"
+   ]
+  },
+  {
+   "id": "2026-12-16-preferiamo-software-libero-1",
+   "contesto": "preferiamo-software-libero",
+   "tipo": "pubblicazione",
+   "rilevante": false,
+   "titolo": {
+    "it": "Telegram: nuovo messaggio fissato con locandina, i tre passi e come contribuire",
+    "en": "Telegram: new pinned message with poster, the three steps and how to contribute"
+   },
+   "sintesi": {
+    "it": "Nel canale Telegram del progetto è stato fissato un nuovo messaggio con la locandina dell'iniziativa, i tre passi in cui si articola e le indicazioni su come contribuire. Così chi arriva nel canale trova subito le informazioni essenziali per partecipare.",
+    "en": "A new message has been pinned in the project's Telegram channel with the initiative's poster, the three steps it consists of and directions on how to contribute. This way, newcomers to the channel immediately find the essential information to take part."
+   },
+   "commit": [
+    "hermescenter/preferiamosoftwarelibero@88106db2ab"
+   ],
+   "n_commit": 1,
+   "issue": [
+    "hermescenter/preferiamosoftwarelibero#27"
+   ],
+   "link": [
+    "https://preferiamosoftwarelibero.it/"
    ]
   }
  ],
