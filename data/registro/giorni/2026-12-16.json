@@ -2,7 +2,8 @@
  "data": "2026-12-16",
  "settimana": "2026-W51",
  "fonte": {
-  "eu-reuse": "14f7ad57c691936a"
+  "eu-reuse": "14f7ad57c691936a",
+  "opensource1st": "f95c3451c36a9dc8"
  },
  "voci": [
   {
@@ -80,6 +81,30 @@
     "hermescenter/eu-reuse-software-catalogue#26"
    ],
    "link": []
+  },
+  {
+   "id": "2026-12-16-opensource1st-1",
+   "contesto": "opensource1st",
+   "tipo": "dati",
+   "rilevante": false,
+   "titolo": {
+    "it": "Austria: verifica settimanale delle fonti normative",
+    "en": "Austria: weekly check of legal sources"
+   },
+   "sintesi": {
+    "it": "È stata ripetuta la verifica settimanale delle fonti ufficiali per l'Austria. Ha riguardato la legge federale sugli appalti (BVergG, nella versione al 16 dicembre 2026), il rapporto di avanzamento, le risoluzioni del Nationalrat e le regole della città di Vienna. Il controllo periodico serve a mantenere la scheda austriaca allineata ai testi in vigore.",
+    "en": "The weekly check of official sources for Austria was repeated. It covered the federal procurement law (BVergG, as of 16 December 2026), the progress report, the Nationalrat resolutions and the rules of the City of Vienna. This periodic check keeps the Austrian entry aligned with the texts in force."
+   },
+   "commit": [
+    "hermescenter/opensource1st@e8302bc9d0"
+   ],
+   "n_commit": 1,
+   "issue": [
+    "hermescenter/opensource1st#19"
+   ],
+   "link": [
+    "https://hermescenter.github.io/opensource1st/"
+   ]
   }
  ],
  "kpi": {
