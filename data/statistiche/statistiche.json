@@ -1,10 +1,10 @@
 {
- "aggiornato": "2026-12-16T05:10",
+ "aggiornato": "2026-12-17T05:10",
  "dal": "2026-11-19",
- "al": "2026-12-15",
+ "al": "2026-12-16",
  "finestra": {
-  "dal": "2026-11-16",
-  "al": "2026-12-15",
+  "dal": "2026-11-17",
+  "al": "2026-12-16",
   "giorni": 30
  },
  "soglia": 5,
@@ -126,16 +126,20 @@
     [
      "2026-12-15",
      7
+    ],
+    [
+     "2026-12-16",
+     5
     ]
    ],
-   "ultimi_7": 92,
-   "precedenti_7": 72,
-   "ultimi_30": 261,
-   "totale": 261,
+   "ultimi_7": 84,
+   "precedenti_7": 70,
+   "ultimi_30": 266,
+   "totale": 266,
    "pagine": [
     {
      "path": "/",
-     "n": 110,
+     "n": 112,
      "titolo": "Osservatorio Nazionale Sovranità Digitale — Posta elettronica della PA italiana",
      "url": "https://mxmap.it/"
     },
@@ -165,7 +169,7 @@
     },
     {
      "path": "/report.html",
-     "n": 8,
+     "n": 9,
      "titolo": "Report — Stato della sovranità digitale della posta elettronica della PA italiana",
      "url": "https://mxmap.it/report.html"
     },
@@ -182,7 +186,7 @@
      "url": "https://mxmap.it/aree/veneto/pd/san-giorgio-delle-pertiche"
     }
    ],
-   "pagine_altro": 43
+   "pagine_altro": 45
   },
   {
    "host": "osservatorio.mxmap.it",
@@ -301,16 +305,20 @@
     [
      "2026-12-15",
      4
+    ],
+    [
+     "2026-12-16",
+     14
     ]
    ],
-   "ultimi_7": 33,
-   "precedenti_7": 21,
-   "ultimi_30": 123,
-   "totale": 123,
+   "ultimi_7": 44,
+   "precedenti_7": 8,
+   "ultimi_30": 137,
+   "totale": 137,
    "pagine": [
     {
      "path": "/",
-     "n": 54,
+     "n": 57,
      "titolo": "Osservatorio Nazionale Sovranità Digitale",
      "url": "https://osservatorio.mxmap.it/"
     },
@@ -328,24 +336,30 @@
     },
     {
      "path": "/decisori",
-     "n": 9,
+     "n": 10,
      "titolo": "Per i Decisori | Osservatorio Nazionale Sovranità Digitale",
      "url": "https://osservatorio.mxmap.it/decisori"
+    },
+    {
+     "path": "/report",
+     "n": 6,
+     "titolo": "Report | Osservatorio Nazionale Sovranità Digitale",
+     "url": "https://osservatorio.mxmap.it/report"
+    },
+    {
+     "path": "/psn",
+     "n": 6,
+     "titolo": "Perché il PSN non garantisce la sovranità digitale | Osservatorio Nazionale Sovranità Digitale",
+     "url": "https://osservatorio.mxmap.it/psn"
     },
     {
      "path": "/report/2026-11-stato-sovranita-digitale-pa",
      "n": 5,
      "titolo": "Stato della Sovranità Digitale nella PA - Novembre 2026 (BOZZA) | Osservatorio Nazionale Sovranità Digitale",
      "url": "https://osservatorio.mxmap.it/report/2026-11-stato-sovranita-digitale-pa"
-    },
-    {
-     "path": "/psn",
-     "n": 5,
-     "titolo": "Perché il PSN non garantisce la sovranità digitale | Osservatorio Nazionale Sovranità Digitale",
-     "url": "https://osservatorio.mxmap.it/psn"
     }
    ],
-   "pagine_altro": 29
+   "pagine_altro": 32
   },
   {
    "host": "analisi-spesa-ict.mxmap.it",
@@ -464,12 +478,16 @@
     [
      "2026-12-15",
      0
+    ],
+    [
+     "2026-12-16",
+     1
     ]
    ],
-   "ultimi_7": 13,
-   "precedenti_7": 24,
-   "ultimi_30": 63,
-   "totale": 63,
+   "ultimi_7": 10,
+   "precedenti_7": 22,
+   "ultimi_30": 64,
+   "totale": 64,
    "pagine": [
     {
      "path": "/",
@@ -478,16 +496,16 @@
      "url": "https://analisi-spesa-ict.mxmap.it/"
     },
     {
+     "path": "/progetto/societa-quotate-obbligazioni",
+     "n": 9,
+     "titolo": "Società con obbligazioni quotate: chi è escluso dall'accesso civico e perché | Analisi della spesa ICT della PA",
+     "url": "https://analisi-spesa-ict.mxmap.it/progetto/societa-quotate-obbligazioni"
+    },
+    {
      "path": "/rendiconti/risultato-parziale",
      "n": 9,
      "titolo": "Risultato parziale: spesa ICT e cloud per giurisdizione prima dell'accesso civico | Analisi della spesa ICT della PA",
      "url": "https://analisi-spesa-ict.mxmap.it/rendiconti/risultato-parziale"
-    },
-    {
-     "path": "/progetto/societa-quotate-obbligazioni",
-     "n": 8,
-     "titolo": "Società con obbligazioni quotate: chi è escluso dall'accesso civico e perché | Analisi della spesa ICT della PA",
-     "url": "https://analisi-spesa-ict.mxmap.it/progetto/societa-quotate-obbligazioni"
     },
     {
      "path": "/rendiconti/societa-ict-pubbliche",
@@ -499,12 +517,12 @@
    "pagine_altro": 25
   }
  ],
- "altri_host_30": 270,
+ "altri_host_30": 294,
  "fonti": {
   "voci": [
    {
     "nome": "diretto",
-    "n": 433
+    "n": 461
    },
    {
     "nome": "mxmap.it",
@@ -516,7 +534,7 @@
    },
    {
     "nome": "osservatorio.mxmap.it",
-    "n": 53
+    "n": 56
    },
    {
     "nome": "informapirata.it",
@@ -532,40 +550,44 @@
    },
    {
     "nome": "Google",
-    "n": 10
+    "n": 12
+   },
+   {
+    "nome": "eu-china-commons.eu",
+    "n": 9
    },
    {
     "nome": "hermescenter.github.io",
     "n": 7
    },
    {
-    "nome": "eu-china-commons.eu",
+    "nome": "eureuse.eu",
     "n": 5
    }
   ],
-  "altro": 20,
-  "totale": 717
+  "altro": 22,
+  "totale": 761
  },
  "paesi": {
   "voci": [
    {
     "nome": "Italia",
-    "n": 444,
+    "n": 464,
     "nome_en": "Italy"
    },
    {
     "nome": "Stati Uniti",
-    "n": 139,
+    "n": 143,
     "nome_en": "United States"
    },
    {
     "nome": "Cina",
-    "n": 19,
+    "n": 29,
     "nome_en": "China"
    },
    {
     "nome": "The Netherlands",
-    "n": 14,
+    "n": 15,
     "nome_en": "The Netherlands"
    },
    {
@@ -582,6 +604,11 @@
     "nome": "Canada",
     "n": 8,
     "nome_en": "Canada"
+   },
+   {
+    "nome": "Austria",
+    "n": 7,
+    "nome_en": "Austria"
    },
    {
     "nome": "Germania",
@@ -619,8 +646,8 @@
     "nome_en": "Norway"
    }
   ],
-  "altro": 39,
-  "totale": 718
+  "altro": 40,
+  "totale": 761
  },
  "regioni_visitatori": {
   "voci": [],
@@ -631,62 +658,62 @@
   "voci": [
    {
     "nome": "computer",
-    "n": 383,
+    "n": 398,
     "nome_en": "computer"
    },
    {
     "nome": "telefono",
-    "n": 255,
+    "n": 271,
     "nome_en": "phone"
    },
    {
     "nome": "tablet",
-    "n": 76,
+    "n": 88,
     "nome_en": "tablet"
    }
   ],
   "altro": 0,
-  "totale": 714
+  "totale": 757
  },
  "browser": {
   "voci": [
    {
     "nome": "Chrome",
-    "n": 455
+    "n": 483
    },
    {
     "nome": "Safari",
-    "n": 177
+    "n": 183
    },
    {
     "nome": "Firefox",
-    "n": 76
+    "n": 84
    },
    {
     "nome": "Edge",
-    "n": 8
+    "n": 9
    }
   ],
   "altro": 2,
-  "totale": 718
+  "totale": 761
  },
  "sistemi": {
   "voci": [
    {
     "nome": "Windows",
-    "n": 222
+    "n": 246
    },
    {
     "nome": "iOS",
-    "n": 164
+    "n": 170
    },
    {
     "nome": "Android",
-    "n": 128
+    "n": 140
    },
    {
     "nome": "Linux",
-    "n": 105
+    "n": 106
    },
    {
     "nome": "macOS",
@@ -694,17 +721,17 @@
    }
   ],
   "altro": 0,
-  "totale": 718
+  "totale": 761
  },
  "mxmap": {
   "tipi_pagina": {
-   "mappa": 116,
-   "altre": 103,
-   "aree": 24,
-   "ente": 18
+   "mappa": 118,
+   "altre": 104,
+   "aree": 25,
+   "ente": 19
   },
-  "visite_pagine_ente": 18,
-  "enti_distinti": 18,
+  "visite_pagine_ente": 19,
+  "enti_distinti": 19,
   "enti_totali": 22936,
   "per_regione": [
    {
@@ -756,6 +783,11 @@
     "nome": "Trentino-Alto Adige",
     "n": 1,
     "enti": 1
+   },
+   {
+    "nome": "Emilia-Romagna",
+    "n": 1,
+    "enti": 1
    }
   ],
   "per_provincia": {
@@ -765,8 +797,8 @@
      "n": 5
     }
    ],
-   "altro": 13,
-   "totale": 18
+   "altro": 14,
+   "totale": 19
   },
   "per_categoria": [
    {
@@ -779,7 +811,7 @@
     "chiave": "territorial",
     "nome": "Enti territoriali (Comuni, Province, Città metrop., Regioni)",
     "nome_en": "Local authorities (municipalities, provinces, regions)",
-    "n": 4
+    "n": 5
    },
    {
     "chiave": "orders",
@@ -811,7 +843,7 @@
     "chiave": "extra_eu",
     "nome": "Extra-UE",
     "nome_en": "Non-EU",
-    "n": 9
+    "n": 10
    },
    {
     "chiave": "unknown",
