@@ -2,7 +2,7 @@
  "data": "2026-12-18",
  "settimana": "2026-W51",
  "fonte": {
-  "spesa-ict": "77cdfe07a83b20a0"
+  "spesa-ict": "34888fd1020a44e4"
  },
  "voci": [
   {
@@ -11,12 +11,12 @@
    "tipo": "dati",
    "rilevante": false,
    "titolo": {
-    "it": "Cruscotto ANAC: rilevazione periodica del 18 dicembre 2026",
-    "en": "ANAC dashboard: periodic measurement of 18 December 2026"
+    "it": "Cruscotto ANAC: nuova misura del 18 dicembre 2026",
+    "en": "ANAC dashboard: new measurement of 18 December 2026"
    },
    "sintesi": {
-    "it": "Il cruscotto sui contratti pubblici ANAC è stato aggiornato con la misura del 18 dicembre 2026. La rilevazione periodica serve a seguire nel tempo i dati usati per stimare quanta spesa ICT della PA va a fornitori sotto giurisdizione italiana, UE o extra-UE.",
-    "en": "The dashboard on ANAC public contracts was updated with the measurement of 18 December 2026. This periodic measurement tracks over time the data used to estimate how much of the public administration's ICT spending goes to suppliers under Italian, EU or non-EU jurisdiction."
+    "it": "Il cruscotto che segue i dati dei contratti pubblici ANAC è stato aggiornato con la misura del 18 dicembre 2026. È un aggiornamento periodico che tiene allineata nel tempo la serie dei dati sulla spesa ICT.",
+    "en": "The dashboard tracking ANAC public contract data was updated with the measurement of 18 December 2026. This is a routine update that keeps the ICT spending data series current over time."
    },
    "commit": [
     "mxmap-it/analisi-spesa-ict@ae5009bb8d"
@@ -28,6 +28,28 @@
    "link": [
     "https://analisi-spesa-ict.mxmap.it/"
    ]
+  },
+  {
+   "id": "2026-12-18-spesa-ict-2",
+   "contesto": "spesa-ict",
+   "tipo": "documentazione",
+   "rilevante": false,
+   "titolo": {
+    "it": "Roadmap: aggiunto il calendario delle scadenze degli abbonamenti come analisi futura",
+    "en": "Roadmap: subscription expiry calendar added as a future analysis"
+   },
+   "sintesi": {
+    "it": "Nella roadmap del progetto è stata aggiunta una sezione (§ 5bis) dedicata al calendario delle scadenze degli abbonamenti, da analizzare più avanti. L'analisi è solo pianificata e non ancora avviata.",
+    "en": "A new section (§ 5bis) was added to the project roadmap covering a calendar of subscription expiry dates, to be analysed later. The analysis is only planned and has not started yet."
+   },
+   "commit": [
+    "mxmap-it/analisi-spesa-ict@7f29b4c9e3"
+   ],
+   "n_commit": 1,
+   "issue": [
+    "mxmap-it/analisi-spesa-ict#99"
+   ],
+   "link": []
   }
  ]
 }
