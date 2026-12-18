@@ -1,10 +1,10 @@
 {
- "aggiornato": "2026-12-17T05:10",
+ "aggiornato": "2026-12-18T05:10",
  "dal": "2026-11-19",
- "al": "2026-12-16",
+ "al": "2026-12-17",
  "finestra": {
-  "dal": "2026-11-17",
-  "al": "2026-12-16",
+  "dal": "2026-11-18",
+  "al": "2026-12-17",
   "giorni": 30
  },
  "soglia": 5,
@@ -130,16 +130,20 @@
     [
      "2026-12-16",
      5
+    ],
+    [
+     "2026-12-17",
+     5
     ]
    ],
-   "ultimi_7": 84,
-   "precedenti_7": 70,
-   "ultimi_30": 266,
-   "totale": 266,
+   "ultimi_7": 81,
+   "precedenti_7": 60,
+   "ultimi_30": 271,
+   "totale": 274,
    "pagine": [
     {
      "path": "/",
-     "n": 112,
+     "n": 115,
      "titolo": "Osservatorio Nazionale Sovranità Digitale — Posta elettronica della PA italiana",
      "url": "https://mxmap.it/"
     },
@@ -186,7 +190,7 @@
      "url": "https://mxmap.it/aree/veneto/pd/san-giorgio-delle-pertiche"
     }
    ],
-   "pagine_altro": 45
+   "pagine_altro": 47
   },
   {
    "host": "osservatorio.mxmap.it",
@@ -309,10 +313,14 @@
     [
      "2026-12-16",
      14
+    ],
+    [
+     "2026-12-17",
+     0
     ]
    ],
-   "ultimi_7": 44,
-   "precedenti_7": 8,
+   "ultimi_7": 43,
+   "precedenti_7": 9,
    "ultimi_30": 137,
    "totale": 137,
    "pagine": [
@@ -482,16 +490,20 @@
     [
      "2026-12-16",
      1
+    ],
+    [
+     "2026-12-17",
+     2
     ]
    ],
-   "ultimi_7": 10,
-   "precedenti_7": 22,
-   "ultimi_30": 64,
-   "totale": 64,
+   "ultimi_7": 12,
+   "precedenti_7": 15,
+   "ultimi_30": 66,
+   "totale": 66,
    "pagine": [
     {
      "path": "/",
-     "n": 16,
+     "n": 18,
      "titolo": "Analisi della spesa ICT della PA",
      "url": "https://analisi-spesa-ict.mxmap.it/"
     },
@@ -517,12 +529,12 @@
    "pagine_altro": 25
   }
  ],
- "altri_host_30": 294,
+ "altri_host_30": 311,
  "fonti": {
   "voci": [
    {
     "nome": "diretto",
-    "n": 461
+    "n": 479
    },
    {
     "nome": "mxmap.it",
@@ -530,7 +542,7 @@
    },
    {
     "nome": "valutazionecomparativa.it",
-    "n": 61
+    "n": 64
    },
    {
     "nome": "osservatorio.mxmap.it",
@@ -562,22 +574,22 @@
    },
    {
     "nome": "eureuse.eu",
-    "n": 5
+    "n": 7
    }
   ],
-  "altro": 22,
-  "totale": 761
+  "altro": 23,
+  "totale": 785
  },
  "paesi": {
   "voci": [
    {
     "nome": "Italia",
-    "n": 464,
+    "n": 471,
     "nome_en": "Italy"
    },
    {
     "nome": "Stati Uniti",
-    "n": 143,
+    "n": 155,
     "nome_en": "United States"
    },
    {
@@ -596,14 +608,14 @@
     "nome_en": "Finland"
    },
    {
+    "nome": "Canada",
+    "n": 9,
+    "nome_en": "Canada"
+   },
+   {
     "nome": "Regno Unito",
     "n": 8,
     "nome_en": "United Kingdom"
-   },
-   {
-    "nome": "Canada",
-    "n": 8,
-    "nome_en": "Canada"
    },
    {
     "nome": "Austria",
@@ -617,12 +629,12 @@
    },
    {
     "nome": "Australia",
-    "n": 6,
+    "n": 7,
     "nome_en": "Australia"
    },
    {
     "nome": "Francia",
-    "n": 5,
+    "n": 6,
     "nome_en": "France"
    },
    {
@@ -646,8 +658,8 @@
     "nome_en": "Norway"
    }
   ],
-  "altro": 40,
-  "totale": 761
+  "altro": 42,
+  "totale": 785
  },
  "regioni_visitatori": {
   "voci": [],
@@ -658,76 +670,76 @@
   "voci": [
    {
     "nome": "computer",
-    "n": 398,
+    "n": 405,
     "nome_en": "computer"
    },
    {
     "nome": "telefono",
-    "n": 271,
+    "n": 276,
     "nome_en": "phone"
    },
    {
     "nome": "tablet",
-    "n": 88,
+    "n": 100,
     "nome_en": "tablet"
    }
   ],
   "altro": 0,
-  "totale": 757
+  "totale": 781
  },
  "browser": {
   "voci": [
    {
     "nome": "Chrome",
-    "n": 483
+    "n": 494
    },
    {
     "nome": "Safari",
-    "n": 183
+    "n": 193
    },
    {
     "nome": "Firefox",
-    "n": 84
+    "n": 86
    },
    {
     "nome": "Edge",
-    "n": 9
+    "n": 10
    }
   ],
   "altro": 2,
-  "totale": 761
+  "totale": 785
  },
  "sistemi": {
   "voci": [
    {
     "nome": "Windows",
-    "n": 246
+    "n": 256
    },
    {
     "nome": "iOS",
-    "n": 170
+    "n": 175
    },
    {
     "nome": "Android",
-    "n": 140
+    "n": 141
    },
    {
     "nome": "Linux",
-    "n": 106
+    "n": 109
    },
    {
     "nome": "macOS",
-    "n": 99
+    "n": 104
    }
   ],
   "altro": 0,
-  "totale": 761
+  "totale": 785
  },
  "mxmap": {
   "tipi_pagina": {
-   "mappa": 118,
-   "altre": 104,
-   "aree": 25,
+   "mappa": 121,
+   "altre": 105,
+   "aree": 26,
    "ente": 19
   },
   "visite_pagine_ente": 19,
