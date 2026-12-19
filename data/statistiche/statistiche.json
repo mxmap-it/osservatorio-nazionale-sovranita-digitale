@@ -1,10 +1,10 @@
 {
- "aggiornato": "2026-12-18T05:10",
+ "aggiornato": "2026-12-19T05:10",
  "dal": "2026-11-19",
- "al": "2026-12-17",
+ "al": "2026-12-18",
  "finestra": {
-  "dal": "2026-11-18",
-  "al": "2026-12-17",
+  "dal": "2026-11-19",
+  "al": "2026-12-18",
   "giorni": 30
  },
  "soglia": 5,
@@ -134,16 +134,20 @@
     [
      "2026-12-17",
      5
+    ],
+    [
+     "2026-12-18",
+     6
     ]
    ],
-   "ultimi_7": 81,
-   "precedenti_7": 60,
-   "ultimi_30": 271,
-   "totale": 274,
+   "ultimi_7": 55,
+   "precedenti_7": 80,
+   "ultimi_30": 277,
+   "totale": 277,
    "pagine": [
     {
      "path": "/",
-     "n": 115,
+     "n": 120,
      "titolo": "Osservatorio Nazionale Sovranità Digitale — Posta elettronica della PA italiana",
      "url": "https://mxmap.it/"
     },
@@ -173,7 +177,7 @@
     },
     {
      "path": "/report.html",
-     "n": 9,
+     "n": 10,
      "titolo": "Report — Stato della sovranità digitale della posta elettronica della PA italiana",
      "url": "https://mxmap.it/report.html"
     },
@@ -317,10 +321,14 @@
     [
      "2026-12-17",
      0
+    ],
+    [
+     "2026-12-18",
+     0
     ]
    ],
-   "ultimi_7": 43,
-   "precedenti_7": 9,
+   "ultimi_7": 40,
+   "precedenti_7": 12,
    "ultimi_30": 137,
    "totale": 137,
    "pagine": [
@@ -494,10 +502,14 @@
     [
      "2026-12-17",
      2
+    ],
+    [
+     "2026-12-18",
+     0
     ]
    ],
-   "ultimi_7": 12,
-   "precedenti_7": 15,
+   "ultimi_7": 11,
+   "precedenti_7": 16,
    "ultimi_30": 66,
    "totale": 66,
    "pagine": [
@@ -529,12 +541,12 @@
    "pagine_altro": 25
   }
  ],
- "altri_host_30": 311,
+ "altri_host_30": 321,
  "fonti": {
   "voci": [
    {
     "nome": "diretto",
-    "n": 479
+    "n": 491
    },
    {
     "nome": "mxmap.it",
@@ -575,21 +587,25 @@
    {
     "nome": "eureuse.eu",
     "n": 7
+   },
+   {
+    "nome": "aocr.org",
+    "n": 5
    }
   ],
-  "altro": 23,
-  "totale": 785
+  "altro": 22,
+  "totale": 801
  },
  "paesi": {
   "voci": [
    {
     "nome": "Italia",
-    "n": 471,
+    "n": 473,
     "nome_en": "Italy"
    },
    {
     "nome": "Stati Uniti",
-    "n": 155,
+    "n": 165,
     "nome_en": "United States"
    },
    {
@@ -599,7 +615,7 @@
    },
    {
     "nome": "The Netherlands",
-    "n": 15,
+    "n": 16,
     "nome_en": "The Netherlands"
    },
    {
@@ -639,7 +655,7 @@
    },
    {
     "nome": "Singapore",
-    "n": 5,
+    "n": 6,
     "nome_en": "Singapore"
    },
    {
@@ -658,8 +674,8 @@
     "nome_en": "Norway"
    }
   ],
-  "altro": 42,
-  "totale": 785
+  "altro": 44,
+  "totale": 801
  },
  "regioni_visitatori": {
   "voci": [],
@@ -670,32 +686,32 @@
   "voci": [
    {
     "nome": "computer",
-    "n": 405,
+    "n": 413,
     "nome_en": "computer"
    },
    {
     "nome": "telefono",
-    "n": 276,
+    "n": 278,
     "nome_en": "phone"
    },
    {
     "nome": "tablet",
-    "n": 100,
+    "n": 106,
     "nome_en": "tablet"
    }
   ],
   "altro": 0,
-  "totale": 781
+  "totale": 797
  },
  "browser": {
   "voci": [
    {
     "nome": "Chrome",
-    "n": 494
+    "n": 509
    },
    {
     "nome": "Safari",
-    "n": 193
+    "n": 194
    },
    {
     "nome": "Firefox",
@@ -707,38 +723,38 @@
    }
   ],
   "altro": 2,
-  "totale": 785
+  "totale": 801
  },
  "sistemi": {
   "voci": [
    {
     "nome": "Windows",
-    "n": 256
+    "n": 263
    },
    {
     "nome": "iOS",
-    "n": 175
+    "n": 176
    },
    {
     "nome": "Android",
-    "n": 141
+    "n": 142
    },
    {
     "nome": "Linux",
-    "n": 109
+    "n": 115
    },
    {
     "nome": "macOS",
-    "n": 104
+    "n": 105
    }
   ],
   "altro": 0,
-  "totale": 785
+  "totale": 801
  },
  "mxmap": {
   "tipi_pagina": {
-   "mappa": 121,
-   "altre": 105,
+   "mappa": 126,
+   "altre": 106,
    "aree": 26,
    "ente": 19
   },
