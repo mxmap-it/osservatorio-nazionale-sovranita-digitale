@@ -2,7 +2,8 @@
  "data": "2026-12-20",
  "settimana": "2026-W51",
  "fonte": {
-  "pvl-at": "d57145828bfd2d81"
+  "pvl-at": "d57145828bfd2d81",
+  "eu-reuse": "cd21783e3c94cd0c"
  },
  "voci": [
   {
@@ -22,6 +23,28 @@
    "n_commit": 2,
    "issue": [],
    "link": []
+  },
+  {
+   "id": "2026-12-20-eu-reuse-1",
+   "contesto": "eu-reuse",
+   "tipo": "dati",
+   "rilevante": false,
+   "titolo": {
+    "it": "Istantanea settimanale del catalogo per la settimana 2026-W51",
+    "en": "Weekly catalogue snapshot for week 2026-W51"
+   },
+   "sintesi": {
+    "it": "Lo script di rilascio automatico ha salvato l'istantanea settimanale dei dati del catalogo per la settimana 2026-W51. Le istantanee settimanali, decise da Fabio il 13/12/2026, conservano lo stato dei dati settimana per settimana e permettono di seguire come cambia nel tempo.",
+    "en": "The automated release script saved the weekly snapshot of the catalogue data for week 2026-W51. Weekly snapshots, decided by Fabio on 13/12/2026, keep the state of the data week by week and make it possible to follow how it changes over time."
+   },
+   "commit": [
+    "hermescenter/eu-reuse-software-catalogue@f51e1fa44d"
+   ],
+   "n_commit": 1,
+   "issue": [],
+   "link": [
+    "https://hermescenter.github.io/eu-reuse-software-catalogue/"
+   ]
   }
  ]
 }
