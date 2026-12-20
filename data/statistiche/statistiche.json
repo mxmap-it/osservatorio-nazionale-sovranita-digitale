@@ -1,10 +1,10 @@
 {
- "aggiornato": "2026-12-19T05:10",
+ "aggiornato": "2026-12-20T05:10",
  "dal": "2026-11-19",
- "al": "2026-12-18",
+ "al": "2026-12-19",
  "finestra": {
-  "dal": "2026-11-19",
-  "al": "2026-12-18",
+  "dal": "2026-11-20",
+  "al": "2026-12-19",
   "giorni": 30
  },
  "soglia": 5,
@@ -138,16 +138,20 @@
     [
      "2026-12-18",
      6
+    ],
+    [
+     "2026-12-19",
+     2
     ]
    ],
-   "ultimi_7": 55,
-   "precedenti_7": 80,
-   "ultimi_30": 277,
-   "totale": 277,
+   "ultimi_7": 51,
+   "precedenti_7": 79,
+   "ultimi_30": 273,
+   "totale": 279,
    "pagine": [
     {
      "path": "/",
-     "n": 120,
+     "n": 118,
      "titolo": "Osservatorio Nazionale Sovranità Digitale — Posta elettronica della PA italiana",
      "url": "https://mxmap.it/"
     },
@@ -159,27 +163,27 @@
     },
     {
      "path": "/templates/it_table_template.html",
-     "n": 19,
+     "n": 18,
      "titolo": "Osservatorio Nazionale Sovranità Digitale — PA Centrale (Sovranità email)",
      "url": "https://mxmap.it/templates/it_table_template.html"
     },
     {
      "path": "/templates/it_search_template.html",
-     "n": 16,
+     "n": 15,
      "titolo": "Osservatorio Nazionale Sovranità Digitale — Ricerca Ente",
      "url": "https://mxmap.it/templates/it_search_template.html"
-    },
-    {
-     "path": "/statistiche.html",
-     "n": 10,
-     "titolo": "Statistiche — Osservatorio Nazionale Sovranità Digitale · Sovranità digitale della posta della PA italiana",
-     "url": "https://mxmap.it/statistiche.html"
     },
     {
      "path": "/report.html",
      "n": 10,
      "titolo": "Report — Stato della sovranità digitale della posta elettronica della PA italiana",
      "url": "https://mxmap.it/report.html"
+    },
+    {
+     "path": "/statistiche.html",
+     "n": 9,
+     "titolo": "Statistiche — Osservatorio Nazionale Sovranità Digitale · Sovranità digitale della posta della PA italiana",
+     "url": "https://mxmap.it/statistiche.html"
     },
     {
      "path": "/index.html",
@@ -194,7 +198,7 @@
      "url": "https://mxmap.it/aree/veneto/pd/san-giorgio-delle-pertiche"
     }
    ],
-   "pagine_altro": 47
+   "pagine_altro": 48
   },
   {
    "host": "osservatorio.mxmap.it",
@@ -325,57 +329,55 @@
     [
      "2026-12-18",
      0
+    ],
+    [
+     "2026-12-19",
+     0
     ]
    ],
-   "ultimi_7": 40,
-   "precedenti_7": 12,
-   "ultimi_30": 137,
+   "ultimi_7": 33,
+   "precedenti_7": 18,
+   "ultimi_30": 117,
    "totale": 137,
    "pagine": [
     {
      "path": "/",
-     "n": 57,
+     "n": 54,
      "titolo": "Osservatorio Nazionale Sovranità Digitale",
      "url": "https://osservatorio.mxmap.it/"
     },
     {
      "path": "/registro",
-     "n": 11,
+     "n": 10,
      "titolo": "Registro attività | Osservatorio Nazionale Sovranità Digitale",
      "url": "https://osservatorio.mxmap.it/registro"
     },
     {
      "path": "/statistiche",
-     "n": 10,
+     "n": 9,
      "titolo": "Statistiche di accesso | Osservatorio Nazionale Sovranità Digitale",
      "url": "https://osservatorio.mxmap.it/statistiche"
     },
     {
      "path": "/decisori",
-     "n": 10,
+     "n": 9,
      "titolo": "Per i Decisori | Osservatorio Nazionale Sovranità Digitale",
      "url": "https://osservatorio.mxmap.it/decisori"
     },
     {
      "path": "/report",
-     "n": 6,
+     "n": 5,
      "titolo": "Report | Osservatorio Nazionale Sovranità Digitale",
      "url": "https://osservatorio.mxmap.it/report"
     },
     {
      "path": "/psn",
-     "n": 6,
+     "n": 5,
      "titolo": "Perché il PSN non garantisce la sovranità digitale | Osservatorio Nazionale Sovranità Digitale",
      "url": "https://osservatorio.mxmap.it/psn"
-    },
-    {
-     "path": "/report/2026-11-stato-sovranita-digitale-pa",
-     "n": 5,
-     "titolo": "Stato della Sovranità Digitale nella PA - Novembre 2026 (BOZZA) | Osservatorio Nazionale Sovranità Digitale",
-     "url": "https://osservatorio.mxmap.it/report/2026-11-stato-sovranita-digitale-pa"
     }
    ],
-   "pagine_altro": 32
+   "pagine_altro": 25
   },
   {
    "host": "analisi-spesa-ict.mxmap.it",
@@ -506,12 +508,16 @@
     [
      "2026-12-18",
      0
+    ],
+    [
+     "2026-12-19",
+     1
     ]
    ],
-   "ultimi_7": 11,
-   "precedenti_7": 16,
-   "ultimi_30": 66,
-   "totale": 66,
+   "ultimi_7": 7,
+   "precedenti_7": 21,
+   "ultimi_30": 65,
+   "totale": 67,
    "pagine": [
     {
      "path": "/",
@@ -521,7 +527,7 @@
     },
     {
      "path": "/progetto/societa-quotate-obbligazioni",
-     "n": 9,
+     "n": 10,
      "titolo": "Società con obbligazioni quotate: chi è escluso dall'accesso civico e perché | Analisi della spesa ICT della PA",
      "url": "https://analisi-spesa-ict.mxmap.it/progetto/societa-quotate-obbligazioni"
     },
@@ -538,27 +544,27 @@
      "url": "https://analisi-spesa-ict.mxmap.it/rendiconti/societa-ict-pubbliche"
     }
    ],
-   "pagine_altro": 25
+   "pagine_altro": 23
   }
  ],
- "altri_host_30": 321,
+ "altri_host_30": 327,
  "fonti": {
   "voci": [
    {
     "nome": "diretto",
-    "n": 491
-   },
-   {
-    "nome": "mxmap.it",
-    "n": 65
+    "n": 490
    },
    {
     "nome": "valutazionecomparativa.it",
     "n": 64
    },
    {
+    "nome": "mxmap.it",
+    "n": 62
+   },
+   {
     "nome": "osservatorio.mxmap.it",
-    "n": 56
+    "n": 41
    },
    {
     "nome": "informapirata.it",
@@ -594,18 +600,18 @@
    }
   ],
   "altro": 22,
-  "totale": 801
+  "totale": 782
  },
  "paesi": {
   "voci": [
    {
     "nome": "Italia",
-    "n": 473,
+    "n": 448,
     "nome_en": "Italy"
    },
    {
     "nome": "Stati Uniti",
-    "n": 165,
+    "n": 169,
     "nome_en": "United States"
    },
    {
@@ -619,14 +625,19 @@
     "nome_en": "The Netherlands"
    },
    {
+    "nome": "Canada",
+    "n": 10,
+    "nome_en": "Canada"
+   },
+   {
     "nome": "Finlandia",
     "n": 9,
     "nome_en": "Finland"
    },
    {
-    "nome": "Canada",
-    "n": 9,
-    "nome_en": "Canada"
+    "nome": "Germania",
+    "n": 8,
+    "nome_en": "Germany"
    },
    {
     "nome": "Regno Unito",
@@ -637,11 +648,6 @@
     "nome": "Austria",
     "n": 7,
     "nome_en": "Austria"
-   },
-   {
-    "nome": "Germania",
-    "n": 7,
-    "nome_en": "Germany"
    },
    {
     "nome": "Australia",
@@ -675,7 +681,7 @@
    }
   ],
   "altro": 44,
-  "totale": 801
+  "totale": 782
  },
  "regioni_visitatori": {
   "voci": [],
@@ -686,81 +692,81 @@
   "voci": [
    {
     "nome": "computer",
-    "n": 413,
+    "n": 399,
     "nome_en": "computer"
    },
    {
     "nome": "telefono",
-    "n": 278,
+    "n": 270,
     "nome_en": "phone"
    },
    {
     "nome": "tablet",
-    "n": 106,
+    "n": 109,
     "nome_en": "tablet"
    }
   ],
   "altro": 0,
-  "totale": 797
+  "totale": 778
  },
  "browser": {
   "voci": [
    {
     "nome": "Chrome",
-    "n": 509
+    "n": 492
    },
    {
     "nome": "Safari",
-    "n": 194
+    "n": 189
    },
    {
     "nome": "Firefox",
-    "n": 86
+    "n": 88
    },
    {
     "nome": "Edge",
-    "n": 10
+    "n": 11
    }
   ],
   "altro": 2,
-  "totale": 801
+  "totale": 782
  },
  "sistemi": {
   "voci": [
    {
     "nome": "Windows",
-    "n": 263
+    "n": 250
    },
    {
     "nome": "iOS",
-    "n": 176
+    "n": 171
    },
    {
     "nome": "Android",
-    "n": 142
+    "n": 139
    },
    {
     "nome": "Linux",
-    "n": 115
+    "n": 118
    },
    {
     "nome": "macOS",
-    "n": 105
+    "n": 104
    }
   ],
   "altro": 0,
-  "totale": 801
+  "totale": 782
  },
  "mxmap": {
   "tipi_pagina": {
-   "mappa": 126,
-   "altre": 106,
+   "altre": 104,
    "aree": 26,
+   "mappa": 124,
    "ente": 19
   },
   "visite_pagine_ente": 19,
   "enti_distinti": 19,
-  "enti_totali": 22936,
+  "enti_totali": 22937,
   "per_regione": [
    {
     "nome": "Veneto",
