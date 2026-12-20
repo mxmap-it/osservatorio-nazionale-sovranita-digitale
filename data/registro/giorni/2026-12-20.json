@@ -1,0 +1,27 @@
+{
+ "data": "2026-12-20",
+ "settimana": "2026-W51",
+ "fonte": {
+  "pvl-at": "d57145828bfd2d81"
+ },
+ "voci": [
+  {
+   "id": "2026-12-20-pvl-at-1",
+   "contesto": "pvl-at",
+   "tipo": "infrastruttura",
+   "rilevante": false,
+   "titolo": {
+    "it": "Istantanea settimanale dei dati di monitoraggio (settimana 51)",
+    "en": "Weekly snapshot of monitoring data (week 51)"
+   },
+   "sintesi": {
+    "it": "È stata archiviata l'istantanea settimanale 2026-W51 dei dati di monitoraggio sulla visibilità dei siti della PA e sulle sezioni Amministrazione trasparente. Le istantanee settimanali, introdotte per decisione di Fabio, permettono di confrontare i dati nel tempo.",
+    "en": "The weekly snapshot 2026-W51 of the monitoring data on the visibility of public administration websites and on the Transparent Administration sections has been archived. Weekly snapshots, introduced by decision of Fabio, make it possible to compare the data over time."
+   },
+   "commit": [],
+   "n_commit": 2,
+   "issue": [],
+   "link": []
+  }
+ ]
+}
