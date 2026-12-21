@@ -6,7 +6,7 @@
   "eu-reuse": "e7eb7ba5928755fb",
   "opensource1st": "b6b3e56391e741bc",
   "valutazione-comparativa": "b81630c5b61ea55c",
-  "preferiamo-software-libero": "3966887b7e3fd1e4"
+  "preferiamo-software-libero": "b9d645e098086c66"
  },
  "voci": [
   {
@@ -197,17 +197,18 @@
    "tipo": "pubblicazione",
    "rilevante": true,
    "titolo": {
-    "it": "Pagina «Chi siamo» aggiornata con l'associazione capofila in evidenza",
-    "en": "«About us» page updated to highlight the lead association"
+    "it": "Sito: «Chi siamo» con la capofila in evidenza e adesione tramite chat",
+    "en": "Website: «About us» highlights the lead association, joining via chat"
    },
    "sintesi": {
-    "it": "Sul sito preferiamosoftwarelibero.it la pagina «Chi siamo» ora mette in evidenza l'associazione capofila che rappresenta gli operatori del software libero nelle richieste alle PA. Così è più chiaro chi promuove l'iniziativa.",
-    "en": "On preferiamosoftwarelibero.it, the «About us» page now highlights the lead association that represents free software operators in the requests to public administrations. This makes it clearer who is behind the initiative."
+    "it": "Sul sito preferiamosoftwarelibero.it la pagina «Chi siamo» mette ora in evidenza l'associazione capofila. Per aderire, la sezione «Aderisci» propone messaggi modello da inviare in chat: il modulo di adesione self-hosted, preparato ma mai attivato, è stato tolto insieme al relativo servizio.",
+    "en": "On the preferiamosoftwarelibero.it website, the «About us» page now highlights the lead association. To join, the «Join» section offers template messages to send via chat: the self-hosted membership form, prepared but never activated, has been removed together with its service."
    },
    "commit": [
-    "hermescenter/preferiamosoftwarelibero@d1bb9cf8d0"
+    "hermescenter/preferiamosoftwarelibero@d1bb9cf8d0",
+    "hermescenter/preferiamosoftwarelibero@a9c4c32a73"
    ],
-   "n_commit": 1,
+   "n_commit": 2,
    "issue": [
     "hermescenter/preferiamosoftwarelibero#29"
    ],
@@ -218,26 +219,24 @@
   {
    "id": "2026-12-21-preferiamo-software-libero-2",
    "contesto": "preferiamo-software-libero",
-   "tipo": "sviluppo",
+   "tipo": "metodo",
    "rilevante": false,
    "titolo": {
-    "it": "Adesioni tramite messaggi modello nella pagina «Aderisci», al posto di un modulo",
-    "en": "Sign-ups through template messages on the «Join» page instead of a form"
+    "it": "Telegram: aggiornamenti sul canale @osservatoriops, riepilogo settimanale nel gruppo",
+    "en": "Telegram: updates on the @osservatoriops channel, weekly summary in the group"
    },
    "sintesi": {
-    "it": "Era stato preparato un modulo di adesione ospitato in proprio, ma non è mai stato attivato. Poco dopo è stato rimosso insieme al servizio che lo gestiva: per aderire, la pagina «Aderisci» ora propone dei messaggi modello da inviare via chat.",
-    "en": "A self-hosted sign-up form had been prepared but was never activated. Shortly afterwards it was removed together with the service behind it: to join, the «Join» page now offers template messages to send via chat."
+    "it": "Le singole voci di aggiornamento vengono ora pubblicate solo sul canale Telegram @osservatoriops, mentre nel gruppo arriva un riepilogo settimanale. La scelta è registrata come decisione D-17, insieme a una correzione della decisione D-16.",
+    "en": "Individual update entries are now published only on the @osservatoriops Telegram channel, while the group receives a weekly summary. The choice is recorded as decision D-17, together with a correction to decision D-16."
    },
    "commit": [
-    "hermescenter/preferiamosoftwarelibero@a9c4c32a73"
+    "hermescenter/preferiamosoftwarelibero@38c7d5ab61"
    ],
    "n_commit": 1,
    "issue": [
-    "hermescenter/preferiamosoftwarelibero#29"
+    "hermescenter/preferiamosoftwarelibero#30"
    ],
-   "link": [
-    "https://preferiamosoftwarelibero.it/"
-   ]
+   "link": []
   }
  ],
  "kpi": {
