@@ -3,7 +3,7 @@
  "settimana": "2026-W52",
  "fonte": {
   "spesa-ict": "848398aa673a4956",
-  "eu-reuse": "02f48f593dabb356",
+  "eu-reuse": "e7eb7ba5928755fb",
   "opensource1st": "b6b3e56391e741bc",
   "valutazione-comparativa": "b81630c5b61ea55c"
  },
@@ -62,12 +62,12 @@
    "tipo": "dati",
    "rilevante": true,
    "titolo": {
-    "it": "Censiti 318 consorzi ed enti IT pubblici in-house in 26 Stati membri e a livello UE",
-    "en": "318 public cost-sharing bodies and in-house IT bodies mapped in 26 Member States and at EU level"
+    "it": "Censiti 318 consorzi informatici pubblici e società in-house IT in 26 Stati membri e a livello UE",
+    "en": "318 public IT cost-sharing bodies and in-house IT companies mapped in 26 Member States and at EU level"
    },
    "sintesi": {
-    "it": "Prima rilevazione degli enti che condividono i costi del software pubblico e delle società informatiche in-house: 318 enti accettati su 597 candidati, ciascuno verificato sul proprio sito con le citazioni controllate nel codice. Per l'Italia, partendo dal censimento MEF delle partecipazioni pubbliche 2023, risultano 48 enti su 100 candidati (29 consorzi, 17 società in-house con un solo socio, 2 agenzie IT pubbliche). Un secondo modello ha riletto un campione di 40 enti concordando sull'accettazione nel 92,5% dei casi; 70 enti sono collegati a software del catalogo. È un primo giro: le lacune per paese e i motivi di esclusione sono elencati in GAPS.md.",
-    "en": "First survey of bodies that share the costs of public software and of in-house IT companies: 318 bodies accepted out of 597 leads, each checked on its own site with quotes verified in code. For Italy, starting from the MEF census of public holdings 2023, there are 48 bodies out of 100 leads (29 cost-sharing bodies, 17 single-owner in-house IT companies, 2 public IT agencies). A second model reread a sample of 40 bodies and agreed on acceptance in 92.5% of cases; 70 bodies are linked to software in the catalogue. This is a first run: per-country gaps and reasons for exclusion are listed in GAPS.md."
+    "it": "Prima rilevazione degli enti pubblici che sviluppano o condividono software per più amministrazioni: da 597 segnalazioni sono stati accettati 318 enti, di cui 48 in Italia (29 consorzi, 17 società in-house IT con un solo socio, 2 agenzie IT pubbliche). I soci italiani vengono dal censimento MEF delle partecipazioni pubbliche 2023 (es. Lepida 435 soci, Asmenet 233); ogni ente è stato letto sul proprio sito con un modello linguistico, ogni citazione è verificata via codice e un secondo modello su un campione di 40 concorda sull'accettazione nel 92,5% dei casi. Si tratta di un primo passaggio: le segnalazioni escluse e il motivo sono elencati pubblicamente, 70 enti sono già collegati a software del catalogo, e le letture sono costate 43 dollari.",
+    "en": "First survey of public bodies that develop or share software for several administrations: of 597 leads, 318 bodies were accepted, 48 of them in Italy (29 cost-sharing bodies, 17 single-owner in-house IT companies, 2 public IT agencies). Italian members come from the MEF census of public holdings 2023 (e.g. Lepida 435 holders, Asmenet 233); each body was read on its own site with a language model, every quote is checked in code, and a second model on a sample of 40 agrees on acceptance in 92.5% of cases. This is a first pass: excluded leads and the reason are listed publicly, 70 bodies are already linked to software in the catalogue, and the reading cost 43 dollars."
    },
    "commit": [
     "hermescenter/eu-reuse-software-catalogue@ee68ddf2e6",
@@ -91,12 +91,12 @@
    "tipo": "analisi",
    "rilevante": true,
    "titolo": {
-    "it": "Completato l'esame delle 4.351 coppie di software candidate allo stesso abbinamento",
-    "en": "Review of all 4,351 candidate software pairs completed"
+    "it": "Completato l'abbinamento dello stesso software tra cataloghi: decise tutte le 4.351 coppie",
+    "en": "Matching of the same software across catalogues complete: all 4,351 pairs decided"
    },
    "sintesi": {
-    "it": "Tutte le 4.351 coppie di software presenti in più cataloghi sono state decise: 1.325 stesso software, 928 diversi, 903 fork, 732 mirror e 463 incerte; le relazioni tra cataloghi sono state ricostruite e restano 465 candidati. La procedura ora non si interrompe più per risposte anomale delle piattaforme di codice, e sono state aggiunte 9 attività per leggere i cataloghi individuati ma non ancora raccolti.",
-    "en": "All 4,351 pairs of software listed in more than one catalogue have been decided: 1,325 same software, 928 different, 903 fork, 732 mirror and 463 unclear; the relations between catalogues have been rebuilt and 465 candidates remain. The procedure no longer stops on anomalous answers from code platforms, and 9 tasks were added to read catalogues that were found but not yet harvested."
+    "it": "Tutte le 4.351 coppie candidate sono state classificate: 1.325 stesso software, 928 software diversi, 903 fork, 732 copie speculari (mirror), 463 incerte; restano 465 candidati. Il processo di valutazione, che si era bloccato e riavviato senza segnalarlo tra il 16 e il 21/12, ora regge risposte anomale delle piattaforme; aperti inoltre 9 compiti per leggere cataloghi individuati ma non ancora acquisiti.",
+    "en": "All 4,351 candidate pairs have been classified: 1,325 same software, 928 different software, 903 forks, 732 mirrors, 463 unclear; 465 candidates remain. The adjudication process, which had crashed and restarted unnoticed between 16 and 21/12, now withstands malformed platform answers; 9 tasks were also opened to read catalogues that were found but not yet harvested."
    },
    "commit": [
     "hermescenter/eu-reuse-software-catalogue@c79d35ea50",
@@ -121,19 +121,21 @@
     "en": "Roadmap, December 2026 report and contribution guide published"
    },
    "sintesi": {
-    "it": "Il sito pubblica la roadmap (lavori fatti con date, in corso, programmati, da pianificare), il rapporto di dicembre 2026 su cosa è stato costruito, qualità misurata, lezioni apprese e costi, e una guida per contribuire con modelli linguistici di terzi tramite prompt pronti e regole vincolanti. Le pagine sono collegate a quelle di Open Source First e aggiornate con i nuovi numeri del giorno.",
-    "en": "The site publishes the roadmap (work done with dates, in progress, scheduled, to plan), the December 2026 report on what was built, measured quality, lessons learned and costs, and a guide for contributing with third-party language models through ready-made prompts and binding rules. The pages are linked to those of Open Source First and updated with the day's new numbers."
+    "it": "Il sito presenta ora una roadmap (lavori fatti con date, in corso, programmati, da pianificare), il rapporto di dicembre 2026 (cosa è stato costruito, qualità misurata, lezioni apprese, costi) e una guida per chi vuole contribuire con propri modelli linguistici, con tre prompt pronti e regole non negoziabili, collegata a quella di Open Source First. La roadmap include il nuovo piano di un profilo funzionale di ogni software nelle 24 lingue UE, da restituire anche ai progetti stessi.",
+    "en": "The site now presents a roadmap (work done with dates, in progress, scheduled, to plan), the December 2026 report (what was built, measured quality, lessons learned, costs) and a guide for those who want to contribute with their own language models, with three ready-made prompts and non-negotiable rules, linked to the Open Source First one. The roadmap includes the new plan for a functional profile of every software in the 24 EU languages, to be contributed back to the projects themselves."
    },
    "commit": [
     "hermescenter/eu-reuse-software-catalogue@c667a261f4",
     "hermescenter/eu-reuse-software-catalogue@a8dc27f137",
-    "hermescenter/eu-reuse-software-catalogue@ac9b0dc015"
+    "hermescenter/eu-reuse-software-catalogue@ac9b0dc015",
+    "hermescenter/eu-reuse-software-catalogue@5ea8f33718"
    ],
-   "n_commit": 3,
+   "n_commit": 4,
    "issue": [
     "hermescenter/eu-reuse-software-catalogue#24",
     "hermescenter/eu-reuse-software-catalogue#30",
-    "hermescenter/eu-reuse-software-catalogue#32"
+    "hermescenter/eu-reuse-software-catalogue#32",
+    "hermescenter/eu-reuse-software-catalogue#34"
    ],
    "link": [
     "https://hermescenter.github.io/eu-reuse-software-catalogue/"
@@ -145,12 +147,12 @@
    "tipo": "sviluppo",
    "rilevante": false,
    "titolo": {
-    "it": "Sito riorganizzato in 5 sezioni con pagine più leggere",
-    "en": "Site reorganised into 5 sections with lighter pages"
+    "it": "Sito riorganizzato in 5 sezioni, pagine più leggere senza perdere indirizzi né contenuti",
+    "en": "Site reorganised into 5 sections, lighter pages without losing addresses or content"
    },
    "sintesi": {
-    "it": "Il menu passa a 5 sezioni con schede, mantenendo tutti gli indirizzi esistenti; le prove di riuso sono divise per paese e lo stato di salute per catalogo, così nessuna pagina supera 300 KB. Restano pubblicati tutti i 2.395 elementi di riuso e i 56 audit.",
-    "en": "The menu moves to 5 sections with tabs, keeping all existing addresses; reuse evidence is split by country and health status by catalogue, so no page exceeds 300 KB. All 2,395 reuse items and 56 audits remain published."
+    "it": "Il menu è ora diviso in 5 sezioni con schede; le prove di riuso sono suddivise per paese e gli audit di salute per catalogo, così nessuna pagina supera i 300 KB. Tutti i 2.395 elementi di riuso e i 56 audit restano pubblicati e i vecchi indirizzi continuano a funzionare.",
+    "en": "The menu is now split into 5 sections with tabs; reuse evidence is split by country and health audits by catalogue, so no page exceeds 300 KB. All 2,395 reuse items and 56 audits remain published and old addresses keep working."
    },
    "commit": [
     "hermescenter/eu-reuse-software-catalogue@2f4fd0a8dc"
