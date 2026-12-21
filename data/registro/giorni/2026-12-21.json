@@ -5,7 +5,8 @@
   "spesa-ict": "848398aa673a4956",
   "eu-reuse": "e7eb7ba5928755fb",
   "opensource1st": "b6b3e56391e741bc",
-  "valutazione-comparativa": "b81630c5b61ea55c"
+  "valutazione-comparativa": "b81630c5b61ea55c",
+  "preferiamo-software-libero": "3966887b7e3fd1e4"
  },
  "voci": [
   {
@@ -188,6 +189,54 @@
    ],
    "link": [
     "https://hermescenter.github.io/opensource1st/"
+   ]
+  },
+  {
+   "id": "2026-12-21-preferiamo-software-libero-1",
+   "contesto": "preferiamo-software-libero",
+   "tipo": "pubblicazione",
+   "rilevante": true,
+   "titolo": {
+    "it": "Pagina «Chi siamo» aggiornata con l'associazione capofila in evidenza",
+    "en": "«About us» page updated to highlight the lead association"
+   },
+   "sintesi": {
+    "it": "Sul sito preferiamosoftwarelibero.it la pagina «Chi siamo» ora mette in evidenza l'associazione capofila che rappresenta gli operatori del software libero nelle richieste alle PA. Così è più chiaro chi promuove l'iniziativa.",
+    "en": "On preferiamosoftwarelibero.it, the «About us» page now highlights the lead association that represents free software operators in the requests to public administrations. This makes it clearer who is behind the initiative."
+   },
+   "commit": [
+    "hermescenter/preferiamosoftwarelibero@d1bb9cf8d0"
+   ],
+   "n_commit": 1,
+   "issue": [
+    "hermescenter/preferiamosoftwarelibero#29"
+   ],
+   "link": [
+    "https://preferiamosoftwarelibero.it/"
+   ]
+  },
+  {
+   "id": "2026-12-21-preferiamo-software-libero-2",
+   "contesto": "preferiamo-software-libero",
+   "tipo": "sviluppo",
+   "rilevante": false,
+   "titolo": {
+    "it": "Adesioni tramite messaggi modello nella pagina «Aderisci», al posto di un modulo",
+    "en": "Sign-ups through template messages on the «Join» page instead of a form"
+   },
+   "sintesi": {
+    "it": "Era stato preparato un modulo di adesione ospitato in proprio, ma non è mai stato attivato. Poco dopo è stato rimosso insieme al servizio che lo gestiva: per aderire, la pagina «Aderisci» ora propone dei messaggi modello da inviare via chat.",
+    "en": "A self-hosted sign-up form had been prepared but was never activated. Shortly afterwards it was removed together with the service behind it: to join, the «Join» page now offers template messages to send via chat."
+   },
+   "commit": [
+    "hermescenter/preferiamosoftwarelibero@a9c4c32a73"
+   ],
+   "n_commit": 1,
+   "issue": [
+    "hermescenter/preferiamosoftwarelibero#29"
+   ],
+   "link": [
+    "https://preferiamosoftwarelibero.it/"
    ]
   }
  ],
