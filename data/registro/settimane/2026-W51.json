@@ -1,0 +1,130 @@
+{
+ "settimana": "2026-W51",
+ "dal": "2026-12-14",
+ "al": "2026-12-20",
+ "fonte": "3058fc042c22031f",
+ "titolo": {
+  "it": "Tre progetti entrano nel registro; il catalogo EU Reuse sale a 42.566 software",
+  "en": "Three projects join the log; the EU Reuse catalogue grows to 42,566 software items"
+ },
+ "sintesi": {
+  "it": "Il lavoro della settimana si è concentrato tra il 14 e il 16 dicembre. Il catalogo del software pubblico riusabile è diventato un progetto autonomo su eureuse.eu. Con la revisione automatica degli indirizzi e la raccolta dei repository di enti pubblici su GitHub è arrivato a 42.566 software. È partito Preferiamo Software Libero, con un cruscotto di 122 lotti di gare aperte e un processo di richieste agli enti via PEC. Nel Monitor PVL i CIG confermati salgono da 89.581 a 114.598, perché i link verso host non accessibili ora contano come violazioni. La Valutazione Comparativa ha pubblicato la bozza 0.2 del documento di riferimento su Microsoft 365. Dal 17 al 20 dicembre ci sono stati solo aggiornamenti ordinari: le misure giornaliere del cruscotto ANAC e le istantanee settimanali dei dati.",
+  "en": "Most of the week's work happened between 14 and 16 December. The catalogue of reusable public software became a standalone project at eureuse.eu. Automated URL review and the collection of public bodies' repositories on GitHub brought it to 42,566 software items. Preferiamo Software Libero launched with a dashboard of 122 open tender lots and a process for sending requests to public bodies by PEC. In the PVL Monitor, confirmed CIGs rose from 89,581 to 114,598 because links to unreachable hosts now count as violations. Valutazione Comparativa published draft 0.2 of its reference document on Microsoft 365. From 17 to 20 December there were only routine updates: the daily ANAC dashboard measurements and the weekly data snapshots."
+ },
+ "punti": [
+  {
+   "contesto": "mxmap",
+   "testo": {
+    "it": "Le anteprime social di mxmap.it sono ora leggibili in miniatura e hanno metadati completi per ogni lingua, verificati da test automatici. Il repository ha anche un'anteprima e una descrizione aggiornate. La scansione notturna è rimasta stabile su 22.937 enti, con una copertura del 94,28%. La quota di enti con posta elettronica in giurisdizione extra-UE è passata dal 43,5% al 43,6%.",
+    "en": "The social previews of mxmap.it are now readable as thumbnails and have complete metadata for every language, checked by automated tests. The repository also has an updated preview and description. The nightly scan stayed stable at 22,937 public bodies, with 94.28% coverage. The share of bodies whose email is under non-EU jurisdiction went from 43.5% to 43.6%."
+   },
+   "voci": [
+    "2026-12-15-mxmap-1",
+    "2026-12-14-mxmap-1"
+   ]
+  },
+  {
+   "contesto": "spesa-ict",
+   "testo": {
+    "it": "Una nuova procedura giornaliera estrae dagli avvisi PVL i lotti di bandi e indagini di mercato ancora aperti, con un segnale che indica se riguardano software. Questi dati alimentano Preferiamo Software Libero. Il cruscotto ANAC ha registrato una misura al giorno dal 15 al 20 dicembre. La roadmap prevede un'analisi futura del calendario delle scadenze degli abbonamenti, non ancora avviata.",
+    "en": "A new daily procedure extracts from PVL notices the lots of tenders and market consultations that are still open, with a flag showing whether they concern software. This data feeds Preferiamo Software Libero. The ANAC dashboard recorded one measurement a day from 15 to 20 December. The roadmap includes a future analysis of the calendar of subscription expiry dates, which has not started yet."
+   },
+   "voci": [
+    "2026-12-14-spesa-ict-1",
+    "2026-12-18-spesa-ict-2"
+   ]
+  },
+  {
+   "contesto": "osservatorio",
+   "testo": {
+    "it": "Il registro attività e il canale @osservatoriops ora includono anche EU Reuse, Open Source First, Preferiamo Software Libero e Accesso Civico Online. Il sito ha nuove anteprime social in italiano e in inglese, con i dati reali sulla giurisdizione dei provider email della PA. La procedura che redige il registro ora lavora in una cartella dedicata: il picco di memoria è sceso da 6,6 GB a 254 MB.",
+    "en": "The activity log and the @osservatoriops channel now also include EU Reuse, Open Source First, Preferiamo Software Libero and Accesso Civico Online. The site has new social previews in Italian and English, with real data on the jurisdiction of the email providers used by Italian public administrations. The procedure that writes the log now works in a dedicated folder: its memory peak fell from 6.6 GB to 254 MB."
+   },
+   "voci": [
+    "2026-12-14-osservatorio-1",
+    "2026-12-15-osservatorio-2",
+    "2026-12-15-osservatorio-1",
+    "2026-12-15-osservatorio-3"
+   ]
+  },
+  {
+   "contesto": "pvl-at",
+   "testo": {
+    "it": "Il Monitor ora usa i dati del giro PVL di dicembre: 89.581 CIG confermati e 251.422 candidati. I link verso host non accessibili contano ora come violazioni, e i confermati salgono quindi a 114.598. Gli enti senza una sezione Amministrazione trasparente raggiungibile hanno per la prima volta delle cifre: 1.034 candidati. Il sito è stato ridisegnato con Bootstrap Italia e mostra confermati e candidati sempre distinti; un controllo automatico di accessibilità su 7 pagine non trova più rilievi.",
+    "en": "The Monitor now uses data from the December PVL round: 89,581 confirmed CIGs and 251,422 candidates. Links to unreachable hosts now count as violations, so confirmed CIGs rise to 114,598. Public bodies without a reachable Amministrazione trasparente (transparency) section have figures for the first time: 1,034 candidates. The site was redesigned with Bootstrap Italia and always shows confirmed and candidate figures separately; an automated accessibility check on 7 pages no longer finds any issues."
+   },
+   "voci": [
+    "2026-12-15-pvl-at-1",
+    "2026-12-15-pvl-at-2",
+    "2026-12-15-pvl-at-4",
+    "2026-12-14-pvl-at-1"
+   ]
+  },
+  {
+   "contesto": "valutazione-comparativa",
+   "testo": {
+    "it": "Il progetto ha fissato Microsoft 365 e Google Workspace come primi obiettivi. Ha raccolto 194 fonti verificate e pubblicato la bozza 0.2 del documento su Microsoft 365, che confronta 177 requisiti con dieci alternative open source. Il nuovo modello dei costi ha tre modalità di esercizio e profili per i 27 paesi UE. La prima raccolta degli atti di acquisto si è chiusa con 583 acquisti di software con l'atto recuperato. Il divieto di indicare marchi (B4) è diventato un requisito obbligatorio.",
+    "en": "The project set Microsoft 365 and Google Workspace as its first targets. It collected 194 verified sources and published draft 0.2 of the Microsoft 365 document, which compares 177 requirements with ten open source alternatives. The new cost model has three operating modes and profiles for the 27 EU countries. The first collection of purchase documents closed with 583 software purchases whose document was retrieved. The ban on naming brands (B4) became a mandatory requirement."
+   },
+   "voci": [
+    "2026-12-16-valutazione-comparativa-2",
+    "2026-12-16-valutazione-comparativa-3",
+    "2026-12-15-valutazione-comparativa-1",
+    "2026-12-14-valutazione-comparativa-1"
+   ]
+  },
+  {
+   "contesto": "eu-reuse",
+   "testo": {
+    "it": "Il catalogo è stato separato da Open Source First: ora è un progetto autonomo, con codice AGPL-3.0 e il dominio eureuse.eu. La pagina iniziale è disponibile nelle 24 lingue ufficiali dell'UE. Un modello linguistico ha assegnato una categoria a 17.447 software che ne erano privi. La revisione automatica degli indirizzi ha aggiunto 1.483 software open source assenti da ogni catalogo. La raccolta dei repository di enti pubblici su GitHub e gitlab.com ha portato il sito a 42.566 software.",
+    "en": "The catalogue was split from Open Source First: it is now a standalone project, with AGPL-3.0 code and the eureuse.eu domain. Its home page is available in the 24 official EU languages. A language model assigned a category to 17,447 software items that had none. Automated URL review added 1,483 open source software items not listed in any catalogue. Collecting public bodies' repositories from GitHub and gitlab.com brought the site to 42,566 software items."
+   },
+   "voci": [
+    "2026-12-14-eu-reuse-1",
+    "2026-12-15-eu-reuse-3",
+    "2026-12-16-eu-reuse-1",
+    "2026-12-16-eu-reuse-2"
+   ]
+  },
+  {
+   "contesto": "opensource1st",
+   "testo": {
+    "it": "Il progetto ora si occupa solo della ricerca giuridica e si è trasferito sul dominio definitivo opensource1st.eu. Le nuove interrogazioni ai modelli linguistici hanno dato 1.293 fatti verificati sulle fonti, di cui 590 nuovi. Sono stati pubblicati proposte di policy per ogni Stato membro e per l'UE, basate su 13 elementi costitutivi, e un'analisi della proposta di regolamento sugli appalti COM(2026) 590.",
+    "en": "The project now covers only legal research and has moved to its permanent domain, opensource1st.eu. New queries to language models produced 1,293 facts verified against sources, 590 of them new. Policy proposals for each Member State and for the EU, based on 13 building blocks, were published, together with an analysis of the proposed procurement regulation COM(2026) 590."
+   },
+   "voci": [
+    "2026-12-14-opensource1st-2",
+    "2026-12-14-opensource1st-1",
+    "2026-12-15-opensource1st-1",
+    "2026-12-15-opensource1st-2"
+   ]
+  },
+  {
+   "contesto": "preferiamo-software-libero",
+   "testo": {
+    "it": "Il progetto è partito con il sito preferiamosoftwarelibero.it e un cruscotto di 122 lotti di gare di software aperte. È stato definito un processo delle richieste agli enti via PEC, con 13 stati e 21 indicatori. In un'analisi su 99 gare che regolano i quesiti, la PEC è esclusa o solo di riserva nel 66% dei casi. Tra le dieci piattaforme di gara più usate, l'invio automatico dei quesiti risulta fattibile su tre, che coprono il 19% degli avvisi 2026.",
+    "en": "The project launched with the preferiamosoftwarelibero.it website and a dashboard of 122 open software tender lots. A process for requests to public bodies by PEC was defined, with 13 states and 21 indicators. In an analysis of 99 tenders that regulate clarification questions, PEC is excluded or only a fallback in 66% of cases. Among the ten most used tender platforms, automated submission of questions is feasible on three, which cover 19% of 2026 notices."
+   },
+   "voci": [
+    "2026-12-14-preferiamo-software-libero-2",
+    "2026-12-14-preferiamo-software-libero-3",
+    "2026-12-14-preferiamo-software-libero-4",
+    "2026-12-15-preferiamo-software-libero-2"
+   ]
+  },
+  {
+   "contesto": "accesso-civico-online",
+   "testo": {
+    "it": "Il sito è online su accessociviconline.it e c'è una piattaforma dimostrativa pubblica in cui non vengono inviate PEC. Il modello di richiesta, alle versioni v6 e v7, spiega da sé perché la richiesta non è massiva, non è onerosa e non richiede elaborazione. La piattaforma è stata rifatta su Bootstrap Italia 2.18, senza violazioni serie di accessibilità, e ora pubblica pagine consultabili per enti e documenti.",
+    "en": "The website is online at accessociviconline.it, and there is a public demo platform from which no PEC messages are sent. The request template, in versions v6 and v7, explains on its own why the request is not a mass request, not burdensome and does not require processing. The platform was rebuilt on Bootstrap Italia 2.18 with no serious accessibility violations, and it now publishes browsable pages for public bodies and documents."
+   },
+   "voci": [
+    "2026-12-14-accesso-civico-online-1",
+    "2026-12-14-accesso-civico-online-2",
+    "2026-12-15-accesso-civico-online-2",
+    "2026-12-15-accesso-civico-online-1"
+   ]
+  }
+ ],
+ "n_voci": 92
+}
