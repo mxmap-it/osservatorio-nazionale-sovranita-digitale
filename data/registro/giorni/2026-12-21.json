@@ -3,8 +3,9 @@
  "settimana": "2026-W52",
  "fonte": {
   "spesa-ict": "848398aa673a4956",
-  "eu-reuse": "5d37165de0110ae8",
-  "opensource1st": "5ef64894dfa3feb1"
+  "eu-reuse": "91dec43d0d55284c",
+  "opensource1st": "b6b3e56391e741bc",
+  "valutazione-comparativa": "b81630c5b61ea55c"
  },
  "voci": [
   {
@@ -32,46 +33,47 @@
    ]
   },
   {
-   "id": "2026-12-21-eu-reuse-1",
-   "contesto": "eu-reuse",
+   "id": "2026-12-21-valutazione-comparativa-1",
+   "contesto": "valutazione-comparativa",
    "tipo": "pubblicazione",
    "rilevante": true,
    "titolo": {
-    "it": "Pubblicati roadmap, rapporto di dicembre 2026 e guida per contribuire",
-    "en": "Roadmap, December 2026 report and contribution guide published"
+    "it": "Pubblicata una pagina in inglese che presenta il progetto sulla valutazione comparativa",
+    "en": "English-language page introducing the comparative assessment project published"
    },
    "sintesi": {
-    "it": "Il sito del catalogo ha tre nuove pagine: la roadmap (attività concluse con le date, in corso, programmate e da pianificare), il rapporto di dicembre 2026 (che cosa è stato costruito, qualità misurata, lezioni apprese, costi) e una guida per chi vuole contribuire con modelli linguistici propri, con tre prompt pronti all'uso e regole non negoziabili. Le regole di lavoro del progetto sono state aggiornate di conseguenza.",
-    "en": "The catalogue website has three new pages: the roadmap (completed activities with dates, in progress, scheduled and to be planned), the December 2026 report (what was built, measured quality, lessons learned, costs) and a guide for those who want to contribute using their own language models, with three ready-to-use prompts and non-negotiable rules. The project's working rules were updated accordingly."
+    "it": "Sul sito valutazionecomparativa.it è disponibile una pagina in inglese che spiega il progetto; il resto del sito rimane in italiano. La pagina è raggiungibile da un link «English» e segnalata ai motori di ricerca come versione in un'altra lingua, così il progetto diventa comprensibile anche a un pubblico internazionale.",
+    "en": "An English-language page explaining the project is now available on valutazionecomparativa.it; the rest of the site remains in Italian. The page can be reached via an «English» link and is flagged to search engines as an alternate-language version, making the project understandable to an international audience as well."
    },
    "commit": [
-    "hermescenter/eu-reuse-software-catalogue@c667a261f4"
+    "hermescenter/valutazionecomparativa@f1908d388e"
    ],
    "n_commit": 1,
    "issue": [
-    "hermescenter/eu-reuse-software-catalogue#32"
+    "hermescenter/valutazionecomparativa#86"
    ],
    "link": [
-    "https://hermescenter.github.io/eu-reuse-software-catalogue/"
+    "https://valutazionecomparativa.it/"
    ]
   },
   {
-   "id": "2026-12-21-eu-reuse-2",
+   "id": "2026-12-21-eu-reuse-1",
    "contesto": "eu-reuse",
    "tipo": "dati",
    "rilevante": true,
    "titolo": {
-    "it": "Censimento degli enti di condivisione dei costi e delle società informatiche in-house",
-    "en": "Census of cost-sharing bodies and public in-house IT companies"
+    "it": "Consorzi e società informatiche in-house: primi 48 enti italiani censiti da 100 segnalazioni",
+    "en": "Cost-sharing bodies and in-house IT companies: first 48 Italian bodies mapped from 100 leads"
    },
    "sintesi": {
-    "it": "Nuova base dati sugli enti che condividono i costi del software tra amministrazioni e sulle società informatiche pubbliche in-house. Per l'Italia i candidati vengono dal censimento MEF delle partecipazioni pubbliche 2023: 76 enti attivi a controllo pubblico del settore informatico, ciascuno con le amministrazioni che lo partecipano; con i 27 Stati membri e il livello UE i candidati sono 597 dopo la rimozione dei doppioni, da verificare sul sito di ciascun ente con controllo automatico delle citazioni. La pagina degli attori ha una scheda per paese e i dati sono pubblicati in /api/cost-sharing.json.",
-    "en": "New dataset on bodies that share software costs among administrations and on public in-house IT companies. For Italy, candidates come from the MEF 2023 census of public holdings: 76 active, publicly controlled IT bodies, each with the administrations holding stakes in it; together with the 27 Member States and the EU level there are 597 candidates after de-duplication, to be verified on each body's own website with automatic checking of quotations. The stakeholders page has a per-country card and the data are published at /api/cost-sharing.json."
+    "it": "Il catalogo censisce ora gli enti con cui le amministrazioni condividono i costi del software: in Italia 48 enti da 100 segnalazioni (29 consorzi, 17 società informatiche in-house con un solo socio, 2 agenzie informatiche pubbliche), con i soci tratti dal censimento MEF delle partecipazioni pubbliche 2023 (ad esempio Lepida 435 soci, Asmenet 233, Trentino Digitale 181). Ogni ente è stato letto sul proprio sito con l'ausilio di un modello linguistico e ogni citazione è verificata via codice; le segnalazioni per i 27 Stati membri e il livello UE sono 597 dopo la deduplicazione, e i casi non riusciti sono elencati in modo trasparente. I dati sono pubblicati in /api/cost-sharing.json e nella pagina degli attori.",
+    "en": "The catalogue now maps the bodies through which administrations share software costs: in Italy 48 bodies from 100 leads (29 cost-sharing bodies, 17 single-owner in-house IT companies, 2 public IT agencies), with members taken from the MEF census of public holdings 2023 (for example Lepida 435 holders, Asmenet 233, Trentino Digitale 181). Each body was read on its own site with the help of a language model and every quote is checked in code; leads for the 27 Member States and EU level number 597 after de-duplication, and failed cases are listed transparently. The data is published at /api/cost-sharing.json and on the stakeholders page."
    },
    "commit": [
-    "hermescenter/eu-reuse-software-catalogue@ee68ddf2e6"
+    "hermescenter/eu-reuse-software-catalogue@ee68ddf2e6",
+    "hermescenter/eu-reuse-software-catalogue@844bfc31dd"
    ],
-   "n_commit": 1,
+   "n_commit": 2,
    "issue": [
     "hermescenter/eu-reuse-software-catalogue#30"
    ],
@@ -80,17 +82,42 @@
    ]
   },
   {
-   "id": "2026-12-21-eu-reuse-3",
+   "id": "2026-12-21-eu-reuse-2",
    "contesto": "eu-reuse",
-   "tipo": "infrastruttura",
-   "rilevante": false,
+   "tipo": "pubblicazione",
+   "rilevante": true,
    "titolo": {
-    "it": "Nuovi cataloghi da raccogliere e abbinamento tra cataloghi reso più robusto",
-    "en": "New catalogues to harvest and more robust cross-catalogue matching"
+    "it": "Pubblicati roadmap, rapporto di dicembre 2026 e guida per contribuire",
+    "en": "Roadmap, December 2026 report and contribution guide published"
    },
    "sintesi": {
-    "it": "Sono stati messi in coda 9 cataloghi individuati dalla revisione degli indirizzi e non ancora letti da alcun raccoglitore. La procedura che decide se due voci di cataloghi diversi sono lo stesso software ora regge risposte anomale delle piattaforme di codice e singoli server non raggiungibili: dal 16 al 21/12 si era bloccata e riavviata più volte senza che venisse notato.",
-    "en": "Nine catalogues identified by the URL review and not yet read by any harvester were added to the work queue. The procedure that decides whether two entries from different catalogues are the same software now withstands anomalous answers from code platforms and single unreachable servers: from 16 to 21/12 it had repeatedly crashed and restarted without being noticed."
+    "it": "Il sito del progetto ha tre nuove pagine: la roadmap (attività concluse con date, in corso, programmate e da pianificare), il rapporto di dicembre 2026 (che cosa è stato costruito, qualità misurata, lezioni apprese, costi) e una guida per contribuire con modelli linguistici di terze parti, con tre prompt pronti all'uso e regole non negoziabili. Le pagine sono collegate a quelle corrispondenti di Open Source First, con un modulo di revisione allineato.",
+    "en": "The project site has three new pages: the roadmap (completed work with dates, in progress, scheduled and to be planned), the December 2026 report (what was built, measured quality, lessons learned, costs) and a guide for contributing with third-party language models, with three ready-to-paste prompts and non-negotiable rules. The pages are cross-linked with the corresponding Open Source First pages, with an aligned review form."
+   },
+   "commit": [
+    "hermescenter/eu-reuse-software-catalogue@c667a261f4",
+    "hermescenter/eu-reuse-software-catalogue@a8dc27f137"
+   ],
+   "n_commit": 2,
+   "issue": [
+    "hermescenter/eu-reuse-software-catalogue#32"
+   ],
+   "link": [
+    "https://hermescenter.github.io/eu-reuse-software-catalogue/"
+   ]
+  },
+  {
+   "id": "2026-12-21-eu-reuse-3",
+   "contesto": "eu-reuse",
+   "tipo": "bugfix",
+   "rilevante": false,
+   "titolo": {
+    "it": "Nove nuovi cataloghi in coda di raccolta e correzione del confronto tra cataloghi",
+    "en": "Nine new catalogues queued for harvesting and fix to cross-catalogue matching"
+   },
+   "sintesi": {
+    "it": "Per ciascuno dei 9 cataloghi individuati dalla revisione degli URL e non ancora letti è stata aperta un'attività di raccolta. La procedura che decide se due voci di cataloghi diversi sono lo stesso software, che tra il 16 e il 21/12 si era interrotta e riavviata senza segnalarlo, ora regge risposte anomale dalle piattaforme di codice e host non raggiungibili.",
+    "en": "A harvesting task was opened for each of the 9 catalogues found by the URL review and not yet read. The procedure that decides whether two entries from different catalogues are the same software, which had crashed and restarted unnoticed between 16 and 21/12, now withstands anomalous answers from code platforms and unreachable hosts."
    },
    "commit": [
     "hermescenter/eu-reuse-software-catalogue@5f57c49102"
@@ -108,17 +135,18 @@
    "tipo": "pubblicazione",
    "rilevante": true,
    "titolo": {
-    "it": "Pubblicate la roadmap del progetto e la guida per contribuire con il proprio assistente AI",
-    "en": "Project roadmap and guide to contributing with your own AI assistant published"
+    "it": "Pubblicate la roadmap e la guida per contribuire con il proprio assistente AI",
+    "en": "Roadmap and guide to contributing with your own AI assistant published"
    },
    "sintesi": {
-    "it": "Il sito ha ora una pagina roadmap che mostra il lavoro concluso, quello in corso, quello programmato e quello ancora da pianificare. Si aggiunge una guida per chi vuole contribuire all'analisi con il proprio assistente AI: contiene prompt pronti da incollare per agenti di programmazione, assistenti in chat senza strumenti e agenti ricorrenti, tutte le regole riunite in un unico elenco e un modulo per segnalare le revisioni fatte con l'AI. Le due pagine sono raggiungibili dal menu, dal piè di pagina, dalla sitemap e dal file llms.txt.",
-    "en": "The site now has a roadmap page showing work that is done, in progress, scheduled and still to be planned. It is joined by a guide for those who want to contribute to the analysis with their own AI assistant: it contains ready-to-paste prompts for coding agents, chat assistants without tools and recurring agents, all the rules gathered in a single list, and a form for reporting AI-assisted reviews. Both pages can be reached from the menu, the footer, the sitemap and the llms.txt file."
+    "it": "Il sito ha ora una pagina roadmap che mostra il lavoro fatto, in corso, programmato e ancora da pianificare. Si aggiunge una guida per chi vuole contribuire usando un proprio assistente AI: contiene prompt pronti da incollare per agenti di programmazione, per assistenti in chat senza strumenti e per agenti ricorrenti, oltre alle regole riunite in un unico elenco e a un modulo per segnalare i contributi da rivedere. Entrambe le pagine rimandano alle pagine equivalenti dello EU Reuse Software Catalogue e sono raggiungibili dal menu, dal piè di pagina, dalla sitemap e dal file llms.txt.",
+    "en": "The site now has a roadmap page showing work that is done, in progress, scheduled and still to be planned. It is joined by a guide for people who want to contribute using their own AI assistant: it contains ready-to-paste prompts for coding agents, for chat assistants without tools and for recurring agents, plus the rules gathered in a single list and a form for flagging contributions for review. Both pages link to the equivalent pages of the EU Reuse Software Catalogue and can be reached from the menu, the footer, the sitemap and the llms.txt file."
    },
    "commit": [
-    "hermescenter/opensource1st@65072a315b"
+    "hermescenter/opensource1st@65072a315b",
+    "hermescenter/opensource1st@44dd49a467"
    ],
-   "n_commit": 1,
+   "n_commit": 2,
    "issue": [
     "hermescenter/opensource1st#20"
    ],
