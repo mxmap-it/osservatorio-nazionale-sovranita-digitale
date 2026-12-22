@@ -3,7 +3,7 @@
  "settimana": "2026-W52",
  "fonte": {
   "spesa-ict": "a77a22f84d2dfcc1",
-  "eu-reuse": "6a6dab33dafabe45",
+  "eu-reuse": "4354bc11113ad50a",
   "preferiamo-software-libero": "b2b5cf93b0dc1bf7"
  },
  "voci": [
@@ -32,22 +32,23 @@
    ]
   },
   {
-   "id": "2026-12-22-eu-reuse-2",
+   "id": "2026-12-22-eu-reuse-1",
    "contesto": "eu-reuse",
    "tipo": "analisi",
    "rilevante": true,
    "titolo": {
-    "it": "OpenTechHub: 62 delle 231 alternative open source sono già nel catalogo",
-    "en": "OpenTechHub: 62 of 231 open source alternatives are already in the catalogue"
+    "it": "OpenTechHub: 62 alternative su 231 (27%) già presenti nel catalogo",
+    "en": "OpenTechHub: 62 of 231 alternatives (27%) already in the catalogue"
    },
    "sintesi": {
-    "it": "L'analisi completa delle 231 alternative elencate da OpenTechHub (nessun errore) mostra che 62 (27%) sono già presenti nel catalogo, soprattutto tramite i cataloghi francesi SILL e Comptoir. Per altre 22 esistono fork, mirror o immagini gestiti dal settore pubblico, che diventano candidati all'inclusione; sono pubblicati solo dati aggregati, con idee di integrazione e una tabella di marcia aggiornata.",
-    "en": "The full analysis of the 231 alternatives listed by OpenTechHub (no failures) shows that 62 (27%) are already in the catalogue, mostly via the French SILL and Comptoir catalogues. For another 22 there are public-sector forks, mirrors or images, which become candidates for inclusion; only aggregate data are published, along with integration ideas and an updated roadmap."
+    "it": "Abbiamo confrontato con il nostro indice le 231 alternative software elencate da OpenTechHub, senza errori di elaborazione: 62 (27%) sono già presenti, soprattutto tramite i cataloghi SILL e Comptoir, e per altre 22 esistono fork, mirror o immagini gestiti da enti pubblici, quindi possono essere aggiunte. Non abbiamo trovato una licenza né condizioni d'uso per i dati di OpenTechHub, perciò pubblichiamo solo dati aggregati e abbiamo preparato, senza inviarla, una richiesta di licenza. Le 57 categorie di OpenTechHub sono state ricondotte alla nostra classificazione.",
+    "en": "We compared the 231 software alternatives listed by OpenTechHub with our index, with no processing failures: 62 (27%) are already present, mostly via the SILL and Comptoir catalogues, and for another 22 there are forks, mirrors or images maintained by public bodies, so they can be added. We found no licence or terms of use for OpenTechHub's data, so we publish only aggregate figures and have prepared a licence request, which has not been sent. OpenTechHub's 57 categories have been mapped to our classification."
    },
    "commit": [
+    "hermescenter/eu-reuse-software-catalogue@c99360f765",
     "hermescenter/eu-reuse-software-catalogue@248a86c354"
    ],
-   "n_commit": 1,
+   "n_commit": 2,
    "issue": [
     "hermescenter/eu-reuse-software-catalogue#31"
    ],
@@ -56,24 +57,24 @@
    ]
   },
   {
-   "id": "2026-12-22-eu-reuse-1",
+   "id": "2026-12-22-eu-reuse-2",
    "contesto": "eu-reuse",
-   "tipo": "metodo",
+   "tipo": "documentazione",
    "rilevante": false,
    "titolo": {
-    "it": "OpenTechHub: solo analisi in assenza di licenza sui dati",
-    "en": "OpenTechHub: analysis only, as no data licence was found"
+    "it": "Bozze di contatto per il team dell'EU OSS Catalogue e per Developers Italia",
+    "en": "Outreach drafts for the EU OSS Catalogue team and Developers Italia"
    },
    "sintesi": {
-    "it": "Per il catalogo OpenTechHub non sono state trovate né una licenza dei dati né condizioni d'uso, quindi i suoi contenuti vengono usati solo per analisi e si pubblicano soltanto dati aggregati. Sono stati preparati l'indice del sito, una raccolta a basso impatto conservata fuori dal repository, uno script di abbinamento, la corrispondenza tra le sue 57 categorie e la tassonomia del catalogo, e una bozza di richiesta di licenza, non ancora inviata.",
-    "en": "No data licence or terms of use were found for the OpenTechHub catalogue, so its content is used for analysis only and only aggregate data are published. The work prepared the site index, a low-impact crawl stored outside the repository, a matching script, a mapping of its 57 categories to the catalogue's taxonomy, and a draft licence request, not yet sent."
+    "it": "Abbiamo preparato, senza inviarle, una nota per il team dell'EU OSS Catalogue con numeri, cause e tre proposte, un messaggio per Forum Italia rivolto a Developers Italia e l'elenco dei canali di contatto con le organizzazioni, con un ordine suggerito. Servono a condividere i risultati dell'audit con chi gestisce i cataloghi.",
+    "en": "We prepared, without sending them, a note to the EU OSS Catalogue team with figures, causes and three proposals, a Forum Italia post addressed to Developers Italia, and a list of channels for contacting organisations, with a suggested order. They are meant to share the audit findings with the people who run the catalogues."
    },
    "commit": [
-    "hermescenter/eu-reuse-software-catalogue@c99360f765"
+    "hermescenter/eu-reuse-software-catalogue@11ac504913"
    ],
    "n_commit": 1,
    "issue": [
-    "hermescenter/eu-reuse-software-catalogue#31"
+    "hermescenter/eu-reuse-software-catalogue#12"
    ],
    "link": []
   },
