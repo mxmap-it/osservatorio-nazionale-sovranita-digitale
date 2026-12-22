@@ -3,7 +3,8 @@
  "settimana": "2026-W52",
  "fonte": {
   "spesa-ict": "a77a22f84d2dfcc1",
-  "eu-reuse": "6a6dab33dafabe45"
+  "eu-reuse": "6a6dab33dafabe45",
+  "preferiamo-software-libero": "b2b5cf93b0dc1bf7"
  },
  "voci": [
   {
@@ -75,6 +76,30 @@
     "hermescenter/eu-reuse-software-catalogue#31"
    ],
    "link": []
+  },
+  {
+   "id": "2026-12-22-preferiamo-software-libero-1",
+   "contesto": "preferiamo-software-libero",
+   "tipo": "pubblicazione",
+   "rilevante": false,
+   "titolo": {
+    "it": "Software Libero Liguria si aggiunge alle associazioni a supporto dell'iniziativa",
+    "en": "Software Libero Liguria joins the associations supporting the initiative"
+   },
+   "sintesi": {
+    "it": "Sul sito preferiamosoftwarelibero.it l'associazione Software Libero Liguria compare ora tra le associazioni che sostengono l'iniziativa. L'iniziativa chiede alle PA di accettare soluzioni libere equivalenti nelle gare di software.",
+    "en": "On the preferiamosoftwarelibero.it website, the association Software Libero Liguria is now listed among the associations supporting the initiative. The initiative asks public administrations to accept equivalent free software solutions in software tenders."
+   },
+   "commit": [
+    "hermescenter/preferiamosoftwarelibero@6ec9f2c338"
+   ],
+   "n_commit": 1,
+   "issue": [
+    "hermescenter/preferiamosoftwarelibero#31"
+   ],
+   "link": [
+    "https://preferiamosoftwarelibero.it/"
+   ]
   }
  ],
  "kpi": {
