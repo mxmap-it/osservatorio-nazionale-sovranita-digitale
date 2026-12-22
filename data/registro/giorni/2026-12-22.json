@@ -3,7 +3,7 @@
  "settimana": "2026-W52",
  "fonte": {
   "spesa-ict": "a77a22f84d2dfcc1",
-  "eu-reuse": "e94d902e41ec54ba"
+  "eu-reuse": "6a6dab33dafabe45"
  },
  "voci": [
   {
@@ -31,20 +31,20 @@
    ]
   },
   {
-   "id": "2026-12-22-eu-reuse-1",
+   "id": "2026-12-22-eu-reuse-2",
    "contesto": "eu-reuse",
    "tipo": "analisi",
-   "rilevante": false,
+   "rilevante": true,
    "titolo": {
-    "it": "OpenTechHub: avviato il confronto di copertura, solo in forma di analisi",
-    "en": "OpenTechHub: coverage comparison started, as analysis only"
+    "it": "OpenTechHub: 62 delle 231 alternative open source sono già nel catalogo",
+    "en": "OpenTechHub: 62 of 231 open source alternatives are already in the catalogue"
    },
    "sintesi": {
-    "it": "Per il catalogo OpenTechHub non sono state trovate né una licenza dei dati né condizioni d'uso: per questo i suoi contenuti vengono usati solo per l'analisi e il catalogo pubblica unicamente dati aggregati. Sono stati preparati l'indice del catalogo, una raccolta dei dati a ritmo contenuto conservata fuori dal repository, lo script di abbinamento con il nostro indice e la corrispondenza tra le sue 57 categorie e la nostra classificazione. È stata aggiunta una nuova fase di lavoro sulla copertura ed è pronta una bozza di richiesta di licenza, non ancora inviata.",
-    "en": "No data licence or terms of use were found for the OpenTechHub catalogue, so its content is used for analysis only and the catalogue publishes only aggregate figures. The work prepared an index of the catalogue, a data collection run at a limited pace and stored outside the repository, a script that matches entries against our index, and a mapping of its 57 categories to our classification. A new work stage on coverage was added, and a draft licence request is ready but has not yet been sent."
+    "it": "L'analisi completa delle 231 alternative elencate da OpenTechHub (nessun errore) mostra che 62 (27%) sono già presenti nel catalogo, soprattutto tramite i cataloghi francesi SILL e Comptoir. Per altre 22 esistono fork, mirror o immagini gestiti dal settore pubblico, che diventano candidati all'inclusione; sono pubblicati solo dati aggregati, con idee di integrazione e una tabella di marcia aggiornata.",
+    "en": "The full analysis of the 231 alternatives listed by OpenTechHub (no failures) shows that 62 (27%) are already in the catalogue, mostly via the French SILL and Comptoir catalogues. For another 22 there are public-sector forks, mirrors or images, which become candidates for inclusion; only aggregate data are published, along with integration ideas and an updated roadmap."
    },
    "commit": [
-    "hermescenter/eu-reuse-software-catalogue@c99360f765"
+    "hermescenter/eu-reuse-software-catalogue@248a86c354"
    ],
    "n_commit": 1,
    "issue": [
@@ -53,6 +53,28 @@
    "link": [
     "https://hermescenter.github.io/eu-reuse-software-catalogue/"
    ]
+  },
+  {
+   "id": "2026-12-22-eu-reuse-1",
+   "contesto": "eu-reuse",
+   "tipo": "metodo",
+   "rilevante": false,
+   "titolo": {
+    "it": "OpenTechHub: solo analisi in assenza di licenza sui dati",
+    "en": "OpenTechHub: analysis only, as no data licence was found"
+   },
+   "sintesi": {
+    "it": "Per il catalogo OpenTechHub non sono state trovate né una licenza dei dati né condizioni d'uso, quindi i suoi contenuti vengono usati solo per analisi e si pubblicano soltanto dati aggregati. Sono stati preparati l'indice del sito, una raccolta a basso impatto conservata fuori dal repository, uno script di abbinamento, la corrispondenza tra le sue 57 categorie e la tassonomia del catalogo, e una bozza di richiesta di licenza, non ancora inviata.",
+    "en": "No data licence or terms of use were found for the OpenTechHub catalogue, so its content is used for analysis only and only aggregate data are published. The work prepared the site index, a low-impact crawl stored outside the repository, a matching script, a mapping of its 57 categories to the catalogue's taxonomy, and a draft licence request, not yet sent."
+   },
+   "commit": [
+    "hermescenter/eu-reuse-software-catalogue@c99360f765"
+   ],
+   "n_commit": 1,
+   "issue": [
+    "hermescenter/eu-reuse-software-catalogue#31"
+   ],
+   "link": []
   }
  ]
 }
