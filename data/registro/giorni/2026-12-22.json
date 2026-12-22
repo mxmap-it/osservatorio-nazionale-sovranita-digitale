@@ -4,7 +4,7 @@
  "fonte": {
   "spesa-ict": "a77a22f84d2dfcc1",
   "eu-reuse": "4354bc11113ad50a",
-  "preferiamo-software-libero": "5c3ceac6b8699de5"
+  "preferiamo-software-libero": "4d4e131a341f9af0"
  },
  "voci": [
   {
@@ -84,20 +84,22 @@
    "tipo": "pubblicazione",
    "rilevante": true,
    "titolo": {
-    "it": "Software Libero Liguria si aggiunge alle associazioni a supporto dell'iniziativa",
-    "en": "Software Libero Liguria joins the associations supporting the initiative"
+    "it": "Software Libero Liguria e Open Genova APS tra le associazioni a supporto",
+    "en": "Software Libero Liguria and Open Genova APS join the supporting associations"
    },
    "sintesi": {
-    "it": "L'associazione Software Libero Liguria è stata aggiunta all'elenco delle associazioni che sostengono le richieste di equivalenti liberi nelle gare di software, sul sito e nel messaggio fissato. Si allarga così la rete di sostegno all'iniziativa.",
-    "en": "The association Software Libero Liguria has been added to the list of associations supporting the requests for free-software equivalents in software tenders, both on the website and in the pinned message. This broadens the network supporting the initiative."
+    "it": "Sul sito preferiamosoftwarelibero.it l'elenco delle associazioni che sostengono l'iniziativa si allarga a Software Libero Liguria e Open Genova APS. Software Libero Liguria è stata aggiunta anche al messaggio fissato del progetto. L'iniziativa chiede alle PA di accettare, nelle gare di software, offerte di soluzioni equivalenti libere e in riuso.",
+    "en": "On preferiamosoftwarelibero.it, the list of associations supporting the initiative now includes Software Libero Liguria and Open Genova APS. Software Libero Liguria has also been added to the project's pinned message. The initiative asks public administrations to accept offers of equivalent free and reusable solutions in software tenders."
    },
    "commit": [
     "hermescenter/preferiamosoftwarelibero@6ec9f2c338",
-    "hermescenter/preferiamosoftwarelibero@3f5d121481"
+    "hermescenter/preferiamosoftwarelibero@3f5d121481",
+    "hermescenter/preferiamosoftwarelibero@ace939f7a1"
    ],
-   "n_commit": 2,
+   "n_commit": 3,
    "issue": [
-    "hermescenter/preferiamosoftwarelibero#31"
+    "hermescenter/preferiamosoftwarelibero#31",
+    "hermescenter/preferiamosoftwarelibero#32"
    ],
    "link": [
     "https://preferiamosoftwarelibero.it/"
@@ -110,11 +112,11 @@
    "rilevante": false,
    "titolo": {
     "it": "Cruscotto: corretta la visualizzazione delle tabelle a barre",
-    "en": "Dashboard: fixed the display of bar tables"
+    "en": "Dashboard: bar-chart tables now display correctly"
    },
    "sintesi": {
-    "it": "Nel cruscotto delle risposte è stato corretto un errore nella generazione dell'HTML delle tabelle a barre, segnalato in precedenza. La correzione garantisce una visualizzazione corretta dei dati.",
-    "en": "In the responses dashboard, an error in the HTML generation of the bar tables, reported earlier, has been fixed. The fix ensures the data is displayed correctly."
+    "it": "Corretto un errore di formattazione HTML nelle tabelle a barre del cruscotto delle risposte. L'errore era stato segnalato in precedenza.",
+    "en": "Fixed an HTML formatting error in the bar-chart tables of the responses dashboard. The error had been reported earlier."
    },
    "commit": [
     "hermescenter/preferiamosoftwarelibero@f79d27a754"
