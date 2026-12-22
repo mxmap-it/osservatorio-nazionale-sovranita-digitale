@@ -4,7 +4,7 @@
  "fonte": {
   "spesa-ict": "a77a22f84d2dfcc1",
   "eu-reuse": "4354bc11113ad50a",
-  "preferiamo-software-libero": "b2b5cf93b0dc1bf7"
+  "preferiamo-software-libero": "5c3ceac6b8699de5"
  },
  "voci": [
   {
@@ -82,25 +82,48 @@
    "id": "2026-12-22-preferiamo-software-libero-1",
    "contesto": "preferiamo-software-libero",
    "tipo": "pubblicazione",
-   "rilevante": false,
+   "rilevante": true,
    "titolo": {
     "it": "Software Libero Liguria si aggiunge alle associazioni a supporto dell'iniziativa",
     "en": "Software Libero Liguria joins the associations supporting the initiative"
    },
    "sintesi": {
-    "it": "Sul sito preferiamosoftwarelibero.it l'associazione Software Libero Liguria compare ora tra le associazioni che sostengono l'iniziativa. L'iniziativa chiede alle PA di accettare soluzioni libere equivalenti nelle gare di software.",
-    "en": "On the preferiamosoftwarelibero.it website, the association Software Libero Liguria is now listed among the associations supporting the initiative. The initiative asks public administrations to accept equivalent free software solutions in software tenders."
+    "it": "L'associazione Software Libero Liguria è stata aggiunta all'elenco delle associazioni che sostengono le richieste di equivalenti liberi nelle gare di software, sul sito e nel messaggio fissato. Si allarga così la rete di sostegno all'iniziativa.",
+    "en": "The association Software Libero Liguria has been added to the list of associations supporting the requests for free-software equivalents in software tenders, both on the website and in the pinned message. This broadens the network supporting the initiative."
    },
    "commit": [
-    "hermescenter/preferiamosoftwarelibero@6ec9f2c338"
+    "hermescenter/preferiamosoftwarelibero@6ec9f2c338",
+    "hermescenter/preferiamosoftwarelibero@3f5d121481"
    ],
-   "n_commit": 1,
+   "n_commit": 2,
    "issue": [
     "hermescenter/preferiamosoftwarelibero#31"
    ],
    "link": [
     "https://preferiamosoftwarelibero.it/"
    ]
+  },
+  {
+   "id": "2026-12-22-preferiamo-software-libero-2",
+   "contesto": "preferiamo-software-libero",
+   "tipo": "bugfix",
+   "rilevante": false,
+   "titolo": {
+    "it": "Cruscotto: corretta la visualizzazione delle tabelle a barre",
+    "en": "Dashboard: fixed the display of bar tables"
+   },
+   "sintesi": {
+    "it": "Nel cruscotto delle risposte è stato corretto un errore nella generazione dell'HTML delle tabelle a barre, segnalato in precedenza. La correzione garantisce una visualizzazione corretta dei dati.",
+    "en": "In the responses dashboard, an error in the HTML generation of the bar tables, reported earlier, has been fixed. The fix ensures the data is displayed correctly."
+   },
+   "commit": [
+    "hermescenter/preferiamosoftwarelibero@f79d27a754"
+   ],
+   "n_commit": 1,
+   "issue": [
+    "hermescenter/preferiamosoftwarelibero#12"
+   ],
+   "link": []
   }
  ],
  "kpi": {
