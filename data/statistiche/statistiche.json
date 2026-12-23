@@ -1,10 +1,10 @@
 {
- "aggiornato": "2026-12-22T05:10",
+ "aggiornato": "2026-12-23T05:10",
  "dal": "2026-11-19",
- "al": "2026-12-21",
+ "al": "2026-12-22",
  "finestra": {
-  "dal": "2026-11-22",
-  "al": "2026-12-21",
+  "dal": "2026-11-23",
+  "al": "2026-12-22",
   "giorni": 30
  },
  "soglia": 5,
@@ -150,16 +150,20 @@
     [
      "2026-12-21",
      3
+    ],
+    [
+     "2026-12-22",
+     1
     ]
    ],
-   "ultimi_7": 35,
-   "precedenti_7": 90,
+   "ultimi_7": 29,
+   "precedenti_7": 92,
    "ultimi_30": 271,
-   "totale": 289,
+   "totale": 290,
    "pagine": [
     {
      "path": "/",
-     "n": 118,
+     "n": 117,
      "titolo": "Osservatorio Nazionale Sovranità Digitale — Posta elettronica della PA italiana",
      "url": "https://mxmap.it/"
     },
@@ -206,7 +210,7 @@
      "url": "https://mxmap.it/aree/veneto/pd/san-giorgio-delle-pertiche"
     }
    ],
-   "pagine_altro": 49
+   "pagine_altro": 50
   },
   {
    "host": "osservatorio.mxmap.it",
@@ -349,10 +353,14 @@
     [
      "2026-12-21",
      4
+    ],
+    [
+     "2026-12-22",
+     0
     ]
    ],
-   "ultimi_7": 23,
-   "precedenti_7": 30,
+   "ultimi_7": 19,
+   "precedenti_7": 33,
    "ultimi_30": 116,
    "totale": 142,
    "pagine": [
@@ -536,6 +544,10 @@
     [
      "2026-12-21",
      3
+    ],
+    [
+     "2026-12-22",
+     0
     ]
    ],
    "ultimi_7": 7,
@@ -565,16 +577,16 @@
    "pagine_altro": 21
   }
  ],
- "altri_host_30": 380,
+ "altri_host_30": 451,
  "fonti": {
   "voci": [
    {
     "nome": "diretto",
-    "n": 514
+    "n": 537
    },
    {
     "nome": "valutazionecomparativa.it",
-    "n": 72
+    "n": 79
    },
    {
     "nome": "mxmap.it",
@@ -582,19 +594,19 @@
    },
    {
     "nome": "osservatorio.mxmap.it",
+    "n": 41
+   },
+   {
+    "nome": "eureuse.eu",
     "n": 40
+   },
+   {
+    "nome": "linkedin.com",
+    "n": 36
    },
    {
     "nome": "informapirata.it",
     "n": 28
-   },
-   {
-    "nome": "linkedin.com",
-    "n": 25
-   },
-   {
-    "nome": "eureuse.eu",
-    "n": 15
    },
    {
     "nome": "analisi-spesa-ict.mxmap.it",
@@ -615,21 +627,25 @@
    {
     "nome": "hermescenter.github.io",
     "n": 7
+   },
+   {
+    "nome": "forum.italia.it",
+    "n": 6
    }
   ],
-  "altro": 22,
-  "totale": 827
+  "altro": 20,
+  "totale": 898
  },
  "paesi": {
   "voci": [
    {
     "nome": "Italia",
-    "n": 465,
+    "n": 511,
     "nome_en": "Italy"
    },
    {
     "nome": "Stati Uniti",
-    "n": 185,
+    "n": 193,
     "nome_en": "United States"
    },
    {
@@ -639,23 +655,28 @@
    },
    {
     "nome": "The Netherlands",
-    "n": 19,
+    "n": 25,
     "nome_en": "The Netherlands"
    },
    {
     "nome": "Germania",
-    "n": 10,
+    "n": 23,
     "nome_en": "Germany"
    },
    {
     "nome": "Canada",
-    "n": 10,
+    "n": 13,
     "nome_en": "Canada"
    },
    {
     "nome": "Finlandia",
     "n": 9,
     "nome_en": "Finland"
+   },
+   {
+    "nome": "Svezia",
+    "n": 9,
+    "nome_en": "Sweden"
    },
    {
     "nome": "Singapore",
@@ -683,23 +704,18 @@
     "nome_en": "Australia"
    },
    {
-    "nome": "Ungheria",
-    "n": 5,
-    "nome_en": "Hungary"
-   },
-   {
-    "nome": "Brasile",
-    "n": 5,
-    "nome_en": "Brazil"
-   },
-   {
     "nome": "Norvegia",
-    "n": 5,
+    "n": 7,
     "nome_en": "Norway"
+   },
+   {
+    "nome": "Svizzera",
+    "n": 6,
+    "nome_en": "Switzerland"
    }
   ],
-  "altro": 47,
-  "totale": 827
+  "altro": 58,
+  "totale": 921
  },
  "regioni_visitatori": {
   "voci": [],
@@ -710,36 +726,36 @@
   "voci": [
    {
     "nome": "computer",
-    "n": 425,
+    "n": 441,
     "nome_en": "computer"
    },
    {
     "nome": "telefono",
-    "n": 271,
+    "n": 334,
     "nome_en": "phone"
    },
    {
     "nome": "tablet",
-    "n": 127,
+    "n": 142,
     "nome_en": "tablet"
    }
   ],
   "altro": 0,
-  "totale": 823
+  "totale": 917
  },
  "browser": {
   "voci": [
    {
     "nome": "Chrome",
-    "n": 524
+    "n": 551
    },
    {
     "nome": "Safari",
-    "n": 191
+    "n": 246
    },
    {
     "nome": "Firefox",
-    "n": 98
+    "n": 110
    },
    {
     "nome": "Edge",
@@ -747,44 +763,44 @@
    }
   ],
   "altro": 2,
-  "totale": 827
+  "totale": 921
  },
  "sistemi": {
   "voci": [
    {
     "nome": "Windows",
-    "n": 259
+    "n": 265
    },
    {
     "nome": "iOS",
-    "n": 168
+    "n": 208
    },
    {
     "nome": "Android",
-    "n": 146
+    "n": 170
    },
    {
     "nome": "Linux",
-    "n": 135
+    "n": 140
    },
    {
     "nome": "macOS",
-    "n": 119
+    "n": 138
    }
   ],
   "altro": 0,
-  "totale": 827
+  "totale": 921
  },
  "mxmap": {
   "tipi_pagina": {
-   "mappa": 124,
+   "mappa": 123,
    "altre": 103,
-   "aree": 25,
+   "aree": 26,
    "ente": 19
   },
   "visite_pagine_ente": 19,
   "enti_distinti": 19,
-  "enti_totali": 22937,
+  "enti_totali": 22939,
   "per_regione": [
    {
     "nome": "Veneto",
