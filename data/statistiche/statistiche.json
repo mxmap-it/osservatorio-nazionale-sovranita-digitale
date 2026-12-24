@@ -1,10 +1,10 @@
 {
- "aggiornato": "2026-12-23T05:10",
+ "aggiornato": "2026-12-24T05:10",
  "dal": "2026-11-19",
- "al": "2026-12-22",
+ "al": "2026-12-23",
  "finestra": {
-  "dal": "2026-11-23",
-  "al": "2026-12-22",
+  "dal": "2026-11-24",
+  "al": "2026-12-23",
   "giorni": 30
  },
  "soglia": 5,
@@ -154,16 +154,20 @@
     [
      "2026-12-22",
      1
+    ],
+    [
+     "2026-12-23",
+     5
     ]
    ],
    "ultimi_7": 29,
-   "precedenti_7": 92,
-   "ultimi_30": 271,
-   "totale": 290,
+   "precedenti_7": 84,
+   "ultimi_30": 272,
+   "totale": 296,
    "pagine": [
     {
      "path": "/",
-     "n": 117,
+     "n": 115,
      "titolo": "Osservatorio Nazionale Sovranità Digitale — Posta elettronica della PA italiana",
      "url": "https://mxmap.it/"
     },
@@ -187,13 +191,13 @@
     },
     {
      "path": "/report.html",
-     "n": 9,
+     "n": 8,
      "titolo": "Report — Stato della sovranità digitale della posta elettronica della PA italiana",
      "url": "https://mxmap.it/report.html"
     },
     {
      "path": "/statistiche.html",
-     "n": 8,
+     "n": 7,
      "titolo": "Statistiche — Osservatorio Nazionale Sovranità Digitale · Sovranità digitale della posta della PA italiana",
      "url": "https://mxmap.it/statistiche.html"
     },
@@ -210,7 +214,7 @@
      "url": "https://mxmap.it/aree/veneto/pd/san-giorgio-delle-pertiche"
     }
    ],
-   "pagine_altro": 50
+   "pagine_altro": 55
   },
   {
    "host": "osservatorio.mxmap.it",
@@ -357,12 +361,16 @@
     [
      "2026-12-22",
      0
+    ],
+    [
+     "2026-12-23",
+     2
     ]
    ],
-   "ultimi_7": 19,
-   "precedenti_7": 33,
+   "ultimi_7": 7,
+   "precedenti_7": 44,
    "ultimi_30": 116,
-   "totale": 142,
+   "totale": 144,
    "pagine": [
     {
      "path": "/",
@@ -371,16 +379,16 @@
      "url": "https://osservatorio.mxmap.it/"
     },
     {
-     "path": "/registro",
-     "n": 10,
-     "titolo": "Registro attività | Osservatorio Nazionale Sovranità Digitale",
-     "url": "https://osservatorio.mxmap.it/registro"
-    },
-    {
      "path": "/decisori",
      "n": 10,
      "titolo": "Per i Decisori | Osservatorio Nazionale Sovranità Digitale",
      "url": "https://osservatorio.mxmap.it/decisori"
+    },
+    {
+     "path": "/registro",
+     "n": 9,
+     "titolo": "Registro attività | Osservatorio Nazionale Sovranità Digitale",
+     "url": "https://osservatorio.mxmap.it/registro"
     },
     {
      "path": "/statistiche",
@@ -401,7 +409,7 @@
      "url": "https://osservatorio.mxmap.it/psn"
     }
    ],
-   "pagine_altro": 24
+   "pagine_altro": 25
   },
   {
    "host": "analisi-spesa-ict.mxmap.it",
@@ -548,10 +556,14 @@
     [
      "2026-12-22",
      0
+    ],
+    [
+     "2026-12-23",
+     0
     ]
    ],
-   "ultimi_7": 7,
-   "precedenti_7": 13,
+   "ultimi_7": 6,
+   "precedenti_7": 10,
    "ultimi_30": 60,
    "totale": 70,
    "pagine": [
@@ -577,12 +589,16 @@
    "pagine_altro": 21
   }
  ],
- "altri_host_30": 451,
+ "altri_host_30": 561,
  "fonti": {
   "voci": [
    {
     "nome": "diretto",
-    "n": 537
+    "n": 572
+   },
+   {
+    "nome": "eureuse.eu",
+    "n": 93
    },
    {
     "nome": "valutazionecomparativa.it",
@@ -590,19 +606,15 @@
    },
    {
     "nome": "mxmap.it",
-    "n": 61
-   },
-   {
-    "nome": "osservatorio.mxmap.it",
-    "n": 41
-   },
-   {
-    "nome": "eureuse.eu",
-    "n": 40
+    "n": 62
    },
    {
     "nome": "linkedin.com",
-    "n": 36
+    "n": 48
+   },
+   {
+    "nome": "osservatorio.mxmap.it",
+    "n": 42
    },
    {
     "nome": "informapirata.it",
@@ -611,6 +623,10 @@
    {
     "nome": "analisi-spesa-ict.mxmap.it",
     "n": 14
+   },
+   {
+    "nome": "forum.italia.it",
+    "n": 12
    },
    {
     "nome": "Google",
@@ -622,51 +638,72 @@
    },
    {
     "nome": "aocr.org",
-    "n": 8
+    "n": 9
    },
    {
     "nome": "hermescenter.github.io",
     "n": 7
-   },
-   {
-    "nome": "forum.italia.it",
-    "n": 6
    }
   ],
-  "altro": 20,
-  "totale": 898
+  "altro": 22,
+  "totale": 1009
  },
  "paesi": {
   "voci": [
    {
     "nome": "Italia",
-    "n": 511,
+    "n": 546,
     "nome_en": "Italy"
    },
    {
     "nome": "Stati Uniti",
-    "n": 193,
+    "n": 203,
     "nome_en": "United States"
    },
    {
     "nome": "Cina",
-    "n": 30,
+    "n": 32,
     "nome_en": "China"
    },
    {
     "nome": "The Netherlands",
-    "n": 25,
+    "n": 28,
     "nome_en": "The Netherlands"
    },
    {
     "nome": "Germania",
-    "n": 23,
+    "n": 28,
     "nome_en": "Germany"
    },
    {
     "nome": "Canada",
-    "n": 13,
+    "n": 15,
     "nome_en": "Canada"
+   },
+   {
+    "nome": "Norvegia",
+    "n": 14,
+    "nome_en": "Norway"
+   },
+   {
+    "nome": "Giappone",
+    "n": 13,
+    "nome_en": "Japan"
+   },
+   {
+    "nome": "Regno Unito",
+    "n": 12,
+    "nome_en": "United Kingdom"
+   },
+   {
+    "nome": "Svezia",
+    "n": 12,
+    "nome_en": "Sweden"
+   },
+   {
+    "nome": "Francia",
+    "n": 10,
+    "nome_en": "France"
    },
    {
     "nome": "Finlandia",
@@ -674,24 +711,9 @@
     "nome_en": "Finland"
    },
    {
-    "nome": "Svezia",
-    "n": 9,
-    "nome_en": "Sweden"
-   },
-   {
     "nome": "Singapore",
     "n": 8,
     "nome_en": "Singapore"
-   },
-   {
-    "nome": "Regno Unito",
-    "n": 8,
-    "nome_en": "United Kingdom"
-   },
-   {
-    "nome": "Francia",
-    "n": 7,
-    "nome_en": "France"
    },
    {
     "nome": "Austria",
@@ -702,20 +724,10 @@
     "nome": "Australia",
     "n": 7,
     "nome_en": "Australia"
-   },
-   {
-    "nome": "Norvegia",
-    "n": 7,
-    "nome_en": "Norway"
-   },
-   {
-    "nome": "Svizzera",
-    "n": 6,
-    "nome_en": "Switzerland"
    }
   ],
-  "altro": 58,
-  "totale": 921
+  "altro": 66,
+  "totale": 1010
  },
  "regioni_visitatori": {
   "voci": [],
@@ -726,76 +738,76 @@
   "voci": [
    {
     "nome": "computer",
-    "n": 441,
+    "n": 481,
     "nome_en": "computer"
    },
    {
     "nome": "telefono",
-    "n": 334,
+    "n": 375,
     "nome_en": "phone"
    },
    {
     "nome": "tablet",
-    "n": 142,
+    "n": 150,
     "nome_en": "tablet"
    }
   ],
   "altro": 0,
-  "totale": 917
+  "totale": 1006
  },
  "browser": {
   "voci": [
    {
     "nome": "Chrome",
-    "n": 551
+    "n": 616
    },
    {
     "nome": "Safari",
-    "n": 246
+    "n": 264
    },
    {
     "nome": "Firefox",
-    "n": 110
+    "n": 113
    },
    {
     "nome": "Edge",
-    "n": 12
+    "n": 15
    }
   ],
   "altro": 2,
-  "totale": 921
+  "totale": 1010
  },
  "sistemi": {
   "voci": [
    {
     "nome": "Windows",
-    "n": 265
+    "n": 304
    },
    {
     "nome": "iOS",
-    "n": 208
+    "n": 225
    },
    {
     "nome": "Android",
-    "n": 170
+    "n": 195
    },
    {
     "nome": "Linux",
-    "n": 140
+    "n": 145
    },
    {
     "nome": "macOS",
-    "n": 138
+    "n": 141
    }
   ],
   "altro": 0,
-  "totale": 921
+  "totale": 1010
  },
  "mxmap": {
   "tipi_pagina": {
-   "mappa": 123,
+   "mappa": 121,
    "altre": 103,
-   "aree": 26,
+   "aree": 29,
    "ente": 19
   },
   "visite_pagine_ente": 19,
