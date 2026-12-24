@@ -2,7 +2,8 @@
  "data": "2026-12-24",
  "settimana": "2026-W52",
  "fonte": {
-  "spesa-ict": "c63e62517d0505f7"
+  "spesa-ict": "c63e62517d0505f7",
+  "eu-reuse": "9c8ec1f85681d837"
  },
  "voci": [
   {
@@ -27,6 +28,81 @@
    ],
    "link": [
     "https://analisi-spesa-ict.mxmap.it/"
+   ]
+  },
+  {
+   "id": "2026-12-24-eu-reuse-1",
+   "contesto": "eu-reuse",
+   "tipo": "metodo",
+   "rilevante": true,
+   "titolo": {
+    "it": "Profilo minimo di federazione per i cataloghi e verifica di quanto ciascuna fonte è pronta",
+    "en": "Minimum federation profile for catalogues and check of how ready each source is"
+   },
+   "sintesi": {
+    "it": "È stato definito un profilo minimo per federare i cataloghi di software pubblico: 8 requisiti obbligatori e 5 raccomandati, collegati ai criteri dell'audit, insieme a ciò che l'aggregatore si impegna a dare in cambio. Ogni fonte è stata valutata: nessuna è ancora pronta, 5 sono da verificare, 41 sono vicine al profilo e 10 sono lontane. I risultati sono pubblicati nella nuova pagina /en/federation/ e nel file api/federation-readiness.json.",
+    "en": "A minimum profile for federating public software catalogues has been defined: 8 mandatory and 5 recommended requirements, linked to the audit criteria, together with what the aggregator commits to provide in return. Each source has been assessed: none is ready yet, 5 are to be verified, 41 are close to the profile and 10 are far from it. The results are published on the new page /en/federation/ and in the file api/federation-readiness.json."
+   },
+   "commit": [
+    "hermescenter/eu-reuse-software-catalogue@d2e171937d"
+   ],
+   "n_commit": 1,
+   "issue": [
+    "hermescenter/eu-reuse-software-catalogue#27",
+    "hermescenter/eu-reuse-software-catalogue#35",
+    "hermescenter/eu-reuse-software-catalogue#36"
+   ],
+   "link": [
+    "https://hermescenter.github.io/eu-reuse-software-catalogue/"
+   ]
+  },
+  {
+   "id": "2026-12-24-eu-reuse-2",
+   "contesto": "eu-reuse",
+   "tipo": "dati",
+   "rilevante": true,
+   "titolo": {
+    "it": "Ricerca di nuove fonti per paese: primo giro sulla Slovenia, 32 software aggiunti",
+    "en": "Country-by-country search for new sources: first round on Slovenia, 32 software items added"
+   },
+   "sintesi": {
+    "it": "È partita una ricerca sistematica di nuove fonti, a rotazione su 27 paesi più il livello UE, iniziando da quelli con meno schede (dalla Slovenia con 2 alla Francia con 19.971). Il primo giro sulla Slovenia ha prodotto 20 segnalazioni verificate, da cui sono emerse 45 indicazioni di software confermate e 32 nuove schede; due fonti sono state proposte per la raccolta periodica. La verifica ora legge anche i documenti PDF, DOCX e ODT, che nel primo giro non erano stati letti (3 casi).",
+    "en": "A systematic search for new sources has started, rotating across 27 countries plus the EU level, beginning with those with the fewest records (from Slovenia with 2 to France with 19,971). The first round on Slovenia produced 20 verified leads, yielding 45 confirmed software claims and 32 new records; two sources have been proposed for regular harvesting. The review now also reads PDF, DOCX and ODT documents, which were not read in the first round (3 cases)."
+   },
+   "commit": [
+    "hermescenter/eu-reuse-software-catalogue@32470c4087",
+    "hermescenter/eu-reuse-software-catalogue@bf6ff90885",
+    "hermescenter/eu-reuse-software-catalogue@9ed4c65567"
+   ],
+   "n_commit": 3,
+   "issue": [
+    "hermescenter/eu-reuse-software-catalogue#36"
+   ],
+   "link": []
+  },
+  {
+   "id": "2026-12-24-eu-reuse-3",
+   "contesto": "eu-reuse",
+   "tipo": "documentazione",
+   "rilevante": true,
+   "titolo": {
+    "it": "Dizionario dei dati e istruzioni per riprodurre l'indice, ora a 42.990 schede software",
+    "en": "Data dictionary and instructions to reproduce the index, now at 42,990 software records"
+   },
+   "sintesi": {
+    "it": "I file pubblicati sono ora descritti da 16 schemi formali con la spiegazione di ogni campo, controllati automaticamente a ogni aggiornamento e consultabili su eureuse.eu/schemas/. Le nuove pagine /en/data/ e /en/reproduce/ spiegano i dati e come rifare il calcolo in modo indipendente. Dopo il primo giro di ricerca l'indice conta 42.990 schede software.",
+    "en": "The published files are now described by 16 formal schemas with an explanation of each field, checked automatically at every update and available at eureuse.eu/schemas/. The new pages /en/data/ and /en/reproduce/ explain the data and how to redo the computation independently. After the first search round the index counts 42,990 software records."
+   },
+   "commit": [
+    "hermescenter/eu-reuse-software-catalogue@45070f5960"
+   ],
+   "n_commit": 1,
+   "issue": [
+    "hermescenter/eu-reuse-software-catalogue#28",
+    "hermescenter/eu-reuse-software-catalogue#36"
+   ],
+   "link": [
+    "https://hermescenter.github.io/eu-reuse-software-catalogue/"
    ]
   }
  ]

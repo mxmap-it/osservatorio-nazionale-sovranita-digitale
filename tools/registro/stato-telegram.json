@@ -1227,7 +1227,12 @@
   "hermescenter/preferiamosoftwarelibero@d1bb9cf8d0",
   "hermescenter/eu-reuse-software-catalogue@248a86c354",
   "hermescenter/preferiamosoftwarelibero@6ec9f2c338",
-  "hermescenter/preferiamosoftwarelibero@3f5d121481"
+  "hermescenter/preferiamosoftwarelibero@3f5d121481",
+  "hermescenter/eu-reuse-software-catalogue@d2e171937d",
+  "hermescenter/eu-reuse-software-catalogue@32470c4087",
+  "hermescenter/eu-reuse-software-catalogue@bf6ff90885",
+  "hermescenter/eu-reuse-software-catalogue@9ed4c65567",
+  "hermescenter/eu-reuse-software-catalogue@45070f5960"
  ],
  "voci_postate": [
   "2026-05-02-mxmap-1",
@@ -1698,7 +1703,10 @@
   "2026-12-21-eu-reuse-3",
   "2026-12-21-preferiamo-software-libero-1",
   "2026-12-22-eu-reuse-2",
-  "2026-12-22-preferiamo-software-libero-1"
+  "2026-12-22-preferiamo-software-libero-1",
+  "2026-12-24-eu-reuse-1",
+  "2026-12-24-eu-reuse-2",
+  "2026-12-24-eu-reuse-3"
  ],
  "giornaliero": "2026-12-22",
  "settimanale": "2026-W51"
