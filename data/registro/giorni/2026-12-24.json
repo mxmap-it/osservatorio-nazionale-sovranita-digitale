@@ -3,7 +3,8 @@
  "settimana": "2026-W52",
  "fonte": {
   "spesa-ict": "c63e62517d0505f7",
-  "eu-reuse": "9c8ec1f85681d837"
+  "eu-reuse": "9c8ec1f85681d837",
+  "opensource1st": "841803a9b11121ff"
  },
  "voci": [
   {
@@ -103,6 +104,105 @@
    ],
    "link": [
     "https://hermescenter.github.io/eu-reuse-software-catalogue/"
+   ]
+  },
+  {
+   "id": "2026-12-24-opensource1st-1",
+   "contesto": "opensource1st",
+   "tipo": "pubblicazione",
+   "rilevante": true,
+   "titolo": {
+    "it": "Nuova sezione: osservatorio europeo dei controlli pubblici su 32 giurisdizioni",
+    "en": "New section: European public audit observatory covering 32 jurisdictions"
+   },
+   "sintesi": {
+    "it": "La base di conoscenza ricevuta il 22/12/2026 è stata integrata per intero, con verifica dell'integrità dei file: 32 giurisdizioni, 75 istituzioni di controllo, 79 casi di audit classificati su una scala di prova in sette gradi, 397 fonti e 31 studi. Il sito ha ora una pagina /en/audit/ con filtri per giurisdizione, tipo di fonte e grado di prova, una pagina per ciascuna delle 32 giurisdizioni e dati aperti via API.",
+    "en": "The knowledge base received on 22/12/2026 has been integrated in full, with file integrity checks: 32 jurisdictions, 75 audit institutions, 79 audit cases graded on a seven-step evidence ladder, 397 sources and 31 studies. The site now has an /en/audit/ page with filters by jurisdiction, source type and evidence step, a page for each of the 32 jurisdictions, and open data via API."
+   },
+   "commit": [
+    "hermescenter/opensource1st@ce23f5f62e"
+   ],
+   "n_commit": 1,
+   "issue": [
+    "hermescenter/opensource1st#21"
+   ],
+   "link": [
+    "https://hermescenter.github.io/opensource1st/"
+   ]
+  },
+  {
+   "id": "2026-12-24-opensource1st-2",
+   "contesto": "opensource1st",
+   "tipo": "analisi",
+   "rilevante": true,
+   "titolo": {
+    "it": "Due cicli di verifica dei 79 casi di audit sulle fonti primarie: nessun caso smentito",
+    "en": "Two review rounds of the 79 audit cases against primary sources: no case contradicted"
+   },
+   "sintesi": {
+    "it": "Agenti automatici hanno riletto ogni caso sul testo originale; dopo il secondo ciclo 52 casi risultano confermati, 24 confermati in parte con correzioni, 3 non accessibili e nessuno smentito, e 343 delle 391 fonti sono raggiungibili. Delle 72 lacune individuate, 28 sono state chiuse, 38 ristrette e 6 restano aperte. Sono emersi 32 nuovi precedenti candidati; i risultati di questi passaggi automatici sono segnalati come non ancora rivisti da una persona.",
+    "en": "Automated agents re-read every case against the original text; after the second round 52 cases are confirmed, 24 partly confirmed with corrections, 3 not accessible and none contradicted, and 343 of the 391 sources are reachable. Of the 72 gaps identified, 28 have been closed, 38 narrowed and 6 remain open. The review surfaced 32 new candidate precedents; the results of these automated runs are flagged as not yet reviewed by a person."
+   },
+   "commit": [
+    "hermescenter/opensource1st@85e4eac5cc",
+    "hermescenter/opensource1st@9cdb33a7cc"
+   ],
+   "n_commit": 2,
+   "issue": [
+    "hermescenter/opensource1st#21"
+   ],
+   "link": [
+    "https://hermescenter.github.io/opensource1st/"
+   ]
+  },
+  {
+   "id": "2026-12-24-opensource1st-3",
+   "contesto": "opensource1st",
+   "tipo": "pubblicazione",
+   "rilevante": true,
+   "titolo": {
+    "it": "Sezione audit tradotta in inglese e annunciata in tutte le 24 edizioni linguistiche",
+    "en": "Audit section translated into English and announced in all 24 language editions"
+   },
+   "sintesi": {
+    "it": "Sono stati tradotti dall'italiano all'inglese 1.664 testi, con l'originale visibile sotto ciascuno, e la sezione «Audit pubblico» compare nel menu di tutte le 24 edizioni linguistiche, con 14 correzioni linguistiche dopo una seconda revisione. Sono state inoltre risolte alcune incongruenze tra i dati: per esempio l'importo francese di 130 milioni di euro è ora presentato come tetto previsto, con la relativa precisazione.",
+    "en": "1,664 texts have been translated from Italian into English, with the original shown under each one, and the 'Public audit' section appears in the menu of all 24 language editions, with 14 language fixes after a second review. Some inconsistencies in the data have also been resolved: for example, the French figure of EUR 130 million is now presented as a prospective ceiling, with its qualification."
+   },
+   "commit": [
+    "hermescenter/opensource1st@a8dfe5e429",
+    "hermescenter/opensource1st@da2847ac11"
+   ],
+   "n_commit": 2,
+   "issue": [
+    "hermescenter/opensource1st#21"
+   ],
+   "link": [
+    "https://hermescenter.github.io/opensource1st/"
+   ]
+  },
+  {
+   "id": "2026-12-24-opensource1st-4",
+   "contesto": "opensource1st",
+   "tipo": "dati",
+   "rilevante": true,
+   "titolo": {
+    "it": "Accolti i 32 nuovi precedenti; aggiunta all'analisi italiana la Determinazione AgID 260/2020",
+    "en": "32 new precedents accepted; AgID Determinazione 260/2020 added to the Italian analysis"
+   },
+   "sintesi": {
+    "it": "Il curatore ha accolto tutti i 32 nuovi precedenti, ora mostrati nella sezione audit e nelle pagine dei paesi. Le cifre lette con riconoscimento ottico nei rapporti di Romania e Polonia sono state ricontrollate sulle immagini delle pagine e corrispondono. L'analisi italiana include ora la Determinazione AgID 260/2020 (Bolzano), con una questione aperta sul seguito dato all'atto.",
+    "en": "The maintainer accepted all 32 new precedents, now shown in the audit section and on the country pages. Figures read by optical character recognition in the Romanian and Polish reports were re-checked against the page images and match. The Italian analysis now includes AgID Determinazione 260/2020 (Bolzano), with an open question on the follow-up to the measure."
+   },
+   "commit": [
+    "hermescenter/opensource1st@061d58152b",
+    "hermescenter/opensource1st@fa10a6fa21"
+   ],
+   "n_commit": 2,
+   "issue": [
+    "hermescenter/opensource1st#21"
+   ],
+   "link": [
+    "https://hermescenter.github.io/opensource1st/"
    ]
   }
  ],
