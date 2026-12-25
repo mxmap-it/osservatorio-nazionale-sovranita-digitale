@@ -3,7 +3,7 @@
  "settimana": "2026-W52",
  "fonte": {
   "spesa-ict": "4df605103d895dad",
-  "eu-reuse": "d26f5e21219333be"
+  "eu-reuse": "fb39f9107091b118"
  },
  "voci": [
   {
@@ -36,12 +36,12 @@
    "tipo": "dati",
    "rilevante": true,
    "titolo": {
-    "it": "Aggiunte le fonti svizzere: il catalogo sale a 45.369 schede software",
-    "en": "Swiss sources added: the catalogue grows to 45,369 software records"
+    "it": "Aggiunte due fonti svizzere: opencode.swiss e il catalogo federale OSS-Katalog",
+    "en": "Two Swiss sources added: opencode.swiss and the federal OSS-Katalog"
    },
    "sintesi": {
-    "it": "Entrano due fonti svizzere: il mirror di scoperta opencode.swiss (2.438 mirror) e il catalogo OSS federale opensource.admin.ch (187 voci), che usa la stessa interfaccia di Developers Italia. Essendo fuori dall'UE, contano solo nei totali del software. Nell'audit dei cataloghi, ora a 58 fonti, l'OSS-Katalog ottiene 67/100 (vicino alla soglia) e opencode.swiss 53/100 (lontano), con lacune indicate per singolo requisito.",
-    "en": "Two Swiss sources are added: the opencode.swiss discovery mirror (2,438 mirrors) and the federal OSS catalogue opensource.admin.ch (187 entries), which uses the same interface as Developers Italia. Being outside the EU, they count only in software totals. In the catalogue audit, now covering 58 sources, the OSS-Katalog scores 67/100 (close to the threshold) and opencode.swiss 53/100 (far), with gaps listed per requirement."
+    "it": "L'indice include ora il mirror di opencode.swiss (2.438 repository) e il catalogo federale opensource.admin.ch (187 voci). Le fonti svizzere sono extra-UE e contano solo nei totali del software, ora 45.369 record. Nell'audit dei cataloghi, che sale a 58 fonti, l'OSS-Katalog ottiene 67/100 (vicino al profilo) e opencode.swiss 53/100 (lontano).",
+    "en": "The index now includes the opencode.swiss mirror (2,438 repositories) and the federal catalogue opensource.admin.ch (187 entries). The Swiss sources are non-EU and count only in software totals, now 45,369 records. In the catalogue audit, which grows to 58 sources, the OSS-Katalog scores 67/100 (close to the profile) and opencode.swiss 53/100 (far)."
    },
    "commit": [
     "hermescenter/eu-reuse-software-catalogue@3e17915c90",
@@ -61,12 +61,12 @@
    "tipo": "metodo",
    "rilevante": true,
    "titolo": {
-    "it": "Per ogni scheda si registra chi l'ha scritta e perché è nel catalogo",
-    "en": "Each listing now records who wrote it and why it is in the catalogue"
+    "it": "Origine di ogni scheda: chi ha scritto il record e perché è elencato",
+    "en": "Origin of every listing: who wrote the record and why it is listed"
    },
    "sintesi": {
-    "it": "Ogni scheda indica ora la propria origine (indirizzo dichiarato o luogo di raccolta: affermazione, osservazione, non risolta) e il motivo di ammissione; le copie sono collegate all'originale senza fondere né rimuovere nulla. I due nuovi requisiti entrano nel profilo di federazione: mancano in 11 fonti, ma i livelli assegnati restano invariati. È disponibile un riepilogo pubblico in api/origin-summary.json.",
-    "en": "Each listing now states its origin (declared address or fetch location: assertion, observation, unresolved) and its admission basis; copies are linked to the original without merging or removing anything. The two new requirements enter the federation profile: they are missing in 11 sources, but assigned levels are unchanged. A public summary is available in api/origin-summary.json."
+    "it": "Per ogni scheda il catalogo registra ora chi ne ha scritto il contenuto (dichiarato, osservato o non risolto) e su quale base è stata ammessa. Le copie vengono collegate all'originale senza fondere né rimuovere nulla. Il nuovo criterio entra nel profilo di federazione: manca in 11 fonti, ma i livelli di prontezza restano invariati. È pubblicato un riepilogo in api/origin-summary.json.",
+    "en": "For every listing the catalogue now records who wrote its content (declared, observed or unresolved) and on what basis it was admitted. Copies are linked to the original without merging or removing anything. The new criterion enters the federation profile: it is missing in 11 sources, but readiness levels are unchanged. A summary is published in api/origin-summary.json."
    },
    "commit": [
     "hermescenter/eu-reuse-software-catalogue@45fb855a9b"
@@ -86,12 +86,12 @@
    "tipo": "sviluppo",
    "rilevante": false,
    "titolo": {
-    "it": "Avviata la misura della divergenza dei fork dal progetto originale",
-    "en": "Measurement of fork divergence from the original project started"
+    "it": "Primo passo per misurare quanto i fork si discostano dal progetto originale",
+    "en": "First step to measure how far forks diverge from the original project"
    },
    "sintesi": {
-    "it": "Una prima fase, senza modelli linguistici, conta per 1.932 fork GitHub dichiarati quanti commit sono avanti o indietro rispetto al progetto originale, con ritmo lento e possibilità di ripresa. È il primo passo verso uno strumento che favorisca il rientro delle modifiche nel progetto comune; la roadmap è stata aggiornata, anche con il monitoraggio degli acquisti e FOSDEM.",
-    "en": "A first phase, without language models, counts for 1,932 declared GitHub forks how many commits they are ahead of or behind the original project, at a slow, resumable pace. It is the first step towards a tool encouraging changes to flow back into the shared project; the roadmap was updated, including procurement monitoring and FOSDEM."
+    "it": "Uno script, senza uso di modelli linguistici, conta i commit avanti e indietro rispetto all'originale per 1.932 fork GitHub dichiarati. È la fase 0 di un lavoro più ampio, che punta a favorire il ricongiungimento delle modifiche fatte nel riuso.",
+    "en": "A script, without the use of language models, counts commits ahead of and behind the original for 1,932 declared GitHub forks. It is phase 0 of a broader effort aimed at encouraging changes made during reuse to be merged back."
    },
    "commit": [
     "hermescenter/eu-reuse-software-catalogue@25f9f79956"
@@ -107,6 +107,29 @@
   {
    "id": "2026-12-25-eu-reuse-4",
    "contesto": "eu-reuse",
+   "tipo": "sviluppo",
+   "rilevante": false,
+   "titolo": {
+    "it": "Ricerca delle forge di codice delle società informatiche in-house che non ne hanno",
+    "en": "Search for code forges of in-house IT companies with none recorded"
+   },
+   "sintesi": {
+    "it": "Per le società in-house senza una forge registrata, una prima ricerca senza modelli linguistici cerca forge self-hosted, gruppi gitlab.com e organizzazioni GitHub. Queste ultime sono accettate solo se corrispondono al dominio del sito o dell'e-mail dichiarati. Le corrispondenze basate solo sul nome restano candidate da verificare.",
+    "en": "For in-house companies with no recorded forge, a first search without language models looks for self-hosted forges, gitlab.com groups and GitHub organisations. The latter are accepted only if they match the declared website or e-mail domain. Matches based only on the name remain candidates to be verified."
+   },
+   "commit": [
+    "hermescenter/eu-reuse-software-catalogue@771686d92d"
+   ],
+   "n_commit": 1,
+   "issue": [
+    "hermescenter/eu-reuse-software-catalogue#30",
+    "hermescenter/eu-reuse-software-catalogue#41"
+   ],
+   "link": []
+  },
+  {
+   "id": "2026-12-25-eu-reuse-5",
+   "contesto": "eu-reuse",
    "tipo": "documentazione",
    "rilevante": false,
    "titolo": {
@@ -114,8 +137,8 @@
     "en": "Roadmap: reflections on complementarity with opencode.swiss and publiccode-metadata"
    },
    "sintesi": {
-    "it": "Annotate nella roadmap alcune riflessioni su come il catalogo possa integrarsi con opencode.swiss e publiccode-metadata; nessuna decisione presa.",
-    "en": "The roadmap records some reflections on how the catalogue could complement opencode.swiss and publiccode-metadata; no decisions were taken."
+    "it": "La roadmap raccoglie alcune riflessioni su come il catalogo possa integrarsi con opencode.swiss e con publiccode-metadata. Per ora non è stata presa alcuna decisione.",
+    "en": "The roadmap collects some reflections on how the catalogue could fit together with opencode.swiss and publiccode-metadata. No decisions have been taken yet."
    },
    "commit": [
     "hermescenter/eu-reuse-software-catalogue@4e14e3edf4"
