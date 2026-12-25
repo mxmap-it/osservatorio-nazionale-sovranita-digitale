@@ -1,10 +1,10 @@
 {
- "aggiornato": "2026-12-24T05:10",
+ "aggiornato": "2026-12-25T05:10",
  "dal": "2026-11-19",
- "al": "2026-12-23",
+ "al": "2026-12-24",
  "finestra": {
-  "dal": "2026-11-24",
-  "al": "2026-12-23",
+  "dal": "2026-11-25",
+  "al": "2026-12-24",
   "giorni": 30
  },
  "soglia": 5,
@@ -158,16 +158,20 @@
     [
      "2026-12-23",
      5
+    ],
+    [
+     "2026-12-24",
+     5
     ]
    ],
    "ultimi_7": 29,
-   "precedenti_7": 84,
+   "precedenti_7": 81,
    "ultimi_30": 272,
-   "totale": 296,
+   "totale": 300,
    "pagine": [
     {
      "path": "/",
-     "n": 115,
+     "n": 112,
      "titolo": "Osservatorio Nazionale Sovranità Digitale — Posta elettronica della PA italiana",
      "url": "https://mxmap.it/"
     },
@@ -214,7 +218,7 @@
      "url": "https://mxmap.it/aree/veneto/pd/san-giorgio-delle-pertiche"
     }
    ],
-   "pagine_altro": 55
+   "pagine_altro": 58
   },
   {
    "host": "osservatorio.mxmap.it",
@@ -365,16 +369,20 @@
     [
      "2026-12-23",
      2
+    ],
+    [
+     "2026-12-24",
+     1
     ]
    ],
-   "ultimi_7": 7,
-   "precedenti_7": 44,
-   "ultimi_30": 116,
-   "totale": 144,
+   "ultimi_7": 8,
+   "precedenti_7": 43,
+   "ultimi_30": 115,
+   "totale": 145,
    "pagine": [
     {
      "path": "/",
-     "n": 53,
+     "n": 52,
      "titolo": "Osservatorio Nazionale Sovranità Digitale",
      "url": "https://osservatorio.mxmap.it/"
     },
@@ -397,19 +405,13 @@
      "url": "https://osservatorio.mxmap.it/statistiche"
     },
     {
-     "path": "/report",
-     "n": 5,
-     "titolo": "Report | Osservatorio Nazionale Sovranità Digitale",
-     "url": "https://osservatorio.mxmap.it/report"
-    },
-    {
      "path": "/psn",
      "n": 5,
      "titolo": "Perché il PSN non garantisce la sovranità digitale | Osservatorio Nazionale Sovranità Digitale",
      "url": "https://osservatorio.mxmap.it/psn"
     }
    ],
-   "pagine_altro": 25
+   "pagine_altro": 30
   },
   {
    "host": "analisi-spesa-ict.mxmap.it",
@@ -560,16 +562,20 @@
     [
      "2026-12-23",
      0
+    ],
+    [
+     "2026-12-24",
+     2
     ]
    ],
    "ultimi_7": 6,
-   "precedenti_7": 10,
-   "ultimi_30": 60,
-   "totale": 70,
+   "precedenti_7": 12,
+   "ultimi_30": 62,
+   "totale": 72,
    "pagine": [
     {
      "path": "/",
-     "n": 20,
+     "n": 21,
      "titolo": "Analisi della spesa ICT della PA",
      "url": "https://analisi-spesa-ict.mxmap.it/"
     },
@@ -586,19 +592,19 @@
      "url": "https://analisi-spesa-ict.mxmap.it/rendiconti/risultato-parziale"
     }
    ],
-   "pagine_altro": 21
+   "pagine_altro": 22
   }
  ],
- "altri_host_30": 561,
+ "altri_host_30": 590,
  "fonti": {
   "voci": [
    {
     "nome": "diretto",
-    "n": 572
+    "n": 593
    },
    {
     "nome": "eureuse.eu",
-    "n": 93
+    "n": 97
    },
    {
     "nome": "valutazionecomparativa.it",
@@ -622,19 +628,19 @@
    },
    {
     "nome": "analisi-spesa-ict.mxmap.it",
-    "n": 14
-   },
-   {
-    "nome": "forum.italia.it",
-    "n": 12
+    "n": 15
    },
    {
     "nome": "Google",
     "n": 12
    },
    {
+    "nome": "forum.italia.it",
+    "n": 12
+   },
+   {
     "nome": "eu-china-commons.eu",
-    "n": 9
+    "n": 10
    },
    {
     "nome": "aocr.org",
@@ -643,26 +649,30 @@
    {
     "nome": "hermescenter.github.io",
     "n": 7
+   },
+   {
+    "nome": "bing.com",
+    "n": 5
    }
   ],
-  "altro": 22,
-  "totale": 1009
+  "altro": 20,
+  "totale": 1039
  },
  "paesi": {
   "voci": [
    {
     "nome": "Italia",
-    "n": 546,
+    "n": 556,
     "nome_en": "Italy"
    },
    {
     "nome": "Stati Uniti",
-    "n": 203,
+    "n": 213,
     "nome_en": "United States"
    },
    {
     "nome": "Cina",
-    "n": 32,
+    "n": 33,
     "nome_en": "China"
    },
    {
@@ -677,18 +687,18 @@
    },
    {
     "nome": "Canada",
-    "n": 15,
+    "n": 16,
     "nome_en": "Canada"
+   },
+   {
+    "nome": "Giappone",
+    "n": 16,
+    "nome_en": "Japan"
    },
    {
     "nome": "Norvegia",
     "n": 14,
     "nome_en": "Norway"
-   },
-   {
-    "nome": "Giappone",
-    "n": 13,
-    "nome_en": "Japan"
    },
    {
     "nome": "Regno Unito",
@@ -701,6 +711,11 @@
     "nome_en": "Sweden"
    },
    {
+    "nome": "Singapore",
+    "n": 11,
+    "nome_en": "Singapore"
+   },
+   {
     "nome": "Francia",
     "n": 10,
     "nome_en": "France"
@@ -709,11 +724,6 @@
     "nome": "Finlandia",
     "n": 9,
     "nome_en": "Finland"
-   },
-   {
-    "nome": "Singapore",
-    "n": 8,
-    "nome_en": "Singapore"
    },
    {
     "nome": "Austria",
@@ -726,8 +736,8 @@
     "nome_en": "Australia"
    }
   ],
-  "altro": 66,
-  "totale": 1010
+  "altro": 67,
+  "totale": 1039
  },
  "regioni_visitatori": {
   "voci": [],
@@ -738,80 +748,80 @@
   "voci": [
    {
     "nome": "computer",
-    "n": 481,
+    "n": 497,
     "nome_en": "computer"
    },
    {
     "nome": "telefono",
-    "n": 375,
+    "n": 381,
     "nome_en": "phone"
    },
    {
     "nome": "tablet",
-    "n": 150,
+    "n": 157,
     "nome_en": "tablet"
    }
   ],
   "altro": 0,
-  "totale": 1006
+  "totale": 1035
  },
  "browser": {
   "voci": [
    {
     "nome": "Chrome",
-    "n": 616
+    "n": 636
    },
    {
     "nome": "Safari",
-    "n": 264
+    "n": 267
    },
    {
     "nome": "Firefox",
-    "n": 113
+    "n": 117
    },
    {
     "nome": "Edge",
-    "n": 15
+    "n": 17
    }
   ],
   "altro": 2,
-  "totale": 1010
+  "totale": 1039
  },
  "sistemi": {
   "voci": [
    {
     "nome": "Windows",
-    "n": 304
+    "n": 312
    },
    {
     "nome": "iOS",
-    "n": 225
+    "n": 227
    },
    {
     "nome": "Android",
-    "n": 195
+    "n": 202
    },
    {
     "nome": "Linux",
-    "n": 145
+    "n": 152
    },
    {
     "nome": "macOS",
-    "n": 141
+    "n": 146
    }
   ],
   "altro": 0,
-  "totale": 1010
+  "totale": 1039
  },
  "mxmap": {
   "tipi_pagina": {
-   "mappa": 121,
+   "mappa": 118,
    "altre": 103,
-   "aree": 29,
-   "ente": 19
+   "aree": 31,
+   "ente": 20
   },
-  "visite_pagine_ente": 19,
-  "enti_distinti": 19,
+  "visite_pagine_ente": 20,
+  "enti_distinti": 20,
   "enti_totali": 22939,
   "per_regione": [
    {
@@ -868,6 +878,11 @@
     "nome": "Emilia-Romagna",
     "n": 1,
     "enti": 1
+   },
+   {
+    "nome": "Liguria",
+    "n": 1,
+    "enti": 1
    }
   ],
   "per_provincia": {
@@ -877,8 +892,8 @@
      "n": 5
     }
    ],
-   "altro": 14,
-   "totale": 19
+   "altro": 15,
+   "totale": 20
   },
   "per_categoria": [
    {
@@ -891,7 +906,7 @@
     "chiave": "territorial",
     "nome": "Enti territoriali (Comuni, Province, Città metrop., Regioni)",
     "nome_en": "Local authorities (municipalities, provinces, regions)",
-    "n": 5
+    "n": 6
    },
    {
     "chiave": "orders",
@@ -911,7 +926,7 @@
     "chiave": "it",
     "nome": "Italiano",
     "nome_en": "Italian",
-    "n": 8
+    "n": 9
    },
    {
     "chiave": "eu_non_it",
