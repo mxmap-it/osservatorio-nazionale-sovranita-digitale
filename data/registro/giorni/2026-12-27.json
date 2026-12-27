@@ -1,0 +1,50 @@
+{
+ "data": "2026-12-27",
+ "settimana": "2026-W52",
+ "fonte": {
+  "pvl-at": "e7e8f96417c8d5c2",
+  "eu-reuse": "64c85bacdc7536a7"
+ },
+ "voci": [
+  {
+   "id": "2026-12-27-pvl-at-1",
+   "contesto": "pvl-at",
+   "tipo": "dati",
+   "rilevante": false,
+   "titolo": {
+    "it": "Archiviata l'istantanea settimanale 2026-W52 dei monitoraggi PVL e trasparenza",
+    "en": "Weekly snapshot 2026-W52 of the PVL and transparency monitoring archived"
+   },
+   "sintesi": {
+    "it": "Per la settimana 2026-W52 è stata salvata l'istantanea periodica dei dati sulla visibilità dei siti della PA e sulle sezioni Amministrazione trasparente. Le istantanee settimanali, previste da una decisione di Fabio del 13/12/2026, servono a confrontare nel tempo l'evoluzione delle rilevazioni.",
+    "en": "For week 2026-W52, the periodic snapshot of the data on the visibility of public administration websites and on the Transparent Administration sections was saved. Weekly snapshots, introduced by a decision of Fabio on 13/12/2026, make it possible to compare how the measurements change over time."
+   },
+   "commit": [],
+   "n_commit": 2,
+   "issue": [],
+   "link": []
+  },
+  {
+   "id": "2026-12-27-eu-reuse-1",
+   "contesto": "eu-reuse",
+   "tipo": "infrastruttura",
+   "rilevante": false,
+   "titolo": {
+    "it": "Istantanea settimanale del catalogo per la settimana 2026-W52",
+    "en": "Weekly catalogue snapshot for week 2026-W52"
+   },
+   "sintesi": {
+    "it": "È stata generata in automatico l'istantanea settimanale dei dati del catalogo, come deciso da Fabio il 13/12/2026. Le istantanee conservano lo stato dei dati settimana per settimana, così che i cambiamenti nel tempo si possano verificare.",
+    "en": "The weekly snapshot of the catalogue data was generated automatically, as decided by Fabio on 13/12/2026. Snapshots preserve the state of the data week by week, so that changes over time can be verified."
+   },
+   "commit": [
+    "hermescenter/eu-reuse-software-catalogue@74a9fe6907"
+   ],
+   "n_commit": 1,
+   "issue": [],
+   "link": [
+    "https://hermescenter.github.io/eu-reuse-software-catalogue/"
+   ]
+  }
+ ]
+}
