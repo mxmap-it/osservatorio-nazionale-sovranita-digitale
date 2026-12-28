@@ -50,8 +50,23 @@ SITI = [  # ordine fisso: decide anche l'ordine dei pannelli e dei colori
     {"host": "mxmap.it", "nome": "MxMap.it", "nome_en": "MxMap.it", "descr": {"it": "mappa e pagine per ente", "en": "map and per-entity pages"}},
     {"host": "osservatorio.mxmap.it", "nome": "Osservatorio", "nome_en": "Observatory", "descr": {"it": "sito dell'Osservatorio", "en": "Observatory site"}},
     {"host": "analisi-spesa-ict.mxmap.it", "nome": "Spesa ICT", "nome_en": "ICT spending", "descr": {"it": "analisi della spesa ICT", "en": "ICT spending analysis"}},
+    # Gli altri siti del progetto (decisione di Fabio, 28/12/2026, ticket #19). Chi ha un sito GoatCounter
+    # proprio sullo stesso server lo dichiara in "gc" (il suo cname): lì il percorso non contiene l'host.
+    # Chi conta su stats.mxmap.it usa lo snippet con l'host nel percorso, come i tre siti sopra.
+    {"host": "eureuse.eu", "gc": "stats-eureuse.mxmap.it", "nome": "EU Reuse", "nome_en": "EU Reuse",
+     "descr": {"it": "catalogo europeo del software pubblico riusabile", "en": "European catalogue of reusable public software"}},
+    {"host": "valutazionecomparativa.it", "gc": "stats.valutazionecomparativa.it", "nome": "Valutazione Comparativa", "nome_en": "Comparative Assessment",
+     "descr": {"it": "valutazione comparativa del software nella PA", "en": "comparative assessment of software in the Italian PA"}},
+    {"host": "preferiamosoftwarelibero.it", "nome": "Preferiamo Software Libero", "nome_en": "Preferiamo Software Libero",
+     "descr": {"it": "campagna per il software libero nella PA", "en": "campaign for free software in the Italian PA"}},
+    {"host": "accessociviconline.it", "nome": "Accesso Civico Online", "nome_en": "Accesso Civico Online",
+     "descr": {"it": "richieste di accesso civico", "en": "freedom-of-information requests"}},
+    {"host": "eu-china-commons.eu", "gc": "stats.eu-china-commons.eu", "nome": "EU-China Commons", "nome_en": "EU-China Commons",
+     "descr": {"it": "ricerca sui beni comuni digitali UE-Cina", "en": "research on EU-China digital commons"}},
 ]
 HOSTS = {s["host"] for s in SITI}
+CONDIVISO = "stats.mxmap.it"                         # il percorso contiene l'host
+HOST_DI_GC = {s["gc"]: s["host"] for s in SITI if s.get("gc")}
 SOV4 = {"it": ("Italiano", "Italian"), "eu_non_it": ("UE non italiano", "EU, non-Italian"),
         "extra_eu": ("Extra-UE", "Non-EU"), "unknown": ("Non determinato", "Undetermined")}
 CATEGORIE_EN = {  # chiavi di mail_sovereignty.stats.CLUSTERS
@@ -95,8 +110,11 @@ def copia_db():
     return sqlite3.connect(COPIA)
 
 
-def separa(path):
-    """'/mxmap.it/ente/rm/x' → ('mxmap.it', '/ente/rm/x'). Gli host ignoti finiscono in 'altri'."""
+def separa(path, gc=CONDIVISO):
+    """'/mxmap.it/ente/rm/x' → ('mxmap.it', '/ente/rm/x'). Gli host ignoti finiscono in 'altri'.
+    Sui siti GoatCounter dedicati (gc ≠ stats.mxmap.it) l'host è quello del sito e il percorso resta com'è."""
+    if gc != CONDIVISO:
+        return HOST_DI_GC.get(gc, "altri"), path or "/"
     p = path.lstrip("/")
     host, _, resto = p.partition("/")
     if host.startswith("www."):
@@ -111,7 +129,9 @@ def giorno_roma(ora_utc):
 
 def leggi(c):
     """Tutto ciò che serve, già aggregato: nessuna riga per visitatore esiste nel database."""
-    paths = {pid: (path, titolo) for pid, path, titolo in c.execute("SELECT path_id, path, title FROM paths")}
+    cname = {sid: cn for sid, cn in c.execute("SELECT site_id, cname FROM sites")}
+    paths = {pid: (path, titolo, cname.get(sid, "")) for pid, path, titolo, sid in
+             c.execute("SELECT path_id, path, title, site_id FROM paths")}
     visite = defaultdict(int)          # (giorno, path_id) → visite (ore UTC convertite in giorni di Roma)
     for pid, ora, n in c.execute("SELECT path_id, hour, total FROM hit_counts"):
         visite[(giorno_roma(ora), pid)] += n
@@ -204,7 +224,7 @@ def calcola(d, mp, dal, al):
     for (g, pid), n in d["visite"].items():
         if not nel(g):
             continue
-        host, p = separa(d["paths"][pid][0])
+        host, p = separa(d["paths"][pid][0], d["paths"][pid][2])
         per_sito[host] += n
         per_pagina[host][p] += n
         titoli[(host, p)] = d["paths"][pid][1]
@@ -221,7 +241,9 @@ def calcola(d, mp, dal, al):
     fonti = Counter()
     for (g, pid, rid), n in d["fonti"].items():
         if nel(g):
-            fonti[nome_fonte(*d["refs"].get(rid, ("", "o")))] += n
+            f = nome_fonte(*d["refs"].get(rid, ("", "o")))
+            if f != separa(d["paths"][pid][0], d["paths"][pid][2])[0]:   # navigazione interna allo stesso sito
+                fonti[f] += n
     paesi, regioni_vis = Counter(), Counter()
     for g, pid, loc, n in d["luoghi"]:
         if not nel(g):
@@ -251,7 +273,7 @@ def calcola(d, mp, dal, al):
 def serie_giornaliere(d):
     s = defaultdict(Counter)
     for (g, pid), n in d["visite"].items():
-        s[separa(d["paths"][pid][0])[0]][g] += n
+        s[separa(d["paths"][pid][0], d["paths"][pid][2])[0]][g] += n
     return s
 
 
@@ -278,9 +300,12 @@ def pubblica():
         return sum(serie[host].get((f - dt.timedelta(days=i)).isoformat(), 0) for i in range(7))
 
     prec = (dt.date.fromisoformat(al) - dt.timedelta(days=7)).isoformat()
-    siti = []
+    siti, in_attesa = [], []
     for s in SITI:
         h = s["host"]
+        if not sum(serie[h].values()):
+            in_attesa.append({k: s[k] for k in ("host", "nome", "nome_en")})  # contatore non ancora attivo
+            continue
         righe, resto = con_soglia(x["per_pagina"][h], 25, "path")
         for r in righe:
             r["titolo"] = (x["titoli"].get((h, r["path"])) or "").strip()
@@ -310,7 +335,7 @@ def pubblica():
     out = {
         "aggiornato": dt.datetime.now(ROMA).strftime("%Y-%m-%dT%H:%M"),
         "dal": inizio, "al": al, "finestra": {"dal": dal, "al": al, "giorni": FINESTRA}, "soglia": SOGLIA,
-        "siti": siti,
+        "siti": siti, "siti_in_attesa": in_attesa,
         "altri_host_30": x["per_sito"].get("altri", 0),
         "fonti": lista(x["fonti"], 20),
         "paesi": tradotta(lista(Counter({PAESI_IT.get(k, k): v for k, v in x["paesi"].items()}), 15),
@@ -369,7 +394,7 @@ def grafico(uscita=None, settimane=8):
         ax.set_ylim(bottom=0)
     assi[-1].xaxis.set_major_locator(mdates.WeekdayLocator(byweekday=mdates.MO))
     assi[-1].xaxis.set_major_formatter(mdates.DateFormatter("%d/%m"))
-    fig.text(0.01, 0.005, "Visite al giorno · fonte: stats.mxmap.it (GoatCounter, senza cookie) · osservatorio.mxmap.it/statistiche",
+    fig.text(0.01, 0.005, "Visite al giorno · GoatCounter sul nostro server, senza cookie · osservatorio.mxmap.it/statistiche",
              fontsize=8, color=TXT2)
     fig.tight_layout(rect=(0, 0.03, 1, 1))
     uscita = uscita or os.path.join(DATA, "statistiche", "siti.png")
@@ -390,7 +415,7 @@ def variazione(a, b):
 
 
 def post_settimanale(sett=None, prova=False):
-    """Lunedì: la settimana appena chiusa (lun–dom) sui tre siti, con il grafico."""
+    """Lunedì: la settimana appena chiusa (lun–dom) su tutti i siti del progetto, con il grafico."""
     import comunita
     oggi = R.oggi_roma()
     sett = sett or R.settimana_di((oggi - dt.timedelta(days=oggi.weekday() + 1)).isoformat())
@@ -406,8 +431,9 @@ def post_settimanale(sett=None, prova=False):
         return
     E = R.esc
     al = R.mesi_it(giorni[-1]).split(" ", 1)[1]
-    t = [f"📊 <b>I siti dell'Osservatorio nella settimana {dt.date.fromisoformat(giorni[0]).day}–{al}</b>", ""]
-    for s in SITI:
+    attivi = [s for s in SITI if s["host"] in {a["host"] for a in st["siti"]}]
+    t = [f"📊 <b>I siti del progetto nella settimana {dt.date.fromisoformat(giorni[0]).day}–{al}</b>", ""]
+    for s in attivi:
         n = x["per_sito"][s["host"]]
         t.append(f"• <b>{E(s['nome'])}</b> ({s['host']}): {num(n)} visite{variazione(n, xp['per_sito'][s['host']])}")
     if x["enti"]:
@@ -418,11 +444,13 @@ def post_settimanale(sett=None, prova=False):
         for r in top:
             e = mp[r["path"]]
             t.append(f"  – <a href=\"https://mxmap.it{r['path']}/\">{E(e['nome'] or '')}</a> ({E(e['provincia'] or '')}): {num(r['n'])}")
-    for titolo, cnt, h in (("📄 Pagine più lette dell'Osservatorio", x["per_pagina"]["osservatorio.mxmap.it"], "osservatorio.mxmap.it"),
-                           ("📄 Pagine più lette della Spesa ICT", x["per_pagina"]["analisi-spesa-ict.mxmap.it"], "analisi-spesa-ict.mxmap.it")):
-        top, _ = con_soglia(cnt, 5, "path")
+    for s in attivi:
+        h = s["host"]
+        if h == "mxmap.it":
+            continue                      # per mxmap.it contano gli enti, sopra
+        top, _ = con_soglia(x["per_pagina"][h], 3 if h not in ("osservatorio.mxmap.it", "analisi-spesa-ict.mxmap.it") else 5, "path")
         if top:
-            t += ["", f"<b>{titolo}</b>"]
+            t += ["", f"<b>📄 {E(s['nome'])}: pagine più lette</b>"]
             for r in top:
                 tit = (x["titoli"].get((h, r["path"])) or r["path"]).split(" | ")[0].split(" — ")[0].strip()[:70]
                 t.append(f"  – <a href=\"https://{h}{r['path']}\">{E(tit)}</a>: {num(r['n'])}")
@@ -434,10 +462,12 @@ def post_settimanale(sett=None, prova=False):
         t.append("🌍 " + " · ".join(f"{E(r['nome'])} {num(r['n'])}" for r in paesi))
     t += ["", f"Senza cookie e senza salvare IP; voci sotto {SOGLIA} visite non mostrate. "
           f"<a href=\"{R.SITO}/statistiche/\">Tutte le statistiche</a> · <a href=\"https://stats.mxmap.it/\">dashboard in tempo reale</a>"]
+    if st.get("siti_in_attesa"):
+        t += ["", "⏳ Contatore non ancora attivo: " + ", ".join(E(a["nome"]) for a in st["siti_in_attesa"])]
     R.invia("\n".join(t), prova, "feed")
     png = grafico()
     if png:
-        comunita.invia_foto(png, "📈 <b>Visite al giorno</b> sui siti dell'Osservatorio, ultime 8 settimane.", prova, "feed")
+        comunita.invia_foto(png, "📈 <b>Visite al giorno</b> sui siti del progetto, ultime 8 settimane.", prova, "feed")
 
 
 def main():

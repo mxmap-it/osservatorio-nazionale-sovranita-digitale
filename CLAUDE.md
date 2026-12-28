@@ -467,6 +467,12 @@ pagine. Lo stesso dato alimenta un **bot Telegram**.
 Pagine **`/statistiche/`** e **`/privacy/`** (IT+EN). Un solo contatore per i tre siti
 (mxmap.it, osservatorio.mxmap.it, analisi-spesa-ict.mxmap.it):
 
+- **Tutti i siti del progetto** (decisione di Fabio, 28/12/2026, ticket #19): post del lunedì, grafico e
+  `/statistiche/` comprendono anche eureuse.eu, valutazionecomparativa.it, eu-china-commons.eu (ognuno con un
+  proprio sito GoatCounter sulla stessa istanza: in `SITI` hanno `"gc": <cname>` e il percorso è senza host),
+  preferiamosoftwarelibero.it e accessociviconline.it (su stats.mxmap.it, percorso con l'host, quando avranno lo
+  snippet). Un sito senza visite registrate resta fuori ed è elencato come «contatore non ancora attivo».
+
 - **GoatCounter self-hosted** su `stats.mxmap.it` (servizio systemd `goatcounter`, utente
   `goatcounter`, dati in `/var/lib/goatcounter`, Caddy in reverse proxy senza log di accesso;
   record DNS su Internet.bs creato con le credenziali del progetto EOR,

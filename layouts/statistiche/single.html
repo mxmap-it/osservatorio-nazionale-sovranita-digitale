@@ -51,7 +51,7 @@
         {{ else }}Dati dal {{ $S.dal }} al {{ $S.al }} (giorni completi, ora di Roma). Le distribuzioni si riferiscono agli ultimi {{ $f.giorni }} giorni ({{ $f.dal }} – {{ $f.al }}). Aggiornato il {{ replace $S.aggiornato "T" " alle " }}.{{ end }}
       </p>
 
-      {{/* ── i tre siti ── */}}
+      {{/* ── i siti del progetto ── */}}
       <div class="row g-3 mb-2">
         {{ range $S.siti }}
         {{ $max := 1 }}{{ range .giorni }}{{ if gt (index . 1) $max }}{{ $max = index . 1 }}{{ end }}{{ end }}

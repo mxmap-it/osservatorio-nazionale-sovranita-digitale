@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-28T08:31",
+ "aggiornato": "2026-12-28T10:10",
  "dal": "2026-11-19",
  "al": "2026-12-27",
  "finestra": {
@@ -179,7 +179,7 @@
    "ultimi_7": 23,
    "precedenti_7": 40,
    "ultimi_30": 242,
-   "totale": 311,
+   "totale": 313,
    "pagine": [
     {
      "path": "/",
@@ -623,30 +623,680 @@
     }
    ],
    "pagine_altro": 22
+  },
+  {
+   "host": "eureuse.eu",
+   "gc": "stats-eureuse.mxmap.it",
+   "nome": "EU Reuse",
+   "nome_en": "EU Reuse",
+   "descr": {
+    "it": "catalogo europeo del software pubblico riusabile",
+    "en": "European catalogue of reusable public software"
+   },
+   "url": "https://eureuse.eu/",
+   "giorni": [
+    [
+     "2026-11-19",
+     0
+    ],
+    [
+     "2026-11-20",
+     0
+    ],
+    [
+     "2026-11-21",
+     0
+    ],
+    [
+     "2026-11-22",
+     0
+    ],
+    [
+     "2026-11-23",
+     0
+    ],
+    [
+     "2026-11-24",
+     0
+    ],
+    [
+     "2026-11-25",
+     0
+    ],
+    [
+     "2026-11-26",
+     0
+    ],
+    [
+     "2026-11-27",
+     0
+    ],
+    [
+     "2026-11-28",
+     0
+    ],
+    [
+     "2026-11-29",
+     0
+    ],
+    [
+     "2026-11-30",
+     0
+    ],
+    [
+     "2026-12-01",
+     0
+    ],
+    [
+     "2026-12-02",
+     0
+    ],
+    [
+     "2026-12-03",
+     0
+    ],
+    [
+     "2026-12-04",
+     0
+    ],
+    [
+     "2026-12-05",
+     0
+    ],
+    [
+     "2026-12-06",
+     0
+    ],
+    [
+     "2026-12-07",
+     0
+    ],
+    [
+     "2026-12-08",
+     0
+    ],
+    [
+     "2026-12-09",
+     0
+    ],
+    [
+     "2026-12-10",
+     0
+    ],
+    [
+     "2026-12-11",
+     0
+    ],
+    [
+     "2026-12-12",
+     0
+    ],
+    [
+     "2026-12-13",
+     0
+    ],
+    [
+     "2026-12-14",
+     10
+    ],
+    [
+     "2026-12-15",
+     8
+    ],
+    [
+     "2026-12-16",
+     12
+    ],
+    [
+     "2026-12-17",
+     5
+    ],
+    [
+     "2026-12-18",
+     4
+    ],
+    [
+     "2026-12-19",
+     2
+    ],
+    [
+     "2026-12-20",
+     9
+    ],
+    [
+     "2026-12-21",
+     19
+    ],
+    [
+     "2026-12-22",
+     60
+    ],
+    [
+     "2026-12-23",
+     104
+    ],
+    [
+     "2026-12-24",
+     21
+    ],
+    [
+     "2026-12-25",
+     24
+    ],
+    [
+     "2026-12-26",
+     11
+    ],
+    [
+     "2026-12-27",
+     9
+    ]
+   ],
+   "ultimi_7": 248,
+   "precedenti_7": 50,
+   "ultimi_30": 298,
+   "totale": 302,
+   "pagine": [
+    {
+     "path": "/",
+     "n": 156,
+     "titolo": "EU Reuse Software Catalogue — reusable public-sector software across European catalogues",
+     "url": "https://eureuse.eu/"
+    },
+    {
+     "path": "/en/software",
+     "n": 47,
+     "titolo": "Explore open-source software in EU public-sector catalogues | EU Reuse Software Catalogue",
+     "url": "https://eureuse.eu/en/software"
+    },
+    {
+     "path": "/en/catalogues",
+     "n": 16,
+     "titolo": "Catalogues of reusable open-source software in EU public administrations | EU Reuse Software Catalogue",
+     "url": "https://eureuse.eu/en/catalogues"
+    },
+    {
+     "path": "/en/eu-oss",
+     "n": 14,
+     "titolo": "EU OSS Catalogue: what is covered, what is missing and why | EU Reuse Software Catalogue",
+     "url": "https://eureuse.eu/en/eu-oss"
+    },
+    {
+     "path": "/en/legal",
+     "n": 11,
+     "titolo": "How to buy software in each EU country: the rules before procurement | EU Reuse Software Catalogue",
+     "url": "https://eureuse.eu/en/legal"
+    },
+    {
+     "path": "/en/stakeholders",
+     "n": 7,
+     "titolo": "Stakeholders: public bodies, in-house IT companies and associations in EU public-sector software | EU Reuse Software Catalogue",
+     "url": "https://eureuse.eu/en/stakeholders"
+    },
+    {
+     "path": "/en/catalogue-health",
+     "n": 6,
+     "titolo": "Catalogue health: how easy is each software catalogue to crawl and keep up to date | EU Reuse Software Catalogue",
+     "url": "https://eureuse.eu/en/catalogue-health"
+    }
+   ],
+   "pagine_altro": 41
+  },
+  {
+   "host": "valutazionecomparativa.it",
+   "gc": "stats.valutazionecomparativa.it",
+   "nome": "Valutazione Comparativa",
+   "nome_en": "Comparative Assessment",
+   "descr": {
+    "it": "valutazione comparativa del software nella PA",
+    "en": "comparative assessment of software in the Italian PA"
+   },
+   "url": "https://valutazionecomparativa.it/",
+   "giorni": [
+    [
+     "2026-11-19",
+     0
+    ],
+    [
+     "2026-11-20",
+     0
+    ],
+    [
+     "2026-11-21",
+     0
+    ],
+    [
+     "2026-11-22",
+     0
+    ],
+    [
+     "2026-11-23",
+     0
+    ],
+    [
+     "2026-11-24",
+     0
+    ],
+    [
+     "2026-11-25",
+     0
+    ],
+    [
+     "2026-11-26",
+     0
+    ],
+    [
+     "2026-11-27",
+     0
+    ],
+    [
+     "2026-11-28",
+     0
+    ],
+    [
+     "2026-11-29",
+     0
+    ],
+    [
+     "2026-11-30",
+     0
+    ],
+    [
+     "2026-12-01",
+     0
+    ],
+    [
+     "2026-12-02",
+     0
+    ],
+    [
+     "2026-12-03",
+     0
+    ],
+    [
+     "2026-12-04",
+     0
+    ],
+    [
+     "2026-12-05",
+     0
+    ],
+    [
+     "2026-12-06",
+     0
+    ],
+    [
+     "2026-12-07",
+     0
+    ],
+    [
+     "2026-12-08",
+     0
+    ],
+    [
+     "2026-12-09",
+     0
+    ],
+    [
+     "2026-12-10",
+     66
+    ],
+    [
+     "2026-12-11",
+     47
+    ],
+    [
+     "2026-12-12",
+     27
+    ],
+    [
+     "2026-12-13",
+     10
+    ],
+    [
+     "2026-12-14",
+     26
+    ],
+    [
+     "2026-12-15",
+     11
+    ],
+    [
+     "2026-12-16",
+     7
+    ],
+    [
+     "2026-12-17",
+     10
+    ],
+    [
+     "2026-12-18",
+     0
+    ],
+    [
+     "2026-12-19",
+     4
+    ],
+    [
+     "2026-12-20",
+     3
+    ],
+    [
+     "2026-12-21",
+     16
+    ],
+    [
+     "2026-12-22",
+     11
+    ],
+    [
+     "2026-12-23",
+     1
+    ],
+    [
+     "2026-12-24",
+     1
+    ],
+    [
+     "2026-12-25",
+     1
+    ],
+    [
+     "2026-12-26",
+     0
+    ],
+    [
+     "2026-12-27",
+     2
+    ]
+   ],
+   "ultimi_7": 32,
+   "precedenti_7": 61,
+   "ultimi_30": 243,
+   "totale": 243,
+   "pagine": [
+    {
+     "path": "/",
+     "n": 127,
+     "titolo": "Valutazione Comparativa · art. 68 CAD, riuso e software libero",
+     "url": "https://valutazionecomparativa.it/"
+    },
+    {
+     "path": "/cruscotto.html",
+     "n": 17,
+     "titolo": "Cruscotto delle valutazioni comparative · Valutazione Comparativa",
+     "url": "https://valutazionecomparativa.it/cruscotto.html"
+    },
+    {
+     "path": "/chi-siamo.html",
+     "n": 15,
+     "titolo": "Chi siamo · Valutazione Comparativa",
+     "url": "https://valutazionecomparativa.it/chi-siamo.html"
+    },
+    {
+     "path": "/aderisci.html",
+     "n": 15,
+     "titolo": "Aderisci e sostieni · Valutazione Comparativa",
+     "url": "https://valutazionecomparativa.it/aderisci.html"
+    },
+    {
+     "path": "/roadmap.html",
+     "n": 10,
+     "titolo": "Roadmap · Valutazione Comparativa",
+     "url": "https://valutazionecomparativa.it/roadmap.html"
+    },
+    {
+     "path": "/skill.html",
+     "n": 8,
+     "titolo": "Gli skill per LLM - che cosa sono e come usarli · Valutazione Comparativa",
+     "url": "https://valutazionecomparativa.it/skill.html"
+    },
+    {
+     "path": "/requisiti.html",
+     "n": 7,
+     "titolo": "Requisiti per un documento di valutazione comparativa · Valutazione Comparativa",
+     "url": "https://valutazionecomparativa.it/requisiti.html"
+    },
+    {
+     "path": "/base-dati.html",
+     "n": 6,
+     "titolo": "Base dati delle valutazioni comparative · Valutazione Comparativa",
+     "url": "https://valutazionecomparativa.it/base-dati.html"
+    },
+    {
+     "path": "/registro.html",
+     "n": 6,
+     "titolo": "Registro attività · Valutazione Comparativa",
+     "url": "https://valutazionecomparativa.it/registro.html"
+    },
+    {
+     "path": "/comunita.html",
+     "n": 5,
+     "titolo": "Comunità · Valutazione Comparativa",
+     "url": "https://valutazionecomparativa.it/comunita.html"
+    },
+    {
+     "path": "/riferimenti.html",
+     "n": 5,
+     "titolo": "Documenti di riferimento · Valutazione Comparativa",
+     "url": "https://valutazionecomparativa.it/riferimenti.html"
+    }
+   ],
+   "pagine_altro": 22
+  },
+  {
+   "host": "eu-china-commons.eu",
+   "gc": "stats.eu-china-commons.eu",
+   "nome": "EU-China Commons",
+   "nome_en": "EU-China Commons",
+   "descr": {
+    "it": "ricerca sui beni comuni digitali UE-Cina",
+    "en": "research on EU-China digital commons"
+   },
+   "url": "https://eu-china-commons.eu/",
+   "giorni": [
+    [
+     "2026-11-19",
+     0
+    ],
+    [
+     "2026-11-20",
+     0
+    ],
+    [
+     "2026-11-21",
+     0
+    ],
+    [
+     "2026-11-22",
+     0
+    ],
+    [
+     "2026-11-23",
+     0
+    ],
+    [
+     "2026-11-24",
+     0
+    ],
+    [
+     "2026-11-25",
+     0
+    ],
+    [
+     "2026-11-26",
+     0
+    ],
+    [
+     "2026-11-27",
+     0
+    ],
+    [
+     "2026-11-28",
+     1
+    ],
+    [
+     "2026-11-29",
+     3
+    ],
+    [
+     "2026-11-30",
+     0
+    ],
+    [
+     "2026-12-01",
+     0
+    ],
+    [
+     "2026-12-02",
+     0
+    ],
+    [
+     "2026-12-03",
+     2
+    ],
+    [
+     "2026-12-04",
+     5
+    ],
+    [
+     "2026-12-05",
+     7
+    ],
+    [
+     "2026-12-06",
+     8
+    ],
+    [
+     "2026-12-07",
+     10
+    ],
+    [
+     "2026-12-08",
+     5
+    ],
+    [
+     "2026-12-09",
+     6
+    ],
+    [
+     "2026-12-10",
+     0
+    ],
+    [
+     "2026-12-11",
+     3
+    ],
+    [
+     "2026-12-12",
+     1
+    ],
+    [
+     "2026-12-13",
+     4
+    ],
+    [
+     "2026-12-14",
+     4
+    ],
+    [
+     "2026-12-15",
+     4
+    ],
+    [
+     "2026-12-16",
+     5
+    ],
+    [
+     "2026-12-17",
+     2
+    ],
+    [
+     "2026-12-18",
+     6
+    ],
+    [
+     "2026-12-19",
+     0
+    ],
+    [
+     "2026-12-20",
+     0
+    ],
+    [
+     "2026-12-21",
+     6
+    ],
+    [
+     "2026-12-22",
+     0
+    ],
+    [
+     "2026-12-23",
+     5
+    ],
+    [
+     "2026-12-24",
+     7
+    ],
+    [
+     "2026-12-25",
+     1
+    ],
+    [
+     "2026-12-26",
+     3
+    ],
+    [
+     "2026-12-27",
+     3
+    ]
+   ],
+   "ultimi_7": 25,
+   "precedenti_7": 21,
+   "ultimi_30": 101,
+   "totale": 104,
+   "pagine": [
+    {
+     "path": "/",
+     "n": 35,
+     "titolo": "Europe–China Digital Commons Observatory",
+     "url": "https://eu-china-commons.eu/"
+    },
+    {
+     "path": "/research/chinese-foundations",
+     "n": 11,
+     "titolo": "Chinese open-source foundations and OpenAtom finances · Europe–China Digital Commons Observatory",
+     "url": "https://eu-china-commons.eu/research/chinese-foundations"
+    },
+    {
+     "path": "/zh",
+     "n": 6,
+     "titolo": "中欧数字公地观察站",
+     "url": "https://eu-china-commons.eu/zh"
+    }
+   ],
+   "pagine_altro": 49
   }
  ],
- "altri_host_30": 643,
+ "siti_in_attesa": [
+  {
+   "host": "preferiamosoftwarelibero.it",
+   "nome": "Preferiamo Software Libero",
+   "nome_en": "Preferiamo Software Libero"
+  },
+  {
+   "host": "accessociviconline.it",
+   "nome": "Accesso Civico Online",
+   "nome_en": "Accesso Civico Online"
+  }
+ ],
+ "altri_host_30": 1,
  "fonti": {
   "voci": [
    {
     "nome": "diretto",
     "n": 605
-   },
-   {
-    "nome": "eureuse.eu",
-    "n": 112
-   },
-   {
-    "nome": "valutazionecomparativa.it",
-    "n": 79
-   },
-   {
-    "nome": "mxmap.it",
-    "n": 60
-   },
-   {
-    "nome": "osservatorio.mxmap.it",
-    "n": 47
    },
    {
     "nome": "linkedin.com",
@@ -657,8 +1307,8 @@
     "n": 28
    },
    {
-    "nome": "analisi-spesa-ict.mxmap.it",
-    "n": 15
+    "nome": "osservatorio.mxmap.it",
+    "n": 19
    },
    {
     "nome": "forum.italia.it",
@@ -667,10 +1317,6 @@
    {
     "nome": "Google",
     "n": 11
-   },
-   {
-    "nome": "eu-china-commons.eu",
-    "n": 10
    },
    {
     "nome": "aocr.org",
@@ -689,8 +1335,8 @@
     "n": 5
    }
   ],
-  "altro": 16,
-  "totale": 1063
+  "altro": 17,
+  "totale": 760
  },
  "paesi": {
   "voci": [
