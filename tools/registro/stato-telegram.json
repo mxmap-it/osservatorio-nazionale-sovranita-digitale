@@ -1243,7 +1243,10 @@
   "hermescenter/eu-reuse-software-catalogue@3e17915c90",
   "hermescenter/eu-reuse-software-catalogue@b5c477bf21",
   "hermescenter/eu-reuse-software-catalogue@45fb855a9b",
-  "hermescenter/eu-reuse-software-catalogue@ad06bed79b"
+  "hermescenter/eu-reuse-software-catalogue@ad06bed79b",
+  "hermescenter/eu-reuse-software-catalogue@0673a6ecde",
+  "hermescenter/eu-reuse-software-catalogue@4b8ad97639",
+  "hermescenter/eu-reuse-software-catalogue@91486aa4c3"
  ],
  "voci_postate": [
   "2026-05-02-mxmap-1",
@@ -1724,7 +1727,10 @@
   "2026-12-24-opensource1st-4",
   "2026-12-25-eu-reuse-1",
   "2026-12-25-eu-reuse-2",
-  "2026-12-28-eu-reuse-1"
+  "2026-12-28-eu-reuse-1",
+  "2026-12-28-eu-reuse-2",
+  "2026-12-28-eu-reuse-3",
+  "2026-12-28-eu-reuse-4"
  ],
  "giornaliero": "2026-12-27",
  "settimanale": "2026-W52"

@@ -3,8 +3,9 @@
  "settimana": "2026-W53",
  "fonte": {
   "spesa-ict": "aac630bd376c3885",
-  "eu-reuse": "ec8f4c0b44b3af42",
-  "osservatorio": "0d8a5fa2c241e805"
+  "eu-reuse": "f6b0c00df07c5d03",
+  "osservatorio": "0d8a5fa2c241e805",
+  "preferiamo-software-libero": "6bc8c30de50948b0"
  },
  "voci": [
   {
@@ -62,22 +63,192 @@
    "tipo": "dati",
    "rilevante": true,
    "titolo": {
-    "it": "Malta: 19 nuove segnalazioni e 27 URL verificati di software pubblico riusabile",
-    "en": "Malta: 19 new leads and 27 verified URLs of reusable public software"
+    "it": "Indice ricostruito: 50.360 software, otto nuovi raccoglitori e un registro delle modifiche",
+    "en": "Index rebuilt: 50,360 software, eight new harvesters and a change feed"
    },
    "sintesi": {
-    "it": "La seconda ricognizione su Malta ha prodotto 19 segnalazioni, tutte nuove dopo la rimozione dei doppioni: 8 organizzazioni su piattaforme di codice, 6 software, 4 iniziative di riuso e 1 ente. La verifica ha aggiunto 27 URL controllati (tra cui i repository dell'Università di Malta e quelli Open SDG dell'Istituto nazionale di statistica, NSO) e 2 nuovi cataloghi candidati, MLRS e BioGeMT. Nessuna pagina dei siti *.gov.mt è stata proposta perché tutti rispondono con un blocco di accesso (errore 403 di Cloudflare).",
-    "en": "The second discovery run on Malta produced 19 leads, all new after removing duplicates: 8 organisations on code-hosting platforms, 6 software items, 4 reuse initiatives and 1 public body. The review added 27 checked URLs (including repositories of the University of Malta and the Open SDG repositories of the National Statistics Office, NSO) and 2 new candidate catalogues, MLRS and BioGeMT. No *.gov.mt page was proposed because all of these sites respond with an access block (Cloudflare 403 error)."
+    "it": "L'indice unico del software pubblico riusabile è stato ricostruito e ora conta 50.360 software. Arrivano otto nuovi raccoglitori di dati, la lettura dell'indirizzo dichiarato nei repository, l'indicazione del catalogo di provenienza di ogni scheda e un registro delle modifiche. L'abbinamento dello stesso software tra cataloghi è stato ricontrollato con un secondo modello su 360 coppie.",
+    "en": "The single index of reusable public software has been rebuilt and now counts 50,360 software. It adds eight new data harvesters, reading of the URL declared in repositories, the catalogue of origin for each record and a change feed. The matching of the same software across catalogues was checked again with a second model on 360 pairs."
    },
    "commit": [
-    "hermescenter/eu-reuse-software-catalogue@ad06bed79b"
+    "hermescenter/eu-reuse-software-catalogue@fd9b5919c9"
    ],
    "n_commit": 1,
    "issue": [
-    "hermescenter/eu-reuse-software-catalogue#36"
+    "hermescenter/eu-reuse-software-catalogue#24",
+    "hermescenter/eu-reuse-software-catalogue#26",
+    "hermescenter/eu-reuse-software-catalogue#37",
+    "hermescenter/eu-reuse-software-catalogue#42"
    ],
    "link": [
     "https://hermescenter.github.io/eu-reuse-software-catalogue/"
+   ]
+  },
+  {
+   "id": "2026-12-28-eu-reuse-2",
+   "contesto": "eu-reuse",
+   "tipo": "analisi",
+   "rilevante": true,
+   "titolo": {
+    "it": "Fork: letti 1.875 fork, 943 contengono modifiche non presenti nell'originale",
+    "en": "Forks: 1,875 forks read, 943 contain changes not in the original"
+   },
+   "sintesi": {
+    "it": "È stata misurata quanto si allontanano dall'originale le copie derivate (fork) del software pubblico, con una classificazione dei tipi di modifica. Su 1.875 fork letti, 943 hanno modifiche che il progetto originale non ha. Le modifiche legate alla sicurezza non vengono pubblicate.",
+    "en": "The project measured how far derived copies (forks) of public software move away from the original, and classified the kinds of change. Of 1,875 forks read, 943 have changes that the original project does not have. Security-related changes are not published."
+   },
+   "commit": [
+    "hermescenter/eu-reuse-software-catalogue@0673a6ecde"
+   ],
+   "n_commit": 1,
+   "issue": [
+    "hermescenter/eu-reuse-software-catalogue#39"
+   ],
+   "link": [
+    "https://hermescenter.github.io/eu-reuse-software-catalogue/"
+   ]
+  },
+  {
+   "id": "2026-12-28-eu-reuse-3",
+   "contesto": "eu-reuse",
+   "tipo": "pubblicazione",
+   "rilevante": true,
+   "titolo": {
+    "it": "Sito: nuova home a tre ingressi, pagine sui fork e sulle modifiche",
+    "en": "Site: new home with three entry points, pages on forks and changes"
+   },
+   "sintesi": {
+    "it": "La home del sito ora offre tre ingressi e ci sono due nuove pagine, una sui fork e una sulle modifiche all'indice. I testi della home sono stati tradotti in 23 lingue con un modello linguistico. I dati strutturati della pagina indicano il progetto come editore.",
+    "en": "The site home now offers three entry points, and there are two new pages, one on forks and one on changes to the index. The home texts were translated into 23 languages with a language model. The page's structured data names the project as publisher."
+   },
+   "commit": [
+    "hermescenter/eu-reuse-software-catalogue@4b8ad97639"
+   ],
+   "n_commit": 1,
+   "issue": [
+    "hermescenter/eu-reuse-software-catalogue#33",
+    "hermescenter/eu-reuse-software-catalogue#39",
+    "hermescenter/eu-reuse-software-catalogue#42"
+   ],
+   "link": [
+    "https://hermescenter.github.io/eu-reuse-software-catalogue/"
+   ]
+  },
+  {
+   "id": "2026-12-28-eu-reuse-4",
+   "contesto": "eu-reuse",
+   "tipo": "dati",
+   "rilevante": true,
+   "titolo": {
+    "it": "Forge degli enti informatici in-house: da 12 a 123 enti",
+    "en": "Forges of in-house IT bodies: from 12 to 123 bodies"
+   },
+   "sintesi": {
+    "it": "Gli enti informatici in-house di cui si raccolgono i repository di codice passano da 12 a 123. In questa seconda fase sono state confermate 268 attribuzioni e scartate 52. Un nuovo raccoglitore legge i loro server GitLab e i loro gruppi.",
+    "en": "The in-house IT bodies whose code repositories are collected go from 12 to 123. In this second step 268 attributions were confirmed and 52 rejected. A new harvester reads their GitLab hosts and groups."
+   },
+   "commit": [
+    "hermescenter/eu-reuse-software-catalogue@91486aa4c3"
+   ],
+   "n_commit": 1,
+   "issue": [
+    "hermescenter/eu-reuse-software-catalogue#41"
+   ],
+   "link": []
+  },
+  {
+   "id": "2026-12-28-eu-reuse-5",
+   "contesto": "eu-reuse",
+   "tipo": "dati",
+   "rilevante": true,
+   "titolo": {
+    "it": "Ricerca di nuove fonti: Malta e altri sette paesi (BG, CZ, HU, IE, LT, LV, RO)",
+    "en": "Search for new sources: Malta and seven other countries (BG, CZ, HU, IE, LT, LV, RO)"
+   },
+   "sintesi": {
+    "it": "Per Malta sono state trovate 19 nuove piste, da cui vengono 27 indirizzi verificati (tra cui Università di Malta e repository Open SDG dell'ufficio statistico nazionale) e 2 cataloghi candidati. Le pagine dei siti governativi maltesi *.gov.mt non erano raggiungibili perché bloccate da un filtro di accesso, per cui non ne è stata proposta nessuna. Per Bulgaria, Repubblica Ceca, Ungheria, Irlanda, Lituania, Lettonia e Romania sono state aggiunte piste ricontrollate da un secondo agente, insieme a quelle scartate.",
+    "en": "For Malta 19 new leads were found, yielding 27 verified URLs (including the University of Malta and the national statistics office's Open SDG repositories) and 2 candidate catalogues. Pages on Maltese government sites (*.gov.mt) could not be reached because an access filter blocked them, so none were proposed. For Bulgaria, Czechia, Hungary, Ireland, Lithuania, Latvia and Romania, leads checked again by a second agent were added, together with the rejected ones."
+   },
+   "commit": [
+    "hermescenter/eu-reuse-software-catalogue@ad06bed79b",
+    "hermescenter/eu-reuse-software-catalogue@1fac6f9edf"
+   ],
+   "n_commit": 2,
+   "issue": [
+    "hermescenter/eu-reuse-software-catalogue#36"
+   ],
+   "link": []
+  },
+  {
+   "id": "2026-12-28-eu-reuse-6",
+   "contesto": "eu-reuse",
+   "tipo": "analisi",
+   "rilevante": false,
+   "titolo": {
+    "it": "Analisi approfondita pilota su 60 repository",
+    "en": "Deep analysis pilot on 60 repositories"
+   },
+   "sintesi": {
+    "it": "È partita una prova di analisi approfondita su 60 repository: ognuno viene scaricato, analizzato e poi cancellato. Le vulnerabilità vengono riportate solo come totale per l'intero campione.",
+    "en": "A trial of in-depth analysis started on 60 repositories: each one is downloaded, analysed and then deleted. Vulnerabilities are reported only as a total for the whole sample."
+   },
+   "commit": [
+    "hermescenter/eu-reuse-software-catalogue@ea06070a07"
+   ],
+   "n_commit": 1,
+   "issue": [
+    "hermescenter/eu-reuse-software-catalogue#35"
+   ],
+   "link": []
+  },
+  {
+   "id": "2026-12-28-eu-reuse-7",
+   "contesto": "eu-reuse",
+   "tipo": "sviluppo",
+   "rilevante": false,
+   "titolo": {
+    "it": "Lavori preparatori: 44 bozze di raccomandazioni ai cataloghi e schema dei profili funzionali",
+    "en": "Groundwork: 44 draft recommendations to catalogues and functional profile schema"
+   },
+   "sintesi": {
+    "it": "Sono state scritte, una per una, 44 bozze di raccomandazioni per i cataloghi, che non sono ancora state inviate. Per i profili funzionali del software ci sono per ora lo schema, uno strumento di verifica e un esempio, ma non ancora nessun profilo.",
+    "en": "44 draft recommendations for catalogues were written one by one and have not yet been sent. For functional profiles of software there are so far a schema, a checking tool and a sample, but no profiles yet."
+   },
+   "commit": [
+    "hermescenter/eu-reuse-software-catalogue@5b41f4a327",
+    "hermescenter/eu-reuse-software-catalogue@a7366a0ed7"
+   ],
+   "n_commit": 2,
+   "issue": [
+    "hermescenter/eu-reuse-software-catalogue#12",
+    "hermescenter/eu-reuse-software-catalogue#27",
+    "hermescenter/eu-reuse-software-catalogue#34"
+   ],
+   "link": []
+  },
+  {
+   "id": "2026-12-28-preferiamo-software-libero-1",
+   "contesto": "preferiamo-software-libero",
+   "tipo": "sviluppo",
+   "rilevante": false,
+   "titolo": {
+    "it": "La comunità del progetto è ora anche su Matrix, oltre che su Telegram",
+    "en": "The project community is now also on Matrix, alongside Telegram"
+   },
+   "sintesi": {
+    "it": "Sul sito preferiamosoftwarelibero.it sono stati aggiunti bottoni e inviti per unirsi alla comunità su Matrix, accanto a quelli già presenti per Telegram. Lo stesso riferimento è stato inserito nel README e nei link dei ticket GitHub, così chi vuole partecipare può scegliere anche un canale basato su software libero.",
+    "en": "Buttons and invitations to join the community on Matrix have been added to the preferiamosoftwarelibero.it website, alongside the existing ones for Telegram. The same reference has been added to the README and to the links in the GitHub tickets, so that those who want to take part can also choose a channel based on free software."
+   },
+   "commit": [
+    "hermescenter/preferiamosoftwarelibero@f8dcecaf59",
+    "hermescenter/preferiamosoftwarelibero@1bd46e9b20"
+   ],
+   "n_commit": 2,
+   "issue": [
+    "hermescenter/preferiamosoftwarelibero#34"
+   ],
+   "link": [
+    "https://preferiamosoftwarelibero.it/"
    ]
   }
  ]
