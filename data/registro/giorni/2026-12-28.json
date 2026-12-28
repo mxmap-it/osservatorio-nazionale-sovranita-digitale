@@ -3,7 +3,8 @@
  "settimana": "2026-W53",
  "fonte": {
   "spesa-ict": "aac630bd376c3885",
-  "eu-reuse": "ec8f4c0b44b3af42"
+  "eu-reuse": "ec8f4c0b44b3af42",
+  "osservatorio": "0d8a5fa2c241e805"
  },
  "voci": [
   {
@@ -28,6 +29,31 @@
    ],
    "link": [
     "https://analisi-spesa-ict.mxmap.it/"
+   ]
+  },
+  {
+   "id": "2026-12-28-osservatorio-1",
+   "contesto": "osservatorio",
+   "tipo": "pubblicazione",
+   "rilevante": false,
+   "titolo": {
+    "it": "Le statistiche di visita coprono ora tutti i siti del progetto",
+    "en": "Visitor statistics now cover all the project's sites"
+   },
+   "sintesi": {
+    "it": "La pagina /statistiche/ (in italiano e in inglese) non riporta più soltanto i tre siti di mxmap.it, ma tutti i siti del progetto misurati con GoatCounter, tra cui eureuse.eu, valutazionecomparativa.it ed eu-china-commons.eu. Preferiamo Software Libero e Accesso Civico Online risultano come contatore non ancora attivo. Il post settimanale del lunedì e il grafico mostrano ora tutti i siti e le pagine più lette di ciascuno; le provenienze non contano più la navigazione interna allo stesso sito.",
+    "en": "The /statistiche/ page (in Italian and English) no longer shows only the three mxmap.it sites, but all the project's sites measured with GoatCounter, including eureuse.eu, valutazionecomparativa.it and eu-china-commons.eu. Preferiamo Software Libero and Accesso Civico Online are listed as counters not yet active. The weekly Monday post and the chart now show all sites and the most-read pages of each; referrers no longer count navigation within the same site."
+   },
+   "commit": [
+    "mxmap-it/osservatorio-nazionale-sovranita-digitale@551749edac"
+   ],
+   "n_commit": 1,
+   "issue": [
+    "mxmap-it/osservatorio-nazionale-sovranita-digitale#19"
+   ],
+   "link": [
+    "https://osservatorio.mxmap.it/statistiche/",
+    "https://osservatorio.mxmap.it/en/statistiche/"
    ]
   },
   {
