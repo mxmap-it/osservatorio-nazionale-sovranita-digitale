@@ -1,0 +1,58 @@
+{
+ "data": "2026-12-28",
+ "settimana": "2026-W53",
+ "fonte": {
+  "spesa-ict": "aac630bd376c3885",
+  "eu-reuse": "ec8f4c0b44b3af42"
+ },
+ "voci": [
+  {
+   "id": "2026-12-28-spesa-ict-1",
+   "contesto": "spesa-ict",
+   "tipo": "dati",
+   "rilevante": false,
+   "titolo": {
+    "it": "Cruscotto ANAC: aggiornata la misura del 28 dicembre 2026",
+    "en": "ANAC dashboard: 28 December 2026 measurement updated"
+   },
+   "sintesi": {
+    "it": "Il cruscotto sui contratti ANAC ha registrato la misura periodica del 28 dicembre 2026. È un aggiornamento di routine della serie, che consente di seguire nel tempo l'andamento dei dati sulla spesa ICT della PA.",
+    "en": "The ANAC contracts dashboard recorded its periodic measurement for 28 December 2026. This is a routine update of the series, which allows the trend of public administration ICT spending data to be followed over time."
+   },
+   "commit": [
+    "mxmap-it/analisi-spesa-ict@3a0609eeb5"
+   ],
+   "n_commit": 1,
+   "issue": [
+    "mxmap-it/analisi-spesa-ict#23"
+   ],
+   "link": [
+    "https://analisi-spesa-ict.mxmap.it/"
+   ]
+  },
+  {
+   "id": "2026-12-28-eu-reuse-1",
+   "contesto": "eu-reuse",
+   "tipo": "dati",
+   "rilevante": true,
+   "titolo": {
+    "it": "Malta: 19 nuove segnalazioni e 27 URL verificati di software pubblico riusabile",
+    "en": "Malta: 19 new leads and 27 verified URLs of reusable public software"
+   },
+   "sintesi": {
+    "it": "La seconda ricognizione su Malta ha prodotto 19 segnalazioni, tutte nuove dopo la rimozione dei doppioni: 8 organizzazioni su piattaforme di codice, 6 software, 4 iniziative di riuso e 1 ente. La verifica ha aggiunto 27 URL controllati (tra cui i repository dell'Università di Malta e quelli Open SDG dell'Istituto nazionale di statistica, NSO) e 2 nuovi cataloghi candidati, MLRS e BioGeMT. Nessuna pagina dei siti *.gov.mt è stata proposta perché tutti rispondono con un blocco di accesso (errore 403 di Cloudflare).",
+    "en": "The second discovery run on Malta produced 19 leads, all new after removing duplicates: 8 organisations on code-hosting platforms, 6 software items, 4 reuse initiatives and 1 public body. The review added 27 checked URLs (including repositories of the University of Malta and the Open SDG repositories of the National Statistics Office, NSO) and 2 new candidate catalogues, MLRS and BioGeMT. No *.gov.mt page was proposed because all of these sites respond with an access block (Cloudflare 403 error)."
+   },
+   "commit": [
+    "hermescenter/eu-reuse-software-catalogue@ad06bed79b"
+   ],
+   "n_commit": 1,
+   "issue": [
+    "hermescenter/eu-reuse-software-catalogue#36"
+   ],
+   "link": [
+    "https://hermescenter.github.io/eu-reuse-software-catalogue/"
+   ]
+  }
+ ]
+}
