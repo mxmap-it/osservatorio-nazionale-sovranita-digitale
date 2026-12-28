@@ -1,0 +1,94 @@
+{
+ "settimana": "2026-W52",
+ "dal": "2026-12-21",
+ "al": "2026-12-27",
+ "fonte": "75de3dcbee10730c",
+ "titolo": {
+  "it": "Riuso in Europa: enti in-house censiti, federazione dei cataloghi e osservatorio dei controlli pubblici",
+  "en": "Reuse in Europe: in-house bodies mapped, catalogue federation and a public audit observatory"
+ },
+ "sintesi": {
+  "it": "Lo EU Reuse Software Catalogue ha fatto la prima rilevazione dei consorzi e delle società in-house IT, con 318 enti accettati. Ha classificato tutte le 4.351 coppie candidate di software presente in più cataloghi e ha definito un profilo minimo per federare i cataloghi; l'indice è arrivato a 45.369 record, comprese due fonti svizzere. Open Source First ha integrato e verificato sulle fonti primarie una base di conoscenza su 32 giurisdizioni e 79 casi di audit, ora in inglese e annunciata in tutte le 24 edizioni linguistiche. Il lavoro conta perché rende confrontabili, tra paesi, chi produce software pubblico e come gli organi di controllo valutano gli acquisti di software.",
+  "en": "The EU Reuse Software Catalogue carried out its first survey of IT consortia and in-house IT companies, accepting 318 bodies. It classified all 4,351 candidate pairs of software listed in more than one catalogue and defined a minimum profile for federating catalogues; the index reached 45,369 records, including two Swiss sources. Open Source First integrated a knowledge base covering 32 jurisdictions and 79 audit cases and checked it against primary sources; the section is now available in English and announced in all 24 language editions. This work matters because it makes it possible to compare, across countries, who produces public software and how audit bodies assess software procurement."
+ },
+ "punti": [
+  {
+   "contesto": "eu-reuse",
+   "testo": {
+    "it": "Censiti 318 consorzi e società in-house IT in 26 Stati membri e a livello UE, di cui 48 in Italia. Sono state decise tutte le 4.351 coppie candidate tra cataloghi (1.325 stesso software, 903 fork, 732 mirror). È stato definito un profilo di federazione con 8 requisiti obbligatori e 5 raccomandati: nessuna fonte è ancora pronta, 41 sono vicine al profilo. Con il primo giro di ricerca sulla Slovenia e con l'aggiunta delle fonti svizzere opencode.swiss e OSS-Katalog, l'indice è passato a 45.369 record; sono stati pubblicati anche roadmap, rapporto di dicembre, dizionario dei dati e istruzioni per riprodurre l'indice.",
+    "en": "318 IT consortia and in-house IT companies were mapped in 26 Member States and at EU level, 48 of them in Italy. All 4,351 candidate pairs across catalogues were decided (1,325 same software, 903 forks, 732 mirrors). A federation profile was defined with 8 mandatory and 5 recommended requirements: no source is ready yet, and 41 are close to the profile. With the first search round on Slovenia and the addition of the Swiss sources opencode.swiss and OSS-Katalog, the index grew to 45,369 records; a roadmap, the December report, a data dictionary and instructions to reproduce the index were also published."
+   },
+   "voci": [
+    "2026-12-21-eu-reuse-1",
+    "2026-12-21-eu-reuse-2",
+    "2026-12-24-eu-reuse-1",
+    "2026-12-25-eu-reuse-1"
+   ]
+  },
+  {
+   "contesto": "opensource1st",
+   "testo": {
+    "it": "È nata la sezione audit, che copre 32 giurisdizioni, 75 istituzioni di controllo, 79 casi di audit e 397 fonti. Due cicli automatici di verifica sulle fonti primarie hanno dato 52 casi confermati, 24 confermati in parte e nessuno smentito; i risultati non sono ancora stati rivisti da una persona. Il curatore ha accolto i 32 nuovi precedenti emersi, la sezione è stata tradotta in inglese (1.664 testi) e sono stati pubblicati roadmap e guida per contribuire.",
+    "en": "A new audit section was launched, covering 32 jurisdictions, 75 audit institutions, 79 audit cases and 397 sources. Two automated verification rounds against primary sources gave 52 cases confirmed, 24 partly confirmed and none refuted; the results have not yet been reviewed by a person. The curator accepted the 32 new precedents that emerged, the section was translated into English (1,664 texts), and a roadmap and contribution guide were published."
+   },
+   "voci": [
+    "2026-12-24-opensource1st-1",
+    "2026-12-24-opensource1st-2",
+    "2026-12-24-opensource1st-4",
+    "2026-12-24-opensource1st-3"
+   ]
+  },
+  {
+   "contesto": "preferiamo-software-libero",
+   "testo": {
+    "it": "Software Libero Liguria e Open Genova APS si sono aggiunte alle associazioni che sostengono l'iniziativa. La pagina «Chi siamo» ora mette in evidenza la capofila e l'adesione avviene con messaggi modello in chat. Gli aggiornamenti singoli escono ora sul canale Telegram @osservatoriops, mentre nel gruppo arriva un riepilogo settimanale (decisione D-17).",
+    "en": "Software Libero Liguria and Open Genova APS joined the associations supporting the initiative. The «Chi siamo» (About us) page now highlights the lead association, and people join by sending template chat messages. Individual updates are now posted on the Telegram channel @osservatoriops, while the group receives a weekly summary (decision D-17)."
+   },
+   "voci": [
+    "2026-12-22-preferiamo-software-libero-1",
+    "2026-12-21-preferiamo-software-libero-1",
+    "2026-12-21-preferiamo-software-libero-2"
+   ]
+  },
+  {
+   "contesto": "valutazione-comparativa",
+   "testo": {
+    "it": "Su valutazionecomparativa.it è stata pubblicata una pagina in inglese che presenta il progetto. Si raggiunge dal link «English»; il resto del sito resta in italiano.",
+    "en": "An English page presenting the project was published on valutazionecomparativa.it. It is reached through the «English» link; the rest of the site remains in Italian."
+   },
+   "voci": [
+    "2026-12-21-valutazione-comparativa-1"
+   ]
+  },
+  {
+   "contesto": "spesa-ict",
+   "testo": {
+    "it": "Il cruscotto basato sui dati dei contratti pubblici ANAC ha registrato ogni giorno la misura periodica, dal 21 al 27 dicembre 2026, senza modifiche al metodo.",
+    "en": "The dashboard based on ANAC public contract data recorded its periodic measurement every day from 21 to 27 December 2026, with no change to the method."
+   },
+   "voci": [
+    "2026-12-21-spesa-ict-1",
+    "2026-12-27-spesa-ict-1"
+   ]
+  },
+  {
+   "contesto": "pvl-at",
+   "testo": {
+    "it": "È stata archiviata l'istantanea settimanale 2026-W52 dei monitoraggi sulla visibilità dei siti della PA e sulle sezioni Amministrazione trasparente.",
+    "en": "The weekly 2026-W52 snapshot of the monitoring of public administration website visibility and of the Amministrazione trasparente (transparency) sections was archived."
+   },
+   "voci": [
+    "2026-12-27-pvl-at-1"
+   ]
+  },
+  {
+   "contesto": "mxmap",
+   "testo": {
+    "it": "Le scansioni notturne si sono svolte regolarmente: gli enti rilevati sono passati da 22.937 a 22.940 e la copertura è rimasta tra il 94,26% e il 94,28%. La quota di enti con posta presso fornitori extra-UE è stabile al 43,6%, quella italiana è al 50,1–50,2%.",
+    "en": "The nightly scans ran as scheduled: the number of bodies detected went from 22,937 to 22,940, and coverage stayed between 94.26% and 94.28%. The share of bodies whose email is hosted by non-EU providers was stable at 43.6%; the Italian share was 50.1–50.2%."
+   },
+   "voci": []
+  }
+ ],
+ "n_voci": 33
+}

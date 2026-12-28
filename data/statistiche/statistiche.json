@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-28T05:10",
+ "aggiornato": "2026-12-28T08:31",
  "dal": "2026-11-19",
  "al": "2026-12-27",
  "finestra": {
@@ -179,7 +179,7 @@
    "ultimi_7": 23,
    "precedenti_7": 40,
    "ultimi_30": 242,
-   "totale": 310,
+   "totale": 311,
    "pagine": [
     {
      "path": "/",
