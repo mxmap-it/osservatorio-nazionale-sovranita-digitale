@@ -1,10 +1,10 @@
 {
- "aggiornato": "2026-12-27T05:10",
+ "aggiornato": "2026-12-28T05:10",
  "dal": "2026-11-19",
- "al": "2026-12-26",
+ "al": "2026-12-27",
  "finestra": {
-  "dal": "2026-11-27",
-  "al": "2026-12-26",
+  "dal": "2026-11-28",
+  "al": "2026-12-27",
   "giorni": 30
  },
  "soglia": 5,
@@ -170,24 +170,22 @@
     [
      "2026-12-26",
      8
+    ],
+    [
+     "2026-12-27",
+     1
     ]
    ],
-   "ultimi_7": 29,
-   "precedenti_7": 51,
-   "ultimi_30": 275,
-   "totale": 308,
+   "ultimi_7": 23,
+   "precedenti_7": 40,
+   "ultimi_30": 242,
+   "totale": 310,
    "pagine": [
     {
      "path": "/",
-     "n": 111,
+     "n": 108,
      "titolo": "Osservatorio Nazionale Sovranità Digitale — Posta elettronica della PA italiana",
      "url": "https://mxmap.it/"
-    },
-    {
-     "path": "/eu-security",
-     "n": 43,
-     "titolo": "EU Security Mail Map",
-     "url": "https://mxmap.it/eu-security"
     },
     {
      "path": "/templates/it_table_template.html",
@@ -202,8 +200,14 @@
      "url": "https://mxmap.it/templates/it_search_template.html"
     },
     {
+     "path": "/eu-security",
+     "n": 13,
+     "titolo": "EU Security Mail Map",
+     "url": "https://mxmap.it/eu-security"
+    },
+    {
      "path": "/report.html",
-     "n": 8,
+     "n": 7,
      "titolo": "Report — Stato della sovranità digitale della posta elettronica della PA italiana",
      "url": "https://mxmap.it/report.html"
     },
@@ -220,7 +224,7 @@
      "url": "https://mxmap.it/aree/veneto/pd/san-giorgio-delle-pertiche"
     }
    ],
-   "pagine_altro": 69
+   "pagine_altro": 70
   },
   {
    "host": "osservatorio.mxmap.it",
@@ -383,16 +387,20 @@
     [
      "2026-12-26",
      1
+    ],
+    [
+     "2026-12-27",
+     0
     ]
    ],
-   "ultimi_7": 10,
-   "precedenti_7": 33,
-   "ultimi_30": 116,
+   "ultimi_7": 9,
+   "precedenti_7": 22,
+   "ultimi_30": 115,
    "totale": 147,
    "pagine": [
     {
      "path": "/",
-     "n": 53,
+     "n": 52,
      "titolo": "Osservatorio Nazionale Sovranità Digitale",
      "url": "https://osservatorio.mxmap.it/"
     },
@@ -584,16 +592,20 @@
     [
      "2026-12-26",
      0
+    ],
+    [
+     "2026-12-27",
+     1
     ]
    ],
-   "ultimi_7": 5,
-   "precedenti_7": 7,
-   "ultimi_30": 62,
-   "totale": 72,
+   "ultimi_7": 6,
+   "precedenti_7": 4,
+   "ultimi_30": 63,
+   "totale": 73,
    "pagine": [
     {
      "path": "/",
-     "n": 21,
+     "n": 22,
      "titolo": "Analisi della spesa ICT della PA",
      "url": "https://analisi-spesa-ict.mxmap.it/"
     },
@@ -613,16 +625,16 @@
    "pagine_altro": 22
   }
  ],
- "altri_host_30": 629,
+ "altri_host_30": 643,
  "fonti": {
   "voci": [
    {
     "nome": "diretto",
-    "n": 611
+    "n": 605
    },
    {
     "nome": "eureuse.eu",
-    "n": 109
+    "n": 112
    },
    {
     "nome": "valutazionecomparativa.it",
@@ -630,15 +642,15 @@
    },
    {
     "nome": "mxmap.it",
-    "n": 61
-   },
-   {
-    "nome": "linkedin.com",
-    "n": 54
+    "n": 60
    },
    {
     "nome": "osservatorio.mxmap.it",
-    "n": 48
+    "n": 47
+   },
+   {
+    "nome": "linkedin.com",
+    "n": 40
    },
    {
     "nome": "informapirata.it",
@@ -650,11 +662,11 @@
    },
    {
     "nome": "forum.italia.it",
-    "n": 13
+    "n": 14
    },
    {
     "nome": "Google",
-    "n": 12
+    "n": 11
    },
    {
     "nome": "eu-china-commons.eu",
@@ -678,33 +690,33 @@
    }
   ],
   "altro": 16,
-  "totale": 1082
+  "totale": 1063
  },
  "paesi": {
   "voci": [
    {
     "nome": "Italia",
-    "n": 566,
+    "n": 567,
     "nome_en": "Italy"
    },
    {
     "nome": "Stati Uniti",
-    "n": 219,
+    "n": 220,
     "nome_en": "United States"
    },
    {
     "nome": "Germania",
-    "n": 36,
+    "n": 35,
     "nome_en": "Germany"
    },
    {
     "nome": "Cina",
-    "n": 33,
+    "n": 34,
     "nome_en": "China"
    },
    {
     "nome": "The Netherlands",
-    "n": 27,
+    "n": 24,
     "nome_en": "The Netherlands"
    },
    {
@@ -718,19 +730,19 @@
     "nome_en": "Japan"
    },
    {
-    "nome": "Singapore",
-    "n": 14,
-    "nome_en": "Singapore"
-   },
-   {
     "nome": "Norvegia",
-    "n": 14,
+    "n": 15,
     "nome_en": "Norway"
    },
    {
     "nome": "Francia",
-    "n": 14,
+    "n": 15,
     "nome_en": "France"
+   },
+   {
+    "nome": "Singapore",
+    "n": 14,
+    "nome_en": "Singapore"
    },
    {
     "nome": "Svizzera",
@@ -738,28 +750,28 @@
     "nome_en": "Switzerland"
    },
    {
-    "nome": "Regno Unito",
-    "n": 12,
-    "nome_en": "United Kingdom"
-   },
-   {
     "nome": "Svezia",
     "n": 12,
     "nome_en": "Sweden"
    },
    {
-    "nome": "Finlandia",
+    "nome": "Regno Unito",
     "n": 10,
-    "nome_en": "Finland"
+    "nome_en": "United Kingdom"
+   },
+   {
+    "nome": "Brasile",
+    "n": 7,
+    "nome_en": "Brazil"
    },
    {
     "nome": "Austria",
-    "n": 7,
+    "n": 6,
     "nome_en": "Austria"
    }
   ],
-  "altro": 72,
-  "totale": 1082
+  "altro": 58,
+  "totale": 1063
  },
  "regioni_visitatori": {
   "voci": [],
@@ -770,12 +782,12 @@
   "voci": [
    {
     "nome": "computer",
-    "n": 515,
+    "n": 511,
     "nome_en": "computer"
    },
    {
     "nome": "telefono",
-    "n": 403,
+    "n": 387,
     "nome_en": "phone"
    },
    {
@@ -785,43 +797,43 @@
    }
   ],
   "altro": 0,
-  "totale": 1079
+  "totale": 1059
  },
  "browser": {
   "voci": [
    {
     "nome": "Chrome",
-    "n": 666
+    "n": 661
    },
    {
     "nome": "Safari",
-    "n": 271
+    "n": 260
    },
    {
     "nome": "Firefox",
-    "n": 125
+    "n": 123
    },
    {
     "nome": "Edge",
-    "n": 18
+    "n": 19
    }
   ],
-  "altro": 2,
-  "totale": 1082
+  "altro": 0,
+  "totale": 1063
  },
  "sistemi": {
   "voci": [
    {
     "nome": "Windows",
-    "n": 320
+    "n": 318
    },
    {
     "nome": "iOS",
-    "n": 231
+    "n": 221
    },
    {
     "nome": "Android",
-    "n": 220
+    "n": 216
    },
    {
     "nome": "Linux",
@@ -829,27 +841,32 @@
    },
    {
     "nome": "macOS",
-    "n": 152
+    "n": 149
    }
   ],
   "altro": 0,
-  "totale": 1082
+  "totale": 1063
  },
  "mxmap": {
   "tipi_pagina": {
-   "altre": 102,
-   "mappa": 115,
+   "mappa": 112,
+   "altre": 71,
    "aree": 37,
-   "ente": 21
+   "ente": 22
   },
-  "visite_pagine_ente": 21,
-  "enti_distinti": 21,
+  "visite_pagine_ente": 22,
+  "enti_distinti": 22,
   "enti_totali": 22940,
   "per_regione": [
    {
     "nome": "Veneto",
     "n": 6,
     "enti": 6
+   },
+   {
+    "nome": "Lombardia",
+    "n": 3,
+    "enti": 3
    },
    {
     "nome": "Sardegna",
@@ -863,11 +880,6 @@
    },
    {
     "nome": "Lazio",
-    "n": 2,
-    "enti": 2
-   },
-   {
-    "nome": "Lombardia",
     "n": 2,
     "enti": 2
    },
@@ -914,15 +926,15 @@
      "n": 5
     }
    ],
-   "altro": 16,
-   "totale": 21
+   "altro": 17,
+   "totale": 22
   },
   "per_categoria": [
    {
     "chiave": "education",
     "nome": "Istruzione (Scuole, Università, AFAM)",
     "nome_en": "Education (schools, universities)",
-    "n": 10
+    "n": 11
    },
    {
     "chiave": "territorial",
@@ -960,7 +972,7 @@
     "chiave": "extra_eu",
     "nome": "Extra-UE",
     "nome_en": "Non-EU",
-    "n": 11
+    "n": 12
    },
    {
     "chiave": "unknown",
