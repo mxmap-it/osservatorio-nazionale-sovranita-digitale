@@ -2,7 +2,8 @@
  "data": "2026-12-29",
  "settimana": "2026-W53",
  "fonte": {
-  "spesa-ict": "6d53263e56e82aa0"
+  "spesa-ict": "6d53263e56e82aa0",
+  "eu-reuse": "18e6a0063216e4c3"
  },
  "voci": [
   {
@@ -100,6 +101,107 @@
    "n_commit": 1,
    "issue": [
     "mxmap-it/analisi-spesa-ict#106"
+   ],
+   "link": []
+  },
+  {
+   "id": "2026-12-29-eu-reuse-1",
+   "contesto": "eu-reuse",
+   "tipo": "dati",
+   "rilevante": true,
+   "titolo": {
+    "it": "62.758 schede con il loro editore, repository letti alla fonte e attribuzioni corrette",
+    "en": "62,758 records with their publisher, repositories read at the source and attributions fixed"
+   },
+   "sintesi": {
+    "it": "Sono stati raccolti altri 11.783 repository su GitHub e 1.348 su istanze GitLab individuati nella fase di ricerca. Di ogni repository si leggono i file principali e la licenza viene verificata una seconda volta alla fonte prima di dichiararla mancante. Un ente risulta titolare di un account solo se lo rivendica per intero: per questo, ad esempio, dieci città bulgare non condividono più lo stesso identificativo. I nomi ufficiali degli editori vengono ora dal registro ROR e da Wikidata. Indice, feed delle modifiche, audit e dati del sito sono stati ricostruiti.",
+    "en": "A further 11,783 repositories on GitHub and 1,348 on GitLab instances, found during the discovery phase, have been collected. For each repository the main files are read, and the licence is checked a second time at the source before it is reported as missing. A body is treated as owning an account only if it claims the whole account: as a result, for example, ten Bulgarian cities no longer share the same identifier. Official publisher names now come from the ROR registry and Wikidata. The index, change feed, audit and site data have been rebuilt."
+   },
+   "commit": [
+    "hermescenter/eu-reuse-software-catalogue@8774130ace",
+    "hermescenter/eu-reuse-software-catalogue@046a73a426",
+    "hermescenter/eu-reuse-software-catalogue@8c97c872d6",
+    "hermescenter/eu-reuse-software-catalogue@94d62b9b0f"
+   ],
+   "n_commit": 4,
+   "issue": [
+    "hermescenter/eu-reuse-software-catalogue#36",
+    "hermescenter/eu-reuse-software-catalogue#41",
+    "hermescenter/eu-reuse-software-catalogue#45"
+   ],
+   "link": [
+    "https://hermescenter.github.io/eu-reuse-software-catalogue/"
+   ]
+  },
+  {
+   "id": "2026-12-29-eu-reuse-2",
+   "contesto": "eu-reuse",
+   "tipo": "pubblicazione",
+   "rilevante": true,
+   "titolo": {
+    "it": "Chi pubblica che cosa, con le prove: pagine per paese, editore ed ente in-house",
+    "en": "Who publishes what, with evidence: pages per country, publisher and in-house body"
+   },
+   "sintesi": {
+    "it": "Il catalogo mostra ora per ogni software chi lo pubblica e su quali elementi si basa l'attribuzione. Sono state aggiunte pagine dedicate a ciascun paese, a ciascun editore e alle società informatiche in-house.",
+    "en": "For each piece of software, the catalogue now shows who publishes it and what the attribution is based on. Dedicated pages have been added for each country, each publisher and the in-house IT companies."
+   },
+   "commit": [
+    "hermescenter/eu-reuse-software-catalogue@d24d3ca2f7"
+   ],
+   "n_commit": 1,
+   "issue": [
+    "hermescenter/eu-reuse-software-catalogue#43",
+    "hermescenter/eu-reuse-software-catalogue#45"
+   ],
+   "link": [
+    "https://hermescenter.github.io/eu-reuse-software-catalogue/"
+   ]
+  },
+  {
+   "id": "2026-12-29-eu-reuse-3",
+   "contesto": "eu-reuse",
+   "tipo": "dati",
+   "rilevante": false,
+   "titolo": {
+    "it": "Ricerca delle fonti: piste verificate per i paesi mancanti e le istituzioni UE",
+    "en": "Source discovery: verified leads for the remaining countries and the EU institutions"
+   },
+   "sintesi": {
+    "it": "Sono state verificate nuove piste per individuare il software pubblico di Austria, Cipro, Grecia, Croazia, Lussemburgo, Polonia e Slovacchia, degli altri paesi ancora scoperti e delle istituzioni dell'Unione europea. Serviranno per le prossime raccolte.",
+    "en": "New leads for finding the public software of Austria, Cyprus, Greece, Croatia, Luxembourg, Poland and Slovakia, of the other countries not yet covered and of the European Union institutions have been verified. They will be used in the next harvests."
+   },
+   "commit": [
+    "hermescenter/eu-reuse-software-catalogue@27e0abad9b",
+    "hermescenter/eu-reuse-software-catalogue@508058ecf2"
+   ],
+   "n_commit": 2,
+   "issue": [
+    "hermescenter/eu-reuse-software-catalogue#36"
+   ],
+   "link": []
+  },
+  {
+   "id": "2026-12-29-eu-reuse-4",
+   "contesto": "eu-reuse",
+   "tipo": "documentazione",
+   "rilevante": false,
+   "titolo": {
+    "it": "Bozze di contatto per enti in-house e ricercatori, ancora nessun invio",
+    "en": "Outreach drafts for in-house bodies and researchers, nothing sent yet"
+   },
+   "sintesi": {
+    "it": "Sono state preparate le bozze dei testi da inviare alle società informatiche in-house, in italiano e sul tema «denaro pubblico, codice pubblico», e un messaggio rivolto ai ricercatori, insieme a uno strumento che raccoglie gli indirizzi. Per ora non è stato inviato nulla.",
+    "en": "Draft texts have been prepared for the in-house IT companies, in Italian and on the theme \"public money, public code\", along with a message for researchers and a tool that collects the addresses. Nothing has been sent so far."
+   },
+   "commit": [
+    "hermescenter/eu-reuse-software-catalogue@0df2b68d97",
+    "hermescenter/eu-reuse-software-catalogue@b6887bb853"
+   ],
+   "n_commit": 2,
+   "issue": [
+    "hermescenter/eu-reuse-software-catalogue#43",
+    "hermescenter/eu-reuse-software-catalogue#44"
    ],
    "link": []
   }
