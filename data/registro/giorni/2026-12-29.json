@@ -2,21 +2,21 @@
  "data": "2026-12-29",
  "settimana": "2026-W53",
  "fonte": {
-  "spesa-ict": "47900cf4fedd901f"
+  "spesa-ict": "6d53263e56e82aa0"
  },
  "voci": [
   {
-   "id": "2026-12-29-spesa-ict-1",
+   "id": "2026-12-29-spesa-ict-2",
    "contesto": "spesa-ict",
    "tipo": "dati",
-   "rilevante": false,
+   "rilevante": true,
    "titolo": {
-    "it": "Cruscotto ANAC: aggiornata la misura del 29 dicembre 2026",
-    "en": "ANAC dashboard: measurement of 29 December 2026 updated"
+    "it": "Cruscotto ANAC: pubblicata la misura del 29 dicembre 2026",
+    "en": "ANAC dashboard: measurement of 29 December 2026 published"
    },
    "sintesi": {
-    "it": "Il cruscotto sui contratti pubblici ANAC ha registrato la rilevazione periodica del 29 dicembre 2026. Si tratta di un aggiornamento di routine dei dati usati per l'analisi della spesa ICT della PA.",
-    "en": "The ANAC public contracts dashboard recorded its periodic measurement of 29 December 2026. This is a routine update of the data used for the analysis of public-sector ICT spending."
+    "it": "Il cruscotto sulla qualità e completezza dei dati dei contratti ANAC è stato aggiornato con la misura del 29 dicembre 2026, che usa le nuove regole di verifica.",
+    "en": "The dashboard on the quality and completeness of ANAC contract data has been updated with the measurement of 29 December 2026, which uses the new verification rules."
    },
    "commit": [
     "mxmap-it/analisi-spesa-ict@3dd4c0827d"
@@ -28,6 +28,80 @@
    "link": [
     "https://analisi-spesa-ict.mxmap.it/"
    ]
+  },
+  {
+   "id": "2026-12-29-spesa-ict-1",
+   "contesto": "spesa-ict",
+   "tipo": "metodo",
+   "rilevante": false,
+   "titolo": {
+    "it": "Cruscotto ANAC: metriche «non misurabili» e verifiche più severe sulla via 6",
+    "en": "ANAC dashboard: \"not measurable\" metrics and stricter checks on route 6"
+   },
+   "sintesi": {
+    "it": "Le metriche del cruscotto sui dati ANAC che non si possono calcolare in modo affidabile ora risultano «non misurabili» e non ricevono più un valore. La via 6 dell'imbuto di classificazione controlla in modo più severo provider e atti, e il registro dei problemi si compila solo dagli esiti verificati.",
+    "en": "Dashboard metrics on ANAC data that cannot be calculated reliably are now reported as \"not measurable\" and no longer get a value. Route 6 of the classification funnel checks providers and procurement documents more strictly, and the issue log is compiled only from verified outcomes."
+   },
+   "commit": [
+    "mxmap-it/analisi-spesa-ict@a82bc5be3b",
+    "mxmap-it/analisi-spesa-ict@cd09b45f25",
+    "mxmap-it/analisi-spesa-ict@a889f99266"
+   ],
+   "n_commit": 3,
+   "issue": [
+    "mxmap-it/analisi-spesa-ict#100"
+   ],
+   "link": [
+    "https://analisi-spesa-ict.mxmap.it/"
+   ]
+  },
+  {
+   "id": "2026-12-29-spesa-ict-3",
+   "contesto": "spesa-ict",
+   "tipo": "bugfix",
+   "rilevante": false,
+   "titolo": {
+    "it": "Cruscotto e indice contratti: costruzione ripetibile e correzioni su blocchi e oscuramenti",
+    "en": "Dashboard and contract index: repeatable build and fixes to blocks and redactions"
+   },
+   "sintesi": {
+    "it": "Il cruscotto ora si costruisce in una copia pulita del codice, così ogni misura si può ripetere, e la copia riceve il registro dei problemi ANAC, che non è in git. Sono stati corretti blocchi, perdite e cancellazioni di dati nelle fasi di ingresso, nelle release e nell'indice dei contratti, insieme a cautele, sigle e ripresa dei dati PVL. I cognomi simili a «COOP» restano oscurati.",
+    "en": "The dashboard is now built in a clean copy of the code, so each measurement can be repeated, and that copy receives the ANAC issue log, which is not in git. Blocks, data losses and deletions were fixed in the ingestion steps, the releases and the contract index, along with caveats, acronyms and the resumption of PVL data. Surnames similar to \"COOP\" stay redacted."
+   },
+   "commit": [
+    "mxmap-it/analisi-spesa-ict@467e8dbbf3",
+    "mxmap-it/analisi-spesa-ict@8dfd77753f",
+    "mxmap-it/analisi-spesa-ict@bfe4020589",
+    "mxmap-it/analisi-spesa-ict@efafa921db",
+    "mxmap-it/analisi-spesa-ict@bbfe604c62"
+   ],
+   "n_commit": 5,
+   "issue": [
+    "mxmap-it/analisi-spesa-ict#100"
+   ],
+   "link": []
+  },
+  {
+   "id": "2026-12-29-spesa-ict-4",
+   "contesto": "spesa-ict",
+   "tipo": "metodo",
+   "rilevante": false,
+   "titolo": {
+    "it": "Annotazioni: nei dati pubblicati un codice al posto del nome",
+    "en": "Annotations: a code instead of the name in published data"
+   },
+   "sintesi": {
+    "it": "Nei dati pubblicati le annotazioni non riportano più il nome di chi le ha scritte ma un codice, per tutelare la riservatezza di chi contribuisce.",
+    "en": "In published data, annotations no longer show the name of the person who wrote them but a code, to protect contributors' privacy."
+   },
+   "commit": [
+    "mxmap-it/analisi-spesa-ict@21e582b10a"
+   ],
+   "n_commit": 1,
+   "issue": [
+    "mxmap-it/analisi-spesa-ict#106"
+   ],
+   "link": []
   }
  ]
 }

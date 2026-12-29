@@ -1246,7 +1246,8 @@
   "hermescenter/eu-reuse-software-catalogue@ad06bed79b",
   "hermescenter/eu-reuse-software-catalogue@0673a6ecde",
   "hermescenter/eu-reuse-software-catalogue@4b8ad97639",
-  "hermescenter/eu-reuse-software-catalogue@91486aa4c3"
+  "hermescenter/eu-reuse-software-catalogue@91486aa4c3",
+  "mxmap-it/analisi-spesa-ict@3dd4c0827d"
  ],
  "voci_postate": [
   "2026-05-02-mxmap-1",
@@ -1730,7 +1731,8 @@
   "2026-12-28-eu-reuse-1",
   "2026-12-28-eu-reuse-2",
   "2026-12-28-eu-reuse-3",
-  "2026-12-28-eu-reuse-4"
+  "2026-12-28-eu-reuse-4",
+  "2026-12-29-spesa-ict-2"
  ],
  "giornaliero": "2026-12-28",
  "settimanale": "2026-W52"
