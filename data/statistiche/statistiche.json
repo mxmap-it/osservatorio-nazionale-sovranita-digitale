@@ -1,10 +1,10 @@
 {
- "aggiornato": "2026-12-28T10:11",
+ "aggiornato": "2026-12-29T05:10",
  "dal": "2026-11-19",
- "al": "2026-12-27",
+ "al": "2026-12-28",
  "finestra": {
-  "dal": "2026-11-28",
-  "al": "2026-12-27",
+  "dal": "2026-11-29",
+  "al": "2026-12-28",
   "giorni": 30
  },
  "soglia": 5,
@@ -174,16 +174,20 @@
     [
      "2026-12-27",
      1
+    ],
+    [
+     "2026-12-28",
+     8
     ]
    ],
-   "ultimi_7": 23,
-   "precedenti_7": 40,
-   "ultimi_30": 242,
-   "totale": 313,
+   "ultimi_7": 28,
+   "precedenti_7": 35,
+   "ultimi_30": 244,
+   "totale": 317,
    "pagine": [
     {
      "path": "/",
-     "n": 108,
+     "n": 111,
      "titolo": "Osservatorio Nazionale Sovranità Digitale — Posta elettronica della PA italiana",
      "url": "https://mxmap.it/"
     },
@@ -195,13 +199,13 @@
     },
     {
      "path": "/templates/it_search_template.html",
-     "n": 16,
+     "n": 15,
      "titolo": "Osservatorio Nazionale Sovranità Digitale — Ricerca Ente",
      "url": "https://mxmap.it/templates/it_search_template.html"
     },
     {
      "path": "/eu-security",
-     "n": 13,
+     "n": 11,
      "titolo": "EU Security Mail Map",
      "url": "https://mxmap.it/eu-security"
     },
@@ -213,7 +217,7 @@
     },
     {
      "path": "/statistiche.html",
-     "n": 6,
+     "n": 7,
      "titolo": "Statistiche — Osservatorio Nazionale Sovranità Digitale · Sovranità digitale della posta della PA italiana",
      "url": "https://mxmap.it/statistiche.html"
     },
@@ -224,7 +228,7 @@
      "url": "https://mxmap.it/aree/veneto/pd/san-giorgio-delle-pertiche"
     }
    ],
-   "pagine_altro": 70
+   "pagine_altro": 71
   },
   {
    "host": "osservatorio.mxmap.it",
@@ -391,16 +395,20 @@
     [
      "2026-12-27",
      0
+    ],
+    [
+     "2026-12-28",
+     0
     ]
    ],
-   "ultimi_7": 9,
-   "precedenti_7": 22,
-   "ultimi_30": 115,
+   "ultimi_7": 5,
+   "precedenti_7": 23,
+   "ultimi_30": 111,
    "totale": 147,
    "pagine": [
     {
      "path": "/",
-     "n": 52,
+     "n": 50,
      "titolo": "Osservatorio Nazionale Sovranità Digitale",
      "url": "https://osservatorio.mxmap.it/"
     },
@@ -411,16 +419,16 @@
      "url": "https://osservatorio.mxmap.it/decisori"
     },
     {
-     "path": "/statistiche",
-     "n": 9,
-     "titolo": "Statistiche di accesso | Osservatorio Nazionale Sovranità Digitale",
-     "url": "https://osservatorio.mxmap.it/statistiche"
-    },
-    {
      "path": "/registro",
      "n": 9,
      "titolo": "Registro attività | Osservatorio Nazionale Sovranità Digitale",
      "url": "https://osservatorio.mxmap.it/registro"
+    },
+    {
+     "path": "/statistiche",
+     "n": 8,
+     "titolo": "Statistiche di accesso | Osservatorio Nazionale Sovranità Digitale",
+     "url": "https://osservatorio.mxmap.it/statistiche"
     },
     {
      "path": "/psn",
@@ -429,7 +437,7 @@
      "url": "https://osservatorio.mxmap.it/psn"
     }
    ],
-   "pagine_altro": 30
+   "pagine_altro": 29
   },
   {
    "host": "analisi-spesa-ict.mxmap.it",
@@ -596,16 +604,20 @@
     [
      "2026-12-27",
      1
+    ],
+    [
+     "2026-12-28",
+     3
     ]
    ],
    "ultimi_7": 6,
-   "precedenti_7": 4,
-   "ultimi_30": 63,
-   "totale": 73,
+   "precedenti_7": 7,
+   "ultimi_30": 66,
+   "totale": 77,
    "pagine": [
     {
      "path": "/",
-     "n": 22,
+     "n": 23,
      "titolo": "Analisi della spesa ICT della PA",
      "url": "https://analisi-spesa-ict.mxmap.it/"
     },
@@ -622,7 +634,7 @@
      "url": "https://analisi-spesa-ict.mxmap.it/rendiconti/risultato-parziale"
     }
    ],
-   "pagine_altro": 22
+   "pagine_altro": 24
   },
   {
    "host": "eureuse.eu",
@@ -790,16 +802,20 @@
     [
      "2026-12-27",
      9
+    ],
+    [
+     "2026-12-28",
+     7
     ]
    ],
-   "ultimi_7": 248,
-   "precedenti_7": 50,
-   "ultimi_30": 298,
-   "totale": 302,
+   "ultimi_7": 236,
+   "precedenti_7": 59,
+   "ultimi_30": 305,
+   "totale": 306,
    "pagine": [
     {
      "path": "/",
-     "n": 156,
+     "n": 160,
      "titolo": "EU Reuse Software Catalogue — reusable public-sector software across European catalogues",
      "url": "https://eureuse.eu/"
     },
@@ -840,7 +856,7 @@
      "url": "https://eureuse.eu/en/catalogue-health"
     }
    ],
-   "pagine_altro": 41
+   "pagine_altro": 44
   },
   {
    "host": "valutazionecomparativa.it",
@@ -1008,10 +1024,14 @@
     [
      "2026-12-27",
      2
+    ],
+    [
+     "2026-12-28",
+     0
     ]
    ],
-   "ultimi_7": 32,
-   "precedenti_7": 61,
+   "ultimi_7": 16,
+   "precedenti_7": 51,
    "ultimi_30": 243,
    "totale": 243,
    "pagine": [
@@ -1250,16 +1270,20 @@
     [
      "2026-12-27",
      3
+    ],
+    [
+     "2026-12-28",
+     12
     ]
    ],
-   "ultimi_7": 25,
-   "precedenti_7": 21,
-   "ultimi_30": 101,
-   "totale": 104,
+   "ultimi_7": 31,
+   "precedenti_7": 23,
+   "ultimi_30": 112,
+   "totale": 116,
    "pagine": [
     {
      "path": "/",
-     "n": 35,
+     "n": 36,
      "titolo": "Europe–China Digital Commons Observatory",
      "url": "https://eu-china-commons.eu/"
     },
@@ -1270,13 +1294,25 @@
      "url": "https://eu-china-commons.eu/research/chinese-foundations"
     },
     {
+     "path": "/manifesto",
+     "n": 10,
+     "titolo": "Manifesto & Mission · Europe–China Digital Commons Observatory",
+     "url": "https://eu-china-commons.eu/manifesto"
+    },
+    {
+     "path": "/research/china-asean-russia-mechanisms",
+     "n": 6,
+     "titolo": "China's open-source cooperation with ASEAN and Russia: what exists, what it delivers, and what Europe could adapt · Europe–China Digital Commons Observatory",
+     "url": "https://eu-china-commons.eu/research/china-asean-russia-mechanisms"
+    },
+    {
      "path": "/zh",
      "n": 6,
      "titolo": "中欧数字公地观察站",
      "url": "https://eu-china-commons.eu/zh"
     }
    ],
-   "pagine_altro": 49
+   "pagine_altro": 43
   }
  ],
  "siti_in_attesa": [
@@ -1291,16 +1327,16 @@
    "nome_en": "Accesso Civico Online"
   }
  ],
- "altri_host_30": 1,
+ "altri_host_30": 5,
  "fonti": {
   "voci": [
    {
     "nome": "diretto",
-    "n": 605
+    "n": 627
    },
    {
     "nome": "linkedin.com",
-    "n": 40
+    "n": 41
    },
    {
     "nome": "informapirata.it",
@@ -1308,7 +1344,7 @@
    },
    {
     "nome": "osservatorio.mxmap.it",
-    "n": 19
+    "n": 18
    },
    {
     "nome": "forum.italia.it",
@@ -1335,30 +1371,30 @@
     "n": 5
    }
   ],
-  "altro": 17,
-  "totale": 760
+  "altro": 20,
+  "totale": 785
  },
  "paesi": {
   "voci": [
    {
     "nome": "Italia",
-    "n": 567,
+    "n": 571,
     "nome_en": "Italy"
    },
    {
     "nome": "Stati Uniti",
-    "n": 220,
+    "n": 227,
     "nome_en": "United States"
+   },
+   {
+    "nome": "Cina",
+    "n": 40,
+    "nome_en": "China"
    },
    {
     "nome": "Germania",
     "n": 35,
     "nome_en": "Germany"
-   },
-   {
-    "nome": "Cina",
-    "n": 34,
-    "nome_en": "China"
    },
    {
     "nome": "The Netherlands",
@@ -1376,6 +1412,11 @@
     "nome_en": "Japan"
    },
    {
+    "nome": "Singapore",
+    "n": 15,
+    "nome_en": "Singapore"
+   },
+   {
     "nome": "Norvegia",
     "n": 15,
     "nome_en": "Norway"
@@ -1386,13 +1427,8 @@
     "nome_en": "France"
    },
    {
-    "nome": "Singapore",
-    "n": 14,
-    "nome_en": "Singapore"
-   },
-   {
     "nome": "Svizzera",
-    "n": 14,
+    "n": 15,
     "nome_en": "Switzerland"
    },
    {
@@ -1402,7 +1438,7 @@
    },
    {
     "nome": "Regno Unito",
-    "n": 10,
+    "n": 11,
     "nome_en": "United Kingdom"
    },
    {
@@ -1416,8 +1452,8 @@
     "nome_en": "Austria"
    }
   ],
-  "altro": 58,
-  "totale": 1063
+  "altro": 60,
+  "totale": 1085
  },
  "regioni_visitatori": {
   "voci": [],
@@ -1428,36 +1464,36 @@
   "voci": [
    {
     "nome": "computer",
-    "n": 511,
+    "n": 519,
     "nome_en": "computer"
    },
    {
     "nome": "telefono",
-    "n": 387,
+    "n": 393,
     "nome_en": "phone"
    },
    {
     "nome": "tablet",
-    "n": 161,
+    "n": 165,
     "nome_en": "tablet"
    }
   ],
   "altro": 0,
-  "totale": 1059
+  "totale": 1077
  },
  "browser": {
   "voci": [
    {
     "nome": "Chrome",
-    "n": 661
+    "n": 674
    },
    {
     "nome": "Safari",
-    "n": 260
+    "n": 264
    },
    {
     "nome": "Firefox",
-    "n": 123
+    "n": 128
    },
    {
     "nome": "Edge",
@@ -1465,39 +1501,39 @@
    }
   ],
   "altro": 0,
-  "totale": 1063
+  "totale": 1085
  },
  "sistemi": {
   "voci": [
    {
     "nome": "Windows",
-    "n": 318
+    "n": 331
    },
    {
     "nome": "iOS",
-    "n": 221
+    "n": 226
    },
    {
     "nome": "Android",
-    "n": 216
+    "n": 221
    },
    {
     "nome": "Linux",
-    "n": 159
+    "n": 164
    },
    {
     "nome": "macOS",
-    "n": 149
+    "n": 143
    }
   ],
   "altro": 0,
-  "totale": 1063
+  "totale": 1085
  },
  "mxmap": {
   "tipi_pagina": {
-   "mappa": 112,
-   "altre": 71,
-   "aree": 37,
+   "altre": 69,
+   "mappa": 115,
+   "aree": 38,
    "ente": 22
   },
   "visite_pagine_ente": 22,
