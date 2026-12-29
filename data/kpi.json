@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T13:36:02Z",
+  "generated_at": "2026-12-29T12:51:24Z",
   "run_id": "2026-05-05",
   "license": "CC BY-SA 4.0",
   "source": "https://github.com/mxmap-it/mxmap.it",
@@ -44,14 +44,14 @@
     },
     {
       "name": "Google Workspace",
-      "count": 6229,
+      "count": 6232,
       "pct": 27.2,
       "sovereignty": "extra_eu"
     },
     {
       "name": "Microsoft 365",
-      "count": 3774,
-      "pct": 16.5,
+      "count": 3771,
+      "pct": 16.4,
       "sovereignty": "extra_eu"
     },
     {
