@@ -2,21 +2,45 @@
  "data": "2026-12-30",
  "settimana": "2026-W53",
  "fonte": {
-  "spesa-ict": "67d7ba9974b9dfde"
+  "spesa-ict": "8e8ecbd45fccb4df",
+  "pvl-at": "4f3aa7daddfa5276"
  },
  "voci": [
   {
    "id": "2026-12-30-spesa-ict-1",
    "contesto": "spesa-ict",
+   "tipo": "infrastruttura",
+   "rilevante": false,
+   "titolo": {
+    "it": "Censimento, sonda e sincronizzazione: correzioni di affidabilità",
+    "en": "Census, probe and synchronisation: reliability fixes"
+   },
+   "sintesi": {
+    "it": "Sono stati corretti gli strumenti che censiscono e sondano i servizi e sincronizzano i dati: riconoscimento dei blocchi, ricerca, richieste web, verifica TLS e ripresa dei lavori interrotti. Un unico lucchetto condiviso evita ora che la sincronizzazione col server e la pubblicazione del cruscotto si sovrappongano.",
+    "en": "The tools that census and probe services and synchronise the data have been fixed: block detection, search, web requests, TLS checks and resumption of interrupted jobs. A single shared lock now prevents server synchronisation and dashboard publication from overlapping."
+   },
+   "commit": [
+    "mxmap-it/analisi-spesa-ict@4eada436f0",
+    "mxmap-it/analisi-spesa-ict@c8f1d22d48"
+   ],
+   "n_commit": 2,
+   "issue": [
+    "mxmap-it/analisi-spesa-ict#100"
+   ],
+   "link": []
+  },
+  {
+   "id": "2026-12-30-spesa-ict-2",
+   "contesto": "spesa-ict",
    "tipo": "dati",
    "rilevante": false,
    "titolo": {
-    "it": "Cruscotto ANAC aggiornato con la misura del 30 dicembre 2026",
-    "en": "ANAC dashboard updated with the 30 December 2026 measurement"
+    "it": "Cruscotto ANAC: misura del 30 dicembre 2026",
+    "en": "ANAC dashboard: measurement of 30 December 2026"
    },
    "sintesi": {
-    "it": "Il cruscotto sui contratti pubblici ANAC ha registrato la rilevazione periodica del 30 dicembre 2026. È un aggiornamento di routine che serve a seguire nel tempo l'andamento dei dati sulla spesa ICT della PA.",
-    "en": "The ANAC public contracts dashboard recorded its periodic measurement of 30 December 2026. This is a routine update used to track the public administration's ICT spending data over time."
+    "it": "È stata registrata la misura periodica del cruscotto sui contratti ANAC, con i dati aggiornati al 30 dicembre 2026.",
+    "en": "The periodic measurement of the ANAC contracts dashboard has been recorded, with data updated to 30 December 2026."
    },
    "commit": [
     "mxmap-it/analisi-spesa-ict@a66f47cdbb"
@@ -28,6 +52,42 @@
    "link": [
     "https://analisi-spesa-ict.mxmap.it/"
    ]
+  },
+  {
+   "id": "2026-12-30-pvl-at-1",
+   "contesto": "pvl-at",
+   "tipo": "metodo",
+   "rilevante": true,
+   "titolo": {
+    "it": "Mappa dell'Amministrazione trasparente: regole affinate e nuova misurazione",
+    "en": "Transparent Administration map: refined rules and new measurement"
+   },
+   "sintesi": {
+    "it": "La mappa delle sezioni Amministrazione trasparente tiene ora conto di parametri e indirizzi nella verifica dei robots.txt, gestisce file con codifica particolare (BOM) e segue i percorsi previsti dalla legge 190/2012 con un controllo a più passaggi. Le sezioni sono state rimisurate e gli indici ricalcolati; i nuovi valori non sono riportati in questo aggiornamento.",
+    "en": "The map of Transparent Administration sections now takes query parameters and addresses into account when checking robots.txt, handles files with special encoding (BOM) and follows the paths set out by Law 190/2012 through a multi-step check. The sections were re-measured and the indices recalculated; the new figures are not reported in this update."
+   },
+   "commit": [],
+   "n_commit": 2,
+   "issue": [],
+   "link": []
+  },
+  {
+   "id": "2026-12-30-pvl-at-2",
+   "contesto": "pvl-at",
+   "tipo": "bugfix",
+   "rilevante": false,
+   "titolo": {
+    "it": "Monitoraggio PVL di livello 2: correzioni ai controlli C5 e C6 e alla lettura delle pagine",
+    "en": "Level 2 PVL monitoring: fixes to checks C5 and C6 and to page reading"
+   },
+   "sintesi": {
+    "it": "Sono state corrette le regole dei controlli C5 e C6, il modo in cui vengono lette le pagine dei siti e la ripresa delle rilevazioni interrotte. Lo strumento ora scarta anche le risposte dei reindirizzamenti verso indirizzi non pubblici, per misurare solo i siti realmente accessibili.",
+    "en": "The rules for checks C5 and C6 were corrected, along with the way site pages are read and the resumption of interrupted measurements. The tool now also discards responses from redirects to non-public addresses, so that only sites that are actually accessible are measured."
+   },
+   "commit": [],
+   "n_commit": 8,
+   "issue": [],
+   "link": []
   }
  ]
 }
