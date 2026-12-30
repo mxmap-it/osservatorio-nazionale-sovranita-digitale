@@ -3,7 +3,7 @@
  "settimana": "2026-W53",
  "fonte": {
   "spesa-ict": "8e8ecbd45fccb4df",
-  "pvl-at": "4f3aa7daddfa5276"
+  "pvl-at": "d1e5e30a730e720d"
  },
  "voci": [
   {
@@ -56,15 +56,15 @@
   {
    "id": "2026-12-30-pvl-at-1",
    "contesto": "pvl-at",
-   "tipo": "metodo",
-   "rilevante": true,
+   "tipo": "sviluppo",
+   "rilevante": false,
    "titolo": {
-    "it": "Mappa dell'Amministrazione trasparente: regole affinate e nuova misurazione",
-    "en": "Transparent Administration map: refined rules and new measurement"
+    "it": "Mappa dell'Amministrazione trasparente: lettura dei robots.txt più completa e nuova misurazione",
+    "en": "Transparent Administration map: more complete robots.txt reading and new measurement"
    },
    "sintesi": {
-    "it": "La mappa delle sezioni Amministrazione trasparente tiene ora conto di parametri e indirizzi nella verifica dei robots.txt, gestisce file con codifica particolare (BOM) e segue i percorsi previsti dalla legge 190/2012 con un controllo a più passaggi. Le sezioni sono state rimisurate e gli indici ricalcolati; i nuovi valori non sono riportati in questo aggiornamento.",
-    "en": "The map of Transparent Administration sections now takes query parameters and addresses into account when checking robots.txt, handles files with special encoding (BOM) and follows the paths set out by Law 190/2012 through a multi-step check. The sections were re-measured and the indices recalculated; the new figures are not reported in this update."
+    "it": "La mappa delle sezioni Amministrazione trasparente ora considera anche i parametri degli indirizzi e i cambi di dominio lungo la catena delle regole robots.txt, gestisce i file con codifica particolare e segue i percorsi previsti dalla legge 190/2012 per raggiungere i contenuti. I dati sono stati rimisurati e gli indici ricalcolati, così da descrivere in modo più fedele quanto queste sezioni siano effettivamente reperibili.",
+    "en": "The map of Transparent Administration sections now also takes into account address parameters and domain changes along the robots.txt rule chain, handles files with unusual encoding and follows the paths set out by Law 190/2012 to reach the content. The data were remeasured and the indices recalculated, so as to describe more faithfully how findable these sections actually are."
    },
    "commit": [],
    "n_commit": 2,
@@ -77,15 +77,33 @@
    "tipo": "bugfix",
    "rilevante": false,
    "titolo": {
-    "it": "Monitoraggio PVL di livello 2: correzioni ai controlli C5 e C6 e alla lettura delle pagine",
-    "en": "Level 2 PVL monitoring: fixes to checks C5 and C6 and to page reading"
+    "it": "Monitoraggio PVL, livello 2: corrette le regole dei controlli C5 e C6",
+    "en": "PVL monitoring, level 2: rules for checks C5 and C6 corrected"
    },
    "sintesi": {
-    "it": "Sono state corrette le regole dei controlli C5 e C6, il modo in cui vengono lette le pagine dei siti e la ripresa delle rilevazioni interrotte. Lo strumento ora scarta anche le risposte dei reindirizzamenti verso indirizzi non pubblici, per misurare solo i siti realmente accessibili.",
-    "en": "The rules for checks C5 and C6 were corrected, along with the way site pages are read and the resumption of interrupted measurements. The tool now also discards responses from redirects to non-public addresses, so that only sites that are actually accessible are measured."
+    "it": "Nel secondo livello del monitoraggio sulla visibilità dei siti della PA sono state corrette le regole dei controlli C5 e C6 e la lettura delle pagine. È stata inoltre resa più affidabile la ripresa delle rilevazioni interrotte.",
+    "en": "In the second level of the monitoring of PA website visibility, the rules for checks C5 and C6 and the way pages are read were corrected. The resumption of interrupted surveys was also made more reliable."
    },
    "commit": [],
-   "n_commit": 8,
+   "n_commit": 6,
+   "issue": [],
+   "link": []
+  },
+  {
+   "id": "2026-12-30-pvl-at-3",
+   "contesto": "pvl-at",
+   "tipo": "metodo",
+   "rilevante": false,
+   "titolo": {
+    "it": "Rilevazioni: scartate le risposte che rimandano a indirizzi non pubblici",
+    "en": "Surveys: responses redirecting to non-public addresses are discarded"
+   },
+   "sintesi": {
+    "it": "Quando un link o un reindirizzamento di un sito della PA porta a un indirizzo non pubblico (rete privata o locale), la risposta viene scartata: non si archivia né si fotografa nulla e l'esito è registrato come errore di connessione. La regola, prima limitata al livello 2 del PVL, vale ora per tutti gli strumenti di raccolta; la nota di metodo è stata aggiornata e il comportamento è verificato con test.",
+    "en": "When a link or redirect on a PA website leads to a non-public address (private or local network), the response is discarded: nothing is archived or captured, and the outcome is recorded as a connection error. The rule, previously limited to PVL level 2, now applies to all collection tools; the method note has been updated and the behaviour is verified by tests."
+   },
+   "commit": [],
+   "n_commit": 4,
    "issue": [],
    "link": []
   }
