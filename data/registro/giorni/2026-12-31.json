@@ -1,0 +1,33 @@
+{
+ "data": "2026-12-31",
+ "settimana": "2026-W53",
+ "fonte": {
+  "spesa-ict": "6fa5868efff3ad5c"
+ },
+ "voci": [
+  {
+   "id": "2026-12-31-spesa-ict-1",
+   "contesto": "spesa-ict",
+   "tipo": "dati",
+   "rilevante": false,
+   "titolo": {
+    "it": "Cruscotto ANAC: aggiornata la misura del 31 dicembre 2026",
+    "en": "ANAC dashboard: measurement of 31 December 2026 updated"
+   },
+   "sintesi": {
+    "it": "Il cruscotto sui contratti ANAC ha registrato la misura periodica del 31 dicembre 2026. È un aggiornamento di routine che mantiene allineati i dati sulla spesa ICT della PA.",
+    "en": "The ANAC contracts dashboard recorded its periodic measurement of 31 December 2026. This is a routine update that keeps the data on public-sector ICT spending current."
+   },
+   "commit": [
+    "mxmap-it/analisi-spesa-ict@86eab43ccb"
+   ],
+   "n_commit": 1,
+   "issue": [
+    "mxmap-it/analisi-spesa-ict#23"
+   ],
+   "link": [
+    "https://analisi-spesa-ict.mxmap.it/"
+   ]
+  }
+ ]
+}
