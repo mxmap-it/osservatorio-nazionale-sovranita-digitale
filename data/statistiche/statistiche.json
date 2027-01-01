@@ -1,10 +1,10 @@
 {
- "aggiornato": "2026-12-31T05:10",
+ "aggiornato": "2027-01-01T05:10",
  "dal": "2026-11-19",
- "al": "2026-12-30",
+ "al": "2026-12-31",
  "finestra": {
-  "dal": "2026-12-01",
-  "al": "2026-12-30",
+  "dal": "2026-12-02",
+  "al": "2026-12-31",
   "giorni": 30
  },
  "soglia": 5,
@@ -186,28 +186,32 @@
     [
      "2026-12-30",
      2
+    ],
+    [
+     "2026-12-31",
+     16
     ]
    ],
-   "ultimi_7": 34,
+   "ultimi_7": 45,
    "precedenti_7": 29,
-   "ultimi_30": 242,
-   "totale": 329,
+   "ultimi_30": 248,
+   "totale": 353,
    "pagine": [
     {
      "path": "/",
-     "n": 107,
+     "n": 106,
      "titolo": "Osservatorio Nazionale Sovranità Digitale — Posta elettronica della PA italiana",
      "url": "https://mxmap.it/"
     },
     {
      "path": "/templates/it_table_template.html",
-     "n": 16,
+     "n": 15,
      "titolo": "Osservatorio Nazionale Sovranità Digitale — PA Centrale (Sovranità email)",
      "url": "https://mxmap.it/templates/it_table_template.html"
     },
     {
      "path": "/templates/it_search_template.html",
-     "n": 16,
+     "n": 15,
      "titolo": "Osservatorio Nazionale Sovranità Digitale — Ricerca Ente",
      "url": "https://mxmap.it/templates/it_search_template.html"
     },
@@ -225,7 +229,7 @@
     },
     {
      "path": "/eu-security",
-     "n": 7,
+     "n": 6,
      "titolo": "EU Security Mail Map",
      "url": "https://mxmap.it/eu-security"
     },
@@ -242,7 +246,7 @@
      "url": "https://mxmap.it/index.html"
     }
    ],
-   "pagine_altro": 68
+   "pagine_altro": 78
   },
   {
    "host": "osservatorio.mxmap.it",
@@ -421,16 +425,20 @@
     [
      "2026-12-30",
      1
+    ],
+    [
+     "2026-12-31",
+     0
     ]
    ],
-   "ultimi_7": 9,
-   "precedenti_7": 7,
-   "ultimi_30": 88,
-   "totale": 153,
+   "ultimi_7": 8,
+   "precedenti_7": 8,
+   "ultimi_30": 84,
+   "totale": 160,
    "pagine": [
     {
      "path": "/",
-     "n": 37,
+     "n": 34,
      "titolo": "Osservatorio Nazionale Sovranità Digitale",
      "url": "https://osservatorio.mxmap.it/"
     },
@@ -453,7 +461,7 @@
      "url": "https://osservatorio.mxmap.it/psn"
     }
    ],
-   "pagine_altro": 30
+   "pagine_altro": 29
   },
   {
    "host": "analisi-spesa-ict.mxmap.it",
@@ -632,9 +640,13 @@
     [
      "2026-12-30",
      0
+    ],
+    [
+     "2026-12-31",
+     0
     ]
    ],
-   "ultimi_7": 9,
+   "ultimi_7": 7,
    "precedenti_7": 6,
    "ultimi_30": 53,
    "totale": 79,
@@ -838,28 +850,32 @@
     [
      "2026-12-30",
      7
+    ],
+    [
+     "2026-12-31",
+     7
     ]
    ],
-   "ultimi_7": 93,
-   "precedenti_7": 203,
-   "ultimi_30": 326,
-   "totale": 326,
+   "ultimi_7": 79,
+   "precedenti_7": 219,
+   "ultimi_30": 333,
+   "totale": 334,
    "pagine": [
     {
      "path": "/",
-     "n": 166,
+     "n": 168,
      "titolo": "EU Reuse Software Catalogue — reusable public-sector software across European catalogues",
      "url": "https://eureuse.eu/"
     },
     {
      "path": "/en/software",
-     "n": 50,
+     "n": 51,
      "titolo": "Explore open-source software in EU public-sector catalogues | EU Reuse Software Catalogue",
      "url": "https://eureuse.eu/en/software"
     },
     {
      "path": "/en/catalogues",
-     "n": 16,
+     "n": 17,
      "titolo": "Catalogues of reusable open-source software in EU public administrations | EU Reuse Software Catalogue",
      "url": "https://eureuse.eu/en/catalogues"
     },
@@ -877,7 +893,7 @@
     },
     {
      "path": "/en/catalogue-health",
-     "n": 7,
+     "n": 8,
      "titolo": "Catalogue health: how easy is each software catalogue to crawl and keep up to date | EU Reuse Software Catalogue",
      "url": "https://eureuse.eu/en/catalogue-health"
     },
@@ -892,9 +908,15 @@
      "n": 5,
      "titolo": "Reuse evidence | EU Reuse Software Catalogue",
      "url": "https://eureuse.eu/en/reuse"
+    },
+    {
+     "path": "/en/roadmap",
+     "n": 5,
+     "titolo": "Roadmap | EU Reuse Software Catalogue",
+     "url": "https://eureuse.eu/en/roadmap"
     }
    ],
-   "pagine_altro": 50
+   "pagine_altro": 47
   },
   {
    "host": "valutazionecomparativa.it",
@@ -1074,16 +1096,20 @@
     [
      "2026-12-30",
      1
+    ],
+    [
+     "2026-12-31",
+     3
     ]
    ],
-   "ultimi_7": 11,
-   "precedenti_7": 45,
-   "ultimi_30": 250,
-   "totale": 250,
+   "ultimi_7": 13,
+   "precedenti_7": 36,
+   "ultimi_30": 253,
+   "totale": 253,
    "pagine": [
     {
      "path": "/",
-     "n": 131,
+     "n": 134,
      "titolo": "Valutazione Comparativa · art. 68 CAD, riuso e software libero",
      "url": "https://valutazionecomparativa.it/"
     },
@@ -1328,12 +1354,16 @@
     [
      "2026-12-30",
      12
+    ],
+    [
+     "2026-12-31",
+     6
     ]
    ],
-   "ultimi_7": 62,
-   "precedenti_7": 19,
-   "ultimi_30": 145,
-   "totale": 151,
+   "ultimi_7": 61,
+   "precedenti_7": 24,
+   "ultimi_30": 151,
+   "totale": 156,
    "pagine": [
     {
      "path": "/",
@@ -1343,13 +1373,13 @@
     },
     {
      "path": "/manifesto",
-     "n": 15,
+     "n": 16,
      "titolo": "Manifesto & Mission · Europe–China Digital Commons Observatory",
      "url": "https://eu-china-commons.eu/manifesto"
     },
     {
      "path": "/research/chinese-foundations",
-     "n": 10,
+     "n": 11,
      "titolo": "Chinese open-source foundations and OpenAtom finances · Europe–China Digital Commons Observatory",
      "url": "https://eu-china-commons.eu/research/chinese-foundations"
     },
@@ -1366,7 +1396,7 @@
      "url": "https://eu-china-commons.eu/zh"
     }
    ],
-   "pagine_altro": 55
+   "pagine_altro": 59
   }
  ],
  "siti_in_attesa": [
@@ -1386,27 +1416,27 @@
   "voci": [
    {
     "nome": "diretto",
-    "n": 641
+    "n": 658
    },
    {
     "nome": "linkedin.com",
-    "n": 43
+    "n": 41
    },
    {
     "nome": "informapirata.it",
     "n": 28
    },
    {
-    "nome": "forum.italia.it",
-    "n": 16
-   },
-   {
     "nome": "osservatorio.mxmap.it",
     "n": 16
    },
    {
+    "nome": "forum.italia.it",
+    "n": 15
+   },
+   {
     "nome": "Google",
-    "n": 12
+    "n": 13
    },
    {
     "nome": "aocr.org",
@@ -1421,24 +1451,24 @@
     "n": 6
    }
   ],
-  "altro": 24,
-  "totale": 802
+  "altro": 25,
+  "totale": 818
  },
  "paesi": {
   "voci": [
    {
     "nome": "Italia",
-    "n": 575,
+    "n": 570,
     "nome_en": "Italy"
    },
    {
     "nome": "Stati Uniti",
-    "n": 225,
+    "n": 233,
     "nome_en": "United States"
    },
    {
     "nome": "Cina",
-    "n": 43,
+    "n": 44,
     "nome_en": "China"
    },
    {
@@ -1448,23 +1478,28 @@
    },
    {
     "nome": "The Netherlands",
-    "n": 25,
+    "n": 26,
     "nome_en": "The Netherlands"
    },
    {
+    "nome": "Francia",
+    "n": 24,
+    "nome_en": "France"
+   },
+   {
     "nome": "Singapore",
-    "n": 19,
+    "n": 22,
     "nome_en": "Singapore"
    },
    {
-    "nome": "Canada",
+    "nome": "Regno Unito",
     "n": 18,
-    "nome_en": "Canada"
+    "nome_en": "United Kingdom"
    },
    {
-    "nome": "Regno Unito",
+    "nome": "Canada",
     "n": 17,
-    "nome_en": "United Kingdom"
+    "nome_en": "Canada"
    },
    {
     "nome": "Giappone",
@@ -1475,11 +1510,6 @@
     "nome": "Norvegia",
     "n": 15,
     "nome_en": "Norway"
-   },
-   {
-    "nome": "Francia",
-    "n": 15,
-    "nome_en": "France"
    },
    {
     "nome": "Svizzera",
@@ -1502,8 +1532,8 @@
     "nome_en": "Austria"
    }
   ],
-  "altro": 66,
-  "totale": 1109
+  "altro": 74,
+  "totale": 1134
  },
  "regioni_visitatori": {
   "voci": [],
@@ -1514,32 +1544,32 @@
   "voci": [
    {
     "nome": "computer",
-    "n": 552,
+    "n": 580,
     "nome_en": "computer"
    },
    {
     "nome": "telefono",
-    "n": 388,
+    "n": 384,
     "nome_en": "phone"
    },
    {
     "nome": "tablet",
-    "n": 161,
+    "n": 162,
     "nome_en": "tablet"
    }
   ],
   "altro": 0,
-  "totale": 1101
+  "totale": 1126
  },
  "browser": {
   "voci": [
    {
     "nome": "Chrome",
-    "n": 707
+    "n": 732
    },
    {
     "nome": "Safari",
-    "n": 266
+    "n": 265
    },
    {
     "nome": "Firefox",
@@ -1547,29 +1577,29 @@
    },
    {
     "nome": "Edge",
-    "n": 16
+    "n": 17
    }
   ],
   "altro": 0,
-  "totale": 1109
+  "totale": 1134
  },
  "sistemi": {
   "voci": [
    {
     "nome": "Windows",
-    "n": 332
+    "n": 342
    },
    {
     "nome": "iOS",
-    "n": 228
-   },
-   {
-    "nome": "Android",
-    "n": 213
+    "n": 227
    },
    {
     "nome": "Linux",
-    "n": 193
+    "n": 211
+   },
+   {
+    "nome": "Android",
+    "n": 211
    },
    {
     "nome": "macOS",
@@ -1577,36 +1607,31 @@
    }
   ],
   "altro": 0,
-  "totale": 1109
+  "totale": 1134
  },
  "mxmap": {
   "tipi_pagina": {
-   "ente": 22,
-   "mappa": 112,
-   "altre": 71,
-   "aree": 37
+   "ente": 27,
+   "altre": 68,
+   "aree": 42,
+   "mappa": 111
   },
-  "visite_pagine_ente": 22,
-  "enti_distinti": 22,
+  "visite_pagine_ente": 27,
+  "enti_distinti": 27,
   "enti_totali": 22939,
   "per_regione": [
    {
     "nome": "Veneto",
-    "n": 6,
-    "enti": 6
+    "n": 7,
+    "enti": 7
    },
    {
     "nome": "Lombardia",
-    "n": 3,
-    "enti": 3
+    "n": 5,
+    "enti": 5
    },
    {
     "nome": "Sardegna",
-    "n": 2,
-    "enti": 2
-   },
-   {
-    "nome": "Puglia",
     "n": 2,
     "enti": 2
    },
@@ -1616,19 +1641,14 @@
     "enti": 2
    },
    {
-    "nome": "Campania",
-    "n": 1,
-    "enti": 1
+    "nome": "Trentino-Alto Adige",
+    "n": 2,
+    "enti": 2
    },
    {
-    "nome": "Sicilia",
-    "n": 1,
-    "enti": 1
-   },
-   {
-    "nome": "Piemonte",
-    "n": 1,
-    "enti": 1
+    "nome": "Toscana",
+    "n": 2,
+    "enti": 2
    },
    {
     "nome": "Friuli-Venezia Giulia",
@@ -1636,7 +1656,7 @@
     "enti": 1
    },
    {
-    "nome": "Trentino-Alto Adige",
+    "nome": "Puglia",
     "n": 1,
     "enti": 1
    },
@@ -1649,6 +1669,21 @@
     "nome": "Liguria",
     "n": 1,
     "enti": 1
+   },
+   {
+    "nome": "Piemonte",
+    "n": 1,
+    "enti": 1
+   },
+   {
+    "nome": "Calabria",
+    "n": 1,
+    "enti": 1
+   },
+   {
+    "nome": "Sicilia",
+    "n": 1,
+    "enti": 1
    }
   ],
   "per_provincia": {
@@ -1658,33 +1693,33 @@
      "n": 5
     }
    ],
-   "altro": 17,
-   "totale": 22
+   "altro": 22,
+   "totale": 27
   },
   "per_categoria": [
-   {
-    "chiave": "education",
-    "nome": "Istruzione (Scuole, Università, AFAM)",
-    "nome_en": "Education (schools, universities)",
-    "n": 11
-   },
    {
     "chiave": "territorial",
     "nome": "Enti territoriali (Comuni, Province, Città metrop., Regioni)",
     "nome_en": "Local authorities (municipalities, provinces, regions)",
-    "n": 6
+    "n": 12
+   },
+   {
+    "chiave": "education",
+    "nome": "Istruzione (Scuole, Università, AFAM)",
+    "nome_en": "Education (schools, universities)",
+    "n": 9
    },
    {
     "chiave": "orders",
     "nome": "Ordini professionali, Camere di commercio, ACI",
     "nome_en": "Professional orders, chambers of commerce, ACI",
-    "n": 4
+    "n": 3
    },
    {
     "chiave": "consortia",
     "nome": "Consorzi, Unioni di Comuni, Comunità montane",
     "nome_en": "Consortia, unions of municipalities",
-    "n": 1
+    "n": 3
    }
   ],
   "per_sovranita": [
@@ -1692,7 +1727,7 @@
     "chiave": "it",
     "nome": "Italiano",
     "nome_en": "Italian",
-    "n": 9
+    "n": 12
    },
    {
     "chiave": "eu_non_it",
@@ -1710,7 +1745,7 @@
     "chiave": "unknown",
     "nome": "Non determinato",
     "nome_en": "Undetermined",
-    "n": 1
+    "n": 3
    }
   ],
   "enti_top": []
