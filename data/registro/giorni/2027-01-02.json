@@ -1,0 +1,33 @@
+{
+ "data": "2027-01-02",
+ "settimana": "2026-W53",
+ "fonte": {
+  "spesa-ict": "157870c8bb4d7ef9"
+ },
+ "voci": [
+  {
+   "id": "2027-01-02-spesa-ict-1",
+   "contesto": "spesa-ict",
+   "tipo": "dati",
+   "rilevante": false,
+   "titolo": {
+    "it": "Cruscotto ANAC: aggiornata la misura del 2 gennaio 2027",
+    "en": "ANAC dashboard: measurement of 2 January 2027 updated"
+   },
+   "sintesi": {
+    "it": "Il cruscotto sui contratti pubblici ANAC ha registrato la misura periodica del 2 gennaio 2027. L'aggiornamento tiene allineati i dati sulla spesa ICT e cloud della PA usati nell'analisi.",
+    "en": "The ANAC public contracts dashboard recorded its periodic measurement of 2 January 2027. The update keeps the data on public administration ICT and cloud spending used in the analysis up to date."
+   },
+   "commit": [
+    "mxmap-it/analisi-spesa-ict@2af3cfe305"
+   ],
+   "n_commit": 1,
+   "issue": [
+    "mxmap-it/analisi-spesa-ict#23"
+   ],
+   "link": [
+    "https://analisi-spesa-ict.mxmap.it/"
+   ]
+  }
+ ]
+}
